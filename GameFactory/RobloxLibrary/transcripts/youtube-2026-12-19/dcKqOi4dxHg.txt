@@ -1,0 +1,7 @@
+[00:00:00] Day 10 of making a viral Roblox game.
+[00:00:02] Today we are adding offline earnings.
+[00:00:04] So I took an old UI that I had and I started remaking it with our UI style.
+[00:00:10] Once we finished working on the UI, I placed it in the new code and assigned a developer
+[00:00:14] product for double earnings.
+[00:00:16] Now when you join the game you get offline earnings.
+[00:00:19] Subscribe to find out what happens next.

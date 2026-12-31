@@ -1,0 +1,308 @@
+[00:00:00] How to create high performing Roblox
+[00:00:03] thumbnails
+[00:00:04] with AI.
+[00:00:06] And these are just some examples of
+[00:00:08] thumbnails that I've made, and as you
+[00:00:09] can see they perform pretty well.
+[00:00:12] Now I'm not claiming to be a thumbnail
+[00:00:14] guru, but I'm just here to you guys to
+[00:00:17] give you guys like, you know, some
+[00:00:18] insight on how to get good thumbnails
+[00:00:20] because I know as a new dev
+[00:00:23] advertising and getting players in your
+[00:00:25] first game is like the hardest part. So
+[00:00:28] in this video
+[00:00:30] we're going to analyze top thumbnails to
+[00:00:33] learn why they are so high performing
+[00:00:36] and it's not just luck, guys. And two,
+[00:00:39] we're going to guess the CTR on some
+[00:00:41] thumbnails I have
+[00:00:43] and we're going to use our to improve
+[00:00:46] our creative thinking skills.
+[00:00:49] Three,
+[00:00:50] we're going to learn how to make high
+[00:00:51] performing thumbnails with AI. So let's
+[00:00:54] get right into it.
+[00:00:55] So
+[00:00:57] if you guys didn't know this is still an
+[00:00:58] egg
+[00:00:59] which is the biggest game on Roblox
+[00:01:01] right now
+[00:01:02] and the reason why it's doing so good is
+[00:01:05] because it's getting a lot of clicks
+[00:01:07] because of its thumbnail.
+[00:01:09] Now
+[00:01:10] as you can see there's a clear call to
+[00:01:12] action as with the dinosaur like looking
+[00:01:15] at the
+[00:01:16] player
+[00:01:18] and the player running from the
+[00:01:19] dinosaur, which is obviously clear
+[00:01:21] action right there.
+[00:01:22] And it implies a challenge because now
+[00:01:24] you have to run from the dinosaur, which
+[00:01:26] is waking up
+[00:01:28] because of the bacon hair stealing the
+[00:01:30] egg. So that's implies a challenge.
+[00:01:33] You know
+[00:01:33] emotions clearly visible. As you can see
+[00:01:36] the dinosaur looks a little angry with
+[00:01:38] exclamation points on top of his head so
+[00:01:41] that he's alert and he's staring right
+[00:01:43] at the bacon hair and the bacon hair is
+[00:01:45] like you know smirking, you know. So
+[00:01:47] that's
+[00:01:48] that's that right there.
+[00:01:50] And then obviously it communicates the
+[00:01:53] unique core loop because you're carrying
+[00:01:55] an egg, so it instantly tells the player
+[00:01:57] what the game is about.
+[00:02:00] And simple components, so there isn't
+[00:02:02] like too much going on in the thumbnail.
+[00:02:04] There's just the dinosaur, the player,
+[00:02:06] the egg,
+[00:02:07] and then just text, which is very
+[00:02:09] simple.
+[00:02:10] And then
+[00:02:11] another thing, which is not really about
+[00:02:13] the thumbnail, but the title can also be
+[00:02:16] a like a game breaker for your
+[00:02:18] thumbnail of doing good or not.
+[00:02:20] So now that we know what a good a pro
+[00:02:23] thumbnail is, let's keep going.
+[00:02:27] All right, so we're going to move on to
+[00:02:28] our first activity,
+[00:02:29] which is guess the CTR.
+[00:02:32] So I'm going to give you guys 5 seconds
+[00:02:33] to guess what this thumbnail did when it
+[00:02:36] was under ads.
+[00:02:38] 3 2 1
+[00:02:40] And if you guys guessed D, you guys are
+[00:02:42] correct.
+[00:02:44] As you can see, this game had a 1.2%
+[00:02:47] click-through rate, which is
+[00:02:49] pretty poor, actually. That's pretty
+[00:02:51] bad. But why?
+[00:02:54] So
+[00:02:55] the thumbnail had a clear rise to action
+[00:02:57] with the monster
+[00:02:59] going at the egg and the player pointing
+[00:03:01] at the egg. It does imply a challenge
+[00:03:03] because
+[00:03:05] the dinosaur looks like it's about to
+[00:03:06] attack or the monster looks like it's
+[00:03:08] about to attack the egg with the player.
+[00:03:10] And emotions are easily visible. As you
+[00:03:12] can see, the dinosaur looks like it's
+[00:03:14] ready to eat something and the player is
+[00:03:16] smirking
+[00:03:18] But simple components. Now I've marked
+[00:03:21] this red because it doesn't do a good
+[00:03:23] job at this. Look. Look at what's
+[00:03:25] happening in the background right now.
+[00:03:27] There's an egg, there's a pedestal,
+[00:03:28] there's a player, there's a monster,
+[00:03:30] there's a plant, there's volcanoes, like
+[00:03:33] way too much going on here.
+[00:03:35] I think that's one of the biggest
+[00:03:36] reasons why
+[00:03:37] it did poorly in ads. Second is
+[00:03:41] communicates the core loop horribly.
+[00:03:43] Like do you point at the egg to steal it
+[00:03:46] or something? Like it doesn't really
+[00:03:48] like signify what the game is about. And
+[00:03:50] I think that's why it did so bad.
+[00:03:53] [snorts] As you can see in steal an egg,
+[00:03:55] you know, steal an egg does all these
+[00:03:57] things.
+[00:03:58] All these things are perfectly in this
+[00:04:00] thumbnail. Like it does communicate of
+[00:04:02] core loop, and it has simple components.
+[00:04:05] So, I think that's why this thumbnail
+[00:04:06] did so bad. Moving on, activity number
+[00:04:10] two.
+[00:04:11] Guess the CTR on this one, guys.
+[00:04:14] Three, two, one. [snorts] If you guys
+[00:04:17] guessed C, you guys are correct. So, as
+[00:04:20] you can see, this ad was ran for $34.
+[00:04:23] Decent amount of impressions. Pretty low
+[00:04:25] actually for the amount of money you
+[00:04:26] spent, but it had 3.5% and about 50%
+[00:04:31] played it after they clicked on the
+[00:04:32] thumbnail.
+[00:04:34] So, why did this thumbnail do
+[00:04:36] better than the last one?
+[00:04:38] This one had a clear rise to action. You
+[00:04:40] know, you go from broke chef to rich
+[00:04:42] chef.
+[00:04:43] Implies a challenge like coming becoming
+[00:04:45] broke
+[00:04:46] to rich.
+[00:04:48] Emotions easily visible.
+[00:04:51] It's he's the bacon hairs is smiling. I
+[00:04:53] would have changed this thumbnail just a
+[00:04:55] little bit. I think it could have gave
+[00:04:57] it like a 0.3
+[00:04:59] percent click rate better, but it had
+[00:05:01] simple components. Now, I think this is
+[00:05:03] one of the most important
+[00:05:05] uh aspects of a thumbnail.
+[00:05:07] Having very simple It's just a house or
+[00:05:10] not a house, it's like a tent.
+[00:05:12] It's the player and it's a rich mansion
+[00:05:15] restaurant.
+[00:05:16] Only four things, and I think that's the
+[00:05:17] most important thing. Keeping your
+[00:05:19] thumbnails simple, guys. Simple is
+[00:05:22] better in this scenario.
+[00:05:25] Now, I said communicate core loop in a
+[00:05:28] yellow cuz it doesn't really do a great
+[00:05:30] job of that. Like, you don't know if
+[00:05:32] you're going to be the cook, you don't
+[00:05:33] know if you're the owner or your
+[00:05:35] customer of the shop, you know.
+[00:05:37] That's why I think
+[00:05:39] this thumbnail didn't do as good. Even
+[00:05:41] though 3.5, I'd say that's like a little
+[00:05:44] above average. I I think 2.3 to 2.7 is
+[00:05:47] average, so 3.5 isn't bad, but this
+[00:05:50] thumbnail could definitely use some
+[00:05:51] improvements.
+[00:05:53] [snorts]
+[00:05:53] All right, last activity, guys. I want
+[00:05:56] you to go ahead and guess the CTR on
+[00:05:58] this guy.
+[00:06:00] Three, two, one. If you guys guessed A,
+[00:06:03] you guys are correct.
+[00:06:05] The that thumbnails were ran for $2. So
+[00:06:08] it's not much, but it's crazy 7.2% CTR.
+[00:06:12] That's super good.
+[00:06:14] Now why did this thumbnail do so good?
+[00:06:18] It had an okay clear rise to action
+[00:06:20] because like there's just two mechs.
+[00:06:22] Like you don't know
+[00:06:23] how the game's going to play out or what
+[00:06:25] you're going to do. So that's okay. And
+[00:06:27] pleasant challenge because they are
+[00:06:28] there are mechs with their fists looking
+[00:06:30] at you. So you're kind of signifying to
+[00:06:33] the player that the player is going to
+[00:06:34] fight the mechs, which is good.
+[00:06:37] Emotions is visible. I mean this one is
+[00:06:39] a
+[00:06:40] kind of of a
+[00:06:42] excuse from that because you know
+[00:06:43] they're wearing mask.
+[00:06:45] Simple components, right? This is
+[00:06:47] important.
+[00:06:49] It had there's it's just one mech, two
+[00:06:51] mech, and a title. Look how simple this
+[00:06:53] is and look how high CTR. Kids like
+[00:06:56] simplicity. I think that's the most
+[00:06:58] important part about
+[00:07:00] common devs, like new devs, they think
+[00:07:02] they should put
+[00:07:03] this this this into their thumbnails,
+[00:07:06] but really simplicity is just key.
+[00:07:10] This communicates a core a unique core
+[00:07:12] loop because mechs
+[00:07:14] the mech trend was super interesting
+[00:07:16] because like kids every kid knows what a
+[00:07:18] mech is, but like
+[00:07:20] kids want to be them. So this was
+[00:07:21] actually really good. And then yeah,
+[00:07:24] coming into that great core fantasy
+[00:07:27] because every kid likes mechs because
+[00:07:29] with the movies and other TV shows like
+[00:07:33] Optimus Prime.
+[00:07:34] Now moving on, how do I make my
+[00:07:37] thumbnails?
+[00:07:38] So what I use is Cloud
+[00:07:41] connected to Forge UI.
+[00:07:44] And I use Cloud by itself
+[00:07:47] is good, but it isn't heavily trained on
+[00:07:50] Roblox data.
+[00:07:52] This is why I use a proper MCP like
+[00:07:55] Forge because it is trained on actual
+[00:07:57] Roblox data.
+[00:07:59] And it's actually good, but you have to
+[00:08:01] know how to use it, guys.
+[00:08:03] There's levels to prompting. A
+[00:08:06] a a prompter and a pro prompter, there's
+[00:08:08] I see such a big difference in quality
+[00:08:11] that AI can do if you know how to prompt
+[00:08:13] it correctly.
+[00:08:14] And then Photoshop UI also works faster
+[00:08:17] because it is very familiar with Roblox
+[00:08:20] concepts and trends because it was
+[00:08:22] originally only made for Roblox. God is
+[00:08:25] used for like everything. So that's why
+[00:08:27] it's not as good as you know having
+[00:08:30] Roblox bot knowledge and and game sense,
+[00:08:32] you know?
+[00:08:33] And these are some other thumbnails I
+[00:08:35] made with them.
+[00:08:37] Now the takeaway.
+[00:08:40] So one is to depict simple components in
+[00:08:44] your thumbnail.
+[00:08:45] Too much stuff equals bad CTR. Now this
+[00:08:48] is one of the this is the most important
+[00:08:50] lesson you guys could take away from
+[00:08:52] this video.
+[00:08:53] Second
+[00:08:55] is to show a clear
+[00:08:57] and unique core loop in the thumbnail.
+[00:09:00] This is pretty important like just
+[00:09:02] having a good game idea period
+[00:09:05] will like [snorts] help your game so
+[00:09:07] much. Like having a a clear and unique
+[00:09:10] core loop will actually make such a big
+[00:09:12] difference in your game and how many
+[00:09:14] players it gets.
+[00:09:16] Three
+[00:09:17] is have a clear call to action to get
+[00:09:20] viewers attention
+[00:09:22] and which will get you more clicks and
+[00:09:24] more players into your game. So you
+[00:09:26] always want like almost a cliffhanger in
+[00:09:28] your thumbnail
+[00:09:30] so players like want to want to like you
+[00:09:32] know jump in instantly and if they
+[00:09:34] should know what the game is about
+[00:09:36] instantly just by looking at the
+[00:09:38] thumbnail.
+[00:09:40] And four
+[00:09:41] having a
+[00:09:42] clear game name helps boost CTR. Like
+[00:09:46] Steal an Egg for example, you know is
+[00:09:49] literally called Steal an Egg.
+[00:09:51] That's one of the most important things.
+[00:09:53] Like Adopt Me, you obviously adopt a pet
+[00:09:56] and I think that's why it's so popular.
+[00:09:59] And most importantly
+[00:10:02] having a good game idea
+[00:10:04] that really intrigues players will
+[00:10:05] always get players in the door. So if
+[00:10:08] you really have a game idea,
+[00:10:11] like
+[00:10:12] you're going to like the thumbnails are
+[00:10:14] going to perform really well if you have
+[00:10:16] that game, good game game idea. So I'd
+[00:10:18] spend most of my time
+[00:10:20] thinking about the game idea.
+[00:10:22] That's the most important thing. And
+[00:10:24] then I would think about the thumbnails
+[00:10:27] and the title of the game even before
+[00:10:29] you work on the actual game.
+[00:10:32] So I think that's a super
+[00:10:34] point that you guys should like really
+[00:10:36] take into account to when you guys
+[00:10:37] Roblox develop.
+[00:10:39] And that's it guys. So if you guys like
+[00:10:42] the video, please like, please sub to my
+[00:10:45] YouTube channel. That helped me out a
+[00:10:46] lot. If you guys like this type of
+[00:10:48] content, please let me know down in the
+[00:10:50] comments below and tell me what I should
+[00:10:52] cover next.
+[00:10:54] Thank you guys. Have a great day.

@@ -1,0 +1,21 @@
+[00:00:00] Day 2 of scripting your funniest Roblox ideas.
+[00:00:05] Every step you take, a duck falls from the sky.
+[00:00:08] And I'm gonna make it hit your head as well.
+[00:00:10] So first, let's find the duck model.
+[00:00:12] Ah, look at that. That's a beautiful duck model.
+[00:00:14] There we go. Let's add it into items folder.
+[00:00:17] And now let's make it work.
+[00:00:19] This should work now.
+[00:00:21] If I take a step, a duck should fall on my head.
+[00:00:25] Oh my God!
+[00:00:26] Duck should work!
+[00:00:27] Oh God!
+[00:00:28] Okay, you know what? Just listen to this.
+[00:00:31] Yeah, there is no sound.
+[00:00:32] So let's add some sounds.
+[00:00:35] Let's spice it up a bit.
+[00:00:36] Now if we play and I take a step,
+[00:00:40] a duck should fall on my head with sound.
+[00:00:45] This is only second idea as well.
+[00:00:47] And if I jump, I should get hit with a potato now.
+[00:00:52] Comment your idea down below.

@@ -1,0 +1,46 @@
+{
+  "checked_at": "2026-12-17T09:50:15+02:00",
+  "videos": [
+    {
+      "id": "nAFtyQzt0DQ",
+      "name": "RapstrikeDev",
+      "channel": "UCRxymGLB2pYoN4_l04ULnAQ",
+      "url": "https://www.youtube.com/watch?v=nAFtyQzt0DQ",
+      "title": "This Roblox Game Is About to BLOW UP (Here's Why)",
+      "published": "2026-12-16T17:25:45+02:00",
+      "duration_seconds": 539,
+      "chapters": [
+        "0:00 The game's real stats",
+        "1:52 How much Robux it makes",
+        "2:20 Running ads for the game",
+        "2:58 The AI I use to make my thumbnails (ForgeGUI)",
+        "3:52 How the ads performed",
+        "4:18 Where the players come from",
+        "4:48 Home recommendations",
+        "5:26 Engagement and playtime",
+        "6:42 Retention",
+        "7:32 Where players drop off",
+        "8:16 Outro"
+      ],
+      "description_summary": "Here's a full breakdown of my Roblox game Copy Lip Art. I go through the real analytics, including players, playtime, retention, how much Robux it makes, how my ads performed, and how I make the thumbnails that get people to click.",
+      "mentions_forgegui": true
+    },
+    {
+      "id": "qjRxykNJ1uk",
+      "name": "Bacondev12",
+      "channel": "UCDb9oLw17YKFG8zK1QPlAyw",
+      "url": "https://www.youtube.com/watch?v=qjRxykNJ1uk",
+      "title": "How I Advertised My Viral Roblox Game!",
+      "published": "2026-12-17T03:44:35+02:00",
+      "duration_seconds": 274,
+      "chapters": [
+        "0:00 My ad results",
+        "1:39 How to set up a Roblox ad campaign",
+        "3:48 Why thumbnails matter",
+        "4:06 Join the Discord"
+      ],
+      "description_summary": "I spent $184.90 on Roblox Sponsored Ads for my game Make The Character… here's exactly what happened 👀",
+      "mentions_forgegui": false
+    }
+  ]
+}

@@ -1,0 +1,764 @@
+{
+ "date": "2026-12-07",
+ "keywords": {
+  "cave diving": {
+   "roblox": {
+    "found": 40,
+    "strong": 0,
+    "young_strong": 0,
+    "verdict": "пусто",
+    "direct": [
+     {
+      "name": "Cave Diving Simulator",
+      "universe": 10773700441,
+      "place": 92555404244005,
+      "playing": 1223,
+      "votes": 15413,
+      "like": 88,
+      "age_d": 39,
+      "visits": 4084909,
+      "url": "https://www.roblox.com/games/92555404244005",
+      "fake": false
+     },
+     {
+      "name": "Cave Diving Experience",
+      "universe": 5900199679,
+      "place": 17245824221,
+      "playing": 10,
+      "votes": 87498,
+      "like": 86,
+      "age_d": 960,
+      "visits": 43247271,
+      "url": "https://www.roblox.com/games/17245824221",
+      "fake": false
+     },
+     {
+      "name": "SQUEEZE: Cave Diving",
+      "universe": 10774178004,
+      "place": 127198413664391,
+      "playing": 3,
+      "votes": 87,
+      "like": 60,
+      "age_d": 36,
+      "visits": 85629,
+      "url": "https://www.roblox.com/games/127198413664391",
+      "fake": false
+     }
+    ],
+    "other": [],
+    "top": [
+     {
+      "name": "Cave Diving Simulator",
+      "universe": 10773700441,
+      "place": 92555404244005,
+      "playing": 1223,
+      "votes": 15413,
+      "like": 88,
+      "age_d": 39,
+      "visits": 4084909,
+      "url": "https://www.roblox.com/games/92555404244005",
+      "fake": false
+     },
+     {
+      "name": "Cave Diving Experience",
+      "universe": 5900199679,
+      "place": 17245824221,
+      "playing": 10,
+      "votes": 87498,
+      "like": 86,
+      "age_d": 960,
+      "visits": 43247271,
+      "url": "https://www.roblox.com/games/17245824221",
+      "fake": false
+     },
+     {
+      "name": "SQUEEZE: Cave Diving",
+      "universe": 10774178004,
+      "place": 127198413664391,
+      "playing": 3,
+      "votes": 87,
+      "like": 60,
+      "age_d": 36,
+      "visits": 85629,
+      "url": "https://www.roblox.com/games/127198413664391",
+      "fake": false
+     }
+    ]
+   },
+   "steam": {
+    "found": 381,
+    "strong": 3,
+    "strong_recent": 2,
+    "upcoming": 8,
+    "verdict": "лидер (+старые хиты)",
+    "top": [
+     {
+      "name": "Subnautica",
+      "reviews": 190718,
+      "positive": 96,
+      "release": "Jan 23, 2018",
+      "released": true,
+      "recent": false,
+      "url": "https://store.steampowered.com/app/264710/"
+     },
+     {
+      "name": "Deep Rock Galactic: Rogue Core",
+      "reviews": 9042,
+      "positive": 73,
+      "release": "May 20, 2026",
+      "released": true,
+      "recent": true,
+      "url": "https://store.steampowered.com/app/2605790/"
+     },
+     {
+      "name": "Rayman Legends Retold",
+      "reviews": 1195,
+      "positive": 83,
+      "release": "Dec 3, 2026",
+      "released": true,
+      "recent": true,
+      "url": "https://store.steampowered.com/app/4084710/"
+     },
+     {
+      "name": "Below the Stone",
+      "reviews": 435,
+      "positive": 81,
+      "release": "Nov 17, 2026",
+      "released": true,
+      "recent": true,
+      "url": "https://store.steampowered.com/app/1170230/"
+     },
+     {
+      "name": "Demon Slayer Shion",
+      "reviews": 213,
+      "positive": 57,
+      "release": "Nov 17, 2023",
+      "released": true,
+      "recent": false,
+      "url": "https://store.steampowered.com/app/2420620/"
+     },
+     {
+      "name": "Miscreated - Canyonlands",
+      "reviews": 150,
+      "positive": 63,
+      "release": "Dec 4, 2019",
+      "released": true,
+      "recent": false,
+      "url": "https://store.steampowered.com/app/1192820/"
+     },
+     {
+      "name": "The Cave Diver",
+      "reviews": 137,
+      "positive": 73,
+      "release": "Aug 12, 2026",
+      "released": true,
+      "recent": true,
+      "url": "https://store.steampowered.com/app/3004390/"
+     },
+     {
+      "name": "SUBSUMED",
+      "reviews": 66,
+      "positive": 81,
+      "release": "Jan 30, 2026",
+      "released": true,
+      "recent": true,
+      "url": "https://store.steampowered.com/app/4259220/"
+     }
+    ]
+   },
+   "crazygames": {
+    "found": 2,
+    "matching": 0,
+    "strong": 0,
+    "verdict": "пусто",
+    "top": [
+     {
+      "name": "Case Simulator: Cars",
+      "rating": 8.8,
+      "votes": 54547,
+      "mobile": true,
+      "url": "https://www.crazygames.com/game/case-simulator-cars",
+      "match": false
+     },
+     {
+      "name": "Blocky Trials",
+      "rating": 8.9,
+      "votes": 13238,
+      "mobile": false,
+      "url": "https://www.crazygames.com/game/blocky-trials",
+      "match": false
+     }
+    ]
+   },
+   "playgama": {
+    "found": 0,
+    "verdict": "пусто",
+    "top": []
+   }
+  },
+  "cave explore": {
+   "roblox": {
+    "found": 40,
+    "strong": 0,
+    "young_strong": 0,
+    "verdict": "пусто",
+    "direct": [],
+    "other": [
+     {
+      "name": "100 Miles Down the River",
+      "universe": 10770526777,
+      "place": 95105291546154,
+      "playing": 33934,
+      "votes": 128719,
+      "like": 95,
+      "age_d": 56,
+      "visits": 64034038,
+      "url": "https://www.roblox.com/games/95105291546154",
+      "fake": false
+     }
+    ],
+    "top": []
+   },
+   "steam": {
+    "found": 2726,
+    "strong": 2,
+    "strong_recent": 0,
+    "upcoming": 4,
+    "verdict": "пусто (+старые хиты)",
+    "top": [
+     {
+      "name": "Scanner Sombre",
+      "reviews": 2383,
+      "positive": 90,
+      "release": "Apr 26, 2017",
+      "released": true,
+      "recent": false,
+      "url": "https://store.steampowered.com/app/475190/"
+     },
+     {
+      "name": "The Cave",
+      "reviews": 1411,
+      "positive": 83,
+      "release": "Jan 23, 2013",
+      "released": true,
+      "recent": false,
+      "url": "https://store.steampowered.com/app/221810/"
+     },
+     {
+      "name": "Deep the Game",
+      "reviews": 948,
+      "positive": 77,
+      "release": "Jan 11, 2020",
+      "released": true,
+      "recent": false,
+      "url": "https://store.steampowered.com/app/1046470/"
+     },
+     {
+      "name": "AetherCycle",
+      "reviews": 835,
+      "positive": 48,
+      "release": "Dec 4, 2026",
+      "released": true,
+      "recent": true,
+      "url": "https://store.steampowered.com/app/4504970/"
+     },
+     {
+      "name": "Folded Fables: Tidy Up The Dragon Hoard",
+      "reviews": 643,
+      "positive": 95,
+      "release": "Oct 15, 2026",
+      "released": true,
+      "recent": true,
+      "url": "https://store.steampowered.com/app/4995030/"
+     },
+     {
+      "name": "GeoDepths",
+      "reviews": 300,
+      "positive": 86,
+      "release": "Oct 20, 2023",
+      "released": true,
+      "recent": false,
+      "url": "https://store.steampowered.com/app/2206140/"
+     },
+     {
+      "name": "Monarchy",
+      "reviews": 57,
+      "positive": 77,
+      "release": "Nov 6, 2024",
+      "released": true,
+      "recent": false,
+      "url": "https://store.steampowered.com/app/2391650/"
+     },
+     {
+      "name": "Mother Machine",
+      "reviews": 56,
+      "positive": 67,
+      "release": "Mar 26, 2025",
+      "released": true,
+      "recent": true,
+      "url": "https://store.steampowered.com/app/1555980/"
+     }
+    ]
+   },
+   "crazygames": {
+    "found": 61,
+    "matching": 0,
+    "strong": 0,
+    "verdict": "пусто",
+    "top": [
+     {
+      "name": "Caveman Life",
+      "rating": 9.2,
+      "votes": 20080,
+      "mobile": false,
+      "url": "https://www.crazygames.com/game/caveman-life",
+      "match": false
+     },
+     {
+      "name": "Land Explorers: Merge & Build",
+      "rating": 9,
+      "votes": 13564,
+      "mobile": true,
+      "url": "https://www.crazygames.com/game/land-explorers-merge-build",
+      "match": false
+     },
+     {
+      "name": "Cavern Clicker",
+      "rating": 8.6,
+      "votes": 6546,
+      "mobile": true,
+      "url": "https://www.crazygames.com/game/cavern-clicker",
+      "match": false
+     },
+     {
+      "name": "Escape Cave For Brainrot",
+      "rating": 8.8,
+      "votes": 5468,
+      "mobile": true,
+      "url": "https://www.crazygames.com/game/escape-cave-for-brainrot-hdd",
+      "match": false
+     },
+     {
+      "name": "Cavern: From the Fog",
+      "rating": 8.3,
+      "votes": 5355,
+      "mobile": true,
+      "url": "https://www.crazygames.com/game/cavern-from-the-fog",
+      "match": false
+     },
+     {
+      "name": "Scavenger Hunt - Hidden Items",
+      "rating": 8.4,
+      "votes": 4937,
+      "mobile": false,
+      "url": "https://www.crazygames.com/game/scavenger-hunt---hidden-items",
+      "match": false
+     },
+     {
+      "name": "Scavenger Hunt - Multiplayer",
+      "rating": 7.9,
+      "votes": 3192,
+      "mobile": false,
+      "url": "https://www.crazygames.com/game/scavenger-hunt---multiplayer",
+      "match": false
+     },
+     {
+      "name": "Cave Gems",
+      "rating": 8.8,
+      "votes": 1645,
+      "mobile": true,
+      "url": "https://www.crazygames.com/game/cave-gems",
+      "match": false
+     }
+    ]
+   },
+   "playgama": {
+    "found": 0,
+    "verdict": "пусто",
+    "top": []
+   }
+  },
+  "underwater cave": {
+   "roblox": {
+    "found": 40,
+    "strong": 0,
+    "young_strong": 0,
+    "verdict": "пусто",
+    "direct": [],
+    "other": [
+     {
+      "name": "คนใต้เนทีฟ - Native Southerner ",
+      "universe": 10775400864,
+      "place": 129481103505596,
+      "playing": 5501,
+      "votes": 9964,
+      "like": 96,
+      "age_d": 29,
+      "visits": 11023437,
+      "url": "https://www.roblox.com/games/129481103505596",
+      "fake": false
+     }
+    ],
+    "top": []
+   },
+   "steam": {
+    "found": 191,
+    "strong": 1,
+    "strong_recent": 1,
+    "upcoming": 8,
+    "verdict": "лидер",
+    "top": [
+     {
+      "name": "Farever",
+      "reviews": 5289,
+      "positive": 74,
+      "release": "May 6, 2026",
+      "released": true,
+      "recent": true,
+      "url": "https://store.steampowered.com/app/3672400/"
+     },
+     {
+      "name": "Freddi Fish and the Case of the Missing Kelp Seeds",
+      "reviews": 571,
+      "positive": 97,
+      "release": "Apr 17, 2014",
+      "released": true,
+      "recent": false,
+      "url": "https://store.steampowered.com/app/283940/"
+     },
+     {
+      "name": "Freddi Fish and Luther's Maze Madness",
+      "reviews": 69,
+      "positive": 88,
+      "release": "Apr 17, 2014",
+      "released": true,
+      "recent": false,
+      "url": "https://store.steampowered.com/app/284020/"
+     },
+     {
+      "name": "Pixelscape: Oceans",
+      "reviews": 58,
+      "positive": 84,
+      "release": "Sep 8, 2016",
+      "released": true,
+      "recent": false,
+      "url": "https://store.steampowered.com/app/497420/"
+     },
+     {
+      "name": "#7-J5Z: The Driftwood Experiment",
+      "reviews": 33,
+      "positive": 87,
+      "release": "Apr 30, 2025",
+      "released": true,
+      "recent": true,
+      "url": "https://store.steampowered.com/app/3342050/"
+     },
+     {
+      "name": "Icarus: Everbark Outpost",
+      "reviews": 22,
+      "positive": 59,
+      "release": "Aug 24, 2023",
+      "released": true,
+      "recent": false,
+      "url": "https://store.steampowered.com/app/2536370/"
+     },
+     {
+      "name": "The Wreck That Should Not Be",
+      "reviews": 20,
+      "positive": 85,
+      "release": "Apr 8, 2026",
+      "released": true,
+      "recent": true,
+      "url": "https://store.steampowered.com/app/4324650/"
+     },
+     {
+      "name": "Submergent",
+      "reviews": 18,
+      "positive": 66,
+      "release": "Oct 23, 2024",
+      "released": true,
+      "recent": false,
+      "url": "https://store.steampowered.com/app/2961870/"
+     }
+    ]
+   },
+   "crazygames": {
+    "found": 68,
+    "matching": 0,
+    "strong": 0,
+    "verdict": "пусто",
+    "top": [
+     {
+      "name": "Underwater Survival: Deep Dive",
+      "rating": 9,
+      "votes": 28979,
+      "mobile": false,
+      "url": "https://www.crazygames.com/game/underwater-survival-deep-dive",
+      "match": false
+     },
+     {
+      "name": "Underwater Hunting",
+      "rating": 8.4,
+      "votes": 18015,
+      "mobile": false,
+      "url": "https://www.crazygames.com/game/underwater-hunting",
+      "match": false
+     },
+     {
+      "name": "Aqua Miner: Underwater Drilling Game",
+      "rating": 9,
+      "votes": 13998,
+      "mobile": true,
+      "url": "https://www.crazygames.com/game/aqua-miner-underwater-drilling-game",
+      "match": false
+     },
+     {
+      "name": "My Crystal Underwater",
+      "rating": 9.2,
+      "votes": 11321,
+      "mobile": true,
+      "url": "https://www.crazygames.com/game/my-crystal-underwater",
+      "match": false
+     },
+     {
+      "name": "Car Eats Car: Underwater Adventure",
+      "rating": 8.8,
+      "votes": 5003,
+      "mobile": true,
+      "url": "https://www.crazygames.com/game/car-eats-car-underwater-adventure",
+      "match": false
+     },
+     {
+      "name": "Underwater Survival",
+      "rating": 9.1,
+      "votes": 2835,
+      "mobile": true,
+      "url": "https://www.crazygames.com/game/underwater-survival",
+      "match": false
+     },
+     {
+      "name": "Underwater Adventures: Match 3",
+      "rating": 8.3,
+      "votes": 2309,
+      "mobile": true,
+      "url": "https://www.crazygames.com/game/underwater-adventures-match-3-utk",
+      "match": false
+     },
+     {
+      "name": "Underwater Heist",
+      "rating": 9.3,
+      "votes": 394,
+      "mobile": true,
+      "url": "https://www.crazygames.com/game/underwater-heist-wrm",
+      "match": false
+     }
+    ]
+   },
+   "playgama": {
+    "found": 0,
+    "verdict": "пусто",
+    "top": []
+   }
+  },
+  "diving simulator": {
+   "roblox": {
+    "found": 40,
+    "strong": 0,
+    "young_strong": 0,
+    "verdict": "пусто",
+    "direct": [
+     {
+      "name": "Cave Diving Simulator",
+      "universe": 10773700441,
+      "place": 92555404244005,
+      "playing": 1206,
+      "votes": 15416,
+      "like": 88,
+      "age_d": 39,
+      "visits": 4085207,
+      "url": "https://www.roblox.com/games/92555404244005",
+      "fake": false
+     }
+    ],
+    "other": [],
+    "top": [
+     {
+      "name": "Cave Diving Simulator",
+      "universe": 10773700441,
+      "place": 92555404244005,
+      "playing": 1206,
+      "votes": 15416,
+      "like": 88,
+      "age_d": 39,
+      "visits": 4085207,
+      "url": "https://www.roblox.com/games/92555404244005",
+      "fake": false
+     }
+    ]
+   },
+   "steam": {
+    "found": 767,
+    "strong": 6,
+    "strong_recent": 2,
+    "upcoming": 3,
+    "verdict": "лидер (+старые хиты)",
+    "top": [
+     {
+      "name": "Planet Coaster 2",
+      "reviews": 9075,
+      "positive": 74,
+      "release": "Nov 6, 2024",
+      "released": true,
+      "recent": false,
+      "url": "https://store.steampowered.com/app/2688950/"
+     },
+     {
+      "name": "OPERATOR",
+      "reviews": 7260,
+      "positive": 87,
+      "release": "Aug 1, 2023",
+      "released": true,
+      "recent": false,
+      "url": "https://store.steampowered.com/app/1913370/"
+     },
+     {
+      "name": "Planet Zoo 2",
+      "reviews": 4614,
+      "positive": 67,
+      "release": "Oct 13, 2026",
+      "released": true,
+      "recent": true,
+      "url": "https://store.steampowered.com/app/3219030/"
+     },
+     {
+      "name": "FPV SkyDive : FPV Drone Simulator",
+      "reviews": 1962,
+      "positive": 84,
+      "release": "May 31, 2021",
+      "released": true,
+      "recent": false,
+      "url": "https://store.steampowered.com/app/1278060/"
+     },
+     {
+      "name": "Zoo 2: Animal Park",
+      "reviews": 1720,
+      "positive": 77,
+      "release": "Aug 24, 2020",
+      "released": true,
+      "recent": false,
+      "url": "https://store.steampowered.com/app/1352330/"
+     },
+     {
+      "name": "The Talos Principle: Reawakened",
+      "reviews": 1215,
+      "positive": 90,
+      "release": "Apr 10, 2025",
+      "released": true,
+      "recent": true,
+      "url": "https://store.steampowered.com/app/2806640/"
+     },
+     {
+      "name": "S.O.N.A.R. - Submarine Operators Not Actually Ready",
+      "reviews": 665,
+      "positive": 94,
+      "release": "Oct 29, 2026",
+      "released": true,
+      "recent": true,
+      "url": "https://store.steampowered.com/app/4096830/"
+     },
+     {
+      "name": "Titanic VR",
+      "reviews": 269,
+      "positive": 83,
+      "release": "Aug 16, 2018",
+      "released": true,
+      "recent": false,
+      "url": "https://store.steampowered.com/app/741430/"
+     }
+    ]
+   },
+   "crazygames": {
+    "found": 32,
+    "matching": 0,
+    "strong": 0,
+    "verdict": "пусто",
+    "top": [
+     {
+      "name": "Truck Driving Simulator Game",
+      "rating": 9,
+      "votes": 174886,
+      "mobile": false,
+      "url": "https://www.crazygames.com/game/truck-driving-simulator-game",
+      "match": false
+     },
+     {
+      "name": "City Car Driving Simulator: Stunt",
+      "rating": 8.6,
+      "votes": 164761,
+      "mobile": true,
+      "url": "https://www.crazygames.com/game/city-car-driving-simulator-ultimate",
+      "match": false
+     },
+     {
+      "name": "Ultimate Truck Driving Simulator 2020",
+      "rating": 9.3,
+      "votes": 149221,
+      "mobile": false,
+      "url": "https://www.crazygames.com/game/ultimate-truck-driving-simulator-2020",
+      "match": false
+     },
+     {
+      "name": "Bus Driving Simulator",
+      "rating": 9,
+      "votes": 124805,
+      "mobile": false,
+      "url": "https://www.crazygames.com/game/bus-driving-simulator",
+      "match": false
+     },
+     {
+      "name": "City Car Driving Simulator",
+      "rating": 9,
+      "votes": 79677,
+      "mobile": false,
+      "url": "https://www.crazygames.com/game/city-car-driving-simulator",
+      "match": false
+     },
+     {
+      "name": "City Car Driving Simulator: Online",
+      "rating": 9,
+      "votes": 54496,
+      "mobile": true,
+      "url": "https://www.crazygames.com/game/city-car-driving-simulator-online",
+      "match": false
+     },
+     {
+      "name": "City Car Driving Simulator 2",
+      "rating": 9.3,
+      "votes": 50306,
+      "mobile": false,
+      "url": "https://www.crazygames.com/game/city-car-driving-simulator-2",
+      "match": false
+     },
+     {
+      "name": "City Car Driving Simulator 3",
+      "rating": 9.2,
+      "votes": 34976,
+      "mobile": false,
+      "url": "https://www.crazygames.com/game/city-car-driving-simulator-3",
+      "match": false
+     }
+    ]
+   },
+   "playgama": {
+    "found": 0,
+    "verdict": "пусто",
+    "top": []
+   }
+  }
+ },
+ "diagnosis": {
+  "code": "не доказано",
+  "gap": 0,
+  "text": "⚠️ людям нравится, но онлайна нет ни у кого: Cave Diving Experience 10 онлайн, 86%, 43.2M визитов, 960 д; Cave Diving Simulator 1206 онлайн, 88%, 4.1M визитов, 39 д"
+ }
+}

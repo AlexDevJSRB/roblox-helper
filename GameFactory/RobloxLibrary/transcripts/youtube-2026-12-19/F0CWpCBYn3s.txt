@@ -1,0 +1,200 @@
+[00:00:00] Number one, the idea matters more than
+[00:00:02] your scripting, UI, or polish. I'm
+[00:00:04] telling you a great idea will carry your
+[00:00:06] game, and having an amazing idea will
+[00:00:08] make everything else easier. It'll make
+[00:00:11] It'll make the scripting easier, it'll
+[00:00:12] make the UI easier, it'll make the
+[00:00:13] polish easier. And it doesn't matter if
+[00:00:15] you have a weak idea, there is no amount
+[00:00:17] of polish that will save it. Don't
+[00:00:19] invent, remix. Originality is a gamble.
+[00:00:22] You can see the front page on Roblox,
+[00:00:23] pretty much nothing here is original.
+[00:00:25] What you need to do is get a proven
+[00:00:27] concept and twist it, and that will
+[00:00:29] actually help you get a better chance of
+[00:00:31] blowing up. Every game that you see here
+[00:00:34] with many, many players is just an idea
+[00:00:36] that was twisted in a way that makes
+[00:00:38] this game feel original. For example, we
+[00:00:40] have Steal a Brain Rat, and then from
+[00:00:42] that game you have Steal a literally
+[00:00:44] everything else. Next thing I want to
+[00:00:47] tell you guys is a viral idea is
+[00:00:48] explainable in one sentence. And if
+[00:00:51] people play the game, they they should
+[00:00:53] be able to understand the game without a
+[00:00:55] tutorial. The game has to be fun very
+[00:00:58] instantly, and there has to be mass
+[00:01:00] appeal. Yanni, everybody can play the
+[00:01:02] game. Or not everybody, but a majority
+[00:01:05] of people. And this applies to your game
+[00:01:07] more specifically. If you cannot explain
+[00:01:09] your game in one sentence, consider the
+[00:01:11] game dead. I'm not going to lie. And the
+[00:01:13] hard part is knowing what's actually
+[00:01:14] working right now before everyone else.
+[00:01:16] And you know, I made this website, this
+[00:01:18] part is completely free. If you want to
+[00:01:19] check it out, you can see all of these
+[00:01:21] games that are blowing up right now. You
+[00:01:23] have to And it'll help you find ideas
+[00:01:25] that are working right now. And you can
+[00:01:26] see like there's like a clone section to
+[00:01:28] see what games are being cloned, what
+[00:01:29] ideas are being made right now. You can
+[00:01:31] check it out if you want, it's in the
+[00:01:32] description down below. Next, I want to
+[00:01:33] talk about building the smallest
+[00:01:36] version, the MVP. Don't build like
+[00:01:38] Bloxburg as your first game. You're
+[00:01:40] putting in all the code, you're putting
+[00:01:41] in everything. Strip it to bare bones,
+[00:01:44] make it one map, one core loop, no
+[00:01:46] extras. You see, Jailbreak didn't start
+[00:01:48] off the way it is now. It started off as
+[00:01:50] a one jail, a couple roles, and that's
+[00:01:53] it. Probably a car. And as time went on,
+[00:01:55] people built and built and built. So, at
+[00:01:57] your stage as a creator, speed is way
+[00:02:00] more important than polish. A finished
+[00:02:02] simple game is way better than a complex
+[00:02:06] unfinished game. Ship the game that you
+[00:02:08] made, get real players, they'll help
+[00:02:10] tell you what to build next because
+[00:02:11] players know what they want. And if you
+[00:02:13] give them what they want, then you're
+[00:02:15] going to be on top of the world. And
+[00:02:16] also, don't be a perfectionist. I'd
+[00:02:18] rather have a done game than it be
+[00:02:20] perfect because if you sit there and try
+[00:02:22] to make your game perfect, it's going to
+[00:02:23] take you forever. And if you want a game
+[00:02:25] generated, I have a game generation
+[00:02:27] feature. If you want to check it out,
+[00:02:28] it's fully AI. You don't have to. If you
+[00:02:30] don't like AI, it's cool. Next thing is
+[00:02:32] the packaging. I want to talk about the
+[00:02:33] packaging. Okay, here's the blunt truth.
+[00:02:35] Your icon and your title and your
+[00:02:37] thumbnail decide if anyone is going to
+[00:02:38] click your game. It's not the scripting,
+[00:02:40] it's not the map, it's not the storyline
+[00:02:43] in the game. It's what players decide in
+[00:02:45] half a second that they like when they
+[00:02:47] are scrolling on the front page. Your
+[00:02:49] game is judged on one image and one
+[00:02:51] title before anyone plays it. CTR is the
+[00:02:53] gate, okay? Low CTR means that the
+[00:02:56] algorithm will stop showing your game to
+[00:02:57] people. And if people stop seeing your
+[00:02:59] game, then you're going to stay broke.
+[00:03:00] And Roblox won't tell you. What makes a
+[00:03:02] good icon? You have to have one focal
+[00:03:04] point, high contrast, and bright, bold
+[00:03:07] colors with like if you have a face,
+[00:03:09] make sure that the emotions are very
+[00:03:10] readable. Have to have a simple
+[00:03:12] background and stand out from the other
+[00:03:14] games. Putting words in your thumbnail
+[00:03:16] or your icon, put like one to two words
+[00:03:18] max. And one way to tell if your game
+[00:03:20] has a good thumbnail or a good icon,
+[00:03:22] just show it to a friend for about 2
+[00:03:23] seconds. And then hide it. And if
+[00:03:25] they're unable to tell what the game is
+[00:03:26] about in those 2 seconds, got to restart
+[00:03:29] it. And here's the thing nobody tells
+[00:03:31] you. Your icon isn't good or bad by
+[00:03:33] itself. It's compared to the people
+[00:03:35] around you and the games around it. So,
+[00:03:37] I built a front page test. This
+[00:03:39] feature's also free if you want to check
+[00:03:40] it out. You could just drop your icon,
+[00:03:41] put your title, and see what your game
+[00:03:44] looks like next to the actual Roblox
+[00:03:45] front page, next to the games that you
+[00:03:47] are going to compete with. Does it
+[00:03:49] survive? Does it look better than the
+[00:03:51] ones around it or do you just see it
+[00:03:52] disappear? After you see the front page
+[00:03:54] test, if you still don't like your icon
+[00:03:56] that you made, you can make one for on
+[00:03:58] my website with an icon generator. You
+[00:04:00] just take a screenshot of your game, you
+[00:04:01] describe what you want, and then it'll
+[00:04:04] generate an icon for you, and then you
+[00:04:06] can grade it right there, and then it'll
+[00:04:07] tell you what it's missing and what you
+[00:04:09] need to do. Or you can put any icon in
+[00:04:11] there in the icon grader and see what
+[00:04:13] grade you get and what you can improve.
+[00:04:15] Next is the core loop. Every addicting
+[00:04:16] game Every addicting game has a core
+[00:04:18] loop. You do an action, you get a
+[00:04:20] reward, and you repeat. In a simulator,
+[00:04:22] you run, you get coins, you upgrade, you
+[00:04:24] rebirth, and repeat. If your game feels
+[00:04:26] the same 10 minutes in as it does in the
+[00:04:28] first minute, that means it's dead.
+[00:04:30] Every action has to feel like progress.
+[00:04:32] You also have to have variable rewards.
+[00:04:33] That's the addiction. You have to have a
+[00:04:35] different reward every time. That's why
+[00:04:37] RNG games are doing amazing, and that's
+[00:04:39] what keeps people hooked. The
+[00:04:40] possibility of getting a good item or a
+[00:04:43] good weapon, and you have to do a
+[00:04:44] retention. Retention is king. If you can
+[00:04:46] get people to come back and stay in your
+[00:04:48] game, and whatever the case may be for
+[00:04:50] long periods of time, just know you're
+[00:04:52] literally going to be the king of the
+[00:04:53] platform. So, how do you do that? You
+[00:04:55] have to have daily rewards, have to have
+[00:04:56] progression, a leaderboard, possi-
+[00:04:59] possibly some trading, and also add a
+[00:05:01] little bit of FOMO into your game. Like,
+[00:05:02] make people feel like they're missing
+[00:05:04] out. Make sure people favorite your game
+[00:05:06] so they can come back because I
+[00:05:08] personally go back to my favorite like
+[00:05:09] my favorites. Now, the next part is just
+[00:05:11] to make it fun in 8 seconds. The Roblox
+[00:05:13] attention span is 8 to 10 seconds. There
+[00:05:15] are lots of kids. So, don't gatekeep fun
+[00:05:17] behind grinding or a tutorial because if
+[00:05:19] your game is tutorial, not going to lie,
+[00:05:21] Brisky, it's over with. So, for example,
+[00:05:23] Slap Battles. It's a quick game. You
+[00:05:25] slap people, you spawn, slap people, you
+[00:05:27] die, you respawn, you slap people. Easy,
+[00:05:28] okay? So, make sure your game is also
+[00:05:29] fun to watch. Now, the next part is
+[00:05:31] feeding the algorithm. The algorithm
+[00:05:33] wants high session time, strong
+[00:05:34] retention, monetization that doesn't
+[00:05:36] feel like you're trying to scam little
+[00:05:37] kids. You can't ask it to push your game
+[00:05:40] with no proof. That's why you got to run
+[00:05:42] ads or or you know, share on Discord,
+[00:05:44] share on YouTube, share on social media.
+[00:05:45] If your game is genuinely fun and
+[00:05:46] unique, you're going to blow up on
+[00:05:48] social media and your game is going to
+[00:05:49] do fantastic at first. Like build an
+[00:05:51] audience before you launch the game, so
+[00:05:53] when people when you launch the game,
+[00:05:54] people are already there waiting for it.
+[00:05:55] And this can give Roblox the data that
+[00:05:57] it needs. So, here's a quick recap. You
+[00:05:59] have to have a right idea, build an MVP,
+[00:06:01] build an addicting core loop, make sure
+[00:06:02] you have a good title thumbnail, make
+[00:06:04] your game is addicting that is addicting
+[00:06:06] as possible. Don't put all the, you
+[00:06:07] know, don't put all the sins in your
+[00:06:08] game, you feel me? But try to make your
+[00:06:10] game as unique as possible. And yeah, if
+[00:06:12] you guys enjoyed the video, let me know.

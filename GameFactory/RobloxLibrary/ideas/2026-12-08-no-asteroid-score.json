@@ -1,0 +1,14 @@
+{
+  "criteria": {
+    "demand": {"score": 7, "evidence": "Steam 3537, Roblox 0 и 6 CCU на 2026-12-08", "anchored": true, "market_fact": true},
+    "gap": {"score": 5, "evidence": "Два прямых конкурента, полнота выдачи неизвестна", "anchored": true},
+    "retention": {"score": 4, "evidence": "ТЗ v3, когорт нет"},
+    "roblox_fit": {"score": 4, "evidence": "Ввод описан, проверки на телефоне нет"},
+    "virality": {"score": 4, "evidence": "Разрушение видно в кадре, креатив не проверен"},
+    "speed": {"score": 3, "evidence": "Terrain и сохранения требуют проверки"},
+    "monetization": {"score": 3, "evidence": "Живой воронки нет"},
+    "updates": {"score": 4, "evidence": "Смены описаны, цена следующей неизвестна"},
+    "timing": {"score": 5, "evidence": "Steam вышел 2026-11-24, срок окна Roblox неизвестен", "anchored": true}
+  },
+  "demand_outside_only": true
+}

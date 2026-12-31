@@ -1,0 +1,470 @@
+[00:00:00] You and many other devs keep blaming the
+[00:00:01] algorithm, but the thing is it's not the
+[00:00:03] algorithm's fault that you're not
+[00:00:04] getting players, you're not getting
+[00:00:05] money. It's your fault. Okay, Roblox
+[00:00:07] shows your game to people for half a
+[00:00:08] second and people either scroll or click
+[00:00:11] on your game. It's very simple. And that
+[00:00:13] decision upon these other people
+[00:00:14] determines whether or not your game
+[00:00:15] lives. And a lot of devs, most devs
+[00:00:17] really, pour so much time into making
+[00:00:19] the game, but they don't think about the
+[00:00:21] actual click itself. So, I built a tool
+[00:00:23] that combines everything I know about
+[00:00:25] getting people to click. I've done it on
+[00:00:26] this YouTube channel. I've done it on
+[00:00:27] other YouTube channels. I've got
+[00:00:28] millions of views. I know what makes
+[00:00:29] people click. And you get to learn the
+[00:00:31] psychology behind it and use it to get
+[00:00:32] your game just as popular as everyone
+[00:00:34] else's. And by the end of this video,
+[00:00:35] you'll know the three things that
+[00:00:36] decides whether or not people click your
+[00:00:38] game and why yours is getting skipped.
+[00:00:39] So, we have to talk about how the
+[00:00:41] algorithm actually works, okay? So,
+[00:00:42] before anything, let's look at this.
+[00:00:44] This is the discover page. It's the top
+[00:00:46] charts. These are the games that are
+[00:00:47] winning right now. And how they got here
+[00:00:49] isn't some luck or mystery or whatever.
+[00:00:52] And it it's just it's really simple. So,
+[00:00:54] the real mechanic of how you can get up
+[00:00:56] on this front page is that you need
+[00:00:57] traffic first. If you upload a brand new
+[00:01:00] game with zero visits, zero nothings,
+[00:01:02] you don't get anything. You have to
+[00:01:04] bring the players in yourself. Whether
+[00:01:05] this is from ads or short-form content
+[00:01:08] like TikTok, YouTube Shorts, Instagram
+[00:01:10] Reels.
+[00:01:11] >> [music]
+[00:01:11] >> You just have to get players in the
+[00:01:13] door. And then Roblox gets your stats
+[00:01:15] from like when you made people join your
+[00:01:17] game through your advertising. And it
+[00:01:19] will look at a few things like
+[00:01:20] retention, do they come back day one,
+[00:01:22] day seven, the play time, how long do
+[00:01:25] they stay, do they stay even, how much
+[00:01:27] do they spend. Don't You have to
+[00:01:28] remember Roblox is trying to make money.
+[00:01:30] That's one of their biggest things. So,
+[00:01:31] if your game makes money, then that's
+[00:01:32] good. And then Roblox ranks you, right?
+[00:01:35] Like first against your whole genre,
+[00:01:37] then against games with your exact
+[00:01:38] audience. And if your stats beat them,
+[00:01:41] then you get taken straight to the
+[00:01:42] front. You get a free skip line pass.
+[00:01:44] The home page and ads are two separate
+[00:01:46] markets. Ads get you players and gives
+[00:01:49] Roblox the data that you need to
+[00:01:50] potentially push you into the
+[00:01:52] recommendation. Because if you get good
+[00:01:54] stats, then you get pushed into the
+[00:01:55] recommendations. So, when you out here,
+[00:01:57] you're blaming saying, "Oh, the
+[00:01:58] algorithm didn't push me." It's not The
+[00:02:00] algorithm did its job. It picked the
+[00:02:02] better game. If somebody else has a
+[00:02:03] similar game to you and they're doing
+[00:02:04] better than you, they just have a better
+[00:02:05] game. It's that simple. So, the next
+[00:02:07] episode, I am going to talk about how
+[00:02:08] you can get that initial traffic, how
+[00:02:10] you can do it, and how to use ads
+[00:02:12] without setting your money on fire. But,
+[00:02:13] for today, let's just assume that people
+[00:02:15] are joining your game. So, the question
+[00:02:16] this episode is when Roblox shows your
+[00:02:18] game in the charts, does anyone actually
+[00:02:19] click it? Because that's going to
+[00:02:21] determine whether or not your game dies.
+[00:02:22] And the single biggest reason they don't
+[00:02:24] click is because of this. So, you're
+[00:02:26] you're wondering, "Okay, he just
+[00:02:27] explained that if your game doesn't get
+[00:02:29] clicked, then it won't get players. But,
+[00:02:30] how do I know if my game is worth
+[00:02:31] clicking?" I have a thing I have a
+[00:02:33] feature called a front page test. It's
+[00:02:34] really simple, easy to use. You can just
+[00:02:36] drop your icon, you drop your title, and
+[00:02:38] see whether or not your game is worth
+[00:02:40] clicking compared to the other games on
+[00:02:42] the front page. So, time to talk about
+[00:02:44] the icon. So, the icon is very
+[00:02:46] important. It's the number one click
+[00:02:48] driver, and it's something that me as a
+[00:02:49] player, I judge books by their cover. If
+[00:02:51] a game has a good icon, then I'll click
+[00:02:53] on it. So, we're going to look at this
+[00:02:55] icon, and we're going to grade it. So,
+[00:02:57] So, let's look at a game. See, let's
+[00:02:59] look at a game called Steal an Egg.
+[00:03:01] Steal an Egg has about 500,000 players
+[00:03:02] at the moment. So, as you can see, it's
+[00:03:04] a decent icon. It gets the point, has a
+[00:03:06] good focal point, has good contrast. The
+[00:03:08] emotion isn't easy to see, but it stands
+[00:03:10] out, and there's not that There's not
+[00:03:12] much clutter. So, it's a pretty good
+[00:03:13] icon. Okay, so, when people are
+[00:03:15] scrolling on Roblox, your icon has about
+[00:03:17] half a second on their phone or on their
+[00:03:19] laptop, and it has to be very instantly
+[00:03:22] understood before the players read what
+[00:03:24] the title of the game is about. So, as
+[00:03:26] you can see, Steal an Egg, you can see a
+[00:03:27] Roblox character running with an egg
+[00:03:29] with a dinosaur behind. I don't even
+[00:03:30] have to read the title of the game. I
+[00:03:32] already know what the game is about,
+[00:03:33] which is why it has 500,000 players.
+[00:03:35] It's really that simple. And this is the
+[00:03:36] single most important image you'll make
+[00:03:38] for your game, and a lot of devs just
+[00:03:40] let go of it. While your icon will be
+[00:03:43] fighting everybody else on the front
+[00:03:45] page. Just look at what's going on,
+[00:03:47] right? Let me show you exactly what the
+[00:03:48] winning icons on the front page are
+[00:03:50] doing, and I'm going to run you to run
+[00:03:52] it through Reblox just to show you that
+[00:03:54] it's not my opinion. These are
+[00:03:55] measurable stats, measurable things that
+[00:03:57] you can change and make and improve to
+[00:04:00] your icons so you can stack up better
+[00:04:02] against other people. So, if we're
+[00:04:03] looking at games, right? What do the
+[00:04:05] most popular games have? Number one is
+[00:04:07] the face and the eyes. A lot of these
+[00:04:08] popular games have faces like Adopt Me.
+[00:04:11] You can see eyes and a cute face right
+[00:04:13] on the front page. You can look at 99
+[00:04:15] nights in the forest. Boom, straight
+[00:04:16] face with the big eyes taking up the
+[00:04:18] whole image.
+[00:04:20] And now animal anomaly hospital. You can
+[00:04:22] see the animal right there. Monkey
+[00:04:24] escape with the monkey face. Every
+[00:04:26] popular game does this. Dress to
+[00:04:28] impress. You understand? And they have
+[00:04:29] high They have faces with like a lot of
+[00:04:31] emotion. Smiling face, scary face,
+[00:04:34] whatever. Next thing that they do is
+[00:04:36] have a single focal point. Every strong
+[00:04:38] icon, every good icon of popular game
+[00:04:40] has one thing that the eye lands on.
+[00:04:43] Stealing egg is the giant egg right
+[00:04:45] above the character. Fish is the glowing
+[00:04:47] creature that you can see. Blocks Fruits
+[00:04:49] is the character with the powers. You
+[00:04:51] can see he's on fire. I don't know if
+[00:04:52] that's Ace. I don't
+[00:04:54] I'm not 100% sure. I didn't really watch
+[00:04:55] One Piece that much. The Each one of
+[00:04:57] these have a focal point. But if we get
+[00:04:59] an icon that's that's quite busy that
+[00:05:01] you don't know what's going on, right?
+[00:05:02] For example, Apocalyptic Toilet. If we
+[00:05:04] get this, you kind of see you don't
+[00:05:06] really know what's going on. And the
+[00:05:07] game has about 4K players. So, the next
+[00:05:09] thing is that the subject has to pop off
+[00:05:11] of the background. A game that does this
+[00:05:13] really well is Rivals. It's always a
+[00:05:14] white background and a red character. A
+[00:05:16] lot of other games have tried to take
+[00:05:17] this idea from Rivals, but it's very
+[00:05:20] very effective. And a lot of these games
+[00:05:22] do like Jujutsu Shenanigans. As you can
+[00:05:25] see, the character pops off of the
+[00:05:26] background. It's a yellow and blue
+[00:05:28] character over a white background. It's
+[00:05:30] very contrasty. Pops out very well.
+[00:05:33] Okay, now the next thing I want to talk
+[00:05:34] about is the text. Now, with these
+[00:05:36] games, the text is either huge or it
+[00:05:38] doesn't exist at all. As you can see
+[00:05:40] like Pokey Haven, it's huge. Adopt Me
+[00:05:42] has big text. Um Blocks Fruits, the text
+[00:05:45] is big. If the text isn't big, then it
+[00:05:47] just simply doesn't exist, right? Now,
+[00:05:49] the next thing that people don't really
+[00:05:50] talk about is the number or like the
+[00:05:52] greed overlay that shows you like on
+[00:05:54] Steal a Brain I shows you all the money
+[00:05:56] you can make like $997 million
+[00:05:58] or other games like Speed Keyboard
+[00:06:01] Escape has plus one plus one plus one,
+[00:06:03] which shows you how much you're going to
+[00:06:04] get or Speed Monkey Escape also the same
+[00:06:06] thing plus one plus one plus one or
+[00:06:08] Drain Water per click plus one sec or
+[00:06:10] one per second or one million per second
+[00:06:12] depending on the tube and somehow the
+[00:06:15] game has over like 99 like ratio, 99%
+[00:06:18] like ratio, which is crazy made by a
+[00:06:20] studio as well. Anyways, and pretty much
+[00:06:22] what this does is these numbers sell
+[00:06:24] progression to players before they even
+[00:06:27] read a word, before they even play the
+[00:06:28] game. Because if they can see
+[00:06:30] progression already, they're going to
+[00:06:31] join the game. That's why so many
+[00:06:32] players so many games do that. Now, now
+[00:06:34] there are some games that stand out
+[00:06:36] because of other games. How do what do I
+[00:06:38] mean by this? There are certain icons
+[00:06:40] that break the rules and because they
+[00:06:41] break the rules, they end up standing
+[00:06:43] out. Now, not everyone can do this, but
+[00:06:45] let's take a let's take a look at the
+[00:06:46] front page. As you can see, it looks
+[00:06:47] very cluttered. You see numbers
+[00:06:49] everywhere, you see text, you see
+[00:06:50] numbers, and then you see Jujutsu
+[00:06:52] Shenanigans. And you're wondering, what
+[00:06:54] does this game do so different besides
+[00:06:55] be a good game? Look at the icon. It's
+[00:06:57] so simple that it stands out. Now,
+[00:06:59] imagine if the whole front page was
+[00:07:01] filled with the exact same icon. It
+[00:07:03] would it wouldn't really work now, would
+[00:07:04] it? But, looking at Jujutsu Shenanigans,
+[00:07:06] it sticks out because everything else
+[00:07:08] around it is so loud. So, the negative
+[00:07:10] space will catch your eye and you're
+[00:07:12] probably wondering like, what is this
+[00:07:13] game? So, here is how what Here's not
+[00:07:15] Here's what not to do. I'm going to go
+[00:07:17] through this pretty quick. If you do
+[00:07:18] like a raw in-game screenshot, you're
+[00:07:20] literally shooting yourself in the foot.
+[00:07:21] And then the worst one of them all, AI
+[00:07:24] slop icons. Now, if you do this the
+[00:07:26] right way, people are still going to
+[00:07:27] click regardless. Like, for example,
+[00:07:29] Clean All the Leaves or Drain Water per
+[00:07:31] click. Regardless of what you do, like
+[00:07:33] you can see they already have players
+[00:07:34] anyways. But, some of these don't have
+[00:07:36] don't use AI. Like, Rivals, like Animal
+[00:07:38] Hospital, like Speed Keyboard Escape,
+[00:07:40] like Jujutsu Shenanigans, and they're
+[00:07:41] all really good. Anyways, so if you want
+[00:07:43] to know whether or not your icon is good
+[00:07:45] or bad, again, you can run it through
+[00:07:46] Rebloks icon analyzer and see what is
+[00:07:49] wrong with it, what can be fixed. So,
+[00:07:50] the next thing I want to talk about is
+[00:07:52] the title and the name. This is really
+[00:07:53] important. Every winning title has to be
+[00:07:56] like a half-second comprehension test
+[00:07:58] for players. You have to instantly know
+[00:08:00] what you do and what the game is about
+[00:08:01] and why it's fresh and urgent. And you
+[00:08:03] have to be very clear instead of being
+[00:08:05] smart. Because if you're smart, people
+[00:08:06] don't really have time to decipher what
+[00:08:07] you're talking about, right? People are
+[00:08:09] really young, they just want to play.
+[00:08:11] So, once your icon have stopped the
+[00:08:12] scroll, it's time people read what the
+[00:08:14] text is about. And this is where devs
+[00:08:16] want to do too much, right? They try to
+[00:08:18] give their name a game like a smart
+[00:08:19] name, whatever, try to be cool. Don't
+[00:08:21] don't do that. So, you have to have a
+[00:08:23] simple name like Runaways. Like that
+[00:08:26] sounds cool. And it sounds like, "Oh,
+[00:08:28] you just have to run away, right?" It's
+[00:08:29] really simple. But there are even easier
+[00:08:32] ones than this one. For example, Steal
+[00:08:33] an Egg. What do you do? You steal an
+[00:08:35] egg. Clean all the leaves. What do you
+[00:08:36] do? You clean all the leaves, right?
+[00:08:38] This is created an epidemic called verb
+[00:08:41] the noun games on Roblox, and it's an
+[00:08:42] epidemic because it works so well. You
+[00:08:44] something that something. For example,
+[00:08:46] you run the house. You could literally
+[00:08:48] put any verb, any noun. Eat the car.
+[00:08:50] Like it doesn't matter. That's why it
+[00:08:51] works so well. So, you have like Protect
+[00:08:54] the Border, Drain Water. People already
+[00:08:56] know what the game is about. Now, the
+[00:08:57] next thing is the brackets. Every single
+[00:08:59] game, most games have a bracket, right?
+[00:09:01] You have new, beta, register, pre-alpha,
+[00:09:03] realistic. It shows you that a game is
+[00:09:06] fresh and that you should urgently play
+[00:09:08] it like there was an update. And it's
+[00:09:09] also something that interrupts the
+[00:09:12] staleness of a title, right? If you put
+[00:09:13] like, "Okay, text." And then you see big
+[00:09:15] brackets, you're like, "Okay, what is
+[00:09:16] this?" Right? Next thing that some games
+[00:09:18] do are emojis. Like you can see Adopt
+[00:09:20] Me, they put brackets into the emoji.
+[00:09:22] Brookhaven, 99 Ice in the Four, Steal a
+[00:09:24] Brain Rot, Blox Fruits, they all have
+[00:09:26] brackets and inside the brackets is an
+[00:09:28] emoji so they can add visual flair into
+[00:09:31] the title. And the thing is the icon and
+[00:09:32] title are not separate, they work with
+[00:09:34] each other. So, as long as your icon
+[00:09:36] works with your title and they both work
+[00:09:38] off of each other, you have success in
+[00:09:40] your hands. So, if you want to see which
+[00:09:41] trends are actually breaking out right
+[00:09:43] now, you can check out trend finder. You
+[00:09:44] can see what game titles are working.
+[00:09:46] You have to take notes from the most
+[00:09:48] successful games right now. See what
+[00:09:49] they're doing and putting in their
+[00:09:50] titles and try to switch it a little bit
+[00:09:53] because that's what stealing like an
+[00:09:54] artist is. You just got to steal from
+[00:09:55] other working titles. As you can see in
+[00:09:57] my my website, go to discover page, you
+[00:09:59] can see the top charts of what's
+[00:10:01] working. You can go to the just
+[00:10:02] discovered and see what's working at the
+[00:10:04] moment. Take notes, write it down, and
+[00:10:07] add it to your game. Now, one thing I
+[00:10:08] want to talk about is very underrated
+[00:10:10] and it's the last thing on this list is
+[00:10:11] the trailer. Trailer is the thing that
+[00:10:13] gets people in and I am going to talk
+[00:10:15] more about other things in the next
+[00:10:16] video. But, pretty much the trailer
+[00:10:18] converts their click into a play. So,
+[00:10:20] let's say people click on a Roblox game
+[00:10:22] and there's a video. So, let's say you
+[00:10:24] click Wonderland and then there is a
+[00:10:26] trailer when you click on the video.
+[00:10:27] That's going to make people want to join
+[00:10:28] the game, okay? There are a couple of
+[00:10:30] trailer types. So, um there are some
+[00:10:32] like animated trailers. Uh they look
+[00:10:34] really good and it's it's pretty much
+[00:10:36] evidence of like, "Okay, this is a
+[00:10:38] high-quality studio or this is a really
+[00:10:40] hard-working developer that probably has
+[00:10:42] a good game." Now, if your game isn't
+[00:10:44] good, but you have an amazing trailer,
+[00:10:45] people are going to get pissed. I'm
+[00:10:46] going to be real. Um
+[00:10:48] and it does take a lot of time, so I
+[00:10:49] don't recommend this. And the one that I
+[00:10:51] do recommend though are clips from like
+[00:10:53] in game to show people what's actually
+[00:10:55] in game cuz then if you're focused on
+[00:10:56] making your in game look good, it'll
+[00:10:58] make your trailers easier to make. And
+[00:11:00] once you show people what's actually in
+[00:11:02] the game, they're more likely to play.
+[00:11:04] In the future this under rated that I
+[00:11:05] found out while editing is that if some
+[00:11:07] games, if you put your mouse over the
+[00:11:08] game, it'll show you gameplay
+[00:11:10] automatically and it's a really cool
+[00:11:11] feature that a lot of people aren't
+[00:11:12] prioritizing, but it single-handedly
+[00:11:14] helped me determine whether or not I
+[00:11:16] want to play a game and it's not
+[00:11:17] something I heard a lot of people talk
+[00:11:18] about. So, if you want to stand out and
+[00:11:20] you get put on the recommended spot, you
+[00:11:22] can have a trailer in your for your game
+[00:11:24] and people can see it and it'll it'll
+[00:11:26] it'll make you stand out ahead cuz it's
+[00:11:27] a really cool feature. They know they're
+[00:11:29] not getting clickbaited. So, if I were
+[00:11:31] you, just make a trailer. They're not
+[00:11:32] hard to make. You got to do it a lot to
+[00:11:34] get better, and I'm no trailer master.
+[00:11:36] But, as long as you put good music, you
+[00:11:37] cut on beat, and you show them gameplay
+[00:11:40] of your game with good editing, then
+[00:11:42] people are probably going to play your
+[00:11:43] game. There's a higher chance of them
+[00:11:44] joining. So, there's a structure you can
+[00:11:46] make of a trailer. First, you have to
+[00:11:47] have the opening hook, which is 5 to
+[00:11:49] first 5 to 10 seconds. It has to be
+[00:11:50] super exciting, the most high-action
+[00:11:52] clips, like start with a bang, and then
+[00:11:54] the 15 to 20 seconds after, you have to
+[00:11:56] show the main features, the fun, the
+[00:11:58] map, the design. And then after that,
+[00:12:01] maybe the combat, whatever, the
+[00:12:03] features. And then at the very end, you
+[00:12:07] put like title saying, "Wonderland."
+[00:12:09] It'd be like, "Play now." or "Play
+[00:12:10] August 5th." or something like that. And
+[00:12:13] most trailers are about 90 seconds long,
+[00:12:15] like a minute, minute and a half. So,
+[00:12:16] that's a good sweet spot in between the
+[00:12:17] two. And that's pretty good. So, if
+[00:12:19] you're wondering what editing software
+[00:12:21] you should use when you want to make a
+[00:12:22] trailer, there are a couple tiers. So,
+[00:12:23] the first tier I want to talk about is
+[00:12:25] CapCut. It's completely free. It's easy
+[00:12:26] as zero cost, the lowest learning curve.
+[00:12:28] If you don't know how to edit at all,
+[00:12:30] you should use CapCut. But, the best one
+[00:12:32] I recommend for the money and for most
+[00:12:34] people is DaVinci Resolve. I used to use
+[00:12:36] this all the time when making YouTube
+[00:12:37] videos back in the day before I went to
+[00:12:39] Premiere Pro. But, DaVinci Resolve is
+[00:12:41] really good. It's very powerful. You
+[00:12:43] know, if it crashes, which it rarely
+[00:12:45] does, um for me at least, if it crashes,
+[00:12:47] everything saves automatically. It's
+[00:12:49] amazing. Now, me personally, if you have
+[00:12:50] the cash, I would go Premiere Pro.
+[00:12:52] Unfortunately, or fortunately, depending
+[00:12:54] how you look at it, Premiere Pro is the
+[00:12:56] best editing software paired with After
+[00:12:58] Effects. There is nothing beating this.
+[00:13:00] Maybe DaVinci Resolve, if you know how
+[00:13:01] to use it, but to me, nothing beats the
+[00:13:04] Premiere Pro and After Effects combo,
+[00:13:06] especially with Dynamic Link. There is
+[00:13:08] really nothing beating this. And you can
+[00:13:10] also go to Photoshop within, like you
+[00:13:12] can launch Photoshop from Premiere Pro
+[00:13:13] to edit a photo live. It There is
+[00:13:15] nothing that beats this. If you want to
+[00:13:17] make a good professional like game, and
+[00:13:19] it works. I just want to say though that
+[00:13:21] even the best trailer won't save your
+[00:13:22] game if it's trash, and it can't
+[00:13:23] manufacture fun, which will be talked
+[00:13:26] about in another episode. But, you have
+[00:13:28] to know that but yeah, anyways, the
+[00:13:29] three things that decide the click are
+[00:13:31] icon, the title, and the trailer. This
+[00:13:33] will really help you stand out. If you
+[00:13:35] do these these these three things well,
+[00:13:37] you're already ahead of like most Roblox
+[00:13:39] games cuz there's so many Roblox games
+[00:13:40] out there. And this is how you can get
+[00:13:41] people to click. Now that you got the
+[00:13:43] click, the next episode, I'm going to
+[00:13:44] talk about how to get people in front of
+[00:13:46] your game with advertising, how to move
+[00:13:48] the needle, social media, and all that.
+[00:13:50] So, if you want to create your own game,
+[00:13:52] check out the front page, check out my
+[00:13:53] my website in the description down
+[00:13:54] below. And yeah.

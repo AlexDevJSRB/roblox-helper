@@ -1,0 +1,223 @@
+[00:00:00] A year ago, I spent 100,000 Robux on
+[00:00:02] this racing game, and then I completely
+[00:00:05] forgot about it. What was supposed to be
+[00:00:08] my most ambitious project ever was just
+[00:00:11] left to die.
+[00:00:14] I opened Roblox Studio, and I was
+[00:00:16] immediately thrown into [music] the
+[00:00:18] past. I haven't opened this place in
+[00:00:20] over 300 days, but my reasons why
+[00:00:23] quickly started coming back.
+[00:00:26] >> The game ain't even launching. Black
+[00:00:28] screen for minutes. You have reseted me
+[00:00:31] twice. This is a copyright game.
+[00:00:35] >> Yeah, so I spent 100,000 Robux on a game
+[00:00:38] that doesn't work, doesn't save, and is
+[00:00:40] most likely stolen. The only way to fix
+[00:00:42] something like this is to delete every
+[00:00:44] single part of it and start over. But to
+[00:00:47] do that, I first need some basic
+[00:00:49] interface to work with. So, I started
+[00:00:52] working on the car shop since it's the
+[00:00:53] most important [music] feature of the
+[00:00:55] game. I didn't spend much time making it
+[00:00:57] pretty. I just needed something
+[00:00:59] functional. So, I made the whole screen
+[00:01:01] one giant scrolling menu filled with car
+[00:01:04] buttons.
+[00:01:07] >> [snorts]
+[00:01:10] >> I added a physical part in the world
+[00:01:13] that will open the car shop later. But
+[00:01:15] before I can test it, I had to fix load
+[00:01:18] of warnings and [music] errors from all
+[00:01:20] of the broken code.
+[00:01:28] After 30 minutes of cleaning up the
+[00:01:30] code, we finally had our first
+[00:01:33] successful load without breaking
+[00:01:36] anything. And when I went to touch the
+[00:01:38] part, the car shop actually opened. This
+[00:01:41] [music] was extremely exciting. Although
+[00:01:43] the car shop actually opened, the shop
+[00:01:46] was completely empty. We need cars. I
+[00:01:49] found an old place, and it had nine cars
+[00:01:52] I can use. So, I took pictures of every
+[00:01:54] single one and cut out of background so
+[00:01:57] I can upload it to Roblox. Now, players
+[00:01:59] can actually see the cars they are
+[00:02:01] buying, but they still had one big
+[00:02:03] issue. You can look at the cars in the
+[00:02:06] shop, but you cannot buy them. There is
+[00:02:08] no buy button anywhere. I added a new
+[00:02:10] frame with the buy button. Now, players
+[00:02:12] can select the car they want and buy it
+[00:02:15] instantly if they got money, of course.
+[00:02:17] But, as always, that created yet another
+[00:02:20] problem. The player now owns a car, but
+[00:02:22] they cannot spawn it. So, it was time to
+[00:02:25] build our spawning system.
+[00:02:34] And if I did this right, we should be
+[00:02:37] able to spawn a car about now. Yes, we
+[00:02:41] can.
+[00:02:45] I was incredibly excited. After 300
+[00:02:48] days, this game was finally getting a
+[00:02:50] second life. But, then I realized I
+[00:02:53] forgot something stupidly basic. None of
+[00:02:56] our frames have close buttons. So, I
+[00:02:59] went back to studio and quickly added
+[00:03:02] them to the shop and to the spawn. Now,
+[00:03:04] only one thing was missing to complete
+[00:03:06] the whole game play loop. I coded every
+[00:03:08] car to make a specific amount of cash
+[00:03:11] per mile. Players can now actually earn
+[00:03:13] money to buy better cars in the shop.
+[00:03:16] With that, we finally have a playable
+[00:03:18] game. It isn't pretty at all by far, but
+[00:03:21] it works.
+[00:03:27] Slowly, the night caught up to me and it
+[00:03:30] was time [music] to get some sleep.
+[00:03:33] Yesterday, we built the bare bones of
+[00:03:35] the game. So, today, I want to actually
+[00:03:38] make them look good. I started by
+[00:03:40] redesigning the car shop interface.
+[00:03:47] >> [music]
+[00:03:49] >> Once I connected it all, it looked a
+[00:03:51] billion times better than what we had.
+[00:03:53] But then the downward spiral began. I
+[00:03:57] was extremely annoyed that the map was
+[00:03:59] still stuck in winter. I went to recolor
+[00:04:02] the trees only to realize that they are
+[00:04:04] not colorable. The sheer amount of work
+[00:04:07] for this project needed suddenly sank in
+[00:04:10] and I felt completely overwhelmed. I
+[00:04:13] just deleted the old trees, recolored
+[00:04:16] the ground and moved on. Then I found an
+[00:04:19] old dealership and tried decorating it,
+[00:04:21] but I couldn't even finish that. I just
+[00:04:23] threw the half-built building into the
+[00:04:25] game and decided it was a problem for
+[00:04:27] future me. Looking at the footage right
+[00:04:29] now, I honestly have no clue what I was
+[00:04:32] doing. For some reason I tried adding
+[00:04:35] live 3D viewport frames to the car shop
+[00:04:38] and of course it was lag as so I
+[00:04:40] immediately reverted it. Whatever I
+[00:04:42] tried doing that day just failed
+[00:04:44] horribly. But finally, I caught one
+[00:04:47] lucky break. I dug through some old
+[00:04:50] files and I found 21 car models that I
+[00:04:52] had for that game. This instantly
+[00:04:55] doubled the game's content. So when I
+[00:04:57] added them, I used this as an excuse to
+[00:05:00] test the cars. I really had zero
+[00:05:03] motivation left for this project. But
+[00:05:05] then I received an unexpected message.
+[00:05:08] Oh my god, this actually looks so good.
+[00:05:11] Before we find out what happened, have
+[00:05:13] you heard about Our Workshop? It's a
+[00:05:16] company I founded with my brother. At
+[00:05:18] Our Artists are constantly working hard
+[00:05:20] to hand make brand new high quality
+[00:05:22] products just for you. If [music] you
+[00:05:24] want to support this channel and get
+[00:05:25] incredible assets for your own games,
+[00:05:28] use my discount code meta25 for 25% off
+[00:05:31] your entire purchase. Now, let's find
+[00:05:33] out what happened.
+[00:05:36] Let's fix our mess from yesterday. Since
+[00:05:39] we just dropped in the new dealership, I
+[00:05:41] decided to build a proper new parking
+[00:05:43] lot. This helped me lock in the scale
+[00:05:45] and sizing for the future.
+[00:05:51] I also added some lamps, trees, and
+[00:05:54] bushes, so it doesn't feel so dead.
+[00:05:56] Honestly, after a few tweaks, it's not
+[00:05:58] that bad. Oh, and I quickly gave the
+[00:06:00] spawn menu some fresh colors as well.
+[00:06:02] Now, about that message from yesterday.
+[00:06:05] What I didn't tell you guys is that 2
+[00:06:07] days ago, when we started making this
+[00:06:09] game, I contacted Hall, probably the
+[00:06:11] best 2D artist on the Roblox, to make us
+[00:06:14] a new logo. The new logo needs a name.
+[00:06:17] So, I'm happy to introduce to you our
+[00:06:19] [music] Neon Drive. A Miami-based
+[00:06:22] driving game inspired by one and only
+[00:06:25] GTA 6. Hall absolutely nailed the
+[00:06:28] design. So, I immediately built a new
+[00:06:31] loading [music] screen to match it. It's
+[00:06:33] a small detail, but to me, seeing the
+[00:06:35] high-quality art shows the massive
+[00:06:38] potential this project has.
+[00:06:44] >> [music]
+[00:06:49] >> But then, I found a problem. After
+[00:06:51] driving the car for a bit, I get out of
+[00:06:53] the car and I respawn. Once I respawn, I
+[00:06:57] cannot open menus anymore. This is very,
+[00:07:01] very bad. I actually might be just
+[00:07:04] insanely dumb, because if I turn reset
+[00:07:08] on spawn off, and now I play,
+[00:07:12] we respawn,
+[00:07:14] and we can open it again.
+[00:07:17] Well, it happens to best of us. With
+[00:07:19] that bug fixed, it was time to add
+[00:07:22] onboarding. Basically, the intro
+[00:07:24] tutorial for new players. It's crucial
+[00:07:26] to get this out of the way now, so we
+[00:07:28] have a solid foundation for the future.
+[00:07:30] After about 20 data resets and 20 bug
+[00:07:33] fixes, we finally had a working
+[00:07:35] tutorial. And most importantly, it
+[00:07:37] actually matches the high-quality
+[00:07:39] standard I want this game to represent.
+[00:07:42] With the new branding applied and the
+[00:07:44] onboarding finished, I slept very
+[00:07:46] peacefully into day four.
+[00:07:50] While I'm sleeping, please consider
+[00:07:51] subscribing. We're trying to hit 50,000
+[00:07:54] subscribers before the year ends. All
+[00:07:56] right, let the fun begin. We have a
+[00:07:58] fully working game, but now let's make
+[00:08:00] it fun. Why do people play racing games?
+[00:08:03] To buy cool cars, to customize them, and
+[00:08:06] to flex on their friends. We have cars,
+[00:08:08] but we don't have customization. So,
+[00:08:10] let's add some colors to the dealership.
+[00:08:13] First, I added a preview spot so you can
+[00:08:15] actually see the color you're buying. It
+[00:08:17] looks something like this. Wait, wait,
+[00:08:19] wait. No, no, no, not that. This. It
+[00:08:21] isn't using any viewport frames either,
+[00:08:23] so it works very smoothly. Then I
+[00:08:25] started working on the actual color
+[00:08:27] menu. I updated all the shop colors to
+[00:08:29] match our new logo. Surprisingly, I had
+[00:08:31] zero issues and it turned out amazing.
+[00:08:34] My brother and I tested everything and
+[00:08:36] then we published the update, but I
+[00:08:39] didn't just stop there. I also started
+[00:08:41] spending $8 a day on ads to finally get
+[00:08:45] some real players in the game. I can't
+[00:08:47] believe that just four days ago this
+[00:08:50] project was buried under a
+[00:08:52] >> [music]
+[00:08:52] >> old group I haven't touched in a year.
+[00:08:55] The whole reason I spent 100,000 [music]
+[00:08:57] Robux on this was to pursue my dream
+[00:09:00] game and now we are finally getting it
+[00:09:02] off the ground. In just four short days,
+[00:09:05] we rescripted the entire game, built a
+[00:09:07] brand new interface, got car
+[00:09:09] customization working, and got some
+[00:09:11] insanely good branding. But this is just
+[00:09:14] the start of the series. The game is
+[00:09:16] still a mess. The workspace is
+[00:09:18] cluttered, [music]
+[00:09:19] the studio takes ages to load, the map
+[00:09:21] has literally zero trees, the stats are
+[00:09:24] awful, and don't forget I'm spending $8
+[00:09:27] a day on a game that has no
+[00:09:29] monetization. We have a lot of work
+[00:09:31] ahead of us. So, thank [music] you guys
+[00:09:33] so much for watching and huge shout-out
+[00:09:36] to all seven of my channel members. You
+[00:09:38] guys are the best.

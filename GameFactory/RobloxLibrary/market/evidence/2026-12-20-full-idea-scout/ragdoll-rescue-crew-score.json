@@ -1,0 +1,58 @@
+{
+  "criteria": {
+    "demand": {
+      "score": 8,
+      "evidence": "Ragdoll Prison 39198 avg 19.12, 911 16385 avg, Rescue People 6 playing.",
+      "anchored": true,
+      "market_fact": true
+    },
+    "gap": {
+      "score": 7,
+      "evidence": "Поисковые результаты и ограничения — полный отчёт, https://www.roblox.com/games/92528719214375",
+      "anchored": true,
+      "market_fact": true
+    },
+    "retention": {
+      "score": 7,
+      "evidence": "Гипотеза цикла: Спасать мягких манекенов с помощью троса и матов, solo или совместно.; проверка 7/10 спасут манекен и 2/3 пар завершают миссию.",
+      "anchored": true,
+      "market_fact": false
+    },
+    "roblox_fit": {
+      "score": 8,
+      "evidence": "Продуктовый сценарий и мобильный тест: 7/10 спасут манекен и 2/3 пар завершают миссию.",
+      "anchored": true,
+      "market_fact": false
+    },
+    "virality": {
+      "score": 9,
+      "evidence": "Гипотеза: первый кадр показывает действие и результат; https://www.roblox.com/games/92528719214375",
+      "anchored": true,
+      "market_fact": false
+    },
+    "speed": {
+      "score": 5,
+      "evidence": "Оценка сроков: 3–5 д. / 15–19 рабочих дней, $150; объём определяется карточкой",
+      "anchored": true,
+      "market_fact": false
+    },
+    "monetization": {
+      "score": 5,
+      "evidence": "Оценка цены косметики и наблюдаемый продуктовый контекст: https://www.roblox.com/games/115015965869678",
+      "anchored": true,
+      "market_fact": false
+    },
+    "updates": {
+      "score": 8,
+      "evidence": "Гипотеза: новые предметы/задачи, частота в полном отчёте",
+      "anchored": true,
+      "market_fact": false
+    },
+    "timing": {
+      "score": 8,
+      "evidence": "Проверяемый рыночный момент: Ragdoll Prison 39198 avg 19.12, 911 16385 avg, Rescue People 6 playing.",
+      "anchored": true,
+      "market_fact": false
+    }
+  }
+}

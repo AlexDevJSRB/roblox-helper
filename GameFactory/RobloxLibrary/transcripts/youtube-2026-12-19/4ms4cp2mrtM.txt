@@ -1,0 +1,513 @@
+[00:00:00] This is how I make my Roblox games go
+[00:00:02] viral every single time. June 14th, I
+[00:00:06] posted on Twitter, "Watch this game blow
+[00:00:08] up." This game had anywhere from 50 to
+[00:00:10] 100 CCU. Guess how much CCU it has. Now,
+[00:00:13] this is not my game, by the way. Look at
+[00:00:15] this. 38k
+[00:00:17] CCU. If you watch some my previous
+[00:00:19] videos, you know I also made a good call
+[00:00:21] with that game, My Gaming Cafe, which we
+[00:00:23] found at around 1K CCU. It peaked at
+[00:00:26] around 15, maybe 20K CCU if I remember
+[00:00:29] correctly. And basically in this video,
+[00:00:30] I want to show you guys what I look for
+[00:00:32] as an investor in games. Cuz obviously I
+[00:00:35] invest in games. I partner with devs and
+[00:00:37] that's how I work on Roblox games. I'm a
+[00:00:39] producer/ project manager. I do not
+[00:00:41] code. You guys know this. So I want to
+[00:00:42] show you guys how I can know with
+[00:00:46] certainty if a game will work well or
+[00:00:49] not. And this is going to be especially
+[00:00:51] relevant for you if you're working on a
+[00:00:53] game right now and you have some
+[00:00:54] self-doubt and you want to make sure
+[00:00:56] whatever you're sinking all of your time
+[00:00:58] and energy and effort into is actually
+[00:01:01] going to bring home the bacon and print
+[00:01:04] a little bit of paper. Right? That's
+[00:01:06] what this video is going to be about.
+[00:01:07] What I look for when it comes to
+[00:01:09] investing in games. How I can know with
+[00:01:12] certainty if a game is going to do well
+[00:01:14] on this platform or not. And I'm just
+[00:01:15] going to share what I've learned along
+[00:01:17] the way. Now, am I wrong sometimes?
+[00:01:19] 100%, dude. I'm not, you know, the
+[00:01:22] ultimate um fortune teller when it comes
+[00:01:25] to games blowing up, but I have started
+[00:01:26] to build an intuition and start to look
+[00:01:28] for patterns. And I have gotten much
+[00:01:32] much better at knowing and recognizing
+[00:01:34] if a game can do well. And I want to
+[00:01:36] help you guys build that same intuition
+[00:01:38] in this video. So, without further ado,
+[00:01:40] let's dive straight in. So, first thing
+[00:01:42] I look at is clear demand signals.
+[00:01:46] usually off platform. Okay, let's look
+[00:01:49] at the case of secure the airport
+[00:01:52] because low-key I made a game like this
+[00:01:55] before this game ever came out using an
+[00:01:57] AI prototype. And the reason I did it is
+[00:02:00] because I found clear demand signals off
+[00:02:02] platform. So, I don't know if you guys
+[00:02:04] are aware, but there's this Steam game.
+[00:02:07] It's called Totally Secure Airport,
+[00:02:09] which is not even released yet. Dude,
+[00:02:10] let me show you guys this So, I go
+[00:02:12] here, Totally Secure Airport. You can
+[00:02:15] see release date coming soon. It's not
+[00:02:17] even out yet, dude. All right, 200k wish
+[00:02:19] lists on Steam. All right, that's a huge
+[00:02:21] demand signal. So, literally this dev,
+[00:02:23] what they did is smart is they just beat
+[00:02:25] them to the punch. They got the game on
+[00:02:27] Roblox. It's blowing up. That's how I
+[00:02:29] knew it was going to blow up. Not just
+[00:02:31] that, but this airport game was also
+[00:02:35] proven to be quite interesting to the
+[00:02:38] younger demographic. If I go here to
+[00:02:39] crazy games, I'm going to show you guys
+[00:02:41] this cuz I called this like if you've
+[00:02:42] been watching my videos for a while, you
+[00:02:43] know that I called this a while ago. And
+[00:02:44] I'm not making this video to toot my own
+[00:02:46] horn and say like, "Oh, I can predict
+[00:02:47] the future." I really just want to help
+[00:02:49] share my thought process and how you
+[00:02:51] guys can use a similar thought process
+[00:02:53] to give your guys game a better chance
+[00:02:55] at succeeding by doing some of the
+[00:02:57] research before you spend all your time
+[00:02:59] actually building the game. So, if you
+[00:03:01] look on crazy games, look at airport
+[00:03:03] security, right? I scroll down here. So
+[00:03:05] on Crazy Games, just for insight for you
+[00:03:07] guys, they'll often have gameplay videos
+[00:03:09] that are associated with the game that's
+[00:03:11] on the site. So if I look at this, this
+[00:03:12] is again another airport game, very
+[00:03:14] similar loop, but it's more of a flash
+[00:03:16] game. Sorry, it's not a flash game, it's
+[00:03:17] a Unity game. But look at this. Four
+[00:03:18] years ago, right? 6.2 million views.
+[00:03:21] Okay, so now I have two sources of clear
+[00:03:24] demand signals that this kind of
+[00:03:26] fantasy/core
+[00:03:28] loop could work really really well
+[00:03:30] because people are consuming content of
+[00:03:32] content creators playing the game and
+[00:03:35] also I mean 200k wish lists on Steam
+[00:03:38] right now. There is one more place that
+[00:03:41] I want to show you guys how you can
+[00:03:43] further validate just a concept a
+[00:03:45] fantasy whatever you want to call it. If
+[00:03:46] you go to creator exchange and if I just
+[00:03:48] look in here and I look at airport,
+[00:03:49] right, and I sort by visits and I look
+[00:03:51] at all of the airport games on Roblox
+[00:03:54] and I see what genre they're in. Okay,
+[00:03:57] you can see most of them, if not all,
+[00:04:00] are role playing. Okay, simulator
+[00:04:04] roleplaying. There's nothing really
+[00:04:05] focused around action slash checkpoint,
+[00:04:09] which is exactly what this game is.
+[00:04:10] Secure the airport. It's a checkpoint
+[00:04:12] game. Okay, it's a papers, please. Now,
+[00:04:15] if I look through here, I mean, look at
+[00:04:16] look at this game. Just absolutely
+[00:04:18] dominating this fantasy because if you
+[00:04:20] play all the games in this fantasy,
+[00:04:22] there is no games like this game, okay?
+[00:04:25] They're all roleplay. This guy came in,
+[00:04:27] he said, "Let me take this fantasy. Let
+[00:04:29] me make it a checkpoint style game." And
+[00:04:31] he's absolutely ripping, right? So,
+[00:04:33] that's the third reason why I was really
+[00:04:35] bullish on this idea and why I felt
+[00:04:36] confident enough to call this on
+[00:04:37] Twitter. And I'm glad I did cuz it's
+[00:04:39] blown up. And I'm sharing the thought
+[00:04:41] process with you guys behind the scenes.
+[00:04:44] Okay, another one, like I've said in
+[00:04:46] previous videos, is firefighters. Like,
+[00:04:48] look at this up. Look at this.
+[00:04:49] Firefighter. Okay, there's literally
+[00:04:51] only one game that has steady had 1k CCU
+[00:04:55] for a couple years here, it seems like.
+[00:04:58] So, make a game in the firefighter
+[00:05:00] fantasy with a relevant trendy genre.
+[00:05:04] Could be checkpoint, could be extraction
+[00:05:06] was an idea I had. A firefighter
+[00:05:08] extraction game could work really well.
+[00:05:10] Now that's that first thing I look for
+[00:05:11] clear demand signals both on platform
+[00:05:14] and offplatform. Okay, again if we look
+[00:05:17] at Mecha Chameleon I mean dude 10
+[00:05:18] million sales on Steam and then we look
+[00:05:21] look at look at what they did right they
+[00:05:23] brought it to Roblox 55k CCU 42k CCU. I
+[00:05:27] mean this is probably the easiest way to
+[00:05:28] print money is to take a game that's
+[00:05:31] doing well on Steam. You have some kid
+[00:05:33] that lives in Indonesia. He doesn't want
+[00:05:34] to pay the $10 USD whatever it costs on
+[00:05:37] Steam to play it. He sees tons of
+[00:05:39] content creators generating this
+[00:05:41] off-platform demand showing content of
+[00:05:44] this core loop, but he doesn't want to
+[00:05:47] burden his parents and beg them for $10
+[00:05:50] Steam gift card. So, what does he do? He
+[00:05:52] looks see if the game's on Roblox and it
+[00:05:54] is. And they're absolutely printing
+[00:05:57] these games. Okay, it can be that easy
+[00:05:59] if you guys let it be that easy. For
+[00:06:01] real. Now, I'm not saying copy these
+[00:06:02] games one for one. I think that's kind
+[00:06:06] of a scapegoat. I think the smarter way
+[00:06:07] to do it is to mix it with multiple
+[00:06:10] different proven mechanics on the Roblox
+[00:06:12] platform, which I'm going to get into
+[00:06:14] later in this video. So, let's look at
+[00:06:15] step number two. What do I look for if
+[00:06:18] I'm trying to see if a game is worth
+[00:06:20] investing in or if I think a game is
+[00:06:21] going to blow up or not? And that is a
+[00:06:24] clear gap in the market. What the
+[00:06:26] do I mean by that? Okay, basically what
+[00:06:28] I mean is, is the idea novel? aka is the
+[00:06:33] idea fresh slash new or is there no one
+[00:06:37] really dominating the fantasy well on
+[00:06:40] the platform? Again, look at
+[00:06:41] firefighters, dude. I see a huge gap
+[00:06:45] here. Okay, there's clear demand. 20 225
+[00:06:48] million visits. This game has been
+[00:06:50] getting players for quite some time.
+[00:06:52] Like, if we look on Roblox, okay,
+[00:06:54] created in 2018, bro, this game has been
+[00:06:57] steady at like 1K CCU for a while. So,
+[00:07:00] this fantasy, whatever you want to call
+[00:07:03] it, is just begging to be innovated on.
+[00:07:05] And if you make a firefighter game, I
+[00:07:06] almost guarantee you will do really well
+[00:07:08] as long as you make it with a genre that
+[00:07:12] is relevant to the current times. Okay,
+[00:07:14] so that's what I mean by gap in the
+[00:07:16] market. Now, the second thing kind of
+[00:07:17] here is it's not really necessarily
+[00:07:19] related to the gap in the market. Kind
+[00:07:20] of is. Is the idea fresh/new? So, I want
+[00:07:24] to show you guys this game. And if you
+[00:07:25] guys are watching this, the devs of this
+[00:07:26] game, shout out to you guys. But I'm
+[00:07:28] going to explain why I think this game
+[00:07:30] is not doing well and why I think
+[00:07:32] they're really going to struggle to get
+[00:07:33] this game off the ground. So, here we
+[00:07:34] have an FPS game. Really well polished,
+[00:07:37] great weapon system. Okay, could use a
+[00:07:39] little bit more polish. There are other
+[00:07:40] games that have better polish, but why I
+[00:07:42] simply think this game is not doing well
+[00:07:44] is simply because there's nothing new
+[00:07:47] about this game. It's a team deathmatch
+[00:07:49] shooter, first person. All the guns are
+[00:07:51] pretty much the same. The only thing
+[00:07:52] they have going for them that's a little
+[00:07:53] bit different is they use a lot of old
+[00:07:55] school Call of Duty maps but even some
+[00:07:57] top FPS games also do that. Now if we
+[00:08:00] look at the FPS genre for example and we
+[00:08:02] look at this game Bonk and Block this
+[00:08:04] game is really unique dude. This game
+[00:08:07] has some building mechanics. They have
+[00:08:09] kind of like a Mario Kart aspect where
+[00:08:11] you get a mystery box and you can get an
+[00:08:13] ability during the game play and they
+[00:08:15] have destruction physics and they also
+[00:08:17] titled it different. So, if you play
+[00:08:20] Strafe and you play Bonkan Block, you'll
+[00:08:24] see what I mean by a fresh slashnew
+[00:08:26] idea. It's no wonder to me why this game
+[00:08:28] is doing well. Not only is it polished,
+[00:08:31] but it's a fresh idea, dude. They have
+[00:08:33] new mechanics, things that the players
+[00:08:35] have never seen before. And they're
+[00:08:37] doing well, bro. And we all know FPS
+[00:08:39] games print, right? 3.8K CCU, they might
+[00:08:41] be doing anywhere from 30 to 50k month
+[00:08:43] USD depending on how well it it is
+[00:08:45] monetized. So that's the second thing
+[00:08:47] I'm looking for is is there a clear gap
+[00:08:49] in the market? Is the idea, you know,
+[00:08:51] fresh slashnew? Okay. Now, the third
+[00:08:55] thing, and I know I've been blueballing
+[00:08:58] you guys for a while with this
+[00:08:59] checklist. The third thing that Cole
+[00:09:01] told me here is, does a popular Roblox
+[00:09:04] game already share a mechanic with this
+[00:09:06] game? Okay, so the third thing I look
+[00:09:09] for is, is it readable? What do I mean
+[00:09:11] by readable? I basically mean is it easy
+[00:09:13] to understand the mechanics? This is how
+[00:09:17] I like to think of cuz really when you
+[00:09:19] think about game design, you think about
+[00:09:20] a game, a game is literally just a bunch
+[00:09:21] of systems stitched together. Okay? And
+[00:09:24] what I like to do is I like to make sure
+[00:09:26] that each system in one of the games
+[00:09:28] that I'm working on has been proven to
+[00:09:31] work well on Roblox. So, let me show you
+[00:09:33] guys an example. So, we look at Hacker
+[00:09:35] Business, right? We look at something as
+[00:09:36] simple as these buttons in the headsup
+[00:09:39] display. Okay, this is proven mechanic
+[00:09:43] to work well. If you look at grow
+[00:09:45] garden, you'll know what I'm talking
+[00:09:46] about. This is how grow a garden does
+[00:09:48] it. This is how tons of games have done
+[00:09:49] it. The way I like to look at it is if
+[00:09:51] this mechanic has been used by a top
+[00:09:54] game, that top game has already spent
+[00:09:57] how many visits does grow a garden have?
+[00:09:59] 35 billion visits, 35 billion eyeballs
+[00:10:02] have seen this mechanic and been trained
+[00:10:06] on how to use it. So by the time they
+[00:10:08] come into your game, they immediately
+[00:10:11] know how to use the mechanic. It becomes
+[00:10:13] intuitive for them because they can feel
+[00:10:15] that they've seen this same mechanic
+[00:10:17] elsewhere. Now, you never want to copy
+[00:10:20] it one for one, but you want to look at
+[00:10:21] the way the system functions and pretty
+[00:10:25] much have your system function very,
+[00:10:28] very similar. If we look at steal a
+[00:10:30] brain run, right? The ability to lock
+[00:10:33] your base. This is very understandable
+[00:10:36] to almost all of Roblox. Like I mean
+[00:10:38] look at how many visits steal a brain
+[00:10:40] rod has had. 70 billion visits. Every
+[00:10:43] single Roblox player understands what it
+[00:10:47] means to have a base with a laser door
+[00:10:50] to lock it. Thanks to Stila Brian Rod
+[00:10:53] training Roblox players on how to use
+[00:10:56] this mechanic. Do you guys see where I'm
+[00:10:58] going with this? So, when I'm looking at
+[00:11:00] investing in a game or I'm working on
+[00:11:02] designing a game, what I'm looking at is
+[00:11:06] the mechanics we have in the game. Are
+[00:11:09] they readable? Are they understandable?
+[00:11:11] Are they easy to use on mobile? Have
+[00:11:13] players seen this mechanic before? This
+[00:11:15] isn't something that's coming from me.
+[00:11:16] This is not like a brand new idea. I
+[00:11:18] mean, Cole taught me this a while ago.
+[00:11:20] Look at this. Does a popular Roblox game
+[00:11:22] already share a mechanic with this game?
+[00:11:25] I look at my entire game and I and I
+[00:11:28] look at all the mechanics and systems in
+[00:11:29] my game and I think, has this mechanic
+[00:11:31] already been used in a popular Roblox
+[00:11:33] game? Because it's going to make your
+[00:11:35] onboarding that much easier because it
+[00:11:37] becomes so much more intuitive. Let me
+[00:11:39] show you guys something we did for a
+[00:11:41] recent game that we released. Okay? And
+[00:11:44] shout out to Gage. We're working on this
+[00:11:45] game called Build or Get Robbed. Just
+[00:11:48] released it. Go follow this dev. He's
+[00:11:50] goated. He has tons of top games. I
+[00:11:52] mean, he's being super humble here. He's
+[00:11:54] had some games hit up to like 700
+[00:11:56] million visits if I'm not mistaken. So,
+[00:11:58] in our game that we just launched
+[00:12:00] literally last night, there is an
+[00:12:04] upgrade board, right? We've all seen
+[00:12:05] this. This is your typical incremental
+[00:12:07] upgrades. Okay. Now, when we first had
+[00:12:10] this system, what we had was just the
+[00:12:13] ability to upgrade by spamming this buy
+[00:12:16] button. Okay. And this leads me to my
+[00:12:19] fourth point which is just mobile UX and
+[00:12:22] user experience overall. All right. So
+[00:12:24] what we did is we actually added this
+[00:12:27] second column here where they can
+[00:12:29] quickly quickly just come in here and
+[00:12:31] click buy 100, buy 99, buy 249 because
+[00:12:35] what we noticed during live play testing
+[00:12:37] is some players gave feedback that hey
+[00:12:39] can you just allow me to max out this
+[00:12:41] stat because I don't want to sit here
+[00:12:43] all day and just click and tap tap tap
+[00:12:45] tap tap tap my screen. buy one, buy one,
+[00:12:47] buy one, buy one. All of a sudden, next
+[00:12:48] thing you know, the players spent 10
+[00:12:50] minutes just upgrading one simple stat
+[00:12:52] when they could have spent that time
+[00:12:54] actually engaging with the core loop and
+[00:12:56] having fun with the game. So, what did I
+[00:12:58] do? I looked at other very popular
+[00:13:01] incremental games because this is an
+[00:13:02] incremental system. So, I looked at Cut
+[00:13:05] Grass. Shout out Pob. If you watch my
+[00:13:06] videos, you're the goat. I've been
+[00:13:07] following you for a long time. I looked
+[00:13:09] at what Pob was doing in Cut Grass. I
+[00:13:11] saw that he has both a buy one or a max
+[00:13:14] button. I said, "That's super smart."
+[00:13:16] That's obviously proven. Tons of people
+[00:13:17] have played this game. It's an
+[00:13:19] incremental system. Let's just implement
+[00:13:21] that into our game. So, that's how I
+[00:13:23] like to think about designing and making
+[00:13:25] games readable and understandable is
+[00:13:27] that the mechanic has already been
+[00:13:28] proven in a game within the same genre.
+[00:13:31] So, like our game is not an incremental,
+[00:13:33] but this is an incremental system. So, I
+[00:13:35] looked at a game in the incremental
+[00:13:37] genre that uses a similar system that's
+[00:13:39] proven, if that makes sense. Okay. So,
+[00:13:41] what I want you guys to understand when
+[00:13:42] it comes to just like user experience in
+[00:13:44] general, one of the biggest hacks is
+[00:13:46] just have your little cousin play the
+[00:13:47] game. Don't teach them how to play the
+[00:13:48] game. Just watch what they do on their
+[00:13:50] phone. Just literally watch in real
+[00:13:52] time. This is like the biggest hack of
+[00:13:55] all time. Okay. Something else you
+[00:13:57] should also understand is that it can
+[00:13:59] quickly become death by a thousand cuts.
+[00:14:01] What I mean by that is if your game has
+[00:14:03] tons of little points of friction, those
+[00:14:05] points of friction can add up and create
+[00:14:07] an overall bad user experience. Okay, so
+[00:14:11] if we look at just our game builder get
+[00:14:14] robbed for example, this one simple ad
+[00:14:16] that we did that removed the friction
+[00:14:18] because previously the friction was
+[00:14:20] player had to sit there and spam buy
+[00:14:21] one, buy one, buy one, buy one. That was
+[00:14:23] just one point of friction in the game.
+[00:14:25] Now imagine we have a second, a third, a
+[00:14:27] fourth, a fifth. Imagine we have 10
+[00:14:29] points of friction. All of a sudden the
+[00:14:30] game is no longer fun. The game becomes
+[00:14:32] a chore and it's not fun. So all of
+[00:14:35] these little points of friction really
+[00:14:36] matter and the details really, really
+[00:14:38] matter. And I think a lot of devs
+[00:14:39] overlook these tiny little details
+[00:14:41] because it can quickly become death by a
+[00:14:43] thousand cuts and tons of little points
+[00:14:45] of friction can add up to just make a
+[00:14:48] bad overall user experience. And I think
+[00:14:50] user experience, especially on mobile,
+[00:14:51] is very overlooked. Dude, I can't tell
+[00:14:53] you how many devs haven't even played
+[00:14:55] their own game on a phone or a tablet.
+[00:14:57] Like they don't even check their own
+[00:14:59] games on phone. And that's where 80% of
+[00:15:02] Roblox players are. Okay, one more thing
+[00:15:03] I want to show you guys cuz you can't
+[00:15:04] just use this for systems. Also with a
+[00:15:06] level design. Okay, so when we first
+[00:15:08] started working on this game, right, I
+[00:15:10] started working with Gage. This map
+[00:15:12] originally was very big. Okay, it was
+[00:15:15] not this size. It was spread out. It was
+[00:15:18] separated by water and there was boats
+[00:15:20] and you had to take a boat to travel to
+[00:15:22] other player plots. Okay, it's an
+[00:15:24] interesting, innovative idea, but I
+[00:15:25] thought, hey, it would just be easier if
+[00:15:27] we use a proven level design. So, we
+[00:15:30] landed upon this, which has been super
+[00:15:33] fun. Like, you can hit players into the
+[00:15:34] void, they fly off the map. It's just
+[00:15:36] hilarious and it's mad fun. So, what I
+[00:15:39] did is I looked at, okay, this is how
+[00:15:40] Grow a Garden 2 does their level design.
+[00:15:43] I took note of how the player plots are
+[00:15:45] spaced and I'm just like, okay, this is
+[00:15:47] interesting. This is giving me
+[00:15:48] inspiration. This game obviously has
+[00:15:51] tons of players, tons of visits. Again,
+[00:15:53] players intuitively understand this type
+[00:15:54] of level design. I then also looked at
+[00:15:56] Bedw Wars, right? If you guys have
+[00:15:58] played Minecraft Bedwars, and I thought,
+[00:15:59] okay, floating islands, that's
+[00:16:01] interesting. I didn't see any games
+[00:16:03] where you had to steal a character,
+[00:16:05] steal a brain rot, whatever it was,
+[00:16:07] where there was water separating the
+[00:16:09] plots, but I thought a lot of players
+[00:16:11] have also played bedwars. Like, if I go
+[00:16:13] to Roblox and I type in bedwars, right?
+[00:16:17] I mean, you can see just how many people
+[00:16:20] have played this game. 11.3 billion
+[00:16:23] visits. So, the way we landed on this
+[00:16:24] level design is basically took
+[00:16:26] inspiration from Gro Garden 2, which is
+[00:16:28] proven. players like it, they engage
+[00:16:30] with it and mixed it with a bedwars and
+[00:16:31] we landed kind of on this skybased
+[00:16:34] feeling where the player is in the sky.
+[00:16:36] Each plot is separated by little
+[00:16:38] bridges. You can smack people into the
+[00:16:39] void and it added a lot of nuance to
+[00:16:42] what is originally like if you look at
+[00:16:44] steel brain rot, you hit people, they
+[00:16:46] just go flying across the map. But now
+[00:16:48] that you can actually hit people off
+[00:16:49] into the void, it makes it a lot more
+[00:16:51] satisfying. We add a little bit of
+[00:16:52] nuance there. But you guys see how I
+[00:16:54] combined two kind of proven concepts to
+[00:16:58] come up with a somewhat fresh idea.
+[00:17:01] Okay? And this is something called the
+[00:17:04] Pareto principle. Pareto principle.
+[00:17:07] Okay. What is the Purto principle? Let's
+[00:17:10] just Google search this real quick. The
+[00:17:11] Pareto principle, commonly known as the
+[00:17:14] 8020 rule, is the observation that
+[00:17:16] roughly 80% of consequences or results
+[00:17:18] come from 20% of causes or inputs. So,
+[00:17:21] when you're making a game, the way I
+[00:17:23] like to think of it is you take a proven
+[00:17:25] game loop, proven concept. You've done
+[00:17:27] all the research. You look at the demand
+[00:17:29] signals, everything we've talked about
+[00:17:30] in this video, and think about how can I
+[00:17:32] just make this game 20% better, right?
+[00:17:34] So, we have the grow a garden to map
+[00:17:37] layout. Now, obviously, it's proven to
+[00:17:39] copy it one for one. That's kind of like
+[00:17:41] a copout, right? It's kind of boring. I
+[00:17:43] wanted to innovate. We also have
+[00:17:45] bedwars, right? So, we take a proven map
+[00:17:48] layout and we change 20% of it. Now,
+[00:17:51] it's in the sky. Okay? And now it's
+[00:17:53] meaningfully
+[00:17:55] different enough where our game now has
+[00:17:58] its own identity. People aren't going to
+[00:18:00] join our game and be like, "Oh, this is
+[00:18:02] just grow a garden, right? But it has
+[00:18:06] clear inspiration." So, that's basically
+[00:18:09] all I wanted to put in this video. These
+[00:18:11] are all the things that I like to look
+[00:18:12] at when I'm deciding if a game is either
+[00:18:15] worth investing in or if I think a
+[00:18:17] game's going to blow up. Because people
+[00:18:18] hit me up all the time in Discord
+[00:18:20] saying, you know, Tizzy, help me with my
+[00:18:22] game. What's going on with my game? And
+[00:18:24] if you're one of those people, dude,
+[00:18:25] just rewatch this video because I really
+[00:18:27] think there's there's a method to this
+[00:18:30] madness. All right, and hope you guys
+[00:18:33] got value from this. Peace and love as
+[00:18:35] always. Talk to you later.

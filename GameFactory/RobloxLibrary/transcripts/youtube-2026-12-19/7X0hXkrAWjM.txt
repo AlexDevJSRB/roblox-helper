@@ -1,0 +1,273 @@
+[00:00:00] Can you turn a failed slot game into
+[00:00:02] something actually good?
+[00:00:05] You guys know I make a lot of slot
+[00:00:07] games, but today I'm putting my absolute
+[00:00:10] best work into one. This is my old plus
+[00:00:14] one speed escape template and hundreds
+[00:00:17] of people used it to get massive player
+[00:00:20] counts, but now it's finally getting the
+[00:00:22] transformation it deserves.
+[00:00:30] Every slot game has a slot map. So,
+[00:00:33] let's destroy this one and make it look
+[00:00:35] amazing. If you follow me already, you
+[00:00:38] know how much I hate modeling. So, how
+[00:00:40] will I make the map look good? Well, I'm
+[00:00:43] going to buy this high quality mega
+[00:00:45] beautiful stuff pack and I'll use code
+[00:00:47] meta 25 for 25% off. This is definitely
+[00:00:51] not a sponsored video, by the way. To
+[00:00:52] build a map, I started by adding hills
+[00:00:54] around the edges.
+[00:01:00] I tried decorating with a bush, but got
+[00:01:03] distracted making new obstacles.
+[00:01:06] >> [music]
+[00:01:12] >> The old game only had three, but now it
+[00:01:15] has [music] nine. Come on, you got to
+[00:01:16] admit those look amazingly good for a
+[00:01:19] slot game.
+[00:01:22] Okay, back to finishing the map. I put
+[00:01:24] on my builder cap and got to work. I
+[00:01:26] made the map smaller and added a path.
+[00:01:31] To make the path look good, I decorated
+[00:01:33] it with rock chips and added an outline.
+[00:01:36] That did the trick. While doing that, I
+[00:01:38] also placed the treadmills, upgrade
+[00:01:40] buttons, and leaderboards exactly where
+[00:01:42] they should be. With the layout done, it
+[00:01:44] was time to actually decorate, which
+[00:01:46] just means placing a bunch of stuff on
+[00:01:48] the map and making it look good.
+[00:01:55] Oh, finally, the map is done.
+[00:01:59] Time to take off the builder cap, put on
+[00:02:01] my PJs, and hit the hay.
+[00:02:05] >> [snorts]
+[00:02:09] >> Good morning, ladies and gentlemen. I
+[00:02:11] woke up extremely energized.
+[00:02:14] But, I knew something was off. These
+[00:02:17] leaderboards could look a lot better.
+[00:02:19] So, I replaced them with new ones.
+[00:02:23] Now, that is a lot better. We have a
+[00:02:26] spawn area, but there is still one big
+[00:02:28] issue. We don't have any zones where
+[00:02:31] players can actually play the game. So,
+[00:02:33] let's make some. First, I made a rough
+[00:02:36] layout of where the zones will go.
+[00:02:41] Once I got the scaling right, it was
+[00:02:44] time to lock in and grind. I started
+[00:02:46] adding simple details to the first two
+[00:02:48] zones. This is when I realized we have
+[00:02:51] another big problem. We don't have any
+[00:02:53] assets [music] for these zones at all.
+[00:02:56] Luckily, the asset pack we bought
+[00:02:58] doesn't just have [music] nature assets,
+[00:02:59] it also comes with unique zone assets.
+[00:03:02] We really dodged a bullet here. I took
+[00:03:04] the candy assets and I started
+[00:03:06] decorating the second zone.
+[00:03:10] >> [music]
+[00:03:15] >> As soon as I finished, I moved to the
+[00:03:17] third zone. I thought a purple crystal
+[00:03:19] theme would be cool, so that's exactly
+[00:03:22] what I did.
+[00:03:33] We still had assets for UFO, beach, and
+[00:03:37] desert zones. So, after a quick coffee
+[00:03:39] break, I got started on those three.
+[00:03:44] >> [music]
+[00:04:14] [music]
+[00:04:29] >> Man, this day kicked my ass. I can't
+[00:04:33] believe we finished six detailed zones
+[00:04:35] in just one day, but I didn't stop
+[00:04:38] there. I even did full mesh optimization
+[00:04:41] for the whole map, so the game can run a
+[00:04:44] lot smoother. In just two days, we built
+[00:04:47] nine treadmills, a spawn area, and six
+[00:04:50] zones. We are legit on fire, but the
+[00:04:54] hardest part of this project is just
+[00:04:56] about to start. I tried everything. I
+[00:05:00] don't know what to do.
+[00:05:03] >> [snorts]
+[00:05:06] >> Since we changed so many models, my
+[00:05:09] first task of the day was getting the
+[00:05:11] treadmills working again. I gave them
+[00:05:13] all unique names, added the UI, and
+[00:05:16] linked them up with the code. I joined
+[00:05:17] the game, and boom, every new treadmill
+[00:05:20] I touch gives me more speed, just as it
+[00:05:23] should.
+[00:05:25] Next, I recoded the upgrade buttons.
+[00:05:27] Now, instead of a boring car shop,
+[00:05:29] buying an upgrade instantly gives you a
+[00:05:31] brand new car model. I even polished the
+[00:05:33] buttons by adding a particle effect that
+[00:05:36] triggers whenever you touch them. It
+[00:05:38] also changes colors based on the button
+[00:05:40] state. Pretty big-brain thinking of me,
+[00:05:42] right? But then, I hit a wall. I was
+[00:05:45] losing my sense of direction for the
+[00:05:47] project. So, I pivoted to remaking the
+[00:05:50] UI.
+[00:06:10] I started with the main hood and
+[00:06:12] honestly seeing the screen look good
+[00:06:14] gave me my focus back. Once the hood was
+[00:06:16] done, I revamped the trail shop swapping
+[00:06:19] all the old stuff for fresh textures,
+[00:06:22] colors, and fonts.
+[00:06:26] >> [music]
+[00:06:28] >> It looks a ton better, but we are far
+[00:06:31] from over. Next, the rebirths menu got
+[00:06:33] the exact same treatment.
+[00:06:39] >> [music]
+[00:06:44] >> That was a grind. Seeing the whole game
+[00:06:47] come together like this is incredibly
+[00:06:49] motivating. I went to bed with a billion
+[00:06:51] of ideas of what to add next, but I
+[00:06:53] guess I actually have to wake up first
+[00:06:55] to make them happen.
+[00:06:58] >> [snorts]
+[00:07:01] >> Good morning everyone and beyond. Let's
+[00:07:05] get to work. I opened Roblox Studio and
+[00:07:07] added a new button in each zone for
+[00:07:09] double wins game pass. If you touch it,
+[00:07:12] you either buy the pass or you get
+[00:07:14] double wins.
+[00:07:15] Next, I locked was behind the rebirths.
+[00:07:18] There is no point having them all
+[00:07:20] available at once because everyone would
+[00:07:22] just use the best one.
+[00:07:28] Now, you need the rebirths to unlock
+[00:07:30] them. If you don't have enough, well,
+[00:07:31] you'll get heated into space. It was
+[00:07:34] time to add offline earning system. I
+[00:07:36] found an old UI, gave it fresh textures
+[00:07:39] and colors, and jumped to test it, but I
+[00:07:41] couldn't claim earnings.
+[00:07:44] I updated the code and then the menu
+[00:07:46] didn't even spawn.
+[00:07:50] Oh, wait. There was just a 15-minute
+[00:07:52] offline requirement, which I changed to
+[00:07:54] 5 seconds, and it worked.
+[00:07:57] I also added double offline earnings if
+[00:07:59] anyone [music] cares.
+[00:08:02] Now, it is time to reveal the new theme
+[00:08:05] of this game. What is one thing that
+[00:08:07] everyone absolutely loves? It's puppies.
+[00:08:12] So, I took puppy models from another
+[00:08:14] pack you can buy right now, link in the
+[00:08:16] description. I scaled those puppies up,
+[00:08:18] and I started coding.
+[00:08:26] Eventually, they did spawn on the
+[00:08:28] upgrade buttons, but they didn't morph
+[00:08:30] me into a puppy. This is honestly what
+[00:08:32] broke me later on. I tried everything. I
+[00:08:35] added hitboxes to every model. I renamed
+[00:08:38] stuff, and nothing worked. But then, we
+[00:08:41] made some progress. We were spawning as
+[00:08:43] puppies, but the camera was completely
+[00:08:45] broken.
+[00:08:48] After more tweaks, we finally got this.
+[00:08:52] Yes, I know we're sinking into floor,
+[00:08:54] but it's progress, okay? Oh,
+[00:08:57] we aren't getting points anymore for
+[00:08:59] takes. Yeah, I I have to admit that was
+[00:09:02] not my proudest moment, but you guys
+[00:09:04] have no clue how much time I spent on
+[00:09:06] this. I eventually realized the game was
+[00:09:08] actually giving us points, but the
+[00:09:10] screen wasn't updating because when we
+[00:09:13] morph into a puppy, we have to destroy
+[00:09:15] the old character, and the Roblox hates
+[00:09:18] that. Once I fixed that, players can
+[00:09:20] finally morph into different puppies
+[00:09:22] without breaking the game. So, I decided
+[00:09:25] to end it on a high note and go to bed.
+[00:09:27] I don't need any more problems for
+[00:09:29] today.
+[00:09:32] >> [snorts]
+[00:09:35] >> I can't believe we're already on day
+[00:09:37] five, but we have a huge problem. Our
+[00:09:40] puppies look like a bricks. There is
+[00:09:43] absolutely no life to them. We need
+[00:09:45] animations. So, I found this extremely
+[00:09:48] useful plugin that lets you upload
+[00:09:50] animations in bulk. I just clicked my
+[00:09:52] model, pasted the command it gave me,
+[00:09:54] and boom, I got all of my animation IDs.
+[00:09:57] If you want the plugin, link is in the
+[00:09:59] description. I'll link the animation IDs
+[00:10:01] in the code, and our animations should
+[00:10:04] play. But, of course, they didn't. I
+[00:10:06] tried everything to get them to work,
+[00:10:08] and that's when I found out something
+[00:10:10] [music] interesting. I think I figured
+[00:10:12] out the issue. So, we have the first
+[00:10:15] model. This one has humanoid and
+[00:10:17] animation controller. And as you guys
+[00:10:19] can see, [music] there is nothing here.
+[00:10:21] Now, we have a second model, which does
+[00:10:23] not have humanoid. And what happens?
+[00:10:27] We have animation. The issue with this
+[00:10:30] is, when I try to play the game, if I
+[00:10:32] don't have humanoid,
+[00:10:34] we are never going to load in because we
+[00:10:36] need humanoid in order to spawn as the
+[00:10:38] character. So, what if we delete
+[00:10:41] animation controller and leave humanoid?
+[00:10:45] And it plays. And this, ladies and
+[00:10:48] gentlemen, is our fix to the problem.
+[00:10:50] Well, that's something to remember for
+[00:10:52] the next time. I really wished I was
+[00:10:54] done making stupid mistakes, but I
+[00:10:56] wasn't that lucky. Next, I added double
+[00:10:59] jump system, just like the one in my
+[00:11:02] recent viral game. I made it so you get
+[00:11:04] more jumps and as you level up. This was
+[00:11:06] looking pretty good, but can [music] you
+[00:11:07] spot the problem? Well, I can't blame
+[00:11:10] you. I couldn't spot the problem either
+[00:11:12] until it was too late. Before I
+[00:11:14] realized, I decided to add even more
+[00:11:16] monetization. So, I added limited stock
+[00:11:19] puppies. I made a physical button in
+[00:11:21] workspace that tracks the limited stock,
+[00:11:23] and then I added a flashy UI button on
+[00:11:25] the screen so players cannot miss it.
+[00:11:28] Now, players can buy this ruby puppy,
+[00:11:30] which gives a massive speed boost and
+[00:11:32] has a limited supply. And honestly,
+[00:11:34] since this is a slope game, I just threw
+[00:11:36] another one in there, too.
+[00:11:48] Now, let's get back to the problem we
+[00:11:50] didn't see earlier. If you haven't
+[00:11:52] figured it out yet, our jumps are
+[00:11:54] completely
+[00:11:55] useless. Extra jumps only matter in a
+[00:11:58] hobby, not on a flat map. So, we either
+[00:12:01] have to rethink the entire game idea or
+[00:12:03] we just need to remake the whole map
+[00:12:05] again. I really want to finish this
+[00:12:07] project on schedule, so
+[00:12:09] I started making a new map.
+[00:12:20] >> [music]
+[00:12:28] [music]
+[00:12:57] [music]
+[00:13:08] >> Holy poppy, this took it out of me. 5
+[00:13:12] days ago, our game looked like this.
+[00:13:19] Now, after making a new map, twice,
+[00:13:22] remaking the treadmills, adding [music]
+[00:13:23] custom poppy models, redesigning every
+[00:13:26] single UI frame, stuffing in more
+[00:13:29] monetization, and using the best assets,
+[00:13:31] we finally have a brand new game. But,
+[00:13:34] do you guys think it was worth it? Did I
+[00:13:37] actually turn this AI Slope game into
+[00:13:39] something good? [music] Let me know in
+[00:13:41] comments down below.
+[00:13:50] Also, if you want to support the
+[00:13:51] channel, I just launched memberships.
+[00:13:53] For just two bucks, you get [music]
+[00:13:55] featured in every single new video, and
+[00:13:57] you can even add me on Roblox. If you
+[00:13:59] can't do that, a simple subscribe always
+[00:14:02] goes a massively long way. [music] Thank
+[00:14:04] you guys so much for watching, and I'll
+[00:14:05] see you guys in the new video.

@@ -1,0 +1,8 @@
+[00:00:00] Making a game using only your comments day 9.
+[00:00:03] Today's comment.
+[00:00:04] Every jump the screen slowly gets darker.
+[00:00:07] To make this work, first I added a screen GUI and then I added a new frame.
+[00:00:12] I colored it black and made it transparent.
+[00:00:14] Next I added a new local script and paste it in the code.
+[00:00:17] Now when you jump the screen gets darker.
+[00:00:20] What stupid feature should I add next?

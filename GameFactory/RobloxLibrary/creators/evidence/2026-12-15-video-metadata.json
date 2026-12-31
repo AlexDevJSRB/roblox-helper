@@ -1,0 +1,55 @@
+{
+  "checked_at": "2026-12-15T09:50:16+02:00",
+  "videos": [
+    {
+      "id": "6UCE8hdKbns",
+      "name": "RapstrikeDev",
+      "channel": "UCRxymGLB2pYoN4_l04ULnAQ",
+      "url": "https://www.youtube.com/watch?v=6UCE8hdKbns",
+      "title": "How Much I Made in November as a Roblox Developer",
+      "published": "2026-12-14T16:52:03+02:00",
+      "duration_seconds": 319,
+      "chapters": [
+        "0:00 Intro",
+        "0:05 How much my games made in total",
+        "0:40 Which game made the most",
+        "1:33 Where the Robux came from",
+        "1:54 Make a Pancake breakdown",
+        "2:25 Make a Character breakdown",
+        "3:03 How Robux turns into real money",
+        "3:50 How I make my games look super polished",
+        "4:48 The community I'm making"
+      ],
+      "description_summary": "Here's exactly how much my Roblox games made in November as a 15 year old developer. I go over which game made the most, where all the Robux came from, a breakdown of each game, and how much of it turns into real money.",
+      "forgegui_mentioned": true
+    },
+    {
+      "id": "dFjC1e1YmQ8",
+      "name": "rasdevblox",
+      "channel": "UC6PYu-QBpxJRr4si5LYgXbA",
+      "url": "https://www.youtube.com/watch?v=dFjC1e1YmQ8",
+      "title": "Popular Roblox Games that COPIED  #roblox #gaming",
+      "published": "2026-10-11T04:59:14+03:00",
+      "duration_seconds": 17,
+      "chapters": [
+
+      ],
+      "description_summary": null,
+      "forgegui_mentioned": false
+    },
+    {
+      "id": "Duf6ldlZl6Q",
+      "name": "rasdevblox",
+      "channel": "UC6PYu-QBpxJRr4si5LYgXbA",
+      "url": "https://www.youtube.com/watch?v=Duf6ldlZl6Q",
+      "title": "Richest Roblox Devs Purchases",
+      "published": "2026-09-20T18:34:03+03:00",
+      "duration_seconds": 27,
+      "chapters": [
+
+      ],
+      "description_summary": null,
+      "forgegui_mentioned": false
+    }
+  ]
+}

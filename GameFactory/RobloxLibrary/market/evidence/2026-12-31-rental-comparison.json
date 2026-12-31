@@ -1,0 +1,275 @@
+{
+  "source": "https://games.roblox.com/v1/games?universeIds=10780756298,10768041537,10771193889,10772028037,10765786590,6767269646",
+  "checked_at": "2026-12-31T09:46:47+02:00",
+  "requested": [
+    10780756298,
+    10768041537,
+    10771193889,
+    10772028037,
+    10765786590,
+    6767269646
+  ],
+  "missing": [
+
+  ],
+  "games": [
+    {
+      "id": 10780756298,
+      "rootPlaceId": 80903798759215,
+      "name": "[NEW] Juragan Kost Simulator",
+      "description": "🏠 Mulai dari kost kecil, jadilah juragan kost paling sukses di gang!\n\nTerima penghuni, tagih sewa, perbaiki kamar, lalu kembangkan kostmu jadi kompleks besar. Hati-hati, kadang ada maling!\n\n🔑 Cek KTP dan pilih calon penghuni\n💰 Tagih sewa lewat tunai, kartu, atau HP\n🛠️ Perbaiki lampu putus, pipa bocor, sampai kamar penuh kecoa\n🛋️ Upgrade kamar dan tambah fasilitas\n👷 Rekrut karyawan untuk membantumu\n🚨 Kejar maling dan pantau kost lewat CCTV\n🎉 Adakan pesta dan ngobrol di grup chat kost\n🏢 Beli petak baru dan perluas kostmu\n\n👥 Avatar temanmu bisa muncul jadi penghuni kost!\n💾 Tersedia 3 slot simpanan\n🎮 Maksimal 6 pemain per server\n\n👍 Suka gamenya? Klik Like dan Favorite, ya!\n\nTag: kost, tycoon, simulator, Indonesia, juragan, rumah",
+      "sourceName": null,
+      "sourceDescription": null,
+      "creator": {
+        "id": 2862716383,
+        "name": "DR_TINZ",
+        "type": "User",
+        "isRNVAccount": false,
+        "hasVerifiedBadge": false
+      },
+      "price": null,
+      "allowedGearGenres": [
+        "All"
+      ],
+      "allowedGearCategories": [
+
+      ],
+      "isGenreEnforced": false,
+      "copyingAllowed": false,
+      "playing": 65048,
+      "visits": 9487738,
+      "maxPlayers": 6,
+      "created": "2026-12-03T15:07:59.942Z",
+      "updated": "2026-12-04T21:39:57.681Z",
+      "studioAccessToApisAllowed": false,
+      "createVipServersAllowed": false,
+      "universeAvatarType": "MorphToR15",
+      "genre": "All",
+      "genre_l1": "Simulation",
+      "genre_l2": "Tycoon",
+      "untranslated_genre_l1": "simulation",
+      "isAllGenre": true,
+      "isFavoritedByUser": false,
+      "favoritedCount": 22373,
+      "canonicalUrlPath": "/games/80903798759215/Juragan-Kost-Simulator",
+      "isContentRestricted": false,
+      "isOfficiallyLicensed": false,
+      "isCommunityLicensed": false
+    },
+    {
+      "id": 10768041537,
+      "rootPlaceId": 129447363985995,
+      "name": "[UPD] Handyman: Build & Rent ",
+      "description": "Build a house brick by brick, rent it out and become the richest landlord on the street!\n\nHandyman: Build & Rent is a building tycoon where YOU do the real work. Lay the foundation, stack every brick, plaster the walls, put in windows and floors - then hand the keys to a tenant and collect rent.\n\nHOW TO PLAY\n- Talk to tenants on Willow Street and make a deal\n- Build every wall by hand, brick by brick\n- Plaster, fix and renovate until it's perfect\n- Finish the building and earn passive rent income\n- Build the next house and grow your street\n\nFEATURES\n- Satisfying build and renovation simulator\n- Real bricklaying and plastering - no instant buttons\n- Rent tycoon: your buildings earn money for you\n- Grow from a handyman to a rich landlord\n\nBuild to rent, build to earn, build to get rich!\nLike and Favorite to get new buildings and updates!",
+      "sourceName": null,
+      "sourceDescription": null,
+      "creator": {
+        "id": 891468897,
+        "name": "Dofaminum Studio",
+        "type": "Group",
+        "isRNVAccount": false,
+        "hasVerifiedBadge": true
+      },
+      "price": null,
+      "allowedGearGenres": [
+        "All"
+      ],
+      "allowedGearCategories": [
+
+      ],
+      "isGenreEnforced": false,
+      "copyingAllowed": false,
+      "playing": 8,
+      "visits": 4110863,
+      "maxPlayers": 6,
+      "created": "2026-09-25T21:38:46.445Z",
+      "updated": "2026-10-24T10:11:26.986Z",
+      "studioAccessToApisAllowed": false,
+      "createVipServersAllowed": false,
+      "universeAvatarType": "MorphToR15",
+      "genre": "All",
+      "genre_l1": "Simulation",
+      "genre_l2": "Incremental Simulator",
+      "untranslated_genre_l1": "simulation",
+      "isAllGenre": true,
+      "isFavoritedByUser": false,
+      "favoritedCount": 13741,
+      "canonicalUrlPath": "/games/129447363985995/Handyman-Build-Rent",
+      "isContentRestricted": false,
+      "isOfficiallyLicensed": false,
+      "isCommunityLicensed": false
+    },
+    {
+      "id": 10771193889,
+      "rootPlaceId": 110340264345310,
+      "name": "Landlord Tycoon",
+      "description": "🏢 From evicted to LANDLORD EMPIRE!\n\nYou just got kicked out of your home... but a millionaire gives you a shot. Build your own real estate empire from nothing!\n\n💰 Buy properties around the world and collect rent every second\n⬆️ Tap to upgrade each property and boost its income\n🏙️ Build your glass tower floor by floor and expand it wider\n👔 Hire agents, upgrade them and fill every desk\n🖥️ Build data centers to multiply your income\n🔐 Collect your earnings from the vault before it fills up\n🚗 Park your cars in your own garage\n🎁 Redeem codes and claim gifts\n\nStart with a free property and grow into the richest landlord on the server. Can you build the biggest empire?\n\n👍 Like and ⭐ Favorite to support the game!\n🎟️ Use codes in the CODES menu for free rewards!",
+      "sourceName": null,
+      "sourceDescription": null,
+      "creator": {
+        "id": 10007865281,
+        "name": "EdgarPolloSinoalense",
+        "type": "User",
+        "isRNVAccount": false,
+        "hasVerifiedBadge": false
+      },
+      "price": null,
+      "allowedGearGenres": [
+        "All"
+      ],
+      "allowedGearCategories": [
+
+      ],
+      "isGenreEnforced": false,
+      "copyingAllowed": false,
+      "playing": 1,
+      "visits": 154555,
+      "maxPlayers": 6,
+      "created": "2026-10-16T07:42:06.51Z",
+      "updated": "2026-12-28T20:38:49.185Z",
+      "studioAccessToApisAllowed": false,
+      "createVipServersAllowed": false,
+      "universeAvatarType": "MorphToR15",
+      "genre": "All",
+      "genre_l1": "Simulation",
+      "genre_l2": "Tycoon",
+      "untranslated_genre_l1": "simulation",
+      "isAllGenre": true,
+      "isFavoritedByUser": false,
+      "favoritedCount": 2971,
+      "canonicalUrlPath": "/games/110340264345310/Landlord-Tycoon",
+      "isContentRestricted": false,
+      "isOfficiallyLicensed": false,
+      "isCommunityLicensed": false
+    },
+    {
+      "id": 10772028037,
+      "rootPlaceId": 115421280851964,
+      "name": "🏠Pocket Landlord 🏗️ Build Your Town",
+      "description": "🏠 BUILD YOUR DREAM APARTMENTS! 🏠\n\nDecorate cute rooms, find tenants, collect rent and grow the coolest town! 🔑💰\n\n🛋️ Tons of furniture to choose from\n🎨 Paint walls and floors any colour\n🐶 Tenants bring their pets: dogs, cats and bunnies!\n🏗️ Build more apartments, lofts and villas\n☕ Open a café, gym, karaoke bar and more\n⭐ Level up to unlock new neighbourhoods\n\nCan you build the BEST town? 🏆\n\n👍 Like + ⭐ Favourite for new updates!",
+      "sourceName": null,
+      "sourceDescription": null,
+      "creator": {
+        "id": 430513366,
+        "name": "UGDEVS | Underground Developers",
+        "type": "Group",
+        "isRNVAccount": false,
+        "hasVerifiedBadge": true
+      },
+      "price": null,
+      "allowedGearGenres": [
+        "All"
+      ],
+      "allowedGearCategories": [
+
+      ],
+      "isGenreEnforced": false,
+      "copyingAllowed": false,
+      "playing": 427,
+      "visits": 15110157,
+      "maxPlayers": 6,
+      "created": "2026-10-20T05:14:13.071Z",
+      "updated": "2026-12-15T17:25:41.18Z",
+      "studioAccessToApisAllowed": false,
+      "createVipServersAllowed": false,
+      "universeAvatarType": "MorphToR15",
+      "genre": "All",
+      "genre_l1": "Simulation",
+      "genre_l2": "Tycoon",
+      "untranslated_genre_l1": "simulation",
+      "isAllGenre": true,
+      "isFavoritedByUser": false,
+      "favoritedCount": 610939,
+      "canonicalUrlPath": "/games/115421280851964/Pocket-Landlord-Build-Your-Town",
+      "isContentRestricted": false,
+      "isOfficiallyLicensed": false,
+      "isCommunityLicensed": false
+    },
+    {
+      "id": 10765786590,
+      "rootPlaceId": 95042285620072,
+      "name": "[BETA!] Paupahan!",
+      "description": "Welcome to your very own boarding house!\n\nStart with a small house and turn it into a successful boarding house. Manage tenants, unlock new rooms, collect rent, repair utilities, decorate your property, and grow your business!\n\n🔑 Unlock & Upgrade Rooms\n🛏️ Expand your boarding house and create more spaces for tenants.\n\n👨‍👩‍👧 Manage Tenants\nWelcome new tenants, assign them rooms, and keep your boarding house running smoothly.\n\n💰 Collect Rent & Earn Cash\nUse your earnings to improve your house and unlock new opportunities.\n\n🔧 Repair & Maintain\nFix broken utilities and keep your tenants happy.\n\n🎨 Decorate Your Boarding House\nCustomize your rooms with furniture, colors, materials, and cosmetics.\n\n⭐ Build Your Reputation\nProvide a better boarding experience and grow your business.\n\nExperience Filipino Boarding House Life!\n\nCan you build the biggest and most successful boarding house?\n\nMore features and updates coming soon!",
+      "sourceName": null,
+      "sourceDescription": null,
+      "creator": {
+        "id": 684464525,
+        "name": "tahimikave.",
+        "type": "Group",
+        "isRNVAccount": false,
+        "hasVerifiedBadge": false
+      },
+      "price": null,
+      "allowedGearGenres": [
+        "All"
+      ],
+      "allowedGearCategories": [
+
+      ],
+      "isGenreEnforced": false,
+      "copyingAllowed": false,
+      "playing": 25,
+      "visits": 1998327,
+      "maxPlayers": 6,
+      "created": "2026-09-09T13:17:27.191Z",
+      "updated": "2026-12-31T06:51:34.326Z",
+      "studioAccessToApisAllowed": false,
+      "createVipServersAllowed": false,
+      "universeAvatarType": "MorphToR15",
+      "genre": "All",
+      "genre_l1": "Simulation",
+      "genre_l2": "",
+      "untranslated_genre_l1": "simulation",
+      "isAllGenre": true,
+      "isFavoritedByUser": false,
+      "favoritedCount": 14269,
+      "canonicalUrlPath": "/games/95042285620072/Paupahan",
+      "isContentRestricted": false,
+      "isOfficiallyLicensed": false,
+      "isCommunityLicensed": false
+    },
+    {
+      "id": 6767269646,
+      "rootPlaceId": 106864012560716,
+      "name": "[🎲] Tenant Tycoon",
+      "description": "Welcome to Tenant Tycoon! 🏗️🏙️💰\n\nBuild your apartment empire, collect unique tenants, and stack your tower all the way to the clouds! 🌤️\n\n🏠 Buy Apartments – expand your building and earn more rent!\n🎲 Roll for Tenants – collect unique tenants to boost your apartments!\n💵 Collect Rent – watch your cash pile up!\n🏙️ Unlock New Floors – build higher and higher!\n🔄 Rebirth – start again with powerful new unlocks!\n\n\n🍀 Like + join the group for FREE boosts every 50 likes!\n💚 Thanks for playing! Follow the game for updates!",
+      "sourceName": null,
+      "sourceDescription": null,
+      "creator": {
+        "id": 16013242,
+        "name": "Terrible Tycoons!",
+        "type": "Group",
+        "isRNVAccount": false,
+        "hasVerifiedBadge": false
+      },
+      "price": null,
+      "allowedGearGenres": [
+        "All"
+      ],
+      "allowedGearCategories": [
+
+      ],
+      "isGenreEnforced": false,
+      "copyingAllowed": false,
+      "playing": 0,
+      "visits": 1655899,
+      "maxPlayers": 6,
+      "created": "2024-11-07T01:28:10.793Z",
+      "updated": "2026-08-09T10:35:18.534Z",
+      "studioAccessToApisAllowed": false,
+      "createVipServersAllowed": false,
+      "universeAvatarType": "MorphToR15",
+      "genre": "All",
+      "genre_l1": "Simulation",
+      "genre_l2": "Tycoon",
+      "untranslated_genre_l1": "simulation",
+      "isAllGenre": true,
+      "isFavoritedByUser": false,
+      "favoritedCount": 62116,
+      "canonicalUrlPath": "/games/106864012560716/Tenant-Tycoon",
+      "isContentRestricted": false,
+      "isOfficiallyLicensed": false,
+      "isCommunityLicensed": false
+    }
+  ]
+}

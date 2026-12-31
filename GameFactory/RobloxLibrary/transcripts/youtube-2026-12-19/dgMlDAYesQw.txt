@@ -1,0 +1,467 @@
+[00:00:00] So, I haven't uploaded in almost two
+[00:00:02] weeks, and I I've been really busy. I've
+[00:00:05] been really busy with making Roblox
+[00:00:07] games. I've been really busy with my
+[00:00:09] personal life. So, I haven't had the
+[00:00:11] time to actually upload YouTube videos
+[00:00:14] and, you know, YouTube is just side
+[00:00:16] money for me. I don't get paid a lot of
+[00:00:18] money for YouTube. Unless, you know,
+[00:00:21] Forge UI sponsors me.
+[00:00:23] If you guys want to sponsor me. And I
+[00:00:24] know Forge UI be paying a [ __ ] bag
+[00:00:28] for their YouTubers, bro. So, you know,
+[00:00:30] hit me up whenever you want Forge UI.
+[00:00:32] I'll sell out my viewers. I don't care
+[00:00:33] about them, please. But yeah, before the
+[00:00:35] video starts, make sure you guys join
+[00:00:36] the Discord. We're about to hit 2,000
+[00:00:38] members, and I always say this, check it
+[00:00:41] out. Check out the Discord. It's great
+[00:00:43] to be in a community where people are
+[00:00:45] thinking like you, are doing the exact
+[00:00:47] same thing as you. And I don't know,
+[00:00:49] maybe stop being a [ __ ] loser, right?
+[00:00:51] Join my Discord, find some friends, and
+[00:00:53] actually enjoy Roblox development. And
+[00:00:56] that's one of the things, right? You
+[00:00:57] guys don't enjoy Roblox development. And
+[00:00:59] that's what separates you from the top
+[00:01:01] developers is that you don't actually
+[00:01:03] enjoy Roblox development. So, join my
+[00:01:06] Discord and let's get into the video.
+[00:01:08] So, I recently went from 2% CTR to 12%
+[00:01:12] CTR, and I turned my QPTR from 1.5%
+[00:01:18] all the way up to 7% QPTR. And it's it's
+[00:01:22] insane. It's been an insane journey this
+[00:01:24] past month. And I'm going to teach you
+[00:01:27] everything I've learned about CTR and
+[00:01:29] QPTR. So, listen up. So, what exactly is
+[00:01:33] CTR/QPTR,
+[00:01:35] right? So, CTR stands for click-through
+[00:01:37] rate. This is how often someone clicks
+[00:01:39] your thumbnail um when they see it. So,
+[00:01:42] let's say you're running ads and someone
+[00:01:43] clicks on your thumbnail, that's a good
+[00:01:46] sign for the CTR um metric, right? And
+[00:01:49] QPTR is qualified play-through rate.
+[00:01:52] This is how often a thumbnail impression
+[00:01:54] leads to someone actually engaging with
+[00:01:56] your game. So, QPTR is basically CTR,
+[00:02:00] but click your game, they actually press
+[00:02:03] play and they actually play your game.
+[00:02:05] That's what QPTR is. Is when someone
+[00:02:07] sees the thumbnail, they click on the
+[00:02:09] game, they press play, and they actually
+[00:02:11] spend time in your game. So basically
+[00:02:14] these two stats are showing Roblox um
+[00:02:17] the percentage of people that see your
+[00:02:19] thumbnail and are actually interested in
+[00:02:21] your game, right? All right, now that we
+[00:02:23] got past the boring parts, I'm going to
+[00:02:25] show you some credibility cuz why would
+[00:02:28] you trust me, right? I'm just some
+[00:02:29] random guy on YouTube. So here's my CTR
+[00:02:32] before, right? These are all different
+[00:02:34] games, all three games, right? Different
+[00:02:36] games. Um the first add 2.7 million
+[00:02:40] impressions, but only 2.5 percent CTR,
+[00:02:43] which is really bad in my standards um
+[00:02:46] at this point. It's 2.5 percent is just
+[00:02:49] is not it, okay? It's it's [ __ ]
+[00:02:51] terrible. I don't think you're going to
+[00:02:53] get anywhere with 2.5 percent CTR. It's
+[00:02:57] generally kind of terrible, okay? Um
+[00:03:00] this second game even worse. I mean you
+[00:03:03] can just see um 1.8 percent, 1.3
+[00:03:06] percent, 0.9 percent is [ __ ]
+[00:03:08] terrible. Holy [ __ ] And I did spend a
+[00:03:11] decent amount of money on these three
+[00:03:13] games right here. I mean this game right
+[00:03:15] here 1.4 percent CTR. Um you get the
+[00:03:18] point, right? All these are [ __ ]
+[00:03:20] [ __ ] shitty ass CTR right here. But
+[00:03:23] yeah, this is before I actually got into
+[00:03:25] studying how CTR and QPTR works. So
+[00:03:29] these three games flopped cuz they're
+[00:03:31] just [ __ ] terrible and the CTR QPTR
+[00:03:34] are [ __ ] terrible, right? And this is
+[00:03:36] after I've learned what CTR/QPTR
+[00:03:39] is. So as you can see right here, we got
+[00:03:42] 10 percent CTR, we got 9 percent, we got
+[00:03:45] 5 percent, 4 percent. And this is my
+[00:03:48] newest game right here. It's at 8.2
+[00:03:50] percent and 6.7 percent, which is really
+[00:03:53] high. This is way better than you know 2
+[00:03:56] percent, 1 percent, 0.9 percent, man.
+[00:03:59] Jesus Christ, what was I doing? So
+[00:04:01] basically what I'm trying to show you
+[00:04:03] guys is how much a difference CTR
+[00:04:05] matters. Like we literally got three
+[00:04:07] times the impression here, but we got
+[00:04:10] more plays with the 700,000 impression
+[00:04:13] ad campaign, which is insane, by the
+[00:04:15] way. And yes, I'm going to gatekeep the
+[00:04:17] [ __ ] out of these games cuz all you guys
+[00:04:19] are going to do is [ __ ] copy my game.
+[00:04:21] And obviously, I don't want that, right?
+[00:04:24] Let me show you guys my PTR stats and Q
+[00:04:26] PTR stats just because I have good
+[00:04:28] thumbnails, okay? So we have 18.67 play
+[00:04:32] through rate, which is insanely high. As
+[00:04:34] you can see, 99th percentile here. And
+[00:04:37] then we have my Q PTR, which is 6.7%.
+[00:04:40] This actually dropped. Um it was around
+[00:04:43] 8% yesterday, but I guess it dropped.
+[00:04:46] But as you can see, this one thumbnail
+[00:04:48] right here carries my entire Q PTR. I
+[00:04:51] mean, 7% is just insanely high. But
+[00:04:54] yeah, right now definitely I got to work
+[00:04:55] on the average playtime. There is
+[00:04:57] something wrong with my actual game
+[00:04:59] right now. So that's what we're trying
+[00:05:00] to improve at the moment. But yeah,
+[00:05:02] let's move on. So just to explain to you
+[00:05:04] guys how important CTR and Q PTR is for
+[00:05:08] this game, right? The 10.7% CTR, I was
+[00:05:11] able to hit 100 player engagement in a
+[00:05:14] day, in less than a day, which is
+[00:05:17] insane. I was at like when I when I
+[00:05:20] launched the game, after a few hours,
+[00:05:22] the game spiked up to 200 CCU, which
+[00:05:24] instantly got me the requirement for the
+[00:05:26] 100 engagement players for my game. And
+[00:05:29] my game hit all ages
+[00:05:31] in a day. I didn't have to spend 50k
+[00:05:33] Robux. I mean, it's just insane. You
+[00:05:36] save so much more money from just having
+[00:05:38] a high CTR game. You literally don't
+[00:05:40] have to spend 50,000 Robux if your CTR
+[00:05:43] is good enough. So this is my method to
+[00:05:46] getting high CTR thumbnails, okay? So
+[00:05:48] this is my game Run a Bakery. I know I
+[00:05:50] said I'm not going to show you guys my
+[00:05:52] games, but this game's basically already
+[00:05:54] dead. I'm still running a little bit ads
+[00:05:56] on it cuz it just hit Home Rex. But this
+[00:05:58] game is basically dead.
+[00:06:00] You know what I mean? So I'm going to
+[00:06:02] show you guys the ads for this. So here
+[00:06:04] are the ads this game. So as you can
+[00:06:05] see, CTR was [ __ ] terrible before and
+[00:06:09] this is the new CTR for this new
+[00:06:11] campaign I'm running for this game.
+[00:06:13] As you can see, right, double CTR
+[00:06:16] instantly just from having better
+[00:06:18] thumbnails or knowing exactly how to
+[00:06:20] make these thumbnails. So here's what I
+[00:06:22] actually did, right? So let's go let's
+[00:06:24] go analyze these two ad campaigns and
+[00:06:26] compare the thumbnails I put for each
+[00:06:28] campaign. So let's go to the 2.5% CTR
+[00:06:31] campaign and we're just going to scroll
+[00:06:33] through these thumbnails, okay? So we
+[00:06:35] got this right here. We got this. We got
+[00:06:38] this. And you can see like these are
+[00:06:41] okay thumbnails. They're not the best
+[00:06:43] thumbnails in the world, but you know,
+[00:06:45] I'm just testing a lot of different
+[00:06:47] thumbnails in this campaign. So some of
+[00:06:49] these thumbnails are actually pretty
+[00:06:50] decent, but they just performed very
+[00:06:53] very bad. If we go to the highest CTR
+[00:06:55] thumbnail is only 2.9% which is this
+[00:06:58] one. Now let's look at the new ad
+[00:07:00] campaign I'm running, okay? So this is
+[00:07:03] the new ad campaign. Obviously different
+[00:07:05] thumbnails. I did add some old ones back
+[00:07:07] in here just to retest them a bit. But
+[00:07:09] CTR really good. Obviously better than
+[00:07:12] the other one. And this is what all
+[00:07:14] these thumbnails have in common is
+[00:07:16] they're all in first person. They all
+[00:07:17] have the bakery items in the middle of
+[00:07:20] the screen and they all look really high
+[00:07:22] quality. And that's the detail I want
+[00:07:24] you to take from these thumbnails is
+[00:07:26] that these bakery items look really
+[00:07:28] realistic. Honestly, I'm just going to
+[00:07:29] throw in the sauce here. Basically what
+[00:07:32] I did for all these thumbnails is making
+[00:07:34] the bakery items really really
+[00:07:36] realistic. So you know, when you have a
+[00:07:39] cartoon background like the oven, the
+[00:07:41] hands, the kitchen, these stand out. The
+[00:07:44] bakery items really stand out because
+[00:07:46] they look realistic, right? So if we
+[00:07:48] look at the entire bakery niche, if we
+[00:07:50] search up bakery on Roblox, right, you
+[00:07:53] will see some thumbnails do the exact
+[00:07:54] same thing. Like this one, Sell Food
+[00:07:57] Online, they have a really realistic
+[00:07:59] seafood boil on their thumbnail and this
+[00:08:01] is actually a really good example. They
+[00:08:04] have a cartoony background and a really
+[00:08:06] realistic seafood boil in the middle of
+[00:08:08] the screen. And this one as well, right?
+[00:08:10] Cook Pizzas Anomaly. They have the
+[00:08:12] hands, first-person style. They have the
+[00:08:14] realistic pizza. They have the realistic
+[00:08:16] anomaly in the middle of the screen. And
+[00:08:19] this format has been working really well
+[00:08:21] for some of my thumbnails, but it
+[00:08:23] obviously depends on the niche you're
+[00:08:25] in, right? And even this game, right? 13
+[00:08:27] Days to Escape. It has 22,000 CCU. As
+[00:08:31] you can see, first person again, first
+[00:08:33] person, really realistic dirt, really
+[00:08:35] realistic spoon, but you have the Roblox
+[00:08:38] hands, the kind of cartoony Roblox
+[00:08:40] hands. This method has been proven to
+[00:08:43] work over multiple games, and I have
+[00:08:45] tested it myself, and it has worked for
+[00:08:48] me as well. Okay, this game probably has
+[00:08:50] really good CTR, and I'm going to break
+[00:08:52] down this thumbnail for you guys, right?
+[00:08:53] Cartoon background, and we have the
+[00:08:55] realistic streamer face, Stable Ronaldo
+[00:08:58] right here. Just really realistic face
+[00:09:00] and then cartoon body. I mean, just look
+[00:09:03] at these thumbnails. You have [ __ ]
+[00:09:04] Stable Ronaldo, realistic face [ __ ]
+[00:09:06] screaming at you. These are genuinely
+[00:09:09] the type of brain rot [ __ ] kids would
+[00:09:11] click nowadays. So, honestly, if it
+[00:09:13] works, it works. It's just a bunch of
+[00:09:15] brain rot [ __ ] that kids would click
+[00:09:17] nowadays. I mean, if you see [ __ ]
+[00:09:19] Marlin on a thumbnail, you see
+[00:09:21] IShowSpeed and MrBeast, instantly you're
+[00:09:23] going to [ __ ] click the thumbnail
+[00:09:25] because there is [ __ ] MrBeast, man. I
+[00:09:28] think MrBeast literally averages like
+[00:09:30] 100 million views on [ __ ] YouTube,
+[00:09:32] which is insane. So, if you put [ __ ]
+[00:09:34] MrBeast on a thumbnail, kids are going
+[00:09:37] to be curious, you know, what your game
+[00:09:39] is about, you know, why MrBeast is on
+[00:09:41] the [ __ ] thumbnail, how does it
+[00:09:43] relate to the game, and they're going to
+[00:09:44] play your [ __ ] game because it's
+[00:09:46] [ __ ] MrBeast. It It's simple. It's so
+[00:09:49] simple. So, we're going to do another
+[00:09:51] breakdown together. It literally feels
+[00:09:53] like I'm teaching a [ __ ] kindergarten
+[00:09:55] class, but let's do it, okay? So,
+[00:09:57] thumbnail. What matters in a thumbnail?
+[00:09:59] Okay, does your thumbnail actually
+[00:10:02] explain your game title? That's one of
+[00:10:04] the key things when it comes to making a
+[00:10:06] thumbnail. Does your thumbnail actually
+[00:10:08] make sense to your game name? Okay? And
+[00:10:10] that's one of the mistakes I've made in
+[00:10:12] the past with this game, run a bakery,
+[00:10:14] right? So if you look at this thumbnail
+[00:10:15] right here, it's supposed to be a bakery
+[00:10:17] game, but I have [ __ ] farming in the
+[00:10:19] thumbnail, so it doesn't make any sense.
+[00:10:21] Yes, it's wheat. Yes, you convert um
+[00:10:23] wheat into bread, but it doesn't make
+[00:10:25] any sense to a player that wants to play
+[00:10:27] a bakery game, but they're seeing all
+[00:10:29] this farming [ __ ] right? It doesn't
+[00:10:31] make any sense at all. So that's why I
+[00:10:33] think this thumbnail got really low CTR.
+[00:10:36] Otherwise, for a farming game, this
+[00:10:38] would have done really well if it if it
+[00:10:40] said like run a farm or farming this,
+[00:10:43] farming that. This thumbnail would have
+[00:10:44] done really well for that um title, you
+[00:10:47] know, that niche. So the first step to
+[00:10:49] having a good thumbnail is to have your
+[00:10:51] thumbnail be based on what your game
+[00:10:53] name is. So whatever your game name is,
+[00:10:56] make your thumbnail about your game
+[00:10:58] name, okay? Second thing, your thumbnail
+[00:11:00] has to tell a story. It has to show a
+[00:11:03] scene that is in your game or tell a
+[00:11:05] story that is happening inside the
+[00:11:07] thumbnail, okay? When I see a thumbnail,
+[00:11:10] I should be able to dissect exactly what
+[00:11:12] story, what emotions, what theme it's
+[00:11:15] going for, you know, what niche it is,
+[00:11:17] what game it is. As a player, I should
+[00:11:19] instantly be able to tell what your game
+[00:11:21] is about just off of the thumbnail
+[00:11:23] alone. All right, so let's look at the
+[00:11:25] ragdoll niche, okay? This niche has
+[00:11:27] insanely high CTR. Holy [ __ ] no one
+[00:11:30] talks about this. I mean, it is kind of
+[00:11:32] a uh new trend uh with the ragdolls and
+[00:11:35] everything, but this niche has insane
+[00:11:38] uh [ __ ] CTR just because kids want to
+[00:11:41] see [ __ ] ragdolls bleed out and
+[00:11:44] [ __ ] explode. It's such a [ __ ]
+[00:11:46] money generator right now. It's insane.
+[00:11:48] So if we dissect this thumbnail right
+[00:11:50] here, right, hyperrealistic ragdoll,
+[00:11:53] this thumbnail probably if I had to
+[00:11:55] guess,
+[00:11:56] above 10% CTR, above 10% CTR on this
+[00:12:00] thumbnail just because you can see the
+[00:12:02] skull cracking, you can see the bat
+[00:12:05] literally hitting the skull. It's what
+[00:12:07] kids want to see. When kids play this
+[00:12:09] game, that's exactly what they're
+[00:12:11] expecting. It's the [ __ ] bat hitting
+[00:12:13] the skull and they want to see that [ __ ]
+[00:12:15] shattered. They want to see blood and
+[00:12:17] [ __ ] That's what they want to see when
+[00:12:19] they click this thumbnail. And here's
+[00:12:20] another game, okay? I actually looked at
+[00:12:22] this game and I studied it. I played it.
+[00:12:24] It's a pretty decent game, you know,
+[00:12:26] obviously vibe coded, but whatever. This
+[00:12:28] thumbnail has insane CTR and I'm going
+[00:12:32] to tell you guys exactly why. I mean,
+[00:12:34] first of all, literally the thumbnail is
+[00:12:37] Conor McGregor and Khabib. Instantly
+[00:12:39] it's already going to be high CTR off of
+[00:12:42] that, okay? It's so [ __ ] easy, guys.
+[00:12:45] It's so simple making a good thumbnail
+[00:12:47] for your game. I mean, you literally
+[00:12:49] just take what I said in the video. You
+[00:12:51] have a realistic celebrity or a
+[00:12:54] realistic item in the thumbnail and the
+[00:12:56] background either blurred out or have
+[00:12:58] something cartoony in the background, so
+[00:13:00] the realistic item or character actually
+[00:13:03] stands out in the thumbnail. I mean,
+[00:13:04] just look at this [ __ ] It's so simple.
+[00:13:06] You literally just have [ __ ]
+[00:13:07] realistic Khabib and Conor McGregor and
+[00:13:10] your game gets 10% CTR instantly, bro,
+[00:13:13] cuz it's so [ __ ] brain rot. This
+[00:13:15] entire [ __ ] game, the entirety of
+[00:13:17] Roblox is so brain rot right now. Kids
+[00:13:20] are literally on their devices 24/7.
+[00:13:23] Whenever something new comes on TikTok,
+[00:13:26] they're going to see it. If Marlon is
+[00:13:27] trending on TikTok, they're going to see
+[00:13:29] Marlon trending on TikTok. Khabib versus
+[00:13:32] Conor McGregor was one of the most
+[00:13:33] watched UFC fights in history. So having
+[00:13:37] it as a thumbnail and your game's about
+[00:13:39] MMA and it's ragdoll, the CTR for your
+[00:13:42] game is going to be insanely high. First
+[00:13:44] of all, you're supplying the demand for
+[00:13:46] ragdoll games already, right? There are
+[00:13:48] currently so many players that want to
+[00:13:50] play in the ragdoll niche, so you check
+[00:13:52] that off the box. You already have the
+[00:13:54] ragdoll niche and then you have Conor
+[00:13:56] McGregor and Khabib as your [ __ ]
+[00:13:58] thumbnail. Like just from me dissecting
+[00:14:01] this thumbnail, you guys can probably
+[00:14:02] tell why this game has insanely high
+[00:14:05] CTR. And that's what I want you guys to
+[00:14:07] do. I want you guys to scroll through
+[00:14:09] Roblox. If you're already making a game,
+[00:14:11] scroll through the page of your
+[00:14:12] competitors. So let's say you're making
+[00:14:14] a [ __ ] plus game. I would search up
+[00:14:17] some plus one thumbnails. So, I'll go
+[00:14:19] search up plus one and you'll see all
+[00:14:21] these plus one games that you're
+[00:14:23] competing against, right? And then I
+[00:14:25] would analyze, right, which game
+[00:14:27] actually gets players, which thumbnail
+[00:14:29] actually stands out to me. I would jot
+[00:14:31] down these on a notepad, whatever you
+[00:14:34] want to do, you know, just write it
+[00:14:36] down, okay, or take a screenshot of it.
+[00:14:39] Even better, take a screenshot of it,
+[00:14:40] okay? So, you have it as a reference for
+[00:14:43] your ChatGPT or whatever AI you're using
+[00:14:45] to create your thumbnail. So, let's say
+[00:14:47] I want to do more research on this game,
+[00:14:48] right? 11.3K CCU, that's pretty good. Um
+[00:14:52] the game name is plus one melt for
+[00:14:54] dinosaurs. Okay, I would see does this
+[00:14:57] thumbnail explain the game title? Yes,
+[00:14:58] it does. I mean, there's literally a
+[00:15:00] [ __ ] dinosaur inside of a what what
+[00:15:03] it looks like a iceberg and there's a
+[00:15:05] player with a pickaxe trying to mine it
+[00:15:07] out, okay? That's already a very good
+[00:15:09] thumbnail based on the fact that it
+[00:15:11] tells a story, right? The the bacon hair
+[00:15:13] is trying to mine the dinosaur out of
+[00:15:15] the ice and it explains the game name
+[00:15:17] really well. Plus one melt ice for
+[00:15:19] dinosaurs, okay? We just dissected this
+[00:15:22] entire thumbnail and now we know why
+[00:15:24] this thumbnail works. So, now you broke
+[00:15:26] down the first step of the thumbnail,
+[00:15:27] which is the story. Now you want to
+[00:15:29] break down the small details. So, they
+[00:15:31] have the Indominus Rex here, which is a
+[00:15:33] very popular dinosaur if you watch any
+[00:15:35] dinosaur movies or if you're really
+[00:15:37] interested in dinosaurs. Indominus Rex
+[00:15:39] is a very popular um dinosaur, which is
+[00:15:42] a small detail that also adds to your
+[00:15:45] CTR. They have the plus 99999
+[00:15:48] money, whatever currency. That also adds
+[00:15:51] to your CTR because it shows players,
+[00:15:54] oh, you're getting money for mining the
+[00:15:56] dinosaur out of the iceberg. That's what
+[00:15:58] I'm getting for this thumbnail. So, when
+[00:16:00] I press this game and when I press play,
+[00:16:02] that's what I'm expecting, okay? And
+[00:16:04] that's essentially how you get high CTR
+[00:16:06] is you have a good thumbnail that tells
+[00:16:08] the story, that tells your game name,
+[00:16:11] that reflects off your game and tells
+[00:16:13] the player exactly what your game's
+[00:16:15] about just off of the thumbnail alone.
+[00:16:17] And lastly, I've seen so many games get
+[00:16:20] [ __ ] up just because they didn't have
+[00:16:22] the right game genre, okay? Make sure
+[00:16:24] you have the right game genre, please.
+[00:16:28] If your game's a simulation, put it as a
+[00:16:30] simulation. If your game's an
+[00:16:32] incremental, put it as an incremental.
+[00:16:35] Please have the correct game genre. If
+[00:16:37] you don't, ads are going to [ __ ] you up.
+[00:16:40] You're telling Roblox that your game is
+[00:16:42] this, but your game is not in that
+[00:16:44] genre, which will [ __ ] up your audience
+[00:16:47] and it'll [ __ ] up your game. So please
+[00:16:49] make sure you have the right game genre.
+[00:16:51] Look up your competitors, see what they
+[00:16:53] put for their game genre, and you can
+[00:16:55] just copy that [ __ ] to be honest.
+[00:16:59] And yeah, that's basically um
+[00:17:02] But yeah, that's basically my guide to
+[00:17:04] CTR and QPTR. Hopefully you guys can
+[00:17:07] take something from this video. If you
+[00:17:09] can't, I don't know.
+[00:17:12] And yeah, make sure you guys join my
+[00:17:13] Discord. We're about to hit 2,000
+[00:17:15] members. It's just great to have
+[00:17:19] And yeah, make sure you guys join my
+[00:17:20] Discord if you haven't. I'm helping
+[00:17:21] people out constantly every single day.
+[00:17:24] Um we're about to hit 2,000 members, so
+[00:17:26] you might meet a lot of new developers
+[00:17:28] and already existing developers inside
+[00:17:31] Discord, which can help you on your
+[00:17:33] game. And you know, this is great to be
+[00:17:36] in a Discord with a lot of people that
+[00:17:38] are like-minded like you. So make sure
+[00:17:39] you guys join in the description. I'm
+[00:17:42] also going to put it in the comments as
+[00:17:43] well.
+[00:17:45] And yeah, I'll see you guys in the next
+[00:17:46] video. Bye.

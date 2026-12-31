@@ -1,0 +1,2903 @@
+{
+"date": "2026-12-08",
+"taken": "2026-12-08T09:35",
+"games": {
+"blacktop-3s-ppy": {
+"name": "Blacktop 3s",
+"plays": 4918,
+"likes": 66,
+"votes": 82,
+"cat": "Sports",
+"year": 2026,
+"src": [
+"new"
+]
+},
+"fortress-front-znc": {
+"name": "Fortress Front",
+"plays": 2081,
+"likes": 32,
+"votes": 33,
+"cat": "Strategy",
+"year": 2026,
+"src": [
+"new"
+]
+},
+"deep-dig-usj": {
+"name": "Deep Dig",
+"plays": 1701,
+"likes": 25,
+"votes": 27,
+"cat": "Clicker",
+"year": 2026,
+"src": [
+"new"
+]
+},
+"last-getaway": {
+"name": "Last Getaway",
+"plays": 7592,
+"likes": 172,
+"votes": 185,
+"cat": "Driving",
+"year": 2026,
+"src": [
+"new"
+]
+},
+"bonk-flight": {
+"name": "Bonk Flight",
+"plays": 1994,
+"likes": 47,
+"votes": 56,
+"cat": "Arcade",
+"year": 2026,
+"src": [
+"new"
+]
+},
+"obby-dive-for-a-fish": {
+"name": "Obby: Dive For a Fish",
+"plays": 2039,
+"likes": 47,
+"votes": 51,
+"cat": "Arcade",
+"year": 2026,
+"src": [
+"new"
+]
+},
+"let-s-wash-bnf": {
+"name": "Let's Wash",
+"plays": 2629,
+"likes": 43,
+"votes": 48,
+"cat": "Simulation",
+"year": 2026,
+"src": [
+"new"
+]
+},
+"defend-the-campfire-toq": {
+"name": "Defend the Campfire",
+"plays": 929,
+"likes": 27,
+"votes": 28,
+"cat": "Action",
+"year": 2026,
+"src": [
+"new"
+]
+},
+"moss-mountain": {
+"name": "Moss & Mountain",
+"plays": 1280,
+"likes": 36,
+"votes": 41,
+"cat": "Clicker",
+"year": 2026,
+"src": [
+"new"
+]
+},
+"zoober": {
+"name": "Zoober",
+"plays": 5072,
+"likes": 101,
+"votes": 120,
+"cat": "Driving",
+"year": 2026,
+"src": [
+"new"
+]
+},
+"waterpark-simulator": {
+"name": "WaterPark Simulator",
+"plays": 2921,
+"likes": 89,
+"votes": 102,
+"cat": "Simulation",
+"year": 2026,
+"src": [
+"new"
+]
+},
+"axe-through": {
+"name": "Axe Through",
+"plays": 2456,
+"likes": 53,
+"votes": 57,
+"cat": "Arcade",
+"year": 2026,
+"src": [
+"new"
+]
+},
+"cut-the-rope-time-travel-mgu": {
+"name": "Cut The Rope Time Travel",
+"plays": 54,
+"likes": 5,
+"votes": 6,
+"cat": "Puzzle",
+"year": 2026,
+"src": [
+"new"
+]
+},
+"slime-boss-tycoon": {
+"name": "Slime Boss Tycoon",
+"plays": 2997,
+"likes": 59,
+"votes": 64,
+"cat": "Arcade",
+"year": 2026,
+"src": [
+"new"
+]
+},
+"slipper-to-starship": {
+"name": "Slipper to Starship",
+"plays": 1469,
+"likes": 49,
+"votes": 57,
+"cat": "Clicker",
+"year": 2026,
+"src": [
+"new"
+]
+},
+"obby-scan-for-egg": {
+"name": "Obby Scan For Egg",
+"plays": 1835,
+"likes": 30,
+"votes": 32,
+"cat": "Arcade",
+"year": 2026,
+"src": [
+"new"
+]
+},
+"bring-it-down-sandbox": {
+"name": "Bring It Down Sandbox",
+"plays": 2784,
+"likes": 42,
+"votes": 44,
+"cat": "Arcade",
+"year": 2026,
+"src": [
+"new"
+]
+},
+"planefire-ww2-dogfight": {
+"name": "Planefire: WW2 Dogfight",
+"plays": 4398,
+"likes": 78,
+"votes": 84,
+"cat": "Action",
+"year": 2026,
+"src": [
+"new"
+]
+},
+"mow-money-mow-problems": {
+"name": "Mow Money Mow Problems",
+"plays": 8159,
+"likes": 99,
+"votes": 128,
+"cat": "Arcade",
+"year": 2026,
+"src": [
+"new"
+]
+},
+"cars-trucks-for-sale": {
+"name": "Cars & Trucks For Sale",
+"plays": 22218,
+"likes": 501,
+"votes": 556,
+"cat": "Simulation",
+"year": 2026,
+"src": [
+"new"
+]
+},
+"crazy-kick-ztu": {
+"name": "Crazy Kick!",
+"plays": 12630,
+"likes": 333,
+"votes": 369,
+"cat": "Arcade",
+"year": 2026,
+"src": [
+"new"
+]
+},
+"have-you-eaten": {
+"name": "Have You Eaten?",
+"plays": 6550,
+"likes": 200,
+"votes": 226,
+"cat": "Adventure",
+"year": 2026,
+"src": [
+"new"
+]
+},
+"wizardos-io": {
+"name": "Wizardos.IO",
+"plays": 3286,
+"likes": 105,
+"votes": 114,
+"cat": ".io",
+"year": 2026,
+"src": [
+"new"
+]
+},
+"storm-breach": {
+"name": "Storm Breach",
+"plays": 8541,
+"likes": 156,
+"votes": 169,
+"cat": "Shooting",
+"year": 2026,
+"src": [
+"new"
+]
+},
+"loot-hole-hjh": {
+"name": "Loot Hole",
+"plays": 5250,
+"likes": 106,
+"votes": 115,
+"cat": "Simulation",
+"year": 2026,
+"src": [
+"new"
+]
+},
+"crazy-hangman": {
+"name": "Crazy Hangman",
+"plays": 3869,
+"likes": 72,
+"votes": 88,
+"cat": "Word",
+"year": 2026,
+"src": [
+"new"
+]
+},
+"tamingio": {
+"name": "Tamingio",
+"plays": 10423,
+"likes": 351,
+"votes": 392,
+"cat": ".io",
+"year": 2026,
+"src": [
+"new"
+]
+},
+"ragdoll-realm": {
+"name": "Ragdoll Realm",
+"plays": 10133,
+"likes": 205,
+"votes": 219,
+"cat": "Arcade",
+"year": 2026,
+"src": [
+"new"
+]
+},
+"monster-grinder-tcv": {
+"name": "MONSTER GRINDER",
+"plays": 17111,
+"likes": 350,
+"votes": 387,
+"cat": "Strategy",
+"year": 2026,
+"src": [
+"new"
+]
+},
+"cut-the-rope-2-lav": {
+"name": "Cut The Rope 2",
+"plays": 45247,
+"likes": 766,
+"votes": 849,
+"cat": "Puzzle",
+"year": 2026,
+"src": [
+"new"
+]
+},
+"london-tube-simulator-3d": {
+"name": "London Tube Simulator 3D",
+"plays": 47018,
+"likes": 756,
+"votes": 823,
+"cat": "Simulation",
+"year": 2026,
+"src": [
+"new"
+]
+},
+"sunrise-hotel": {
+"name": "Sunrise Hotel",
+"plays": 15296,
+"likes": 295,
+"votes": 334,
+"cat": "Simulation",
+"year": 2026,
+"src": [
+"new"
+]
+},
+"bear-s-fish-farm": {
+"name": "Bear's Fish Farm",
+"plays": 23184,
+"likes": 471,
+"votes": 529,
+"cat": "Simulation",
+"year": 2026,
+"src": [
+"new"
+]
+},
+"open-floor-plan": {
+"name": "Open Floor Plan",
+"plays": 30464,
+"likes": 633,
+"votes": 727,
+"cat": "Action",
+"year": 2026,
+"src": [
+"new"
+]
+},
+"obby-kart-racing": {
+"name": "Obby Kart Racing",
+"plays": 24949,
+"likes": 404,
+"votes": 453,
+"cat": "Driving",
+"year": 2026,
+"src": [
+"new"
+]
+},
+"indian-bike-driving-3d": {
+"name": "Indian Bike Driving 3D",
+"plays": 144122,
+"likes": 2805,
+"votes": 3193,
+"cat": "Action",
+"year": 2026,
+"src": [
+"new"
+]
+},
+"rusty-roadtrip": {
+"name": "Rusty Roadtrip",
+"plays": 94488,
+"likes": 2338,
+"votes": 2521,
+"cat": "Adventure",
+"year": 2026,
+"src": [
+"new",
+"updated"
+]
+},
+"pool-rescue": {
+"name": "Pool Rescue",
+"plays": 14976,
+"likes": 261,
+"votes": 295,
+"cat": "Simulation",
+"year": 2026,
+"src": [
+"new"
+]
+},
+"button-bounty": {
+"name": "Button Bounty",
+"plays": 32002,
+"likes": 476,
+"votes": 545,
+"cat": "Clicker",
+"year": 2026,
+"src": [
+"new"
+]
+},
+"wobrix-io": {
+"name": "Wobrix.io",
+"plays": 25658,
+"likes": 677,
+"votes": 733,
+"cat": "Shooting",
+"year": 2026,
+"src": [
+"new"
+]
+},
+"dummy-smash-arena": {
+"name": "Dummy Smash Arena",
+"plays": 45469,
+"likes": 804,
+"votes": 892,
+"cat": "Action",
+"year": 2026,
+"src": [
+"new"
+]
+},
+"soviet-car-derby": {
+"name": "Soviet Car Derby",
+"plays": 19449,
+"likes": 419,
+"votes": 457,
+"cat": "Action",
+"year": 2026,
+"src": [
+"new"
+]
+},
+"merge-lagoon": {
+"name": "Merge Lagoon",
+"plays": 17921,
+"likes": 226,
+"votes": 269,
+"cat": "Puzzle",
+"year": 2026,
+"src": [
+"new"
+]
+},
+"tinywind": {
+"name": "TinyWind",
+"plays": 13793,
+"likes": 159,
+"votes": 209,
+"cat": "Adventure",
+"year": 2026,
+"src": [
+"new"
+]
+},
+"taco-tuesday---idle-tycoon": {
+"name": "Taco Tuesday! - Idle Tycoon",
+"plays": 67606,
+"likes": 1712,
+"votes": 1957,
+"cat": "Simulation",
+"year": 2026,
+"src": [
+"new"
+]
+},
+"tank-clash-3d": {
+"name": "Tank Clash 3D",
+"plays": 17425,
+"likes": 415,
+"votes": 435,
+"cat": "Action",
+"year": 2026,
+"src": [
+"new"
+]
+},
+"runebound-depths-emc": {
+"name": "Runebound Depths",
+"plays": 5538,
+"likes": 117,
+"votes": 139,
+"cat": "Arcade",
+"year": 2026,
+"src": [
+"new"
+]
+},
+"kingdom-war-idle-defense": {
+"name": "Kingdom War: Tower Defense",
+"plays": 13347,
+"likes": 242,
+"votes": 283,
+"cat": "Strategy",
+"year": 2026,
+"src": [
+"new"
+]
+},
+"maro-oky": {
+"name": "MaRo",
+"plays": 5728,
+"likes": 119,
+"votes": 133,
+"cat": "Action",
+"year": 2026,
+"src": [
+"new",
+"updated"
+]
+},
+"talking-angela-s-style-quest": {
+"name": "Talking Angela’s Style Quest",
+"plays": 57433,
+"likes": 1033,
+"votes": 1180,
+"cat": "Beauty",
+"year": 2026,
+"src": [
+"new"
+]
+},
+"timber-clicker-rng": {
+"name": "Timber Clicker RNG",
+"plays": 31855,
+"likes": 505,
+"votes": 587,
+"cat": "Clicker",
+"year": 2026,
+"src": [
+"new"
+]
+},
+"torch-survivors-hos": {
+"name": "Torch Survivors",
+"plays": 9085,
+"likes": 166,
+"votes": 184,
+"cat": "Action",
+"year": 2026,
+"src": [
+"new"
+]
+},
+"thornwake": {
+"name": "Thornwake",
+"plays": 7400,
+"likes": 181,
+"votes": 198,
+"cat": "Action",
+"year": 2026,
+"src": [
+"new"
+]
+},
+"medieval-army-conquest": {
+"name": "Medieval Army Conquest",
+"plays": 23506,
+"likes": 492,
+"votes": 551,
+"cat": "Strategy",
+"year": 2026,
+"src": [
+"new"
+]
+},
+"road-to-glory-champions-league-aip": {
+"name": "Road To Glory: European Cup",
+"plays": 133214,
+"likes": 2463,
+"votes": 2756,
+"cat": "Simulation",
+"year": 2026,
+"src": [
+"new",
+"hot"
+]
+},
+"eldritch-mob": {
+"name": "Eldritch Mob",
+"plays": 20413,
+"likes": 256,
+"votes": 296,
+"cat": "Action",
+"year": 2026,
+"src": [
+"new"
+]
+},
+"dig-a-hole-jav": {
+"name": "Dig A Hole",
+"plays": 43017,
+"likes": 757,
+"votes": 806,
+"cat": "Simulation",
+"year": 2026,
+"src": [
+"new"
+]
+},
+"soccer-world-cup-2026": {
+"name": "Soccer World Cup 2026",
+"plays": 23377,
+"likes": 373,
+"votes": 423,
+"cat": "Sports",
+"year": 2026,
+"src": [
+"new"
+]
+},
+"gods-on-duty": {
+"name": "Gods on Duty",
+"plays": 9152,
+"likes": 194,
+"votes": 235,
+"cat": "Strategy",
+"year": 2026,
+"src": [
+"new",
+"hot"
+]
+},
+"fashion-shop-tycoon": {
+"name": "Fashion Shop Tycoon",
+"plays": 24603,
+"likes": 326,
+"votes": 400,
+"cat": "Arcade",
+"year": 2026,
+"src": [
+"new"
+]
+},
+"scrub-shift": {
+"name": "Scrub Shift",
+"plays": 29883,
+"likes": 395,
+"votes": 432,
+"cat": "Arcade",
+"year": 2026,
+"src": [
+"new"
+]
+},
+"red-pen-panic-ibn": {
+"name": "Red Pen Panic",
+"plays": 41393,
+"likes": 513,
+"votes": 583,
+"cat": "Action",
+"year": 2026,
+"src": [
+"new"
+]
+},
+"stuck-in-time": {
+"name": "Stuck in Time",
+"plays": 46298,
+"likes": 851,
+"votes": 904,
+"cat": "Shooting",
+"year": 2026,
+"src": [
+"new",
+"updated"
+]
+},
+"waste-to-wow": {
+"name": "Waste to Wow!",
+"plays": 24038,
+"likes": 452,
+"votes": 498,
+"cat": "Arcade",
+"year": 2026,
+"src": [
+"new"
+]
+},
+"popcorn-palace-cinema-tycoon-dxm": {
+"name": "Popcorn Palace: Cinema Tycoon",
+"plays": 12033,
+"likes": 183,
+"votes": 228,
+"cat": "Simulation",
+"year": 2026,
+"src": [
+"new"
+]
+},
+"swipe-it-board-wooden-puzzle": {
+"name": "Swipe It: Board Wooden Puzzle",
+"plays": 18442,
+"likes": 178,
+"votes": 223,
+"cat": "Puzzle",
+"year": 2026,
+"src": [
+"new"
+]
+},
+"power-wash-and-restoration-inc-jjl": {
+"name": "Power Wash and Restoration Inc.",
+"plays": 19720,
+"likes": 432,
+"votes": 489,
+"cat": "Simulation",
+"year": 2026,
+"src": [
+"new"
+]
+},
+"snowball-evolution": {
+"name": "Snowball Evolution",
+"plays": 8566,
+"likes": 147,
+"votes": 164,
+"cat": "Arcade",
+"year": 2026,
+"src": [
+"new"
+]
+},
+"card-heroes-hpq": {
+"name": "Card Heroes",
+"plays": 8334,
+"likes": 149,
+"votes": 185,
+"cat": "Card",
+"year": 2026,
+"src": [
+"new"
+]
+},
+"meowtini-cat-drop": {
+"name": "Meowtini: Cat Drop",
+"plays": 8214,
+"likes": 505,
+"votes": 637,
+"cat": "Arcade",
+"year": 2026,
+"src": [
+"new"
+]
+},
+"bid-boss": {
+"name": "Bid Boss",
+"plays": 1212806,
+"likes": 14960,
+"votes": 17404,
+"cat": "Simulation",
+"year": 2026,
+"src": [
+"hot",
+"c/casual"
+]
+},
+"8-ball-pool-billiards-multiplayer": {
+"name": "8 Ball Pool Billiards Multiplayer",
+"plays": 30725965,
+"likes": 281356,
+"votes": 318357,
+"cat": "Sports",
+"year": 2024,
+"src": [
+"hot"
+]
+},
+"polytrack": {
+"name": "PolyTrack",
+"plays": 49315112,
+"likes": 496915,
+"votes": 586562,
+"cat": "Driving",
+"year": 2024,
+"src": [
+"hot",
+"c/driving",
+"c/driving",
+"c/driving"
+]
+},
+"mini-golf-club": {
+"name": "Mini Golf Club",
+"plays": 21213055,
+"likes": 250035,
+"votes": 298625,
+"cat": "Sports",
+"year": 2021,
+"src": [
+"hot",
+"updated"
+]
+},
+"spot-the-diff-drama-style-vrn": {
+"name": "Spot the Diff: Drama Style",
+"plays": 378782,
+"likes": 1990,
+"votes": 2301,
+"cat": "Puzzle",
+"year": 2026,
+"src": [
+"hot"
+]
+},
+"ultimate-plane-upgrade-ies": {
+"name": "Ultimate Plane Upgrade",
+"plays": 1362387,
+"likes": 13197,
+"votes": 14344,
+"cat": "Arcade",
+"year": 2026,
+"src": [
+"hot"
+]
+},
+"dead-land-survival": {
+"name": "Dead Land: Survival",
+"plays": 5505067,
+"likes": 48143,
+"votes": 58138,
+"cat": "Adventure",
+"year": 2023,
+"src": [
+"hot"
+]
+},
+"wood-screw-bolts-puzzle": {
+"name": "Wood Screw: Bolts Puzzle",
+"plays": 3532638,
+"likes": 20105,
+"votes": 22625,
+"cat": "Puzzle",
+"year": 2025,
+"src": [
+"hot"
+]
+},
+"worldguessr": {
+"name": "WorldGuessr Free GeoGuessr",
+"plays": 40528351,
+"likes": 504178,
+"votes": 585617,
+"cat": "Trivia",
+"year": 2024,
+"src": [
+"hot"
+]
+},
+"warfare-1942-riz": {
+"name": "Warfare 1942",
+"plays": 2709685,
+"likes": 59861,
+"votes": 66002,
+"cat": "Action",
+"year": 2026,
+"src": [
+"hot",
+"c/action"
+]
+},
+"bunker-empire": {
+"name": "Bunker Empire",
+"plays": 185396,
+"likes": 1947,
+"votes": 2171,
+"cat": "Clicker",
+"year": 2026,
+"src": [
+"hot",
+"updated",
+"c/clicker"
+]
+},
+"blockbuster-puzzle": {
+"name": "BlockBuster Puzzle",
+"plays": 10228877,
+"likes": 66353,
+"votes": 76598,
+"cat": "Puzzle",
+"year": 2024,
+"src": [
+"hot"
+]
+},
+"potato-peeler-tycoon": {
+"name": "Potato Peeler Tycoon",
+"plays": 752303,
+"likes": 6315,
+"votes": 7025,
+"cat": "Simulation",
+"year": 2026,
+"src": [
+"hot"
+]
+},
+"project-restoration-axt": {
+"name": "Project Restoration",
+"plays": 1638766,
+"likes": 6348,
+"votes": 7409,
+"cat": "Simulation",
+"year": 2025,
+"src": [
+"hot"
+]
+},
+"bricks-breaker": {
+"name": "Bricks Breaker",
+"plays": 1733534,
+"likes": 8541,
+"votes": 10074,
+"cat": "Arcade",
+"year": 2022,
+"src": [
+"hot"
+]
+},
+"farm-ring-idle": {
+"name": "Farm Ring Idle",
+"plays": 5519595,
+"likes": 57069,
+"votes": 62945,
+"cat": "Clicker",
+"year": 2025,
+"src": [
+"hot",
+"c/clicker"
+]
+},
+"cooking-rage-cno": {
+"name": "Cooking Rage",
+"plays": 297365,
+"likes": 7721,
+"votes": 10031,
+"cat": "Arcade",
+"year": 2026,
+"src": [
+"hot"
+]
+},
+"appraiser": {
+"name": "Appraiser",
+"plays": 177555,
+"likes": 1674,
+"votes": 1766,
+"cat": "Simulation",
+"year": 2026,
+"src": [
+"hot",
+"updated"
+]
+},
+"merge-beach": {
+"name": "Merge Beach",
+"plays": 199325,
+"likes": 1399,
+"votes": 1550,
+"cat": "Puzzle",
+"year": 2026,
+"src": [
+"hot"
+]
+},
+"park-town": {
+"name": "Park Town",
+"plays": 3182261,
+"likes": 28463,
+"votes": 33241,
+"cat": "Puzzle",
+"year": 2025,
+"src": [
+"hot"
+]
+},
+"gold-miner": {
+"name": "Gold Miner",
+"plays": 4250826,
+"likes": 11589,
+"votes": 13461,
+"cat": "Arcade",
+"year": 2008,
+"src": [
+"hot"
+]
+},
+"timewarriors": {
+"name": "TimeWarriors",
+"plays": 4486649,
+"likes": 57692,
+"votes": 64532,
+"cat": "Strategy",
+"year": 2024,
+"src": [
+"hot"
+]
+},
+"tap-tap-shots": {
+"name": "Tap-Tap Shots",
+"plays": 40991492,
+"likes": 356437,
+"votes": 429019,
+"cat": "Arcade",
+"year": 2019,
+"src": [
+"hot"
+]
+},
+"sunrise-mall-tycoon": {
+"name": "Sunrise Mall Tycoon",
+"plays": 101320,
+"likes": 1223,
+"votes": 1356,
+"cat": "Simulation",
+"year": 2026,
+"src": [
+"hot"
+]
+},
+"moto-x3m": {
+"name": "Moto X3M",
+"plays": 55429636,
+"likes": 515772,
+"votes": 575618,
+"cat": "Driving",
+"year": 2018,
+"src": [
+"hot",
+"c/driving"
+]
+},
+"papaya-summer-farm-sho": {
+"name": "Papaya Summer Farm",
+"plays": 1193099,
+"likes": 5932,
+"votes": 6878,
+"cat": "Simulation",
+"year": 2025,
+"src": [
+"hot"
+]
+},
+"octagon-hype-arena": {
+"name": "Octagon Hype: Arena",
+"plays": 304204,
+"likes": 3507,
+"votes": 4068,
+"cat": "Action",
+"year": 2026,
+"src": [
+"hot"
+]
+},
+"snow-rider-3d": {
+"name": "Snow Rider 3D",
+"plays": 4773414,
+"likes": 72394,
+"votes": 84140,
+"cat": "Arcade",
+"year": 2025,
+"src": [
+"hot",
+"c/casual"
+]
+},
+"blooming-garden": {
+"name": "Blooming Gardens",
+"plays": 4406167,
+"likes": 4235,
+"votes": 5383,
+"cat": "Arcade",
+"year": 2021,
+"src": [
+"hot"
+]
+},
+"bouncemasters": {
+"name": "Bouncemasters",
+"plays": 2989400,
+"likes": 52212,
+"votes": 59857,
+"cat": "Arcade",
+"year": 2026,
+"src": [
+"hot"
+]
+},
+"openguessr": {
+"name": "OpenGuessr - Geo Guessing",
+"plays": 2977741,
+"likes": 23473,
+"votes": 26224,
+"cat": "Trivia",
+"year": 2024,
+"src": [
+"hot",
+"c/casual"
+]
+},
+"soccer-random": {
+"name": "Soccer Random",
+"plays": 17480297,
+"likes": 282073,
+"votes": 321328,
+"cat": "Sports",
+"year": 2020,
+"src": [
+"hot"
+]
+},
+"heroes-unite": {
+"name": "Heroes Unite",
+"plays": 176652,
+"likes": 2213,
+"votes": 2442,
+"cat": "Action",
+"year": 2026,
+"src": [
+"hot",
+"updated"
+]
+},
+"london-padel-club": {
+"name": "London Padel Club",
+"plays": 413637,
+"likes": 3738,
+"votes": 4124,
+"cat": "Sports",
+"year": 2026,
+"src": [
+"hot"
+]
+},
+"conquest-io": {
+"name": "Conquest.io",
+"plays": 247350,
+"likes": 2819,
+"votes": 3099,
+"cat": ".io",
+"year": 2026,
+"src": [
+"updated"
+]
+},
+"keyboard-obby": {
+"name": "Keyboard Obby",
+"plays": 1426147,
+"likes": 18883,
+"votes": 22190,
+"cat": "Action",
+"year": 2026,
+"src": [
+"updated"
+]
+},
+"chest-captain-idle-rpg": {
+"name": "Chest Captain: Idle RPG",
+"plays": 106285,
+"likes": 753,
+"votes": 885,
+"cat": "Clicker",
+"year": 2026,
+"src": [
+"updated",
+"c/clicker"
+]
+},
+"surf-go-parkour": {
+"name": "Surf GO Parkour",
+"plays": 889029,
+"likes": 13044,
+"votes": 14218,
+"cat": "Action",
+"year": 2026,
+"src": [
+"updated"
+]
+},
+"laptop-empire": {
+"name": "Laptop Empire",
+"plays": 58410,
+"likes": 1249,
+"votes": 1361,
+"cat": "Clicker",
+"year": 2026,
+"src": [
+"updated"
+]
+},
+"realistic-car-parking": {
+"name": "Realistic Car Parking",
+"plays": 970214,
+"likes": 10327,
+"votes": 12020,
+"cat": "Simulation",
+"year": 2026,
+"src": [
+"updated"
+]
+},
+"pixel-warfare": {
+"name": "Pixel Warfare",
+"plays": 20505601,
+"likes": 468714,
+"votes": 539979,
+"cat": ".io",
+"year": 2014,
+"src": [
+"updated"
+]
+},
+"deep-digger-bac": {
+"name": "Deep Digger",
+"plays": 9477,
+"likes": 146,
+"votes": 179,
+"cat": "Clicker",
+"year": 2026,
+"src": [
+"updated"
+]
+},
+"roll-king": {
+"name": "Roll King",
+"plays": 103785,
+"likes": 1442,
+"votes": 1595,
+"cat": "Arcade",
+"year": 2026,
+"src": [
+"updated"
+]
+},
+"another-sausage-incident": {
+"name": "Another Sausage Incident",
+"plays": 81164,
+"likes": 1001,
+"votes": 1134,
+"cat": "Arcade",
+"year": 2026,
+"src": [
+"updated"
+]
+},
+"jet-pilot-simulator-3d": {
+"name": "Jet Pilot Simulator 3D",
+"plays": 574025,
+"likes": 4756,
+"votes": 5397,
+"cat": "Simulation",
+"year": 2026,
+"src": [
+"updated"
+]
+},
+"dashcraft-io": {
+"name": "DashCraft.io",
+"plays": 2615051,
+"likes": 35192,
+"votes": 41300,
+"cat": ".io",
+"year": 2022,
+"src": [
+"updated"
+]
+},
+"raid-heroes-sword-and-magic-bbm": {
+"name": "Raid Heroes: Sword and Magic",
+"plays": 122657,
+"likes": 1353,
+"votes": 1592,
+"cat": "Strategy",
+"year": 2026,
+"src": [
+"updated"
+]
+},
+"saltyseas-io": {
+"name": "SaltySeas.io",
+"plays": 621243,
+"likes": 6239,
+"votes": 6755,
+"cat": "Adventure",
+"year": 2026,
+"src": [
+"updated"
+]
+},
+"king-and-socery": {
+"name": "King and Sorcery",
+"plays": 14115,
+"likes": 169,
+"votes": 185,
+"cat": "Board",
+"year": 2026,
+"src": [
+"updated"
+]
+},
+"slime-clicker": {
+"name": "Slime Clicker",
+"plays": 162539,
+"likes": 13685,
+"votes": 15039,
+"cat": "Clicker",
+"year": 2022,
+"src": [
+"updated"
+]
+},
+"titan-soul-action-rpg-offline": {
+"name": "Titan Soul: Action RPG",
+"plays": 221591,
+"likes": 4987,
+"votes": 5494,
+"cat": "Adventure",
+"year": 2025,
+"src": [
+"updated"
+]
+},
+"mr-dude-online-multiverse-challenge": {
+"name": "Mr. Dude: Online Multiverse Challenge",
+"plays": 13650356,
+"likes": 122144,
+"votes": 142343,
+"cat": "Action",
+"year": 2025,
+"src": [
+"updated",
+"c/action"
+]
+},
+"downtown-1930s-mafia": {
+"name": "Downtown 1930s Mafia",
+"plays": 16060114,
+"likes": 152881,
+"votes": 172374,
+"cat": "Shooting",
+"year": 2019,
+"src": [
+"updated"
+]
+},
+"city-blocks": {
+"name": "City Blocks",
+"plays": 1816264,
+"likes": 23429,
+"votes": 25456,
+"cat": "Puzzle",
+"year": 2021,
+"src": [
+"updated"
+]
+},
+"stickman-fighter-mega-brawl": {
+"name": "Stickman Fighter: Mega Brawl",
+"plays": 277117,
+"likes": 2282,
+"votes": 2532,
+"cat": "Action",
+"year": 2020,
+"src": [
+"updated"
+]
+},
+"cornerlet": {
+"name": "Cornerlet",
+"plays": 1296788,
+"likes": 17285,
+"votes": 18827,
+"cat": "Simulation",
+"year": 2026,
+"src": [
+"updated"
+]
+},
+"defenders-of-the-realm-an-epic-war": {
+"name": "Defenders of the Realm: An Epic War",
+"plays": 187240,
+"likes": 2089,
+"votes": 2451,
+"cat": "Strategy",
+"year": 2022,
+"src": [
+"updated"
+]
+},
+"dino-realms-ets": {
+"name": "Dino Realms",
+"plays": 272779,
+"likes": 4589,
+"votes": 5125,
+"cat": "Adventure",
+"year": 2026,
+"src": [
+"updated"
+]
+},
+"kingdom-solitaire": {
+"name": "Kingdom Solitaire",
+"plays": 189313,
+"likes": 1934,
+"votes": 2202,
+"cat": "Card",
+"year": 2025,
+"src": [
+"updated"
+]
+},
+"roling-balls-sea-race": {
+"name": "Rolling Balls Sea Race",
+"plays": 9944515,
+"likes": 218012,
+"votes": 248916,
+"cat": "Arcade",
+"year": 2024,
+"src": [
+"updated"
+]
+},
+"real-war-not-fake-sno": {
+"name": "Real War: Not Fake",
+"plays": 4678492,
+"likes": 52699,
+"votes": 62652,
+"cat": "Arcade",
+"year": 2026,
+"src": [
+"updated"
+]
+},
+"liquid-swarm": {
+"name": "Liquid Swarm",
+"plays": 1300771,
+"likes": 14788,
+"votes": 16148,
+"cat": "Arcade",
+"year": 2026,
+"src": [
+"updated"
+]
+},
+"matchventures": {
+"name": "MatchVentures",
+"plays": 1539848,
+"likes": 7668,
+"votes": 9194,
+"cat": "Puzzle",
+"year": 2024,
+"src": [
+"updated"
+]
+},
+"delivery-life-yfc": {
+"name": "Delivery Life",
+"plays": 74088,
+"likes": 1298,
+"votes": 1406,
+"cat": "Simulation",
+"year": 2026,
+"src": [
+"updated"
+]
+},
+"root-to-core": {
+"name": "Root to core",
+"plays": 65940,
+"likes": 764,
+"votes": 835,
+"cat": "Clicker",
+"year": 2026,
+"src": [
+"updated"
+]
+},
+"last-lantern": {
+"name": "Last Lantern",
+"plays": 21909,
+"likes": 420,
+"votes": 443,
+"cat": "Action",
+"year": 2026,
+"src": [
+"updated"
+]
+},
+"miami-rideout-edt": {
+"name": "Miami Rideout",
+"plays": 1895503,
+"likes": 17407,
+"votes": 19318,
+"cat": "Adventure",
+"year": 2026,
+"src": [
+"updated"
+]
+},
+"realistic-racing": {
+"name": "Realistic Racing",
+"plays": 397042,
+"likes": 5268,
+"votes": 6105,
+"cat": "Driving",
+"year": 2026,
+"src": [
+"updated"
+]
+},
+"muscle-titans-mfn": {
+"name": "Muscle Titans",
+"plays": 162102,
+"likes": 2169,
+"votes": 2460,
+"cat": "Clicker",
+"year": 2026,
+"src": [
+"updated"
+]
+},
+"battle-brigade": {
+"name": "Battle Brigade",
+"plays": 5121140,
+"likes": 59244,
+"votes": 70670,
+"cat": "Arcade",
+"year": 2026,
+"src": [
+"updated"
+]
+},
+"real-car-driving": {
+"name": "Real Car Driving",
+"plays": 6665960,
+"likes": 110192,
+"votes": 124582,
+"cat": "Driving",
+"year": 2026,
+"src": [
+"updated",
+"c/driving"
+]
+},
+"zombie-war-survival": {
+"name": "Zombie War Survival",
+"plays": 422374,
+"likes": 4880,
+"votes": 5529,
+"cat": "Arcade",
+"year": 2026,
+"src": [
+"updated"
+]
+},
+"cut-in-half-please": {
+"name": "Cut in Half, Please!",
+"plays": 2249439,
+"likes": 19004,
+"votes": 22314,
+"cat": "Arcade",
+"year": 2025,
+"src": [
+"updated"
+]
+},
+"slideways-rally-hsv": {
+"name": "Slideways Rally",
+"plays": 151290,
+"likes": 1763,
+"votes": 1971,
+"cat": "Driving",
+"year": 2026,
+"src": [
+"updated"
+]
+},
+"boss-stickman---fighting-stick-it": {
+"name": "Boss Stickman - Fighting Stick It",
+"plays": 257405,
+"likes": 3830,
+"votes": 4189,
+"cat": "Action",
+"year": 2026,
+"src": [
+"updated"
+]
+},
+"party-tycoon": {
+"name": "Party Tycoon",
+"plays": 52325,
+"likes": 977,
+"votes": 1051,
+"cat": "Simulation",
+"year": 2026,
+"src": [
+"updated"
+]
+},
+"the-mafia-city-gangster-game": {
+"name": "The Mafia City Gangster Game",
+"plays": 497522,
+"likes": 6317,
+"votes": 7351,
+"cat": "Action",
+"year": 2026,
+"src": [
+"updated"
+]
+},
+"grow-home-raq": {
+"name": "Grow Your Home",
+"plays": 329247,
+"likes": 5122,
+"votes": 5612,
+"cat": "Simulation",
+"year": 2025,
+"src": [
+"updated"
+]
+},
+"rising-star": {
+"name": "Rising Star",
+"plays": 245780,
+"likes": 3020,
+"votes": 3345,
+"cat": "Sports",
+"year": 2026,
+"src": [
+"updated"
+]
+},
+"snowed-inc": {
+"name": "Snowed Inc",
+"plays": 13172,
+"likes": 220,
+"votes": 249,
+"cat": "Arcade",
+"year": 2026,
+"src": [
+"updated"
+]
+},
+"heat-city-police-chase-yzr": {
+"name": "Heat City: Police Chase",
+"plays": 66339,
+"likes": 1369,
+"votes": 1481,
+"cat": "Driving",
+"year": 2026,
+"src": [
+"updated"
+]
+},
+"bouncetron-opj": {
+"name": "Bouncetron",
+"plays": 22588,
+"likes": 369,
+"votes": 423,
+"cat": "Clicker",
+"year": 2026,
+"src": [
+"updated"
+]
+},
+"march-io": {
+"name": "March.io",
+"plays": 37292,
+"likes": 505,
+"votes": 637,
+"cat": ".io",
+"year": 2026,
+"src": [
+"updated"
+]
+},
+"stickman-chameleon": {
+"name": "Stickman Chameleon",
+"plays": 587712,
+"likes": 7593,
+"votes": 8532,
+"cat": ".io",
+"year": 2026,
+"src": [
+"updated"
+]
+},
+"mecha-war-colony-battle-royale": {
+"name": "Mecha War: Colony Battle Royale",
+"plays": 380987,
+"likes": 5408,
+"votes": 5848,
+"cat": "Action",
+"year": 2026,
+"src": [
+"updated"
+]
+},
+"the-machinegg": {
+"name": "The MachinEGG",
+"plays": 1912947,
+"likes": 34404,
+"votes": 37196,
+"cat": "Clicker",
+"year": 2026,
+"src": [
+"updated",
+"c/clicker",
+"c/clicker"
+]
+},
+"blombo-io": {
+"name": "Blombo.io",
+"plays": 5356016,
+"likes": 47225,
+"votes": 54024,
+"cat": ".io",
+"year": 2026,
+"src": [
+"updated",
+"c/casual",
+"c/casual"
+]
+},
+"swat-ops-body-camera": {
+"name": "SWAT OPS: Body Camera",
+"plays": 130081,
+"likes": 1973,
+"votes": 2124,
+"cat": "Shooting",
+"year": 2026,
+"src": [
+"updated"
+]
+},
+"swarm-overload": {
+"name": "Swarm Overload",
+"plays": 12429,
+"likes": 224,
+"votes": 250,
+"cat": "Action",
+"year": 2026,
+"src": [
+"updated"
+]
+},
+"grwm-date-night": {
+"name": "GRWM Date Night",
+"plays": 2954832,
+"likes": 51352,
+"votes": 59624,
+"cat": "Beauty",
+"year": 2024,
+"src": [
+"updated"
+]
+},
+"dig-to-china-vny": {
+"name": "Dig to China!",
+"plays": 33117,
+"likes": 487,
+"votes": 567,
+"cat": "Clicker",
+"year": 2026,
+"src": [
+"updated",
+"c/clicker"
+]
+},
+"tower-swap": {
+"name": "Tower Swap",
+"plays": 22957411,
+"likes": 73731,
+"votes": 88191,
+"cat": "Strategy",
+"year": 2021,
+"src": [
+"updated"
+]
+},
+"toll-road-empire": {
+"name": "Toll Road Empire",
+"plays": 93995,
+"likes": 1540,
+"votes": 1707,
+"cat": "Clicker",
+"year": 2026,
+"src": [
+"updated"
+]
+},
+"fly-up": {
+"name": "Fly Up",
+"plays": 19261,
+"likes": 338,
+"votes": 390,
+"cat": "Arcade",
+"year": 2026,
+"src": [
+"updated"
+]
+},
+"fnaf-shooter": {
+"name": "FNaF Shooter",
+"plays": 3836812,
+"likes": 104248,
+"votes": 112497,
+"cat": "Shooting",
+"year": 2022,
+"src": [
+"updated"
+]
+},
+"men-vs-gorillas-nbu": {
+"name": "Men Vs Gorillas",
+"plays": 1299866,
+"likes": 23288,
+"votes": 25846,
+"cat": "Action",
+"year": 2025,
+"src": [
+"updated"
+]
+},
+"bat-bonkers": {
+"name": "Bat Bonkers",
+"plays": 153303,
+"likes": 1639,
+"votes": 1873,
+"cat": "Sports",
+"year": 2026,
+"src": [
+"updated"
+]
+},
+"piece-of-cake-merge-and-bake": {
+"name": "Piece of Cake: Merge and Bake",
+"plays": 52001758,
+"likes": 295087,
+"votes": 352259,
+"cat": "Puzzle",
+"year": 2024,
+"src": [
+"c/casual",
+"c/casual",
+"c/puzzle",
+"c/puzzle"
+]
+},
+"color-tap-coloring-by-numbers": {
+"name": "Color Tap: Coloring by Numbers",
+"plays": 4780035,
+"likes": 40431,
+"votes": 46184,
+"cat": "Puzzle",
+"year": 2023,
+"src": [
+"c/casual",
+"c/puzzle"
+]
+},
+"ragdoll-archers": {
+"name": "Ragdoll Archers",
+"plays": 177608528,
+"likes": 2565014,
+"votes": 2795032,
+"cat": "Arcade",
+"year": 2023,
+"src": [
+"c/casual",
+"c/casual"
+]
+},
+"piles-of-mahjong-jhb": {
+"name": "Piles of Mahjong",
+"plays": 17174653,
+"likes": 35374,
+"votes": 47594,
+"cat": "Puzzle",
+"year": 2024,
+"src": [
+"c/casual",
+"c/casual",
+"c/puzzle",
+"c/puzzle"
+]
+},
+"words-of-wonders": {
+"name": "Words of Wonders",
+"plays": 39653780,
+"likes": 448947,
+"votes": 512938,
+"cat": "Word",
+"year": 2023,
+"src": [
+"c/casual",
+"c/casual"
+]
+},
+"uno-online": {
+"name": "Four Colors",
+"plays": 80500888,
+"likes": 492245,
+"votes": 580009,
+"cat": "Card",
+"year": 2019,
+"src": [
+"c/casual",
+"c/casual"
+]
+},
+"farm-merge-valley": {
+"name": "Farm Merge Valley",
+"plays": 28419401,
+"likes": 127417,
+"votes": 150836,
+"cat": "Puzzle",
+"year": 2023,
+"src": [
+"c/casual",
+"c/puzzle"
+]
+},
+"designville-merge-design": {
+"name": "Designville: Merge & Design",
+"plays": 22581777,
+"likes": 201757,
+"votes": 239044,
+"cat": "Puzzle",
+"year": 2024,
+"src": [
+"c/casual",
+"c/puzzle"
+]
+},
+"goods-triple-match-3d": {
+"name": "Goods Triple Match 3D",
+"plays": 2679345,
+"likes": 10385,
+"votes": 12483,
+"cat": "Puzzle",
+"year": 2026,
+"src": [
+"c/casual",
+"c/casual",
+"c/puzzle",
+"c/puzzle"
+]
+},
+"country-life-meadows": {
+"name": "Country Life Meadows",
+"plays": 3015374,
+"likes": 15336,
+"votes": 18033,
+"cat": "Simulation",
+"year": 2024,
+"src": [
+"c/casual"
+]
+},
+"mansion-tale-merge-secrets": {
+"name": "Mansion Tale: Merge Secrets",
+"plays": 6810448,
+"likes": 46299,
+"votes": 54097,
+"cat": "Puzzle",
+"year": 2026,
+"src": [
+"c/casual",
+"c/puzzle"
+]
+},
+"space-waves": {
+"name": "Space Waves",
+"plays": 248937456,
+"likes": 5210937,
+"votes": 6087025,
+"cat": "Arcade",
+"year": 2024,
+"src": [
+"c/casual",
+"c/casual"
+]
+},
+"arrow-slide-puzzle": {
+"name": "Arrow Slide Puzzle",
+"plays": 456035,
+"likes": 2590,
+"votes": 3087,
+"cat": "Puzzle",
+"year": 2026,
+"src": [
+"c/casual"
+]
+},
+"steal-a-eggs": {
+"name": "Steal Eggs",
+"plays": 8669545,
+"likes": 132504,
+"votes": 153299,
+"cat": "Arcade",
+"year": 2026,
+"src": [
+"c/casual"
+]
+},
+"bubble-blast-pwd": {
+"name": "Bubble Blast",
+"plays": 12517400,
+"likes": 39702,
+"votes": 49075,
+"cat": "Arcade",
+"year": 2023,
+"src": [
+"c/casual"
+]
+},
+"arkadium-s-bubble-shooter": {
+"name": "Arkadium's Bubble Shooter",
+"plays": 10568505,
+"likes": 17081,
+"votes": 21797,
+"cat": "Arcade",
+"year": 2022,
+"src": [
+"c/casual"
+]
+},
+"slice-master": {
+"name": "Slice Master",
+"plays": 77954606,
+"likes": 1105175,
+"votes": 1316369,
+"cat": "Arcade",
+"year": 2024,
+"src": [
+"c/casual"
+]
+},
+"grow-a-garden---growden-io": {
+"name": "Growden.io",
+"plays": 21792712,
+"likes": 344119,
+"votes": 378075,
+"cat": "Simulation",
+"year": 2025,
+"src": [
+"c/casual"
+]
+},
+"sprunki-itn": {
+"name": "Sprunki",
+"plays": 30394204,
+"likes": 852776,
+"votes": 962086,
+"cat": "Simulation",
+"year": 2024,
+"src": [
+"c/casual"
+]
+},
+"geometry-dash-online": {
+"name": "Geometry Game",
+"plays": 58294350,
+"likes": 1048360,
+"votes": 1228030,
+"cat": "Arcade",
+"year": 2016,
+"src": [
+"c/casual"
+]
+},
+"tiny-fishing": {
+"name": "Tiny Fishing",
+"plays": 7171509,
+"likes": 169577,
+"votes": 184087,
+"cat": "Arcade",
+"year": 2020,
+"src": [
+"c/casual"
+]
+},
+"word-search": {
+"name": "Word Search 2D",
+"plays": 529163,
+"likes": 3334,
+"votes": 4073,
+"cat": "Word",
+"year": 2019,
+"src": [
+"c/casual"
+]
+},
+"tiny-tribes": {
+"name": "Tiny Tribes",
+"plays": 379267,
+"likes": 5048,
+"votes": 5495,
+"cat": "Clicker",
+"year": 2026,
+"src": [
+"c/clicker"
+]
+},
+"leek-factory-tycoon": {
+"name": "Leek Factory Tycoon",
+"plays": 9464081,
+"likes": 224690,
+"votes": 243431,
+"cat": "Clicker",
+"year": 2023,
+"src": [
+"c/clicker"
+]
+},
+"eat-earth": {
+"name": "Eat Earth",
+"plays": 198239,
+"likes": 1990,
+"votes": 2137,
+"cat": "Clicker",
+"year": 2026,
+"src": [
+"c/clicker",
+"c/clicker"
+]
+},
+"fleece-factory": {
+"name": "Fleece Factory",
+"plays": 42624,
+"likes": 562,
+"votes": 605,
+"cat": "Clicker",
+"year": 2026,
+"src": [
+"c/clicker",
+"c/clicker"
+]
+},
+"shred-the-evidence": {
+"name": "Shred the Evidence",
+"plays": 413574,
+"likes": 4307,
+"votes": 4575,
+"cat": "Clicker",
+"year": 2026,
+"src": [
+"c/clicker",
+"c/clicker"
+]
+},
+"mine-idle-clicker": {
+"name": "Mine Idle Clicker",
+"plays": 281656,
+"likes": 3983,
+"votes": 4457,
+"cat": "Clicker",
+"year": 2026,
+"src": [
+"c/clicker"
+]
+},
+"state-connect": {
+"name": "State Connect",
+"plays": 34832,
+"likes": 524,
+"votes": 606,
+"cat": "Clicker",
+"year": 2026,
+"src": [
+"c/clicker",
+"c/clicker"
+]
+},
+"mister-mine": {
+"name": "Mr. Mine",
+"plays": 5483625,
+"likes": 68838,
+"votes": 77222,
+"cat": "Clicker",
+"year": 2015,
+"src": [
+"c/clicker"
+]
+},
+"haystack-hunter": {
+"name": "Haystack Hunter",
+"plays": 173343,
+"likes": 1893,
+"votes": 2047,
+"cat": "Clicker",
+"year": 2026,
+"src": [
+"c/clicker"
+]
+},
+"capybara-clicker": {
+"name": "Capybara Clicker",
+"plays": 18921856,
+"likes": 855174,
+"votes": 961748,
+"cat": "Clicker",
+"year": 2022,
+"src": [
+"c/clicker"
+]
+},
+"rental-life-tenant-stories-vpe": {
+"name": "Rental Life: Tenant Stories",
+"plays": 306182,
+"likes": 2525,
+"votes": 2738,
+"cat": "Clicker",
+"year": 2026,
+"src": [
+"c/clicker"
+]
+},
+"babel-tower": {
+"name": "Babel Tower",
+"plays": 5341182,
+"likes": 44414,
+"votes": 50641,
+"cat": "Clicker",
+"year": 2020,
+"src": [
+"c/clicker"
+]
+},
+"planet-clicker-2": {
+"name": "Planet Clicker 2",
+"plays": 10316630,
+"likes": 254058,
+"votes": 279232,
+"cat": "Clicker",
+"year": 2022,
+"src": [
+"c/clicker"
+]
+},
+"banana-infinity-grow-a-banana": {
+"name": "Banana Infinity: Grow a Banana",
+"plays": 129935,
+"likes": 1986,
+"votes": 2230,
+"cat": "Clicker",
+"year": 2026,
+"src": [
+"c/clicker"
+]
+},
+"train-miner": {
+"name": "Train Miner",
+"plays": 800592,
+"likes": 9303,
+"votes": 10197,
+"cat": "Clicker",
+"year": 2026,
+"src": [
+"c/clicker"
+]
+},
+"traffic-rider-vvq": {
+"name": "Traffic Rider",
+"plays": 74069324,
+"likes": 1499695,
+"votes": 1671025,
+"cat": "Driving",
+"year": 2025,
+"src": [
+"c/driving"
+]
+},
+"racing-limits": {
+"name": "Racing Limits",
+"plays": 123463134,
+"likes": 3014456,
+"votes": 3417428,
+"cat": "Driving",
+"year": 2023,
+"src": [
+"c/driving",
+"c/driving"
+]
+},
+"grand-vegas-police-simulator": {
+"name": "Grand Vegas Police Simulator",
+"plays": 1672277,
+"likes": 19211,
+"votes": 22178,
+"cat": "Driving",
+"year": 2026,
+"src": [
+"c/driving",
+"c/driving"
+]
+},
+"case-simulator-cars": {
+"name": "Case Simulator: Cars",
+"plays": 4125266,
+"likes": 47938,
+"votes": 54616,
+"cat": "Driving",
+"year": 2026,
+"src": [
+"c/driving",
+"c/driving"
+]
+},
+"sky-riders-buk": {
+"name": "Sky Riders",
+"plays": 48280461,
+"likes": 1227833,
+"votes": 1407533,
+"cat": "Driving",
+"year": 2023,
+"src": [
+"c/driving"
+]
+},
+"mx-offroad-master": {
+"name": "MX Offroad Master",
+"plays": 36338950,
+"likes": 843848,
+"votes": 981160,
+"cat": "Driving",
+"year": 2023,
+"src": [
+"c/driving"
+]
+},
+"rally-racer-dirt": {
+"name": "Rally Racer Dirt",
+"plays": 53360223,
+"likes": 1182704,
+"votes": 1335585,
+"cat": "Driving",
+"year": 2023,
+"src": [
+"c/driving"
+]
+},
+"demolition-derby-3": {
+"name": "Demolition Derby 3",
+"plays": 8029278,
+"likes": 268442,
+"votes": 299818,
+"cat": "Driving",
+"year": 2024,
+"src": [
+"c/driving"
+]
+},
+"totally-legal-driving": {
+"name": "Totally Legal Driving",
+"plays": 284236,
+"likes": 5005,
+"votes": 5437,
+"cat": "Driving",
+"year": 2026,
+"src": [
+"c/driving"
+]
+},
+"escape-road-3": {
+"name": "Escape Road 3",
+"plays": 1979366,
+"likes": 39354,
+"votes": 41884,
+"cat": "Driving",
+"year": 2026,
+"src": [
+"c/driving"
+]
+},
+"night-city-racing": {
+"name": "Night City Racing",
+"plays": 29587681,
+"likes": 939486,
+"votes": 1092883,
+"cat": "Driving",
+"year": 2023,
+"src": [
+"c/driving"
+]
+},
+"police-vs-thief-1-2-players": {
+"name": "Police vs Thief: 1&2 Players",
+"plays": 734129,
+"likes": 11079,
+"votes": 12253,
+"cat": "Driving",
+"year": 2026,
+"src": [
+"c/driving"
+]
+},
+"speedboy-crazy-chase-at-recess": {
+"name": "SpeedBoy: Crazy Chase at Recess",
+"plays": 208814,
+"likes": 3984,
+"votes": 4369,
+"cat": "Driving",
+"year": 2026,
+"src": [
+"c/driving"
+]
+},
+"drift-hunters": {
+"name": "Drift Hunters",
+"plays": 34560822,
+"likes": 441796,
+"votes": 476625,
+"cat": "Driving",
+"year": 2017,
+"src": [
+"c/driving"
+]
+},
+"ramp-car-vs-police-chase-psm": {
+"name": "Ramp Car VS Police: CHASE",
+"plays": 9262173,
+"likes": 140717,
+"votes": 153038,
+"cat": "Driving",
+"year": 2026,
+"src": [
+"c/driving"
+]
+},
+"madness-car-destroy": {
+"name": "Madness Cars Destroy",
+"plays": 6337525,
+"likes": 90614,
+"votes": 106642,
+"cat": "Driving",
+"year": 2025,
+"src": [
+"c/driving"
+]
+},
+"sports-car-championship": {
+"name": "Sports Car Championship",
+"plays": 570060,
+"likes": 4994,
+"votes": 5641,
+"cat": "Driving",
+"year": 2026,
+"src": [
+"c/driving"
+]
+},
+"obby-car-crash-sandbox": {
+"name": "Obby: Car Crash Sandbox",
+"plays": 1476894,
+"likes": 18334,
+"votes": 21258,
+"cat": "Driving",
+"year": 2026,
+"src": [
+"c/driving"
+]
+},
+"hustle-drift-in-zil": {
+"name": "Hustle & Drift in ZIL",
+"plays": 2974479,
+"likes": 37212,
+"votes": 41826,
+"cat": "Driving",
+"year": 2026,
+"src": [
+"c/driving"
+]
+},
+"escape-road-asm": {
+"name": "Escape Road",
+"plays": 8970949,
+"likes": 188225,
+"votes": 200598,
+"cat": "Driving",
+"year": 2025,
+"src": [
+"c/driving"
+]
+},
+"mahjongg-solitaire": {
+"name": "Mahjongg Solitaire",
+"plays": 45727375,
+"likes": 155990,
+"votes": 199496,
+"cat": "Puzzle",
+"year": 2019,
+"src": [
+"c/puzzle",
+"c/puzzle"
+]
+},
+"hidden-objects": {
+"name": "Hidden Objects",
+"plays": 4021008,
+"likes": 30527,
+"votes": 33963,
+"cat": "Puzzle",
+"year": 2024,
+"src": [
+"c/puzzle"
+]
+},
+"hexa-stack": {
+"name": "Hexa Stack",
+"plays": 1639091,
+"likes": 10436,
+"votes": 12525,
+"cat": "Puzzle",
+"year": 2026,
+"src": [
+"c/puzzle",
+"c/puzzle"
+]
+},
+"mergest-kingdom": {
+"name": "Mergest Kingdom",
+"plays": 24178922,
+"likes": 136796,
+"votes": 159805,
+"cat": "Puzzle",
+"year": 2021,
+"src": [
+"c/puzzle"
+]
+},
+"screw-out-bolts-and-nuts": {
+"name": "Screw Out: Bolts and Nuts",
+"plays": 15297286,
+"likes": 75276,
+"votes": 87416,
+"cat": "Puzzle",
+"year": 2025,
+"src": [
+"c/puzzle",
+"c/puzzle"
+]
+},
+"numicolor": {
+"name": "Numicolor",
+"plays": 3244241,
+"likes": 29932,
+"votes": 34633,
+"cat": "Puzzle",
+"year": 2026,
+"src": [
+"c/puzzle"
+]
+},
+"mahjong-connect-1": {
+"name": "Mahjong Connect (Legacy)",
+"plays": 4143326,
+"likes": 8834,
+"votes": 11698,
+"cat": "Puzzle",
+"year": 2022,
+"src": [
+"c/puzzle"
+]
+},
+"arrows-bmj": {
+"name": "Arrows",
+"plays": 556427,
+"likes": 3245,
+"votes": 3815,
+"cat": "Puzzle",
+"year": 2026,
+"src": [
+"c/puzzle"
+]
+},
+"skydom": {
+"name": "Skydom",
+"plays": 14642371,
+"likes": 44283,
+"votes": 56643,
+"cat": "Puzzle",
+"year": 2020,
+"src": [
+"c/puzzle"
+]
+},
+"pixel-blast": {
+"name": "Pixel Blast",
+"plays": 1614756,
+"likes": 5542,
+"votes": 6730,
+"cat": "Puzzle",
+"year": 2026,
+"src": [
+"c/puzzle"
+]
+},
+"skydom-reforged": {
+"name": "Skydom: Reforged",
+"plays": 4860019,
+"likes": 18713,
+"votes": 23528,
+"cat": "Puzzle",
+"year": 2022,
+"src": [
+"c/puzzle"
+]
+},
+"wood-block-journey": {
+"name": "Wood Block Journey",
+"plays": 8876779,
+"likes": 23037,
+"votes": 29133,
+"cat": "Puzzle",
+"year": 2023,
+"src": [
+"c/puzzle"
+]
+},
+"block-puzzle-master": {
+"name": "Block Blaster",
+"plays": 20444124,
+"likes": 146052,
+"votes": 168064,
+"cat": "Puzzle",
+"year": 2024,
+"src": [
+"c/puzzle"
+]
+},
+"2048": {
+"name": "2048",
+"plays": 2910464,
+"likes": 13605,
+"votes": 16264,
+"cat": "Puzzle",
+"year": 2014,
+"src": [
+"c/puzzle"
+]
+},
+"dear-travellers---airline-chaos": {
+"name": "Dear Travellers",
+"plays": 3019346,
+"likes": 39771,
+"votes": 42774,
+"cat": "Action",
+"year": 2026,
+"src": [
+"c/action",
+"c/action"
+]
+},
+"god-mode-city-destroyer": {
+"name": "God Mode City Destroyer",
+"plays": 424491,
+"likes": 5934,
+"votes": 6325,
+"cat": "Action",
+"year": 2026,
+"src": [
+"c/action"
+]
+},
+"war-the-knights": {
+"name": "War the Knights",
+"plays": 17908509,
+"likes": 312550,
+"votes": 342558,
+"cat": "Action",
+"year": 2025,
+"src": [
+"c/action",
+"c/action"
+]
+},
+"raftcraft": {
+"name": "Raftcraft",
+"plays": 321060,
+"likes": 5181,
+"votes": 5639,
+"cat": "Action",
+"year": 2026,
+"src": [
+"c/action"
+]
+},
+"iron-legion": {
+"name": "Iron Legion",
+"plays": 7046654,
+"likes": 111682,
+"votes": 120294,
+"cat": "Action",
+"year": 2025,
+"src": [
+"c/action"
+]
+},
+"city-chaos-sandbox": {
+"name": "City Chaos Sandbox",
+"plays": 81598,
+"likes": 1397,
+"votes": 1488,
+"cat": "Action",
+"year": 2026,
+"src": [
+"c/action"
+]
+},
+"destroy-stickman-city": {
+"name": "Destroy Stickman City!",
+"plays": 409579,
+"likes": 5070,
+"votes": 5564,
+"cat": "Action",
+"year": 2026,
+"src": [
+"c/action",
+"c/action"
+]
+},
+"bloons-tower-defense-3": {
+"name": "Bloons Tower Defense 3",
+"plays": 1270475,
+"likes": 33560,
+"votes": 40810,
+"cat": "Action",
+"year": 2021,
+"src": [
+"c/action"
+]
+},
+"99-nights-bloxd-io": {
+"name": "99 Nights: Forest Escape (bloxd.io)",
+"plays": 17948988,
+"likes": 279669,
+"votes": 318320,
+"cat": "Action",
+"year": 2025,
+"src": [
+"c/action",
+"c/action"
+]
+},
+"fortzone-battle-royale-xkd": {
+"name": "Fortzone Battle Royale",
+"plays": 32828379,
+"likes": 723248,
+"votes": 800946,
+"cat": "Action",
+"year": 2025,
+"src": [
+"c/action"
+]
+},
+"supermarket-brawl": {
+"name": "Supermarket Brawl",
+"plays": 376399,
+"likes": 5928,
+"votes": 6427,
+"cat": "Action",
+"year": 2026,
+"src": [
+"c/action"
+]
+},
+"build-and-crush": {
+"name": "Build and Crush",
+"plays": 9870748,
+"likes": 260391,
+"votes": 300157,
+"cat": "Action",
+"year": 2019,
+"src": [
+"c/action"
+]
+},
+"stickman-clash": {
+"name": "Stickman Clash",
+"plays": 40016877,
+"likes": 691327,
+"votes": 798382,
+"cat": "Action",
+"year": 2024,
+"src": [
+"c/action",
+"c/action"
+]
+},
+"who-dies-last": {
+"name": "Who Dies Last?",
+"plays": 1473841,
+"likes": 30483,
+"votes": 33333,
+"cat": "Action",
+"year": 2026,
+"src": [
+"c/action"
+]
+},
+"1-speed-keyboard-obby": {
+"name": "+1 Speed Keyboard Obby",
+"plays": 2590663,
+"likes": 34284,
+"votes": 40566,
+"cat": "Action",
+"year": 2026,
+"src": [
+"c/action"
+]
+},
+"brainrot-arena-online": {
+"name": "Brainrot Arena Online",
+"plays": 7434420,
+"likes": 76121,
+"votes": 87721,
+"cat": "Action",
+"year": null,
+"src": [
+"c/action"
+]
+},
+"toximass": {
+"name": "Toximass",
+"plays": 595163,
+"likes": 8034,
+"votes": 8865,
+"cat": "Action",
+"year": 2026,
+"src": [
+"c/action"
+]
+},
+"stickman-rebirth": {
+"name": "Stickman Rebirth",
+"plays": 8667631,
+"likes": 121421,
+"votes": 136957,
+"cat": "Action",
+"year": 2025,
+"src": [
+"c/action"
+]
+},
+"99-nights-online": {
+"name": "99 Nights Online",
+"plays": 4418925,
+"likes": 93760,
+"votes": 105138,
+"cat": "Action",
+"year": 2025,
+"src": [
+"c/action"
+]
+},
+"ovo": {
+"name": "OvO Game",
+"plays": 3067065,
+"likes": 21373,
+"votes": 24401,
+"cat": "Action",
+"year": 2018,
+"src": [
+"c/action"
+]
+}
+}
+}

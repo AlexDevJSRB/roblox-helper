@@ -1,0 +1,4 @@
+interface:
+  display_name: "Roblox Helper"
+  short_description: "Тренды, идеи, реклама, удержание и рост Roblox"
+  default_prompt: "Примени $roblox-helper: найди перспективные идеи Roblox, сравни конкурентов, оцени MVP и предложи бюджет, продвижение и удержание для лучшей идеи."

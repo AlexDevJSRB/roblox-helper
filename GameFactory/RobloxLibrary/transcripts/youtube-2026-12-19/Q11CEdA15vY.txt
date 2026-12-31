@@ -1,0 +1,6 @@
+[00:00:00] Making a game using only your comments days 6.
+[00:00:03] Days comment, make a dog that tries to eat you.
+[00:00:06] So I grabbed a dog model from the toolbox.
+[00:00:09] I added a new script inside it and pasted it in the code.
+[00:00:12] Now when you join the game the dog tries to eat you.
+[00:00:14] What stupid feature should I add next?

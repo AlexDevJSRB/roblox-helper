@@ -1,0 +1,40 @@
+{
+  "checked_at": "2026-12-18T12:02:10+02:00",
+  "videos": [
+    {
+      "id": "mxTK9gd_dkE",
+      "title": "Roblox Is About to Change Forever",
+      "published": "2026-12-18T07:16:41+02:00",
+      "url": "https://www.youtube.com/watch?v=mxTK9gd_dkE",
+      "transcript_in_cache": false,
+      "name": "rasdevblox",
+      "channel": "UC6PYu-QBpxJRr4si5LYgXbA",
+      "chapters": [
+
+      ],
+      "description_summary": "salam guys, enjoy pls.",
+      "mentions_forgegui": false,
+      "duration_seconds": 507
+    },
+    {
+      "id": "SIMJvqo1ilw",
+      "title": "How to GET First 100 Roblox Players With $0",
+      "published": "2026-12-18T03:35:14+02:00",
+      "url": "https://www.youtube.com/watch?v=SIMJvqo1ilw",
+      "transcript_in_cache": false,
+      "name": "CuliRBLX",
+      "channel": "UCNwC0v4N-9JyAMXmFk1rRVA",
+      "error": "key not found: \"videoDetails\""
+    },
+    {
+      "id": "8wuCX-71bFo",
+      "title": "What Running a 17,000 CCU Roblox Game Taught Me",
+      "published": "2026-12-18T07:14:53+02:00",
+      "url": "https://www.youtube.com/watch?v=8wuCX-71bFo",
+      "transcript_in_cache": false,
+      "name": "VuukStudios",
+      "channel": "UC373RfD8X7e0xg-iWp40z6A",
+      "error": "key not found: \"videoDetails\""
+    }
+  ]
+}

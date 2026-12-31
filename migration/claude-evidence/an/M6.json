@@ -1,0 +1,579 @@
+{
+ "date": "2026-12-07",
+ "keywords": {
+  "chess": {
+   "roblox": {
+    "found": 0,
+    "strong": 0,
+    "young_strong": 0,
+    "verdict": "нет данных",
+    "direct": [],
+    "other": [],
+    "top": []
+   },
+   "steam": {
+    "found": 1929,
+    "strong": 5,
+    "strong_recent": 0,
+    "upcoming": 5,
+    "verdict": "пусто (+старые хиты)",
+    "top": [
+     {
+      "name": "FPS Chess",
+      "reviews": 31640,
+      "positive": 85,
+      "release": "Jul 16, 2022",
+      "released": true,
+      "recent": false,
+      "url": "https://store.steampowered.com/app/2021910/"
+     },
+     {
+      "name": "5D Chess With Multiverse Time Travel",
+      "reviews": 6644,
+      "positive": 96,
+      "release": "Jul 22, 2020",
+      "released": true,
+      "recent": false,
+      "url": "https://store.steampowered.com/app/1349230/"
+     },
+     {
+      "name": "Chess Ultra",
+      "reviews": 1852,
+      "positive": 76,
+      "release": "Jun 21, 2017",
+      "released": true,
+      "recent": false,
+      "url": "https://store.steampowered.com/app/518060/"
+     },
+     {
+      "name": "Chess for idiots",
+      "reviews": 1604,
+      "positive": 93,
+      "release": "Feb 1, 2024",
+      "released": true,
+      "recent": false,
+      "url": "https://store.steampowered.com/app/2121150/"
+     },
+     {
+      "name": "Auto Chess",
+      "reviews": 1037,
+      "positive": 65,
+      "release": "Dec 7, 2022",
+      "released": true,
+      "recent": false,
+      "url": "https://store.steampowered.com/app/1530300/"
+     },
+     {
+      "name": "Chess Evolved Online",
+      "reviews": 813,
+      "positive": 91,
+      "release": "Feb 22, 2021",
+      "released": true,
+      "recent": false,
+      "url": "https://store.steampowered.com/app/1064340/"
+     },
+     {
+      "name": "Cat Chess",
+      "reviews": 607,
+      "positive": 89,
+      "release": "Jul 14, 2026",
+      "released": true,
+      "recent": true,
+      "url": "https://store.steampowered.com/app/4163030/"
+     },
+     {
+      "name": "Passant: A Chess Roguelike",
+      "reviews": 376,
+      "positive": 78,
+      "release": "Aug 11, 2025",
+      "released": true,
+      "recent": true,
+      "url": "https://store.steampowered.com/app/3353100/"
+     }
+    ]
+   },
+   "crazygames": {
+    "found": 20,
+    "matching": 6,
+    "strong": 3,
+    "verdict": "забито",
+    "top": [
+     {
+      "name": "Chess Free",
+      "rating": 9,
+      "votes": 240243,
+      "mobile": true,
+      "url": "https://www.crazygames.com/game/chess-free",
+      "match": true
+     },
+     {
+      "name": "Chess Online Multiplayer",
+      "rating": 8.9,
+      "votes": 109336,
+      "mobile": true,
+      "url": "https://www.crazygames.com/game/chess-online-multiplayer-game",
+      "match": true
+     },
+     {
+      "name": "Master Chess",
+      "rating": 8.3,
+      "votes": 82480,
+      "mobile": true,
+      "url": "https://www.crazygames.com/game/master-chess",
+      "match": true
+     },
+     {
+      "name": "Chessformer",
+      "rating": 8.6,
+      "votes": 37509,
+      "mobile": true,
+      "url": "https://www.crazygames.com/game/chessformer",
+      "match": true
+     },
+     {
+      "name": "Chess Master",
+      "rating": 8.2,
+      "votes": 16347,
+      "mobile": true,
+      "url": "https://www.crazygames.com/game/chess-master",
+      "match": true
+     },
+     {
+      "name": "UnoChess",
+      "rating": 9,
+      "votes": 832,
+      "mobile": true,
+      "url": "https://www.crazygames.com/game/unochess-yvj",
+      "match": true
+     },
+     {
+      "name": "Russian Checkers Free",
+      "rating": 8.9,
+      "votes": 8415,
+      "mobile": true,
+      "url": "https://www.crazygames.com/game/russian-checkers-free",
+      "match": false
+     },
+     {
+      "name": "King and Sorcery",
+      "rating": 9.1,
+      "votes": 183,
+      "mobile": true,
+      "url": "https://www.crazygames.com/game/king-and-socery",
+      "match": false
+     }
+    ]
+   },
+   "playgama": {
+    "found": 15,
+    "verdict": "забито",
+    "top": [
+     {
+      "name": "master-chess",
+      "url": "https://playgama.com/game/master-chess"
+     },
+     {
+      "name": "chess-online-playing",
+      "url": "https://playgama.com/game/chess-online-playing"
+     },
+     {
+      "name": "chess-2",
+      "url": "https://playgama.com/game/chess-2"
+     },
+     {
+      "name": "chess-online-multiplayer",
+      "url": "https://playgama.com/game/chess-online-multiplayer"
+     },
+     {
+      "name": "chess-pro",
+      "url": "https://playgama.com/game/chess-pro"
+     },
+     {
+      "name": "3d-chess--arcane-edition",
+      "url": "https://playgama.com/game/3d-chess--arcane-edition"
+     },
+     {
+      "name": "chess-ops",
+      "url": "https://playgama.com/game/chess-ops"
+     },
+     {
+      "name": "chess-tactics",
+      "url": "https://playgama.com/game/chess-tactics"
+     }
+    ]
+   }
+  },
+  "ranked chess": {
+   "roblox": {
+    "found": 40,
+    "strong": 0,
+    "young_strong": 0,
+    "verdict": "пусто",
+    "direct": [],
+    "other": [
+     {
+      "name": "RoChess!",
+      "universe": 10773907070,
+      "place": 130878180532794,
+      "playing": 7576,
+      "votes": 19865,
+      "like": 74,
+      "age_d": 37,
+      "visits": 41023352,
+      "url": "https://www.roblox.com/games/130878180532794",
+      "fake": false
+     }
+    ],
+    "top": []
+   },
+   "steam": {
+    "found": 208,
+    "strong": 1,
+    "strong_recent": 0,
+    "upcoming": 6,
+    "verdict": "пусто (+старые хиты)",
+    "top": [
+     {
+      "name": "Chess Ultra",
+      "reviews": 1852,
+      "positive": 76,
+      "release": "Jun 21, 2017",
+      "released": true,
+      "recent": false,
+      "url": "https://store.steampowered.com/app/518060/"
+     },
+     {
+      "name": "Just Xiangqi",
+      "reviews": 724,
+      "positive": 84,
+      "release": "Jan 15, 2024",
+      "released": true,
+      "recent": false,
+      "url": "https://store.steampowered.com/app/2248180/"
+     },
+     {
+      "name": "Monster Battles",
+      "reviews": 481,
+      "positive": 73,
+      "release": "May 15, 2025",
+      "released": true,
+      "recent": true,
+      "url": "https://store.steampowered.com/app/3141720/"
+     },
+     {
+      "name": "Pure Chess Grandmaster Edition",
+      "reviews": 234,
+      "positive": 73,
+      "release": "Sep 9, 2016",
+      "released": true,
+      "recent": false,
+      "url": "https://store.steampowered.com/app/300630/"
+     },
+     {
+      "name": "Chess: Three Kingdom",
+      "reviews": 55,
+      "positive": 94,
+      "release": "Nov 4, 2026",
+      "released": true,
+      "recent": true,
+      "url": "https://store.steampowered.com/app/4584470/"
+     },
+     {
+      "name": "Chess!",
+      "reviews": 41,
+      "positive": 63,
+      "release": "Oct 23, 2023",
+      "released": true,
+      "recent": false,
+      "url": "https://store.steampowered.com/app/2373460/"
+     },
+     {
+      "name": "Progress Chess",
+      "reviews": 29,
+      "positive": 79,
+      "release": "Apr 15, 2024",
+      "released": true,
+      "recent": false,
+      "url": "https://store.steampowered.com/app/2470610/"
+     },
+     {
+      "name": "RPG Chess",
+      "reviews": 21,
+      "positive": 85,
+      "release": "Oct 27, 2026",
+      "released": true,
+      "recent": true,
+      "url": "https://store.steampowered.com/app/3383450/"
+     }
+    ]
+   },
+   "crazygames": {
+    "found": 20,
+    "matching": 0,
+    "strong": 0,
+    "verdict": "пусто",
+    "top": [
+     {
+      "name": "Chess Free",
+      "rating": 9,
+      "votes": 240243,
+      "mobile": true,
+      "url": "https://www.crazygames.com/game/chess-free",
+      "match": false
+     },
+     {
+      "name": "Chess Online Multiplayer",
+      "rating": 8.9,
+      "votes": 109336,
+      "mobile": true,
+      "url": "https://www.crazygames.com/game/chess-online-multiplayer-game",
+      "match": false
+     },
+     {
+      "name": "Master Chess",
+      "rating": 8.3,
+      "votes": 82480,
+      "mobile": true,
+      "url": "https://www.crazygames.com/game/master-chess",
+      "match": false
+     },
+     {
+      "name": "Chessformer",
+      "rating": 8.6,
+      "votes": 37509,
+      "mobile": true,
+      "url": "https://www.crazygames.com/game/chessformer",
+      "match": false
+     },
+     {
+      "name": "Knight of Chess",
+      "rating": 8.8,
+      "votes": 26472,
+      "mobile": true,
+      "url": "https://www.crazygames.com/game/knight-of-chess",
+      "match": false
+     },
+     {
+      "name": "Chess Master",
+      "rating": 8.2,
+      "votes": 16347,
+      "mobile": true,
+      "url": "https://www.crazygames.com/game/chess-master",
+      "match": false
+     },
+     {
+      "name": "The Chess",
+      "rating": 7.9,
+      "votes": 2279,
+      "mobile": true,
+      "url": "https://www.crazygames.com/game/the-chess-fiq",
+      "match": false
+     },
+     {
+      "name": "UnoChess",
+      "rating": 9,
+      "votes": 832,
+      "mobile": true,
+      "url": "https://www.crazygames.com/game/unochess-yvj",
+      "match": false
+     }
+    ]
+   },
+   "playgama": {
+    "found": 0,
+    "verdict": "пусто",
+    "top": []
+   }
+  },
+  "chess online": {
+   "roblox": {
+    "found": 40,
+    "strong": 0,
+    "young_strong": 0,
+    "verdict": "пусто",
+    "direct": [
+     {
+      "name": "Chess Online",
+      "universe": 10775478229,
+      "place": 108715639608883,
+      "playing": 28,
+      "votes": 18,
+      "like": 50,
+      "age_d": 28,
+      "visits": 12030,
+      "url": "https://www.roblox.com/games/108715639608883",
+      "fake": false
+     },
+     {
+      "name": "Chess Online! [♟️]",
+      "universe": 10779048108,
+      "place": 97899147868148,
+      "playing": 1,
+      "votes": 19,
+      "like": 84,
+      "age_d": 12,
+      "visits": 11521,
+      "url": "https://www.roblox.com/games/97899147868148",
+      "fake": false
+     }
+    ],
+    "other": [
+     {
+      "name": "RoChess!",
+      "universe": 10773907070,
+      "place": 130878180532794,
+      "playing": 7481,
+      "votes": 19865,
+      "like": 74,
+      "age_d": 37,
+      "visits": 41024666,
+      "url": "https://www.roblox.com/games/130878180532794",
+      "fake": false
+     }
+    ],
+    "top": [
+     {
+      "name": "Chess Online",
+      "universe": 10775478229,
+      "place": 108715639608883,
+      "playing": 28,
+      "votes": 18,
+      "like": 50,
+      "age_d": 28,
+      "visits": 12030,
+      "url": "https://www.roblox.com/games/108715639608883",
+      "fake": false
+     },
+     {
+      "name": "Chess Online! [♟️]",
+      "universe": 10779048108,
+      "place": 97899147868148,
+      "playing": 1,
+      "votes": 19,
+      "like": 84,
+      "age_d": 12,
+      "visits": 11521,
+      "url": "https://www.roblox.com/games/97899147868148",
+      "fake": false
+     }
+    ]
+   },
+   "steam": {
+    "found": 348,
+    "strong": 4,
+    "strong_recent": 0,
+    "upcoming": 2,
+    "verdict": "пусто (+старые хиты)",
+    "top": [
+     {
+      "name": "Tabletop Simulator",
+      "reviews": 32374,
+      "positive": 95,
+      "release": "Jun 5, 2015",
+      "released": true,
+      "recent": false,
+      "url": "https://store.steampowered.com/app/286160/"
+     },
+     {
+      "name": "FPS Chess",
+      "reviews": 31638,
+      "positive": 85,
+      "release": "Jul 16, 2022",
+      "released": true,
+      "recent": false,
+      "url": "https://store.steampowered.com/app/2021910/"
+     },
+     {
+      "name": "5D Chess With Multiverse Time Travel",
+      "reviews": 6644,
+      "positive": 96,
+      "release": "Jul 22, 2020",
+      "released": true,
+      "recent": false,
+      "url": "https://store.steampowered.com/app/1349230/"
+     },
+     {
+      "name": "Chess Ultra",
+      "reviews": 1852,
+      "positive": 76,
+      "release": "Jun 21, 2017",
+      "released": true,
+      "recent": false,
+      "url": "https://store.steampowered.com/app/518060/"
+     },
+     {
+      "name": "Chess Evolved Online",
+      "reviews": 813,
+      "positive": 91,
+      "release": "Feb 22, 2021",
+      "released": true,
+      "recent": false,
+      "url": "https://store.steampowered.com/app/1064340/"
+     },
+     {
+      "name": "Just Xiangqi",
+      "reviews": 724,
+      "positive": 84,
+      "release": "Jan 15, 2024",
+      "released": true,
+      "recent": false,
+      "url": "https://store.steampowered.com/app/2248180/"
+     },
+     {
+      "name": "Cat Chess",
+      "reviews": 607,
+      "positive": 89,
+      "release": "Jul 14, 2026",
+      "released": true,
+      "recent": true,
+      "url": "https://store.steampowered.com/app/4163030/"
+     },
+     {
+      "name": "Hyper Chess",
+      "reviews": 325,
+      "positive": 92,
+      "release": "Aug 6, 2025",
+      "released": true,
+      "recent": true,
+      "url": "https://store.steampowered.com/app/3830210/"
+     }
+    ]
+   },
+   "crazygames": {
+    "found": 1,
+    "matching": 1,
+    "strong": 1,
+    "verdict": "лидер",
+    "top": [
+     {
+      "name": "Chess Online Multiplayer",
+      "rating": 8.9,
+      "votes": 109336,
+      "mobile": true,
+      "url": "https://www.crazygames.com/game/chess-online-multiplayer-game",
+      "match": true
+     }
+    ]
+   },
+   "playgama": {
+    "found": 2,
+    "verdict": "пусто",
+    "top": [
+     {
+      "name": "chess-online-playing",
+      "url": "https://playgama.com/game/chess-online-playing"
+     },
+     {
+      "name": "chess-online-multiplayer",
+      "url": "https://playgama.com/game/chess-online-multiplayer"
+     }
+    ]
+   }
+  }
+ },
+ "diagnosis": {
+  "code": "слабое исполнение",
+  "gap": 0,
+  "text": "⚠️ игры слабые или их никто не видел, вывод об идее делать рано: Chess Online 28 онлайн, 50%, 0.0M визитов, 28 д; Chess Online! [♟️] 1 онлайн, 84%, 0.0M визитов, 12 д"
+ }
+}

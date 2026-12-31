@@ -1,0 +1,41 @@
+{
+  "checked_at": "2026-12-18T12:02:36+02:00",
+  "videos": [
+    {
+      "id": "mxTK9gd_dkE",
+      "source": "https://www.youtube.com/feeds/videos.xml?channel_id=UC6PYu-QBpxJRr4si5LYgXbA",
+      "chapters": [
+
+      ],
+      "description_summary": "salam guys, enjoy pls.",
+      "mentions_forgegui": false
+    },
+    {
+      "id": "SIMJvqo1ilw",
+      "source": "https://www.youtube.com/feeds/videos.xml?channel_id=UCNwC0v4N-9JyAMXmFk1rRVA",
+      "chapters": [
+        "0:00 Why your first 100 players matter",
+        "0:09 Roblox's 100-player rule",
+        "1:12 #1 Short clips",
+        "2:36 #2 Communities",
+        "3:10 #3 Small YouTubers",
+        "3:57 #4 Your players' friends",
+        "4:33 Your game page (ForgeGUI)",
+        "5:35 Free thumbnail trick",
+        "6:08 After your first 100",
+        "6:59 The 7-day plan"
+      ],
+      "description_summary": "Try ForgeGUI here! https://forgegui.com",
+      "mentions_forgegui": true
+    },
+    {
+      "id": "8wuCX-71bFo",
+      "source": "https://www.youtube.com/feeds/videos.xml?channel_id=UC373RfD8X7e0xg-iWp40z6A",
+      "chapters": [
+
+      ],
+      "description_summary": "🌟Try ForgeGUI: https://forgegui.com/create",
+      "mentions_forgegui": true
+    }
+  ]
+}

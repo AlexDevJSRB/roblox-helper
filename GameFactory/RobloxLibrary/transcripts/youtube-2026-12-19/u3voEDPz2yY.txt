@@ -1,0 +1,265 @@
+[00:00:00] I bought back my stolen game for $30 and
+[00:00:03] today we're turning it into a profitable
+[00:00:06] business. While I was looking for games
+[00:00:08] to buy for my next video, I came across
+[00:00:11] this post and that's when I realized
+[00:00:13] this guy is selling my game. In my game,
+[00:00:17] enemies spawn randomly. In his version,
+[00:00:20] they just follow a path. But it gets
+[00:00:22] even worse. That change wasn't even his
+[00:00:25] idea. He copied it from my friend Janis.
+[00:00:28] >> Yeah, that's not cool, dude.
+[00:00:31] >> So, I did the only thing I could think
+[00:00:33] of and
+[00:00:35] I bought it back.
+[00:00:38] Okay, let's see what we bought.
+[00:00:41] Bro, the buildings aren't even touching
+[00:00:43] the ground and why are there so many
+[00:00:46] scripts? Yeah, as you can see, the game
+[00:00:49] is in a awful shape. No wonder the thief
+[00:00:51] had to sell it on the black market. So,
+[00:00:54] my first job was simple. Delete
+[00:00:56] everything that we don't need. But every
+[00:00:59] time I deleted something, the just game
+[00:01:02] erroring. And does the game work?
+[00:01:06] What? Nope, it does not. Okay. And it
+[00:01:09] got even worse. The game stopped loading
+[00:01:11] completely. We bought a game that
+[00:01:14] doesn't even start. So, I just sat down
+[00:01:17] and I started fixing errors one by one
+[00:01:19] and after hours of debugging, like
+[00:01:23] literally hours, it finally loaded. This
+[00:01:26] is far from perfect, but hey, the game
+[00:01:29] actually loads now and honestly, I'm
+[00:01:31] very happy with that. Keep track of our
+[00:01:33] progress. I earn a star for every task I
+[00:01:36] complete and with the cleanup completed,
+[00:01:39] I have earned my first star. And I must
+[00:01:41] say, with this task out of the way, I
+[00:01:43] slept very comfortably into our next
+[00:01:46] day.
+[00:01:49] With everything cleaned up, I started
+[00:01:51] rebuilding the player's plot, starting
+[00:01:53] with the pet. As you guys know by now, I
+[00:01:55] love cars. So, that's the theme for this
+[00:01:57] game. That's why our pet looks like a
+[00:01:59] rope. At the end, I added a cool finish
+[00:02:02] line [music] and when I tested it, it
+[00:02:04] worked.
+[00:02:05] But, we still have a massive problem
+[00:02:07] [music]. The game is using my old turret
+[00:02:09] models. They are outdated and honestly,
+[00:02:12] I had no idea what I was doing back
+[00:02:14] then. So, I ordered 12 brand new turrets
+[00:02:17] that fit our car theme. To set each one
+[00:02:19] up, I had to give it two things. A box
+[00:02:22] that shows how much space it takes up on
+[00:02:24] your plot and a red circle that shows
+[00:02:27] how far it can shoot. Now, I just have
+[00:02:29] to do that 11 [music] more times.
+[00:02:34] Okay, all done. Now, when I place a
+[00:02:36] turret, it should work. Wait, why is my
+[00:02:40] turret flying? Let's try adding the
+[00:02:42] primary [music] part.
+[00:02:46] Uh, nope. Oh, wait. The script is
+[00:02:49] broken. Let me fix that.
+[00:02:52] Ah, such a satisfying sound to hear. Our
+[00:02:55] turrets finally work, which means we
+[00:02:57] earned our second star. But, there's
+[00:03:00] another big problem. The enemies in this
+[00:03:03] game are animal models that the thief
+[00:03:06] stole and we can't keep those [music].
+[00:03:08] So, for the next hour, I replaced every
+[00:03:11] single animal with [music] cars. Over 40
+[00:03:14] of them. Maybe that's a bit too much,
+[00:03:16] but hey, at least we will have a lot of
+[00:03:18] content.
+[00:03:22] [music]
+[00:03:23] That should be the last one.
+[00:03:26] Let's test it. It works.
+[00:03:28] This might be the first thing in this
+[00:03:30] game that worked on the first try. And
+[00:03:32] since all the cars are set up, I have
+[00:03:35] earned my third star. At this pace, we
+[00:03:38] will be done in no time. At least,
+[00:03:40] that's what I thought. This game has
+[00:03:42] been a pain in
+[00:03:46] As soon as I woke up, I jumped on my PC
+[00:03:49] and got straight back to work. And right
+[00:03:51] away, I noticed another problem. The
+[00:03:54] cars don't have a health bar. So, let's
+[00:03:57] make one. Well, actually, I just stole
+[00:04:00] one from [music] my other game and don't
+[00:04:02] worry, it's fine. I stole it from
+[00:04:03] myself, unlike somebody.
+[00:04:06] After a little resizing, every car
+[00:04:08] [music] now has a health bar. So far,
+[00:04:11] we've earned three stars. Now, I'm going
+[00:04:14] for the fourth one, and this might be
+[00:04:17] the most time-consuming star of the
+[00:04:19] whole project. To get [music] it, I have
+[00:04:21] to remake every single menu in the game,
+[00:04:24] and there is a lot of them. I started
+[00:04:26] with the turret shop. After seeing how
+[00:04:29] bad it was, I just rebuilt it from
+[00:04:31] scratch.
+[00:04:34] [music]
+[00:04:39] Okay, let's see if it even works now.
+[00:04:42] Well, it kind of works, but turrets have
+[00:04:45] no pictures. So, I took a screenshot of
+[00:04:48] every turret, cut out the background,
+[00:04:51] and added an outline. Last step is to
+[00:04:54] upload the pictures and connect them to
+[00:04:56] the shop, and now when we play the game,
+[00:04:59] every turret has its own picture. How
+[00:05:02] nice. But, what wasn't that nice is the
+[00:05:05] fact this took about an hour, and that's
+[00:05:07] just for one menu. I think we're going
+[00:05:11] to be doing this for a while. Next, I
+[00:05:13] worked on the starter pack menu. I added
+[00:05:16] a spot to show off the turret and how
+[00:05:18] much cash you get. Once that was done, I
+[00:05:21] added a button, and now when you buy a
+[00:05:23] starter pack, you get a reward. Then, I
+[00:05:26] did the same thing for a limited item
+[00:05:29] menu, the settings menu, the hood
+[00:05:32] [music], and so on. Honestly, it felt
+[00:05:34] like it would never end. After a long
+[00:05:37] time of working on this game, I finally
+[00:05:39] feel like we're getting somewhere.
+[00:05:41] There's few things that we still need to
+[00:05:43] do, like the old proximity prompt.
+[00:05:45] There's also a special offer frame. Man,
+[00:05:48] I have to remake every single little
+[00:05:52] thing, and it's so annoying. A few
+[00:05:54] moments later. So now, when you press
+[00:05:57] escape, nothing pops up. Beautiful. Nice
+[00:06:00] and clean, and this also works. Every
+[00:06:04] single menu is done, which means I've
+[00:06:07] finally earned my fourth star. Man, I
+[00:06:11] can't wait to go to bed. Future Meadow
+[00:06:13] here. Fun fact, none of these menus made
+[00:06:16] it into our final game.
+[00:06:18] Speaking of remaking things over and
+[00:06:21] over again, if you don't want to end up
+[00:06:23] like me, check out our workshop. It's
+[00:06:26] packed with high-quality assets all made
+[00:06:28] by real artists. And it's a shop my
+[00:06:31] brother and I started ourselves. So, if
+[00:06:33] you ever assets, please check it out. It
+[00:06:35] means a ton of us and you can use my
+[00:06:38] code Meadow25 for 25%off. Link is in the
+[00:06:43] description.
+[00:06:48] Quickly, please subscribe. We're trying
+[00:06:50] to hit 50,000 subscribers before the
+[00:06:53] year ends. Right now, our game works,
+[00:06:56] but it's not pretty. So, first I found
+[00:06:58] some cool particle effects and made the
+[00:07:00] cars explode like this.
+[00:07:04] But, of course, cars can't just explode
+[00:07:07] by themselves. So, I made turrets shoot
+[00:07:10] rockets at them. Next, I remade the
+[00:07:12] mutations with my own system. So, now it
+[00:07:14] [music] looks something like this.
+[00:07:20] But, we still have another big problem.
+[00:07:23] We don't have a map. So, let's build
+[00:07:26] one.
+[00:07:28] [music]
+[00:07:46] [music]
+[00:07:51] [music]
+[00:07:59] [music]
+[00:08:06] [music]
+[00:08:09] This is another problem solved and that
+[00:08:11] means that we earned our fifth star.
+[00:08:14] Release is getting closer and closer.
+[00:08:16] There is still one massive problem. Do
+[00:08:18] you remember those menus? Future Metal
+[00:08:21] here. Fun fact, none of these menus made
+[00:08:24] it to the final game.
+[00:08:28] It is time to address the car in the
+[00:08:30] room. The menus I made were nice, but
+[00:08:32] they didn't fit this game. And honestly,
+[00:08:35] I'm sick of seeing those start designs
+[00:08:37] everywhere. So, I remade them. This time
+[00:08:40] with my own checkered pattern. And the
+[00:08:42] best part, last time this took me a
+[00:08:45] whole day and this time it only took me
+[00:08:47] about an hour. But, now I have to tell
+[00:08:50] you guys something. To let everyone play
+[00:08:52] this game, I have to pay Roblox 50,000
+[00:08:57] Robux. That's about $200, which means it
+[00:09:01] can't just be good. This game has to be
+[00:09:03] perfect. First, everyone has to know how
+[00:09:06] to play the game. So, I remade the
+[00:09:08] tutorial. Tutorials are easy to add, but
+[00:09:11] they need a lot of testing. Not long
+[00:09:13] after, it was working.
+[00:09:15] Second, everyone has to be able to play
+[00:09:18] on any device. So, I added special
+[00:09:21] buttons that only show up on phones and
+[00:09:24] tablets to easily place and delete stuff
+[00:09:26] on your plot [music]. And third, the
+[00:09:28] game has to make money. About 3 months
+[00:09:31] ago, I worked on a game called Stop the
+[00:09:33] Box with my friend Janis. He told me
+[00:09:37] that quick cash boosts work really well
+[00:09:39] for monetization. So, I took his advice
+[00:09:42] and added 1.5x and 2x cash boosts. Along
+[00:09:46] with the boosts, I added a real touch
+[00:09:49] pad for the limited stock turret on each
+[00:09:51] plot. And of course, I added a marker so
+[00:09:54] you always know which plot is yours.
+[00:09:57] But, I don't want this game to be pay to
+[00:10:00] win. So, I made a galaxy event. And you
+[00:10:04] might be wondering, "Metal, what is
+[00:10:06] galaxy event [music]?" Let me explain.
+[00:10:08] Every 30 in every server, the event
+[00:10:12] starts. While it's active, there is a
+[00:10:14] big chance a galaxy car spawns. It makes
+[00:10:18] you way more money and it looks so
+[00:10:20] freaking cool. I mean [music], just
+[00:10:22] listen to this.
+[00:10:31] Now, all we need is art and trailer. I
+[00:10:34] asked my friend to make the trailer and
+[00:10:37] I paid an artist for the game icon and
+[00:10:39] thumbnail. I also made few icons myself.
+[00:10:42] With art done, we earned our sixth star.
+[00:10:46] We now only have one more step left.
+[00:10:49] Before I release, the game needs
+[00:10:51] testing. So, I happily played it for an
+[00:10:54] hour, two hours, three hours. I was
+[00:10:56] looking for bugs, for anything. I also
+[00:10:59] sent it to few of my friends and all of
+[00:11:02] them gave me green light. Nobody could
+[00:11:04] find anything, which means that testing
+[00:11:07] is done and I got my seventh star. And
+[00:11:10] now, there's only one thing left to do.
+[00:11:13] It is time to release this game. I made
+[00:11:16] the game public, I started the ads and I
+[00:11:19] paid the 50,000 Robux. But now, Roblox
+[00:11:23] has to check it by hand, which can take
+[00:11:26] up to two days.
+[00:11:31] Luckily for you, I already waited and
+[00:11:33] the game is now officially out for
+[00:11:36] everyone. When I this game, it had
+[00:11:38] floating builds [music], it was laggy,
+[00:11:41] it was broken and it was stolen. It took
+[00:11:44] a lot of sweat, a lot of errors and way
+[00:11:47] more money than $30. But we turned it
+[00:11:50] into [music] something that I am
+[00:11:52] actually proud of. But now, you might be
+[00:11:54] thinking, "Wait, Medo. Didn't you just
+[00:11:56] take Janice's [music]
+[00:11:57] game and put cars in it? You literally
+[00:12:00] stole his idea." Yes, I did. But Janice
+[00:12:04] is a part of this project with me. He
+[00:12:07] gets a permanent percentage of
+[00:12:09] everything this game [music] makes
+[00:12:11] because the idea was his. I just built
+[00:12:14] on top of it. So, we spent $230 on a
+[00:12:19] game that was already stolen from me.
+[00:12:22] Will it ever make that money back? I
+[00:12:24] guess we will have to find out in our
+[00:12:26] next video. Thank you guys so much for
+[00:12:28] watching and I will see you guys in my
+[00:12:30] next video.

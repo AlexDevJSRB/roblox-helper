@@ -1,0 +1,10 @@
+[00:00:00] Day 4 of making a game with your comments.
+[00:00:02] This comment says, when you jump you transform into a bear.
+[00:00:06] First, I found a bear model inside 2 box.
+[00:00:08] Next, I made sure that we have humanoid roto part and humanoid.
+[00:00:12] Inside server script surface I pasted it in the code, but when I joined the game, the
+[00:00:17] player's camera bugged.
+[00:00:18] To fix this I added a head part, but it still didn't work.
+[00:00:22] So I added another script inside starter player scripts and I added the torso part.
+[00:00:27] Now every time you jump you get transformed into a bear.
+[00:00:30] What stupid feature should I add next?

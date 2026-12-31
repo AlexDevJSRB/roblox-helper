@@ -1,0 +1,556 @@
+{
+ "date": "2026-12-20",
+ "keywords": {
+  "train dispatcher": {
+   "roblox": {
+    "found": 40,
+    "strong": 0,
+    "young_strong": 0,
+    "verdict": "пусто",
+    "direct": [],
+    "other": [
+     {
+      "name": "Advanced Engine Simulator [UPD]",
+      "universe": 10779609311,
+      "place": 122370225980929,
+      "playing": 12114,
+      "votes": 14718,
+      "like": 95,
+      "age_d": 22,
+      "visits": 12272236,
+      "url": "https://www.roblox.com/games/122370225980929",
+      "fake": false
+     }
+    ],
+    "top": []
+   }
+  },
+  "train switch": {
+   "roblox": {
+    "found": 40,
+    "strong": 0,
+    "young_strong": 0,
+    "verdict": "пусто",
+    "direct": [],
+    "other": [
+     {
+      "name": "[👽] The Last Train [Anomaly]",
+      "universe": 10778675848,
+      "place": 135410206508285,
+      "playing": 33108,
+      "votes": 1956,
+      "like": 74,
+      "age_d": 27,
+      "visits": 6572307,
+      "url": "https://www.roblox.com/games/135410206508285",
+      "fake": false
+     }
+    ],
+    "top": []
+   }
+  },
+  "train station": {
+   "roblox": {
+    "found": 40,
+    "strong": 0,
+    "young_strong": 0,
+    "verdict": "пусто",
+    "direct": [
+     {
+      "name": "fight in a train station simulator game 🚆",
+      "universe": 2290647464,
+      "place": 6236529295,
+      "playing": 28,
+      "votes": 62402,
+      "like": 74,
+      "age_d": 2167,
+      "visits": 107227736,
+      "url": "https://www.roblox.com/games/6236529295",
+      "fake": false
+     },
+     {
+      "name": "[Cartoon Cat] Terminal Train Station",
+      "universe": 10765932360,
+      "place": 129147317462272,
+      "playing": 26,
+      "votes": 554,
+      "like": 74,
+      "age_d": 101,
+      "visits": 1304352,
+      "url": "https://www.roblox.com/games/129147317462272",
+      "fake": false
+     },
+     {
+      "name": "🚂 Drive your train to the stations!",
+      "universe": 9331555888,
+      "place": 80914275442919,
+      "playing": 6,
+      "votes": 3482,
+      "like": 61,
+      "age_d": 375,
+      "visits": 2393398,
+      "url": "https://www.roblox.com/games/80914275442919",
+      "fake": false
+     },
+     {
+      "name": "[🚆UPD] My Train Station!",
+      "universe": 10764547196,
+      "place": 103877055971779,
+      "playing": 0,
+      "votes": 651,
+      "like": 80,
+      "age_d": 112,
+      "visits": 248419,
+      "url": "https://www.roblox.com/games/103877055971779",
+      "fake": false
+     }
+    ],
+    "other": [
+     {
+      "name": "[👽] The Last Train [Anomaly]",
+      "universe": 10778675848,
+      "place": 135410206508285,
+      "playing": 33108,
+      "votes": 1956,
+      "like": 74,
+      "age_d": 27,
+      "visits": 6572499,
+      "url": "https://www.roblox.com/games/135410206508285",
+      "fake": false
+     },
+     {
+      "name": "[UPDATE] Survive the Liminal Train",
+      "universe": 10777508357,
+      "place": 111362636621019,
+      "playing": 10817,
+      "votes": 33133,
+      "like": 90,
+      "age_d": 32,
+      "visits": 23379679,
+      "url": "https://www.roblox.com/games/111362636621019",
+      "fake": false
+     }
+    ],
+    "top": [
+     {
+      "name": "fight in a train station simulator game 🚆",
+      "universe": 2290647464,
+      "place": 6236529295,
+      "playing": 28,
+      "votes": 62402,
+      "like": 74,
+      "age_d": 2167,
+      "visits": 107227736,
+      "url": "https://www.roblox.com/games/6236529295",
+      "fake": false
+     },
+     {
+      "name": "[Cartoon Cat] Terminal Train Station",
+      "universe": 10765932360,
+      "place": 129147317462272,
+      "playing": 26,
+      "votes": 554,
+      "like": 74,
+      "age_d": 101,
+      "visits": 1304352,
+      "url": "https://www.roblox.com/games/129147317462272",
+      "fake": false
+     },
+     {
+      "name": "🚂 Drive your train to the stations!",
+      "universe": 9331555888,
+      "place": 80914275442919,
+      "playing": 6,
+      "votes": 3482,
+      "like": 61,
+      "age_d": 375,
+      "visits": 2393398,
+      "url": "https://www.roblox.com/games/80914275442919",
+      "fake": false
+     },
+     {
+      "name": "[🚆UPD] My Train Station!",
+      "universe": 10764547196,
+      "place": 103877055971779,
+      "playing": 0,
+      "votes": 651,
+      "like": 80,
+      "age_d": 112,
+      "visits": 248419,
+      "url": "https://www.roblox.com/games/103877055971779",
+      "fake": false
+     }
+    ]
+   }
+  },
+  "train traffic": {
+   "roblox": {
+    "found": 40,
+    "strong": 0,
+    "young_strong": 0,
+    "verdict": "пусто",
+    "direct": [],
+    "other": [
+     {
+      "name": "[👽] The Last Train [Anomaly]",
+      "universe": 10778675848,
+      "place": 135410206508285,
+      "playing": 33108,
+      "votes": 1956,
+      "like": 74,
+      "age_d": 27,
+      "visits": 6572499,
+      "url": "https://www.roblox.com/games/135410206508285",
+      "fake": false
+     },
+     {
+      "name": "[UPDATE] Survive the Liminal Train",
+      "universe": 10777508357,
+      "place": 111362636621019,
+      "playing": 10817,
+      "votes": 33133,
+      "like": 90,
+      "age_d": 32,
+      "visits": 23379679,
+      "url": "https://www.roblox.com/games/111362636621019",
+      "fake": false
+     }
+    ],
+    "top": []
+   }
+  },
+  "jewel crafting": {
+   "roblox": {
+    "found": 40,
+    "strong": 0,
+    "young_strong": 0,
+    "verdict": "пусто",
+    "direct": [],
+    "other": [
+     {
+      "name": "[UPD] Ability Craft",
+      "universe": 10769419495,
+      "place": 100528969248837,
+      "playing": 19695,
+      "votes": 17497,
+      "like": 73,
+      "age_d": 77,
+      "visits": 30200359,
+      "url": "https://www.roblox.com/games/100528969248837",
+      "fake": false
+     },
+     {
+      "name": "[🧪] Make Anything!",
+      "universe": 10765585677,
+      "place": 98460615002477,
+      "playing": 9472,
+      "votes": 39402,
+      "like": 96,
+      "age_d": 104,
+      "visits": 11422392,
+      "url": "https://www.roblox.com/games/98460615002477",
+      "fake": false
+     },
+     {
+      "name": "OpenCraft [NEW SMP 🌎]",
+      "universe": 10779178117,
+      "place": 114933900009778,
+      "playing": 7730,
+      "votes": 1532,
+      "like": 86,
+      "age_d": 24,
+      "visits": 2666239,
+      "url": "https://www.roblox.com/games/114933900009778",
+      "fake": false
+     }
+    ],
+    "top": []
+   }
+  },
+  "gem polishing": {
+   "roblox": {
+    "found": 40,
+    "strong": 0,
+    "young_strong": 0,
+    "verdict": "пусто",
+    "direct": [],
+    "other": [
+     {
+      "name": " [🔨] Block Building Sandbox [PLOTS]",
+      "universe": 10776404377,
+      "place": 80185241599008,
+      "playing": 27398,
+      "votes": 5047,
+      "like": 68,
+      "age_d": 37,
+      "visits": 36396150,
+      "url": "https://www.roblox.com/games/80185241599008",
+      "fake": false
+     },
+     {
+      "name": "[UPD] Ability Craft",
+      "universe": 10769419495,
+      "place": 100528969248837,
+      "playing": 19686,
+      "votes": 17497,
+      "like": 73,
+      "age_d": 77,
+      "visits": 30200359,
+      "url": "https://www.roblox.com/games/100528969248837",
+      "fake": false
+     },
+     {
+      "name": "BloxNG [CRASH PHYSICS] 💥",
+      "universe": 10770604649,
+      "place": 83784149502814,
+      "playing": 15438,
+      "votes": 95254,
+      "like": 90,
+      "age_d": 68,
+      "visits": 120824470,
+      "url": "https://www.roblox.com/games/83784149502814",
+      "fake": false
+     },
+     {
+      "name": "[UPD🎅] Slap Volleyball!",
+      "universe": 10769832216,
+      "place": 129047269843989,
+      "playing": 13725,
+      "votes": 19940,
+      "like": 78,
+      "age_d": 73,
+      "visits": 93636079,
+      "url": "https://www.roblox.com/games/129047269843989",
+      "fake": false
+     },
+     {
+      "name": "Clean The Ballpit! ",
+      "universe": 10774051115,
+      "place": 126221718321318,
+      "playing": 12200,
+      "votes": 31250,
+      "like": 92,
+      "age_d": 50,
+      "visits": 65605644,
+      "url": "https://www.roblox.com/games/126221718321318",
+      "fake": false
+     },
+     {
+      "name": "DONT SPLASH",
+      "universe": 10771421858,
+      "place": 119958473240233,
+      "playing": 9626,
+      "votes": 215459,
+      "like": 84,
+      "age_d": 64,
+      "visits": 427093438,
+      "url": "https://www.roblox.com/games/119958473240233",
+      "fake": false
+     },
+     {
+      "name": "[UPD] Ragdoll Streets",
+      "universe": 10776189082,
+      "place": 138682348616613,
+      "playing": 8514,
+      "votes": 17498,
+      "like": 64,
+      "age_d": 38,
+      "visits": 20262958,
+      "url": "https://www.roblox.com/games/138682348616613",
+      "fake": false
+     }
+    ],
+    "top": []
+   }
+  },
+  "rescue simulator": {
+   "roblox": {
+    "found": 40,
+    "strong": 0,
+    "young_strong": 0,
+    "verdict": "пусто",
+    "direct": [
+     {
+      "name": "Fire Rescue Simulator 🔥",
+      "universe": 9797874128,
+      "place": 134454812983504,
+      "playing": 0,
+      "votes": 920,
+      "like": 53,
+      "age_d": 298,
+      "visits": 2120303,
+      "url": "https://www.roblox.com/games/134454812983504",
+      "fake": false
+     }
+    ],
+    "other": [
+     {
+      "name": "Patrol Sim",
+      "universe": 10768372261,
+      "place": 99890824883215,
+      "playing": 31239,
+      "votes": 53168,
+      "like": 94,
+      "age_d": 84,
+      "visits": 39067719,
+      "url": "https://www.roblox.com/games/99890824883215",
+      "fake": false
+     },
+     {
+      "name": "911 operator simulator",
+      "universe": 10774761250,
+      "place": 115015965869678,
+      "playing": 16799,
+      "votes": 24506,
+      "like": 93,
+      "age_d": 45,
+      "visits": 8103216,
+      "url": "https://www.roblox.com/games/115015965869678",
+      "fake": false
+     },
+     {
+      "name": "[UPD🏄] Lifeguard Sim🌊",
+      "universe": 10776249452,
+      "place": 87976997054785,
+      "playing": 12214,
+      "votes": 21315,
+      "like": 87,
+      "age_d": 38,
+      "visits": 46505891,
+      "url": "https://www.roblox.com/games/87976997054785",
+      "fake": false
+     },
+     {
+      "name": "محاكي الحوادث",
+      "universe": 10779869707,
+      "place": 101693721656489,
+      "playing": 7493,
+      "votes": 3801,
+      "like": 93,
+      "age_d": 21,
+      "visits": 4479892,
+      "url": "https://www.roblox.com/games/101693721656489",
+      "fake": false
+     },
+     {
+      "name": "[❄️ EVENT] Rojek Simulator 🛵",
+      "universe": 10773797495,
+      "place": 132183479688792,
+      "playing": 6733,
+      "votes": 13801,
+      "like": 92,
+      "age_d": 51,
+      "visits": 10212258,
+      "url": "https://www.roblox.com/games/132183479688792",
+      "fake": false
+     }
+    ],
+    "top": [
+     {
+      "name": "Fire Rescue Simulator 🔥",
+      "universe": 9797874128,
+      "place": 134454812983504,
+      "playing": 0,
+      "votes": 920,
+      "like": 53,
+      "age_d": 298,
+      "visits": 2120303,
+      "url": "https://www.roblox.com/games/134454812983504",
+      "fake": false
+     }
+    ]
+   }
+  },
+  "rescue people": {
+   "roblox": {
+    "found": 40,
+    "strong": 0,
+    "young_strong": 0,
+    "verdict": "пусто",
+    "direct": [
+     {
+      "name": "Rescue People!",
+      "universe": 10777967899,
+      "place": 104832392794258,
+      "playing": 6,
+      "votes": 34,
+      "like": 56,
+      "age_d": 30,
+      "visits": 104648,
+      "url": "https://www.roblox.com/games/104832392794258",
+      "fake": false
+     }
+    ],
+    "other": [
+     {
+      "name": "911 operator simulator",
+      "universe": 10774761250,
+      "place": 115015965869678,
+      "playing": 16799,
+      "votes": 24507,
+      "like": 93,
+      "age_d": 45,
+      "visits": 8103216,
+      "url": "https://www.roblox.com/games/115015965869678",
+      "fake": false
+     },
+     {
+      "name": "[UPD🏄] Lifeguard Sim🌊",
+      "universe": 10776249452,
+      "place": 87976997054785,
+      "playing": 12339,
+      "votes": 21315,
+      "like": 87,
+      "age_d": 38,
+      "visits": 46505891,
+      "url": "https://www.roblox.com/games/87976997054785",
+      "fake": false
+     }
+    ],
+    "top": [
+     {
+      "name": "Rescue People!",
+      "universe": 10777967899,
+      "place": 104832392794258,
+      "playing": 6,
+      "votes": 34,
+      "like": 56,
+      "age_d": 30,
+      "visits": 104648,
+      "url": "https://www.roblox.com/games/104832392794258",
+      "fake": false
+     }
+    ]
+   }
+  },
+  "toy restoration": {
+   "roblox": {
+    "found": 40,
+    "strong": 0,
+    "young_strong": 0,
+    "verdict": "пусто",
+    "direct": [],
+    "other": [
+     {
+      "name": "[🎄] Clean Everything",
+      "universe": 10421901778,
+      "place": 140576663170542,
+      "playing": 6523,
+      "votes": 85392,
+      "like": 96,
+      "age_d": 173,
+      "visits": 51484182,
+      "url": "https://www.roblox.com/games/140576663170542",
+      "fake": false
+     }
+    ],
+    "top": []
+   }
+  }
+ },
+ "diagnosis": {
+  "code": "не доказано",
+  "gap": 0,
+  "text": "⚠️ людям нравится, но онлайна нет ни у кого: [🚆UPD] My Train Station! 0 онлайн, 80%, 0.2M визитов, 112 д"
+ }
+}

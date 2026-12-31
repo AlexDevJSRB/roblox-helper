@@ -1,0 +1,423 @@
+{
+  "timestamp": "2026-12-10T08:47:01+00:00",
+  "selection": [],
+  "games": {
+    "10777975337": {
+      "meta": {
+        "id": 10777975337,
+        "rootPlaceId": 89144409092527,
+        "name": "Cross Country 🚗 [Road Trip]",
+        "description": "Your town is gone. Mom's house is on the other side of the country.\n\nGet in the station wagon with up to three friends and drive west. Stop for gas, food and parts, patch up the car when it breaks down, and deal with the zombies that get in the way.\n\nGood luck. ",
+        "sourceName": null,
+        "sourceDescription": null,
+        "creator": {
+          "id": 5630835,
+          "name": "Albie's Arcade",
+          "type": "Group",
+          "isRNVAccount": false,
+          "hasVerifiedBadge": true
+        },
+        "price": null,
+        "allowedGearGenres": [
+          "All"
+        ],
+        "allowedGearCategories": [],
+        "isGenreEnforced": false,
+        "copyingAllowed": false,
+        "playing": 9347,
+        "visits": 3955489,
+        "maxPlayers": 16,
+        "created": "2026-11-20T08:36:24.416Z",
+        "updated": "2026-12-09T20:46:12.651Z",
+        "studioAccessToApisAllowed": false,
+        "createVipServersAllowed": false,
+        "universeAvatarType": "MorphToR15",
+        "genre": "All",
+        "genre_l1": "Adventure",
+        "genre_l2": "",
+        "untranslated_genre_l1": "adventure",
+        "isAllGenre": true,
+        "isFavoritedByUser": false,
+        "favoritedCount": 13945,
+        "canonicalUrlPath": "/games/89144409092527/Cross-Country",
+        "isContentRestricted": false,
+        "isOfficiallyLicensed": false,
+        "isCommunityLicensed": false
+      },
+      "votes": {
+        "id": 10777975337,
+        "upVotes": 890,
+        "downVotes": 198
+      },
+      "history_retrieval": {
+        "at": "2026-12-10T08:47:03+00:00",
+        "error": null
+      }
+    },
+    "10776916779": {
+      "meta": {
+        "id": 10776916779,
+        "rootPlaceId": 110352796298780,
+        "name": "Be a Sniper! [JAPAN! 👹]",
+        "description": "Welcome to Be a Sniper!, the sharpest sniper game on Roblox! Take a contract, study the photo, find your target in a busy city and make the one shot count!\n\n🎯 Study the target's photo and pick them out of the crowd through your scope!\n🎬 Every contract is a different scene: watch, wait and choose your moment!\n🔫 Earn cash to unlock powerful new sniper rifles from the arms dealer!\n🎁 Open skin cases for wild animated skins!\n💥 Watch your best shots fly in the cinematic bullet cam!\n📅 Come back every day for daily rewards and keep your streak alive!\n\n📱 Built for Phones, Tablets, Desktop and Console!\n👍 Like and favourite the game to support future updates!",
+        "sourceName": null,
+        "sourceDescription": null,
+        "creator": {
+          "id": 894238612,
+          "name": "i like snipe",
+          "type": "Group",
+          "isRNVAccount": false,
+          "hasVerifiedBadge": false
+        },
+        "price": null,
+        "allowedGearGenres": [
+          "All"
+        ],
+        "allowedGearCategories": [],
+        "isGenreEnforced": false,
+        "copyingAllowed": false,
+        "playing": 5252,
+        "visits": 6984062,
+        "maxPlayers": 20,
+        "created": "2026-11-15T15:34:27.735Z",
+        "updated": "2026-12-10T02:39:41.538Z",
+        "studioAccessToApisAllowed": false,
+        "createVipServersAllowed": false,
+        "universeAvatarType": "MorphToR15",
+        "genre": "All",
+        "genre_l1": "Shooter",
+        "genre_l2": "PvE Shooter",
+        "untranslated_genre_l1": "shooter",
+        "isAllGenre": true,
+        "isFavoritedByUser": false,
+        "favoritedCount": 21177,
+        "canonicalUrlPath": "/games/110352796298780/Be-a-Sniper",
+        "isContentRestricted": false,
+        "isOfficiallyLicensed": false,
+        "isCommunityLicensed": false
+      },
+      "votes": {
+        "id": 10776916779,
+        "upVotes": 6541,
+        "downVotes": 1616
+      },
+      "history_retrieval": {
+        "at": "2026-12-10T08:47:04+00:00",
+        "error": null
+      }
+    },
+    "10775092853": {
+      "meta": {
+        "id": 10775092853,
+        "rootPlaceId": 125688046049749,
+        "name": "PRIMAL: Evolved (BETA 1.01)",
+        "description": "Beta for Primal: Evolved! Expect Bugs, Glitches, and imbalances. Check social link below on game page!",
+        "sourceName": null,
+        "sourceDescription": null,
+        "creator": {
+          "id": 738939315,
+          "name": "Bad Wave Studios",
+          "type": "Group",
+          "isRNVAccount": false,
+          "hasVerifiedBadge": false
+        },
+        "price": null,
+        "allowedGearGenres": [
+          "All"
+        ],
+        "allowedGearCategories": [],
+        "isGenreEnforced": false,
+        "copyingAllowed": false,
+        "playing": 2668,
+        "visits": 3866026,
+        "maxPlayers": 50,
+        "created": "2026-11-07T07:51:01.19Z",
+        "updated": "2026-12-09T16:28:53.207Z",
+        "studioAccessToApisAllowed": false,
+        "createVipServersAllowed": false,
+        "universeAvatarType": "MorphToR15",
+        "genre": "All",
+        "genre_l1": "Survival",
+        "genre_l2": "",
+        "untranslated_genre_l1": "survival",
+        "isAllGenre": true,
+        "isFavoritedByUser": false,
+        "favoritedCount": 28789,
+        "canonicalUrlPath": "/games/125688046049749/PRIMAL-Evolved",
+        "isContentRestricted": false,
+        "isOfficiallyLicensed": false,
+        "isCommunityLicensed": false
+      },
+      "votes": {
+        "id": 10775092853,
+        "upVotes": 8392,
+        "downVotes": 659
+      },
+      "history_retrieval": {
+        "at": "2026-12-10T08:47:06+00:00",
+        "error": null
+      }
+    },
+    "10770473856": {
+      "meta": {
+        "id": 10770473856,
+        "rootPlaceId": 94118575561931,
+        "name": "[CHAPTER 2] BIG BAD WOLF [HORROR]",
+        "description": "🐺 BIG BAD WOLF 🐺\n\nIt's 1989. You're alone in an old farmhouse deep in the woods. Something in overalls is standing in the yard. Watching. Waiting.\n\nSurvive 7 nights. Each night, he gets smarter, faster, and harder to keep out.\n\n🔦 Find batteries for your flashlight before it dies\n🪵 Board up windows and push furniture against the doors\n🤫 Stay quiet. He hunts by sound.\n🛏️ Hide under beds, in closets and wardrobes\n📞 Answer the phone... or don't\n👥 Play solo or with up to 4 friends\n\nIf he catches you, you're out for the night. Spectate your friends and hope they make it to dawn.\n\nWill you survive all 7 nights?\n\n⚠️ Intense jumpscares and loud sounds. No blood or gore.\n\n👍 Like and ⭐ favorite for updates!\n\nShoutout to FoxyAnimations on YouTube for the inspiration!",
+        "sourceName": null,
+        "sourceDescription": null,
+        "creator": {
+          "id": 362009621,
+          "name": "BIGGEST BADDEST WOLF",
+          "type": "Group",
+          "isRNVAccount": false,
+          "hasVerifiedBadge": false
+        },
+        "price": null,
+        "allowedGearGenres": [
+          "All"
+        ],
+        "allowedGearCategories": [],
+        "isGenreEnforced": false,
+        "copyingAllowed": false,
+        "playing": 2283,
+        "visits": 12184255,
+        "maxPlayers": 20,
+        "created": "2026-10-12T03:07:31.488Z",
+        "updated": "2026-12-08T02:44:42.741Z",
+        "studioAccessToApisAllowed": false,
+        "createVipServersAllowed": false,
+        "universeAvatarType": "MorphToR15",
+        "genre": "All",
+        "genre_l1": "Survival",
+        "genre_l2": "",
+        "untranslated_genre_l1": "survival",
+        "isAllGenre": true,
+        "isFavoritedByUser": false,
+        "favoritedCount": 89721,
+        "canonicalUrlPath": "/games/94118575561931/BIG-BAD-WOLF",
+        "isContentRestricted": false,
+        "isOfficiallyLicensed": false,
+        "isCommunityLicensed": false
+      },
+      "votes": {
+        "id": 10770473856,
+        "upVotes": 5586,
+        "downVotes": 1909
+      },
+      "history_retrieval": {
+        "at": "2026-12-10T08:47:07+00:00",
+        "error": null
+      }
+    },
+    "10770749098": {
+      "meta": {
+        "id": 10770749098,
+        "rootPlaceId": 120299741604934,
+        "name": "Grimoires Era [UPDATE 4!]",
+        "description": "✨ Era dos Grimórios 🪄\n\n🌌 Seu Poder. Sua Jornada. Seu Legado.\n\n🔮 Entre em um universo mágico repleto de mistérios, poderes extraordinários e aventuras sem fim. Forje seu próprio caminho e torne-se um mago lendário!\n\n🪄 LIBERE SEU VERDADEIRO POTENCIAL!\n\n⚡ Magia Única - Descubra e domine a Magia Comum, Antiga e Primordial.\n\n⚔️ Batalhas Épicas - Lute contra inimigos perigosos e desafie chefes poderosos.\n\n🌍 Mundo Aberto - Explore regiões únicas, descubra segredos e colete recompensas raras.\n\n🤝 Sistema de Grupo - Junte-se a amigos e fortaleça-se juntos!\n\n👥 30 jogadores por servidor - Explore um mundo cheio de outros aventureiros.\n\n📈 Sua Própria Jornada - Descubra diferentes maneiras de progredir e desenvolver seu personagem.\n\n🔥 O poder não é dado. É conquistado.\n\n⭐ Curta e adicione o jogo aos favoritos para apoiar futuras atualizações!\n\n💬 Junte-se à nossa comunidade para notícias exclusivas, eventos e atualizações!",
+        "sourceName": null,
+        "sourceDescription": null,
+        "creator": {
+          "id": 235974420,
+          "name": "Grimoires Era",
+          "type": "Group",
+          "isRNVAccount": false,
+          "hasVerifiedBadge": true
+        },
+        "price": null,
+        "allowedGearGenres": [
+          "All"
+        ],
+        "allowedGearCategories": [],
+        "isGenreEnforced": false,
+        "copyingAllowed": false,
+        "playing": 2024,
+        "visits": 4050909,
+        "maxPlayers": 30,
+        "created": "2026-10-14T00:43:28.979Z",
+        "updated": "2026-12-08T12:03:02.455Z",
+        "studioAccessToApisAllowed": false,
+        "createVipServersAllowed": false,
+        "universeAvatarType": "MorphToR15",
+        "genre": "All",
+        "genre_l1": "RPG",
+        "genre_l2": "Action RPG",
+        "untranslated_genre_l1": "rpg",
+        "isAllGenre": true,
+        "isFavoritedByUser": false,
+        "favoritedCount": 34538,
+        "canonicalUrlPath": "/games/120299741604934/Grimoires-Era",
+        "isContentRestricted": false,
+        "isOfficiallyLicensed": false,
+        "isCommunityLicensed": false
+      },
+      "votes": {
+        "id": 10770749098,
+        "upVotes": 22421,
+        "downVotes": 1235
+      },
+      "history_retrieval": {
+        "at": "2026-12-10T08:47:09+00:00",
+        "error": null
+      }
+    },
+    "10778875696": {
+      "meta": {
+        "id": 10778875696,
+        "rootPlaceId": 134478737307892,
+        "name": "ROB RUSH",
+        "description": "🚨 Welcome to ROB RUSH\n\nYou start with a trailer in Looty Sands and an empty bag. Across the water, the map is full of jewelry cases, locked safes, and stores worth a second look. Pick a target, plan your getaway, and see how much you can bring home.\n\n🏃 How to Play\n\n💰 Make a score. Rob stores and grab what you can carry. Leave room in your bag for the good stuff.\n🚗 Make your getaway. Pick your ride, learn the side streets, and lose the police before they catch you with the loot.\n🤝 Bring a crew. Hit a store solo or have a friend ready with the getaway car.\n🏠 Build up your home. Sell your haul, clean your cash, and put it toward better gear, a new ride, or a mansion back in Looty Sands.\n\nMultiple vehicles, guns and several plot upgrades. (More to come)\n\n🧪 ROB RUSH is in beta. Found a bug or have an idea? Join our Discord community and tell us about it.\n\n📋 Play fair. Respect other players, follow the rules, and keep cheats and exploits out of the game.",
+        "sourceName": null,
+        "sourceDescription": null,
+        "creator": {
+          "id": 371134111,
+          "name": "Polsia Studio",
+          "type": "Group",
+          "isRNVAccount": false,
+          "hasVerifiedBadge": false
+        },
+        "price": null,
+        "allowedGearGenres": [
+          "All"
+        ],
+        "allowedGearCategories": [],
+        "isGenreEnforced": false,
+        "copyingAllowed": false,
+        "playing": 2610,
+        "visits": 1873141,
+        "maxPlayers": 30,
+        "created": "2026-11-24T18:45:13.995Z",
+        "updated": "2026-12-10T08:11:03.483Z",
+        "studioAccessToApisAllowed": false,
+        "createVipServersAllowed": false,
+        "universeAvatarType": "MorphToR15",
+        "genre": "All",
+        "genre_l1": "Action",
+        "genre_l2": "Open World Action",
+        "untranslated_genre_l1": "action",
+        "isAllGenre": true,
+        "isFavoritedByUser": false,
+        "favoritedCount": 80971,
+        "canonicalUrlPath": "/games/134478737307892/ROB-RUSH",
+        "isContentRestricted": false,
+        "isOfficiallyLicensed": false,
+        "isCommunityLicensed": false
+      },
+      "votes": {
+        "id": 10778875696,
+        "upVotes": 2871,
+        "downVotes": 796
+      },
+      "history_retrieval": {
+        "at": "2026-12-10T08:47:11+00:00",
+        "error": null
+      }
+    },
+    "10776415800": {
+      "meta": {
+        "id": 10776415800,
+        "rootPlaceId": 107048881548426,
+        "name": "100% MURDERER",
+        "description": "A classic murder game... but you can use tokens to boost your murderer chance to 100%!!!\n\n-Innocents: survive and search for tokens!\n-Murderer: hunt down every player before the round ends!\n-Sheriff: find the murderer and stop them!",
+        "sourceName": null,
+        "sourceDescription": null,
+        "creator": {
+          "id": 146566258,
+          "name": "100% Murderer",
+          "type": "Group",
+          "isRNVAccount": false,
+          "hasVerifiedBadge": false
+        },
+        "price": null,
+        "allowedGearGenres": [
+          "All"
+        ],
+        "allowedGearCategories": [],
+        "isGenreEnforced": false,
+        "copyingAllowed": false,
+        "playing": 10128,
+        "visits": 6167542,
+        "maxPlayers": 12,
+        "created": "2026-11-13T19:57:31.826Z",
+        "updated": "2026-12-07T23:12:58.458Z",
+        "studioAccessToApisAllowed": false,
+        "createVipServersAllowed": false,
+        "universeAvatarType": "MorphToR15",
+        "genre": "All",
+        "genre_l1": "Survival",
+        "genre_l2": "1 vs All",
+        "untranslated_genre_l1": "survival",
+        "isAllGenre": true,
+        "isFavoritedByUser": false,
+        "favoritedCount": 388265,
+        "canonicalUrlPath": "/games/107048881548426/100-MURDERER",
+        "isContentRestricted": false,
+        "isOfficiallyLicensed": false,
+        "isCommunityLicensed": false
+      },
+      "votes": {
+        "id": 10776415800,
+        "upVotes": 15816,
+        "downVotes": 471
+      },
+      "history_retrieval": {
+        "at": "2026-12-10T08:47:12+00:00",
+        "error": null
+      }
+    },
+    "10777351303": {
+      "meta": {
+        "id": 10777351303,
+        "rootPlaceId": 121981314916974,
+        "name": "Realistic Train Crashing [NEW]",
+        "description": "🚂 Welcome to Realistic Train Crashing! 🚂\n\n💥 Crash trains with realistic physics\n🔩 Watch them bend, break and fall apart\n🚄 Drive steam, diesel and high-speed trains\n🔓 Unlock bigger and faster trains\n👥 Crash with your friends\n\n👍 Like & Favorite for more updates!",
+        "sourceName": null,
+        "sourceDescription": null,
+        "creator": {
+          "id": 1017435729,
+          "name": "Crash Lab",
+          "type": "Group",
+          "isRNVAccount": false,
+          "hasVerifiedBadge": false
+        },
+        "price": null,
+        "allowedGearGenres": [
+          "All"
+        ],
+        "allowedGearCategories": [],
+        "isGenreEnforced": false,
+        "copyingAllowed": false,
+        "playing": 3672,
+        "visits": 1972078,
+        "maxPlayers": 4,
+        "created": "2026-11-17T14:32:26.152Z",
+        "updated": "2026-12-05T23:43:27.261Z",
+        "studioAccessToApisAllowed": false,
+        "createVipServersAllowed": false,
+        "universeAvatarType": "MorphToR15",
+        "genre": "All",
+        "genre_l1": "Simulation",
+        "genre_l2": "Physics Sim",
+        "untranslated_genre_l1": "simulation",
+        "isAllGenre": true,
+        "isFavoritedByUser": false,
+        "favoritedCount": 9527,
+        "canonicalUrlPath": "/games/121981314916974/Realistic-Train-Crashing",
+        "isContentRestricted": false,
+        "isOfficiallyLicensed": false,
+        "isCommunityLicensed": false
+      },
+      "votes": {
+        "id": 10777351303,
+        "upVotes": 1408,
+        "downVotes": 446
+      },
+      "history_retrieval": {
+        "at": "2026-12-10T08:47:14+00:00",
+        "error": null
+      }
+    }
+  },
+  "errors": []
+}

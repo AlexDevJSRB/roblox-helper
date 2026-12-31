@@ -1,0 +1,119 @@
+[00:00] How much money do Roblox developers actually make?
+[00:05] In this video, we will be comparing the monetization of my games from 100 ccu to 500 to 1000, 2.5, 5, and then finally 10,000 ccu.
+[00:19] All the stats in my game are real or in this video are going to be real,
+[00:24] and my goal for this video is to motivate new developers to make that game and to show that you can actually make money from Roblox.
+[00:33] So let's get right into it.
+[00:35] 100 ccu, I call this stage one test idea.
+[00:40] Your game should be one week old around this time and it should have 60% sponsored ads and 40% homeworks.
+[00:48] And now if you guys notice, obviously, a 100 ccu game doesn't make that much.
+[00:54] Only a thousand Roblox, which is roughly a dollar.
+[00:58] This is because your audience is mostly sponsored ads, which is paid test traffic, and these players tend to not buy much from your game.
+[01:08] So the most important thing to do in this stage is to watch retention and help and to improve your play time before you start looking at Roblox and your monetization.
+[01:20] So moving on to the next stage, from 500 to 500 ccu, there's obviously a big increase in monetization.
+[01:28] So in this stage, the algorithm starts to notice your game should be three to four weeks old now and it should be 100% of homeworks.
+[01:37] So 50k Robux in three days is about $53, and that's pretty good money.
+[01:42] That's like a car payment and maybe your insurance as well.
+[01:45] So this is when you start making good money.
+[01:47] So now this game should be 100% homeworks, which means, you know, organic players should be coming in.
+[01:54] Homework follow because of engagement.
+[01:57] So having a good retention plus play time will dramatically help how many players you will get.
+[02:03] And in this stage, you should be cutting your ad spend and letting organic growth carry.
+[02:09] And you should be fixing any friction and looking at your funnels to see where players are leaving and how you can improve your game even more.
+[02:18] So now stage three monetize.
+[02:21] Now you monetize on purpose.
+[02:23] So 1000 ccu, your game is a month old.
+[02:26] You're making 52,000 Robux, which is about $182 every three days.
+[02:33] That's about two grand every month.
+[02:35] And now this is becoming passive income.
+[02:38] So when you're sleeping, you know, you're making money when you're awake, you're making money.
+[02:42] And you should be adding game passes like permanent perks, VIP, 2X, tools, especially if you own a table game like my game was.
+[02:52] These perks are super important.
+[02:54] And most importantly, dev products, repeatable buys, stuff that players can buy repeatedly, like trolling their friends.
+[03:02] That's like the biggest thing in this one.
+[03:05] So let's move on.
+[03:08] Next, we have 2.5 thousand ccu.
+[03:12] Now your game should be about 1.5 months old.
+[03:16] My game had medium monetization, so I made sure to put that down here because I've seen games with 2.5k ccu making like a million Robux.
+[03:23] That's the extreme end.
+[03:24] But you know, I'm trying to get like this is just my experience of how much money I was making.
+[03:29] So this isn't like how much a 2.5k ccu game makes always.
+[03:33] There's lower than this and there's also way higher.
+[03:36] So I just want you guys to keep that in mind when you're watching this video.
+[03:40] So my game was making about 100k Robux or 98k every three days, which is about three hundred seventy dollars.
+[03:47] And now this is where it starts getting crazy and where you can make crazy money from Roblox.
+[03:53] So it was the same monetization, but you know, revenue grew with players with 2.5x players.
+[03:59] We were making about 2.5x now.
+[04:01] And now all you need to do for the game is regular weekly updates to keep the momentum.
+[04:06] And you should be testing prices of your game passes now to see how expensive you can make them and for players to still buy them.
+[04:14] That's super important.
+[04:15] And obviously a clear shop UI equals players can actually find.
+[04:20] So that's, you know, common sense.
+[04:22] Now moving on to the next 5k ccu.
+[04:26] Now this is stage five and you should be adding repeatable revenue.
+[04:31] So in this stage, personally, I added four new developer products at this stage.
+[04:37] And as you can see, my revenue was two hundred fifty thousand Robux every three days, which is absolutely insane.
+[04:45] That's almost 10k a month if you multiply that times 10 because this is based off three days.
+[04:50] That's a crazy amount of money.
+[04:53] And, you know, I added game passes, added more dev products, and I also added limited items that players could buy.
+[05:01] And only like five hundred of them were in my game and these sold crazy fast.
+[05:06] But my mistake was I added too many pop ups and that really hurt player retention.
+[05:11] So the biggest thing here is to like, you know, try to max out a model, but don't harass the player with pop ups because players do not like that crap.
+[05:20] And then finally move it on to the 10k ccu.
+[05:24] This is when, you know, your game has made it into the algorithm.
+[05:28] It's a top two hundred fifty game.
+[05:30] It's making five hundred twenty eight thousand Robux.
+[05:34] I was making this for a period of time.
+[05:36] That was crazy.
+[05:37] And that's about two thousand dollars every day days, which is about 20k a month just from a 10k ccu game, which is crazy.
+[05:45] So at this stage, you should be protecting your attention.
+[05:49] You know, make sure players are returning and are still playing the game.
+[05:53] You know, the performance and stability should matter the most.
+[05:57] Players should not be lagging.
+[05:58] They should have high FPS.
+[06:00] The game should be like a lag list and you should be reinvesting your Robux into updates.
+[06:06] That's super important.
+[06:08] And you should be polishing every part of the player screen to make it super high quality.
+[06:13] So and this is to come in two months where you should have your peak ccu.
+[06:18] And yeah, moving on.
+[06:20] Now, this is the important stuff.
+[06:22] How you can make your money.
+[06:24] So game passes for developer products.
+[06:27] Game passes are just one time purchases.
+[06:30] Permanent perks like VIP 2x and tools.
+[06:34] They're easy early on, but value is capped per player.
+[06:39] So these won't make you the most money.
+[06:41] The money makers like 85% of your revenue will come from developer products where players can buy again and again.
+[06:49] Stuff like currency boost and skips are super good for developer monetization and it scales more with engaged players.
+[06:59] So engaged players will spend like 500 Robux individually.
+[07:03] And that will help you think a lot and make sure your shop UI is very clear.
+[07:08] So players know what the developer products do.
+[07:11] Moving on to how do I start?
+[07:14] Now that you guys watch this video, you guys are probably super curious on how to start.
+[07:18] So the first step is to get Cloud AI and connect it with Forged UI.
+[07:24] Now, guys, I am sponsored by Forged UI, but Cloud itself is a good coder, but it can't make builds, models and images, especially images.
+[07:34] It can't make any of that.
+[07:37] Forged UI can make super high quality builds, models and images.
+[07:42] If you're trying to make a game similar to Steal an Egg or Throw Food for Animals,
+[07:47] use Forged UI because it is familiar with Robux concepts and trends.
+[07:53] And this will deliver the highest quality possible in a very short amount of time.
+[07:59] It's worth it because it will make all the assets in your game look like a front page game from day one.
+[08:07] It will take more time for gameplay and less time pushing pixels.
+[08:11] So you can really work on polishing the game and not constantly reprompting the AI to make the models perfect.
+[08:18] Because if you do that to Cloud, it won't make models perfect.
+[08:22] But Forged makes them like all you need really for a really polished and flowy game.
+[08:28] So yeah, it pairs with Cloud code plus visuals and one workflow.
+[08:33] So it's just a really good MCP you can add to your game and it will make wonders for your quality.
+[08:41] So if you're serious about making Robux games with AI, don't limit yourself to what a coding assistant can do like Cloud.
+[08:49] I've linked Forged UI in this description.
+[08:52] Now I'm going to show you exactly how to use it to build your first game in my next video.
+[08:59] So the key takeaways.
+[09:01] Use ads to test home recs to grow.
+[09:05] Policy retention and play time before trying to max out revenue.
+[09:11] Add game passes early.
+[09:13] And then add dev products to really scale your monetization when your game starts getting thousands of CCU.
+[09:20] And add UI buttons on their screen because it multiplies every Robux you get.
+[09:27] So the next step for you is to pick one takeaway and apply it to your game.
+[09:33] I'd say this one is the most important adding UI because obviously you're trying to make as much money from your game.
+[09:40] So if you guys enjoyed the video, let me know what other content you guys want me to do.
+[09:46] Please like and subscribe.
+[09:48] Thank you guys for watching.

@@ -1,0 +1,7 @@
+[00:00:00] Today I'm making a Roblox game with one prompt.
+[00:00:02] So first, I'm going on this website called Reblox to see what's blowing up,
+[00:00:05] and I can create a game prompt from here.
+[00:00:07] So I take that game prompt, and I just copied it to Claude that's connected to Roblox.
+[00:00:11] I ran the prompt and this is the game.
+[00:00:12] Because I want to check it out, it's called Carva Pumpkin.
+[00:00:14] It's gonna be in my bio, and let me know if it's good.

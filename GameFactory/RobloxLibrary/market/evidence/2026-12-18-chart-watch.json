@@ -1,0 +1,434 @@
+{
+  "timestamp": "2026-12-18T10:01:52+00:00",
+  "selection": [],
+  "games": {
+    "10787667405": {
+      "meta": {
+        "id": 10787667405,
+        "rootPlaceId": 132335197074703,
+        "name": "Giftsplosion",
+        "description": "Give gifts. Get gifts. Open them all together.\n\nGiftsplosion is back! From December 17–31, Roblox HQ needs help sending out a mountain of end-of-year gifts. Pitch in by wrapping gifts for other players, and they’ll wrap gifts for you.\n\nHOW IT WORKS\n🎁 Once a day, pick up a mystery avatar item to wrap at Roblox HQ\n🎀 Decorate your gift with a unique choice of paper, ribbon and toppers\n📦 Send it off at the shipping chute and receive a gift from the gift stack every day\n🗺️ Explore the regions around HQ for wrapping materials and play featured games to earn special decor. Special decor you earn through partner games also grants bonus avatar items\n🗓️ Hang on to all of your gifts until the next Unwrapping Day\n\nUNWRAPPING DAYS\nEveryone opens all of their gifts together on Dec 21, Dec 26 and Dec 31. Every gift holds a free avatar item.\n\nCome back every day to give more gifts, get more gifts and grow your pile. See you at each Unwrapping Day!",
+        "sourceName": null,
+        "sourceDescription": null,
+        "creator": {
+          "id": 4111519,
+          "name": "Roblox Presents",
+          "type": "Group",
+          "isRNVAccount": false,
+          "hasVerifiedBadge": true
+        },
+        "price": null,
+        "allowedGearGenres": [
+          "All"
+        ],
+        "allowedGearCategories": [],
+        "isGenreEnforced": false,
+        "copyingAllowed": false,
+        "playing": 31250,
+        "visits": 13530620,
+        "maxPlayers": 30,
+        "created": "2026-12-14T21:07:46.163Z",
+        "updated": "2026-12-18T02:02:42.473Z",
+        "studioAccessToApisAllowed": false,
+        "createVipServersAllowed": false,
+        "universeAvatarType": "MorphToR15",
+        "genre": "All",
+        "genre_l1": "Entertainment",
+        "genre_l2": "Showcase & Hub",
+        "untranslated_genre_l1": "entertainment",
+        "isAllGenre": true,
+        "isFavoritedByUser": false,
+        "favoritedCount": 37201,
+        "canonicalUrlPath": "/games/132335197074703/Giftsplosion",
+        "isContentRestricted": false,
+        "isOfficiallyLicensed": false,
+        "isCommunityLicensed": false
+      },
+      "votes": {
+        "id": 10787667405,
+        "upVotes": 15415,
+        "downVotes": 6114
+      },
+      "history_retrieval": {
+        "at": "2026-12-18T10:01:59+00:00",
+        "error": null
+      }
+    },
+    "10781159079": {
+      "meta": {
+        "id": 10781159079,
+        "rootPlaceId": 100439867534934,
+        "name": "Siren Head: INVASION",
+        "description": "SIREN HEAD\n\nThree nights ago, something fell from the sky over the hills outside Ashford County.\n\nIt is taller than the buildings, it imitates what it hears, and it is listening for you. Survival depends on staying out of its sight.\n\nChoose your role:\n\nSurvivor: No weapons. Hide and move carefully.\n\nMilitary: Rifles, armoured vehicles and air support. Kill it.\n\nSiren Head: Take control of the thing everyone is running from.\n\nFeatures:\nEarn weapons from supply crates\nDeploy in the Humvee, JLTV, Hawkei and Terradyne Gurkha\nAdvance through ranks in every class\nIncreased XP during the night\nTrigger tornadoes, missile strikes and earthquakes\nDaily rewards and missions\nDeploy alongside your squad\n\nThis game is inspired by Siren Head, a monster created by Trevor Henderson.",
+        "sourceName": null,
+        "sourceDescription": null,
+        "creator": {
+          "id": 126535656,
+          "name": "Dark x Clofe",
+          "type": "Group",
+          "isRNVAccount": false,
+          "hasVerifiedBadge": false
+        },
+        "price": null,
+        "allowedGearGenres": [
+          "All"
+        ],
+        "allowedGearCategories": [],
+        "isGenreEnforced": false,
+        "copyingAllowed": false,
+        "playing": 27279,
+        "visits": 3440272,
+        "maxPlayers": 80,
+        "created": "2026-12-04T21:02:06.462Z",
+        "updated": "2026-12-18T09:24:28.41Z",
+        "studioAccessToApisAllowed": false,
+        "createVipServersAllowed": false,
+        "universeAvatarType": "MorphToR15",
+        "genre": "All",
+        "genre_l1": "Action",
+        "genre_l2": "Open World Action",
+        "untranslated_genre_l1": "action",
+        "isAllGenre": true,
+        "isFavoritedByUser": false,
+        "favoritedCount": 239642,
+        "canonicalUrlPath": "/games/100439867534934/Siren-Head-INVASION",
+        "isContentRestricted": false,
+        "isOfficiallyLicensed": false,
+        "isCommunityLicensed": false
+      },
+      "votes": {
+        "id": 10781159079,
+        "upVotes": 2318,
+        "downVotes": 477
+      },
+      "history_retrieval": {
+        "at": "2026-12-18T10:02:02+00:00",
+        "error": null
+      }
+    },
+    "10780237328": {
+      "meta": {
+        "id": 10780237328,
+        "rootPlaceId": 97517793711454,
+        "name": "[RELEASE] Reverse Tower Defense",
+        "description": "You've defended the base a thousand times. Now it's your turn to destroy it.\n\nIn Reverse TD, the towers are the enemy. Build your squad, send your units down the path and take down the Main Base before your energy runs out.\n\n⚔️ Collect and upgrade lots of unique units\n🗺️ Conquer maps with rising difficulty\n🌳 Unlock powerful upgrades in the Skill Tree\n🏆 Earn titles and climb the leaderboards\n🤝 Team up with friends and invade together\n🔍 Discover secrets hidden around the lobby\n\n💰 Join the ・Void Squad・ group for +20% Gold from completion rewards!\n\nThe towers have had it easy for too long. 💀",
+        "sourceName": null,
+        "sourceDescription": null,
+        "creator": {
+          "id": 14061029,
+          "name": "・Void Squad・",
+          "type": "Group",
+          "isRNVAccount": false,
+          "hasVerifiedBadge": false
+        },
+        "price": null,
+        "allowedGearGenres": [
+          "All"
+        ],
+        "allowedGearCategories": [],
+        "isGenreEnforced": false,
+        "copyingAllowed": false,
+        "playing": 22787,
+        "visits": 6674860,
+        "maxPlayers": 30,
+        "created": "2026-12-01T17:50:04.892Z",
+        "updated": "2026-12-18T09:40:10.544Z",
+        "studioAccessToApisAllowed": false,
+        "createVipServersAllowed": false,
+        "universeAvatarType": "MorphToR15",
+        "genre": "All",
+        "genre_l1": "Strategy",
+        "genre_l2": "",
+        "untranslated_genre_l1": "strategy",
+        "isAllGenre": true,
+        "isFavoritedByUser": false,
+        "favoritedCount": 25900,
+        "canonicalUrlPath": "/games/97517793711454/Reverse-Tower-Defense",
+        "isContentRestricted": false,
+        "isOfficiallyLicensed": false,
+        "isCommunityLicensed": false
+      },
+      "votes": {
+        "id": 10780237328,
+        "upVotes": 8326,
+        "downVotes": 785
+      },
+      "history_retrieval": {
+        "at": "2026-12-18T10:02:06+00:00",
+        "error": null
+      }
+    },
+    "10291735332": {
+      "meta": {
+        "id": 10291735332,
+        "rootPlaceId": 99713568470959,
+        "name": "Moped Drag [UPDATE 🏍️]",
+        "description": "MOPED DRAG\n\nVERSION : BETA\nJoin our Discord for sneak peeks, updates, and more codes!\n\nPC Controls:\nGear Up: E\nGear Down: Q\nFirst Person: V\nFree Look (First Person): B\nWheelie: T\nFly : F\nLights : L\nParking Brake: Left Shift\nFree Cam: Shift + P\n\nMobile players can use on-screen buttons for all actions.\nInspired by : The Ride",
+        "sourceName": null,
+        "sourceDescription": null,
+        "creator": {
+          "id": 979356871,
+          "name": "rxdgarageX",
+          "type": "Group",
+          "isRNVAccount": false,
+          "hasVerifiedBadge": true
+        },
+        "price": null,
+        "allowedGearGenres": [
+          "All"
+        ],
+        "allowedGearCategories": [],
+        "isGenreEnforced": false,
+        "copyingAllowed": false,
+        "playing": 14742,
+        "visits": 70441484,
+        "maxPlayers": 30,
+        "created": "2026-06-08T13:19:32.048Z",
+        "updated": "2026-12-17T11:58:42.093Z",
+        "studioAccessToApisAllowed": false,
+        "createVipServersAllowed": false,
+        "universeAvatarType": "MorphToR15",
+        "genre": "All",
+        "genre_l1": "Simulation",
+        "genre_l2": "Vehicle Sim",
+        "untranslated_genre_l1": "simulation",
+        "isAllGenre": true,
+        "isFavoritedByUser": false,
+        "favoritedCount": 76501,
+        "canonicalUrlPath": "/games/99713568470959/Moped-Drag",
+        "isContentRestricted": false,
+        "isOfficiallyLicensed": false,
+        "isCommunityLicensed": false
+      },
+      "votes": {
+        "id": 10291735332,
+        "upVotes": 29401,
+        "downVotes": 1053
+      },
+      "history_retrieval": {
+        "at": "2026-12-18T10:02:11+00:00",
+        "error": null
+      }
+    },
+    "10780711325": {
+      "meta": {
+        "id": 10780711325,
+        "rootPlaceId": 127201779012941,
+        "name": "Bike Engine [NEW]",
+        "description": "🏍️ Experience realistic soft-body motorcycle physics like never before! Push your bike to its limits, perform insane stunts and crash into anything. Watch your motorcycle dynamically bend, deform and tear apart with every impact.\n\n🎁 Use code \"BIKER\" for a free reward!\n\nFEATURES:\n• Realistic soft-body physics and dynamic destruction.\n• Unique engine sounds, weight and handling for every motorcycle.\n• Realistic suspension, traction, drifting and tyre marks.\n• Detailed crashes with bending frames, deforming wheels and detachable parts.\n• Perform wheelies, jumps and extreme stunts.\n• Place obstacles, experiment with physics and create your own crash scenarios.\n• Rewind your crashes and enjoy the destruction with friends in private servers.\n\nHow far can you push your bike before it completely falls apart?\n\n👍 Like and favourite the game to support future updates!\n\nTags: Motorcycle, Motorbike, Dirt Bike, Bike, Softbody, Flexbody, Destruction, Physics, Beam, Crash, Simulator, Realis",
+        "sourceName": null,
+        "sourceDescription": null,
+        "creator": {
+          "id": 242451192,
+          "name": "BikeNG",
+          "type": "Group",
+          "isRNVAccount": false,
+          "hasVerifiedBadge": false
+        },
+        "price": null,
+        "allowedGearGenres": [
+          "All"
+        ],
+        "allowedGearCategories": [],
+        "isGenreEnforced": false,
+        "copyingAllowed": false,
+        "playing": 12357,
+        "visits": 23010338,
+        "maxPlayers": 8,
+        "created": "2026-12-03T09:45:52.842Z",
+        "updated": "2026-12-17T22:28:44.807Z",
+        "studioAccessToApisAllowed": false,
+        "createVipServersAllowed": false,
+        "universeAvatarType": "MorphToR15",
+        "genre": "All",
+        "genre_l1": "Simulation",
+        "genre_l2": "Vehicle Sim",
+        "untranslated_genre_l1": "simulation",
+        "isAllGenre": true,
+        "isFavoritedByUser": false,
+        "favoritedCount": 252322,
+        "canonicalUrlPath": "/games/127201779012941/Bike-Engine",
+        "isContentRestricted": false,
+        "isOfficiallyLicensed": false,
+        "isCommunityLicensed": false
+      },
+      "votes": {
+        "id": 10780711325,
+        "upVotes": 6112,
+        "downVotes": 1805
+      },
+      "history_retrieval": {
+        "at": "2026-12-18T10:02:15+00:00",
+        "error": null
+      }
+    },
+    "10778675848": {
+      "meta": {
+        "id": 10778675848,
+        "rootPlaceId": 135410206508285,
+        "name": "🚂 The Last Train [Anomaly]",
+        "description": "🚫 DO NOT stop the train!\n\n🚂 Build and upgrade your train with friends through the Wild West.\n👀 Check tickets, spot strange passengers, and decide who stays aboard.\n🔥 Keep the furnace burning and fight off the creatures hunting you.\n🌅 Can your crew make it to the last station?",
+        "sourceName": null,
+        "sourceDescription": null,
+        "creator": {
+          "id": 252627266,
+          "name": "TRAINWRECK COWBOYS",
+          "type": "Group",
+          "isRNVAccount": false,
+          "hasVerifiedBadge": false
+        },
+        "price": null,
+        "allowedGearGenres": [
+          "All"
+        ],
+        "allowedGearCategories": [],
+        "isGenreEnforced": false,
+        "copyingAllowed": false,
+        "playing": 15043,
+        "visits": 2463891,
+        "maxPlayers": 16,
+        "created": "2026-11-23T15:01:53.213Z",
+        "updated": "2026-12-17T03:25:14.306Z",
+        "studioAccessToApisAllowed": false,
+        "createVipServersAllowed": false,
+        "universeAvatarType": "MorphToR15",
+        "genre": "All",
+        "genre_l1": "Survival",
+        "genre_l2": "",
+        "untranslated_genre_l1": "survival",
+        "isAllGenre": true,
+        "isFavoritedByUser": false,
+        "favoritedCount": 58393,
+        "canonicalUrlPath": "/games/135410206508285/The-Last-Train",
+        "isContentRestricted": false,
+        "isOfficiallyLicensed": false,
+        "isCommunityLicensed": false
+      },
+      "votes": {
+        "id": 10778675848,
+        "upVotes": 510,
+        "downVotes": 181
+      },
+      "history_retrieval": {
+        "at": "2026-12-18T10:02:17+00:00",
+        "error": null
+      }
+    },
+    "10774764208": {
+      "meta": {
+        "id": 10774764208,
+        "rootPlaceId": 127888232241302,
+        "name": "Anime Pixel Legends",
+        "description": "⚔️ ANIME PIXEL LEGENDS ⚔️\nSummon anime-inspired pixel heroes, build your dream team and fight through the story, raids and endless waves!\n\n⭐ 90+ heroes, from Rare all the way up to Secret and Divine\n🔥 Awaken them, gear them up and roll crests\n🐉 Team up for raid bosses, up to ABYSS difficulty\n🌍 A global World Boss that every server fights together\n💀 Boss Rush, Elemental Rush, a secret boss and Infinite Mode\n🛡️ Guilds with a guild boss, weekly quests and a guild shop\n🐾 Hatch pets and Beast Eggs, and hunt for shinies\n💰 Trade with friends or sell in the Auction House\n🥊 Challenge other players to live duels\n🎮 Auto or manual battles: fire your ultimates yourself\n💤 Earn rewards even while you're offline\n\n🆕 UPDATE 3 IS LIVE! Full update log below\n\n💬 Codes, updates and bug reports: link in the Social Links below\n👍 Like and ⭐ favorite to support the game. More heroes and updates are on the way!",
+        "sourceName": null,
+        "sourceDescription": null,
+        "creator": {
+          "id": 52278791,
+          "name": "FairsGames",
+          "type": "Group",
+          "isRNVAccount": false,
+          "hasVerifiedBadge": false
+        },
+        "price": null,
+        "allowedGearGenres": [
+          "All"
+        ],
+        "allowedGearCategories": [],
+        "isGenreEnforced": false,
+        "copyingAllowed": false,
+        "playing": 925581,
+        "visits": 228060051,
+        "maxPlayers": 24,
+        "created": "2026-11-05T05:55:17.95Z",
+        "updated": "2026-12-17T09:09:52.333Z",
+        "studioAccessToApisAllowed": false,
+        "createVipServersAllowed": false,
+        "universeAvatarType": "MorphToR15",
+        "genre": "All",
+        "genre_l1": "RPG",
+        "genre_l2": "Turn-based RPG",
+        "untranslated_genre_l1": "rpg",
+        "isAllGenre": true,
+        "isFavoritedByUser": false,
+        "favoritedCount": 149430,
+        "canonicalUrlPath": "/games/127888232241302/Anime-Pixel-Legends",
+        "isContentRestricted": false,
+        "isOfficiallyLicensed": false,
+        "isCommunityLicensed": false
+      },
+      "votes": {
+        "id": 10774764208,
+        "upVotes": 179498,
+        "downVotes": 13146
+      },
+      "history_retrieval": {
+        "at": "2026-12-18T10:02:20+00:00",
+        "error": null
+      }
+    },
+    "10777975337": {
+      "meta": {
+        "id": 10777975337,
+        "rootPlaceId": 89144409092527,
+        "name": "Cross Country 🚗 [Road Trip]",
+        "description": "Your town is gone. Mom's house is on the other side of the country.\n\nGet in the station wagon with up to three friends and drive west. Stop for gas, food and parts, patch up the car when it breaks down, and deal with the zombies that get in the way.\n\nGood luck. \n\nJoin our community for codes!",
+        "sourceName": null,
+        "sourceDescription": null,
+        "creator": {
+          "id": 5630835,
+          "name": "Albie's Arcade",
+          "type": "Group",
+          "isRNVAccount": false,
+          "hasVerifiedBadge": true
+        },
+        "price": null,
+        "allowedGearGenres": [
+          "All"
+        ],
+        "allowedGearCategories": [],
+        "isGenreEnforced": false,
+        "copyingAllowed": false,
+        "playing": 17152,
+        "visits": 21888355,
+        "maxPlayers": 16,
+        "created": "2026-11-20T08:36:24.416Z",
+        "updated": "2026-12-16T19:51:02.531Z",
+        "studioAccessToApisAllowed": false,
+        "createVipServersAllowed": false,
+        "universeAvatarType": "MorphToR15",
+        "genre": "All",
+        "genre_l1": "Adventure",
+        "genre_l2": "",
+        "untranslated_genre_l1": "adventure",
+        "isAllGenre": true,
+        "isFavoritedByUser": false,
+        "favoritedCount": 66337,
+        "canonicalUrlPath": "/games/89144409092527/Cross-Country",
+        "isContentRestricted": false,
+        "isOfficiallyLicensed": false,
+        "isCommunityLicensed": false
+      },
+      "votes": {
+        "id": 10777975337,
+        "upVotes": 5035,
+        "downVotes": 1048
+      },
+      "history_retrieval": {
+        "at": "2026-12-18T10:02:33+00:00",
+        "error": null
+      }
+    },
+    "10779094138": {
+      "votes": {
+        "id": 10779094138,
+        "upVotes": 7285,
+        "downVotes": 1056
+      },
+      "history_retrieval": {
+        "at": "2026-12-18T10:02:35+00:00",
+        "error": null
+      }
+    }
+  },
+  "errors": []
+}

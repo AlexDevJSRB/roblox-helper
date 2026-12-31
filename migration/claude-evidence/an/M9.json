@@ -1,0 +1,1345 @@
+{
+ "date": "2026-12-07",
+ "keywords": {
+  "strength simulator": {
+   "roblox": {
+    "found": 40,
+    "strong": 0,
+    "young_strong": 0,
+    "verdict": "пусто",
+    "direct": [],
+    "other": [
+     {
+      "name": "❄️ Technical Ragdoll MMA 🥊",
+      "universe": 10772689425,
+      "place": 100580661895757,
+      "playing": 6070,
+      "votes": 14649,
+      "like": 73,
+      "age_d": 44,
+      "visits": 43070158,
+      "url": "https://www.roblox.com/games/100580661895757",
+      "fake": false
+     },
+     {
+      "name": "Gym Star Simulator 💪",
+      "universe": 6443367640,
+      "place": 70906625936847,
+      "playing": 5887,
+      "votes": 282774,
+      "like": 92,
+      "age_d": 839,
+      "visits": 751160364,
+      "url": "https://www.roblox.com/games/70906625936847",
+      "fake": false
+     }
+    ],
+    "top": []
+   },
+   "steam": {
+    "found": 707,
+    "strong": 5,
+    "strong_recent": 4,
+    "upcoming": 2,
+    "verdict": "забито (+старые хиты)",
+    "top": [
+     {
+      "name": "Kenshi",
+      "reviews": 49338,
+      "positive": 95,
+      "release": "Dec 6, 2018",
+      "released": true,
+      "recent": false,
+      "url": "https://store.steampowered.com/app/233860/"
+     },
+     {
+      "name": "RoadCraft",
+      "reviews": 7058,
+      "positive": 71,
+      "release": "May 20, 2025",
+      "released": true,
+      "recent": true,
+      "url": "https://store.steampowered.com/app/2104890/"
+     },
+     {
+      "name": "Casualties: Unknown",
+      "reviews": 6719,
+      "positive": 98,
+      "release": "Nov 9, 2026",
+      "released": true,
+      "recent": true,
+      "url": "https://store.steampowered.com/app/4576490/"
+     },
+     {
+      "name": "Casualties: Unknown Demo",
+      "reviews": 5164,
+      "positive": 95,
+      "release": "Apr 20, 2026",
+      "released": true,
+      "recent": true,
+      "url": "https://store.steampowered.com/app/4576510/"
+     },
+     {
+      "name": "Re2 I Rise Alone",
+      "reviews": 2729,
+      "positive": 95,
+      "release": "Nov 13, 2026",
+      "released": true,
+      "recent": true,
+      "url": "https://store.steampowered.com/app/3816120/"
+     },
+     {
+      "name": "Prison Escape Simulator: Dig Out",
+      "reviews": 996,
+      "positive": 82,
+      "release": "Jul 25, 2025",
+      "released": true,
+      "recent": true,
+      "url": "https://store.steampowered.com/app/3672720/"
+     },
+     {
+      "name": "GORN 2",
+      "reviews": 689,
+      "positive": 86,
+      "release": "Apr 17, 2025",
+      "released": true,
+      "recent": true,
+      "url": "https://store.steampowered.com/app/3391450/"
+     },
+     {
+      "name": "Bandit Simulator TD",
+      "reviews": 580,
+      "positive": 69,
+      "release": "Oct 11, 2026",
+      "released": true,
+      "recent": true,
+      "url": "https://store.steampowered.com/app/4267800/"
+     }
+    ]
+   },
+   "crazygames": {
+    "found": 60,
+    "matching": 0,
+    "strong": 0,
+    "verdict": "пусто",
+    "top": [
+     {
+      "name": "Supermarket Simulator: Store Manager",
+      "rating": 8.4,
+      "votes": 957079,
+      "mobile": true,
+      "url": "https://www.crazygames.com/game/supermarket-simulator-cashier-game",
+      "match": false
+     },
+     {
+      "name": "Stone Grass: Mowing Simulator",
+      "rating": 9.1,
+      "votes": 470138,
+      "mobile": true,
+      "url": "https://www.crazygames.com/game/stone-grass-mowing-simulator",
+      "match": false
+     },
+     {
+      "name": "Obby: Gym Simulator, Escape",
+      "rating": 8.7,
+      "votes": 112589,
+      "mobile": true,
+      "url": "https://www.crazygames.com/game/obby-gym-simulator-escape",
+      "match": false
+     },
+     {
+      "name": "Truck Simulator: European Roads",
+      "rating": 8.7,
+      "votes": 100514,
+      "mobile": true,
+      "url": "https://www.crazygames.com/game/truck-simulator-european-roads",
+      "match": false
+     },
+     {
+      "name": "Grand Action Simulator: New York",
+      "rating": 9,
+      "votes": 89805,
+      "mobile": false,
+      "url": "https://www.crazygames.com/game/grand-action-simulator-new-york-car-gang",
+      "match": false
+     },
+     {
+      "name": "Airplane Flight Pilot Simulator",
+      "rating": 8.4,
+      "votes": 69812,
+      "mobile": true,
+      "url": "https://www.crazygames.com/game/airplane-flight-pilot-simulator",
+      "match": false
+     },
+     {
+      "name": "Case Simulator: Cars",
+      "rating": 8.8,
+      "votes": 54547,
+      "mobile": true,
+      "url": "https://www.crazygames.com/game/case-simulator-cars",
+      "match": false
+     },
+     {
+      "name": "Grand Vegas Police Simulator",
+      "rating": 8.7,
+      "votes": 22047,
+      "mobile": true,
+      "url": "https://www.crazygames.com/game/grand-vegas-police-simulator",
+      "match": false
+     }
+    ]
+   },
+   "playgama": {
+    "found": 0,
+    "verdict": "пусто",
+    "top": []
+   }
+  },
+  "+1 strength": {
+   "roblox": {
+    "found": 40,
+    "strong": 0,
+    "young_strong": 0,
+    "verdict": "пусто",
+    "direct": [
+     {
+      "name": "+1 Strength for Eggs",
+      "universe": 10766138478,
+      "place": 98610101874791,
+      "playing": 229,
+      "votes": 29526,
+      "like": 97,
+      "age_d": 86,
+      "visits": 29587586,
+      "url": "https://www.roblox.com/games/98610101874791",
+      "fake": false
+     },
+     {
+      "name": "[💪] +1 Strength Per Click",
+      "universe": 10098095975,
+      "place": 120766736586332,
+      "playing": 228,
+      "votes": 189521,
+      "like": 99,
+      "age_d": 222,
+      "visits": 33267444,
+      "url": "https://www.roblox.com/games/120766736586332",
+      "fake": false
+     },
+     {
+      "name": "+1 Strength to Grow Your Arm!",
+      "universe": 10310999762,
+      "place": 86259628805375,
+      "playing": 226,
+      "votes": 50598,
+      "like": 96,
+      "age_d": 178,
+      "visits": 39849149,
+      "url": "https://www.roblox.com/games/86259628805375",
+      "fake": false
+     },
+     {
+      "name": "Every Click +1 Strength 💪",
+      "universe": 6756738846,
+      "place": 77261596213273,
+      "playing": 129,
+      "votes": 36447,
+      "like": 94,
+      "age_d": 764,
+      "visits": 54262623,
+      "url": "https://www.roblox.com/games/77261596213273",
+      "fake": false
+     },
+     {
+      "name": "+1 Strength Troll Run 💪",
+      "universe": 10079449680,
+      "place": 127043931326847,
+      "playing": 98,
+      "votes": 1180,
+      "like": 77,
+      "age_d": 226,
+      "visits": 885748,
+      "url": "https://www.roblox.com/games/127043931326847",
+      "fake": false
+     },
+     {
+      "name": "+1 Strength to Escape 💪",
+      "universe": 10044664735,
+      "place": 138078880987602,
+      "playing": 82,
+      "votes": 18391,
+      "like": 86,
+      "age_d": 234,
+      "visits": 35354363,
+      "url": "https://www.roblox.com/games/138078880987602",
+      "fake": false
+     },
+     {
+      "name": "+1 Strength Troll Obby 💪",
+      "universe": 9606896356,
+      "place": 124046895032817,
+      "playing": 54,
+      "votes": 133786,
+      "like": 95,
+      "age_d": 318,
+      "visits": 24311708,
+      "url": "https://www.roblox.com/games/124046895032817",
+      "fake": false
+     },
+     {
+      "name": "+1 Strength For Treasure",
+      "universe": 10769419063,
+      "place": 115815659326208,
+      "playing": 45,
+      "votes": 89,
+      "like": 81,
+      "age_d": 64,
+      "visits": 61266,
+      "url": "https://www.roblox.com/games/115815659326208",
+      "fake": false
+     },
+     {
+      "name": "Every Second You Get +1 Strength",
+      "universe": 4274526478,
+      "place": 12114396495,
+      "playing": 32,
+      "votes": 37428,
+      "like": 92,
+      "age_d": 1427,
+      "visits": 63040736,
+      "url": "https://www.roblox.com/games/12114396495",
+      "fake": false
+     },
+     {
+      "name": "+1 Strength SCP Maze",
+      "universe": 10766782736,
+      "place": 121789598811318,
+      "playing": 19,
+      "votes": 164,
+      "like": 80,
+      "age_d": 81,
+      "visits": 848479,
+      "url": "https://www.roblox.com/games/121789598811318",
+      "fake": false
+     },
+     {
+      "name": "+1 Strength for Treasure",
+      "universe": 10396401430,
+      "place": 100806408945271,
+      "playing": 14,
+      "votes": 831,
+      "like": 89,
+      "age_d": 164,
+      "visits": 2120833,
+      "url": "https://www.roblox.com/games/100806408945271",
+      "fake": false
+     },
+     {
+      "name": "+1 Strength Per Click 💪",
+      "universe": 10010446639,
+      "place": 93229894079432,
+      "playing": 3,
+      "votes": 3952,
+      "like": 94,
+      "age_d": 242,
+      "visits": 5113827,
+      "url": "https://www.roblox.com/games/93229894079432",
+      "fake": false
+     },
+     {
+      "name": "+1 Strength Destruction 💪",
+      "universe": 10595753415,
+      "place": 124354712536135,
+      "playing": 2,
+      "votes": 1101,
+      "like": 83,
+      "age_d": 130,
+      "visits": 1937017,
+      "url": "https://www.roblox.com/games/124354712536135",
+      "fake": false
+     },
+     {
+      "name": "+1 Strength to Pull",
+      "universe": 10747257567,
+      "place": 130165876299806,
+      "playing": 0,
+      "votes": 2368,
+      "like": 97,
+      "age_d": 109,
+      "visits": 235320,
+      "url": "https://www.roblox.com/games/130165876299806",
+      "fake": false
+     }
+    ],
+    "other": [
+     {
+      "name": "Gym Star Simulator 💪",
+      "universe": 6443367640,
+      "place": 70906625936847,
+      "playing": 5887,
+      "votes": 282774,
+      "like": 92,
+      "age_d": 839,
+      "visits": 751160715,
+      "url": "https://www.roblox.com/games/70906625936847",
+      "fake": false
+     },
+     {
+      "name": "[W3] +1 Scary Evolution",
+      "universe": 10773964844,
+      "place": 99932265350241,
+      "playing": 5055,
+      "votes": 4928,
+      "like": 83,
+      "age_d": 37,
+      "visits": 12390417,
+      "url": "https://www.roblox.com/games/99932265350241",
+      "fake": false
+     }
+    ],
+    "top": [
+     {
+      "name": "+1 Strength for Eggs",
+      "universe": 10766138478,
+      "place": 98610101874791,
+      "playing": 229,
+      "votes": 29526,
+      "like": 97,
+      "age_d": 86,
+      "visits": 29587586,
+      "url": "https://www.roblox.com/games/98610101874791",
+      "fake": false
+     },
+     {
+      "name": "[💪] +1 Strength Per Click",
+      "universe": 10098095975,
+      "place": 120766736586332,
+      "playing": 228,
+      "votes": 189521,
+      "like": 99,
+      "age_d": 222,
+      "visits": 33267444,
+      "url": "https://www.roblox.com/games/120766736586332",
+      "fake": false
+     },
+     {
+      "name": "+1 Strength to Grow Your Arm!",
+      "universe": 10310999762,
+      "place": 86259628805375,
+      "playing": 226,
+      "votes": 50598,
+      "like": 96,
+      "age_d": 178,
+      "visits": 39849149,
+      "url": "https://www.roblox.com/games/86259628805375",
+      "fake": false
+     },
+     {
+      "name": "Every Click +1 Strength 💪",
+      "universe": 6756738846,
+      "place": 77261596213273,
+      "playing": 129,
+      "votes": 36447,
+      "like": 94,
+      "age_d": 764,
+      "visits": 54262623,
+      "url": "https://www.roblox.com/games/77261596213273",
+      "fake": false
+     },
+     {
+      "name": "+1 Strength Troll Run 💪",
+      "universe": 10079449680,
+      "place": 127043931326847,
+      "playing": 98,
+      "votes": 1180,
+      "like": 77,
+      "age_d": 226,
+      "visits": 885748,
+      "url": "https://www.roblox.com/games/127043931326847",
+      "fake": false
+     },
+     {
+      "name": "+1 Strength to Escape 💪",
+      "universe": 10044664735,
+      "place": 138078880987602,
+      "playing": 82,
+      "votes": 18391,
+      "like": 86,
+      "age_d": 234,
+      "visits": 35354363,
+      "url": "https://www.roblox.com/games/138078880987602",
+      "fake": false
+     },
+     {
+      "name": "+1 Strength Troll Obby 💪",
+      "universe": 9606896356,
+      "place": 124046895032817,
+      "playing": 54,
+      "votes": 133786,
+      "like": 95,
+      "age_d": 318,
+      "visits": 24311708,
+      "url": "https://www.roblox.com/games/124046895032817",
+      "fake": false
+     },
+     {
+      "name": "+1 Strength For Treasure",
+      "universe": 10769419063,
+      "place": 115815659326208,
+      "playing": 45,
+      "votes": 89,
+      "like": 81,
+      "age_d": 64,
+      "visits": 61266,
+      "url": "https://www.roblox.com/games/115815659326208",
+      "fake": false
+     }
+    ]
+   },
+   "steam": {
+    "found": 1604,
+    "strong": 10,
+    "strong_recent": 3,
+    "upcoming": 1,
+    "verdict": "забито (+старые хиты)",
+    "top": [
+     {
+      "name": "Deep Rock Galactic",
+      "reviews": 172901,
+      "positive": 97,
+      "release": "May 13, 2020",
+      "released": true,
+      "recent": false,
+      "url": "https://store.steampowered.com/app/548430/"
+     },
+     {
+      "name": "Aimlabs",
+      "reviews": 67230,
+      "positive": 90,
+      "release": "Jun 16, 2023",
+      "released": true,
+      "recent": false,
+      "url": "https://store.steampowered.com/app/714010/"
+     },
+     {
+      "name": "V Rising",
+      "reviews": 55401,
+      "positive": 90,
+      "release": "May 8, 2024",
+      "released": true,
+      "recent": false,
+      "url": "https://store.steampowered.com/app/1604030/"
+     },
+     {
+      "name": "Marvel's Spider-Man 2",
+      "reviews": 19675,
+      "positive": 84,
+      "release": "Jan 30, 2025",
+      "released": true,
+      "recent": true,
+      "url": "https://store.steampowered.com/app/2651280/"
+     },
+     {
+      "name": "MY HERO ULTRA RUMBLE",
+      "reviews": 13940,
+      "positive": 67,
+      "release": "Sep 28, 2023",
+      "released": true,
+      "recent": false,
+      "url": "https://store.steampowered.com/app/1607250/"
+     },
+     {
+      "name": "Wizard101",
+      "reviews": 8888,
+      "positive": 83,
+      "release": "Sep 6, 2018",
+      "released": true,
+      "recent": false,
+      "url": "https://store.steampowered.com/app/799960/"
+     },
+     {
+      "name": "Cassette Beasts",
+      "reviews": 6367,
+      "positive": 95,
+      "release": "Apr 26, 2023",
+      "released": true,
+      "recent": false,
+      "url": "https://store.steampowered.com/app/1321440/"
+     },
+     {
+      "name": "Tape to Tape",
+      "reviews": 4527,
+      "positive": 92,
+      "release": "Oct 23, 2026",
+      "released": true,
+      "recent": true,
+      "url": "https://store.steampowered.com/app/1566200/"
+     }
+    ]
+   },
+   "crazygames": {
+    "found": 1,
+    "matching": 0,
+    "strong": 0,
+    "verdict": "пусто",
+    "top": [
+     {
+      "name": "Stronghold Dude",
+      "rating": 9.3,
+      "votes": 22342,
+      "mobile": false,
+      "url": "https://www.crazygames.com/game/stronghold-dude",
+      "match": false
+     }
+    ]
+   },
+   "playgama": {
+    "found": 2,
+    "verdict": "пусто",
+    "top": [
+     {
+      "name": "1-strength-for-escape",
+      "url": "https://playgama.com/game/1-strength-for-escape"
+     },
+     {
+      "name": "throw-a-seed-1-strength-online",
+      "url": "https://playgama.com/game/throw-a-seed-1-strength-online"
+     }
+    ]
+   }
+  },
+  "shadow army": {
+   "roblox": {
+    "found": 40,
+    "strong": 0,
+    "young_strong": 0,
+    "verdict": "пусто",
+    "direct": [
+     {
+      "name": "+1 Shadow Army",
+      "universe": 10773842965,
+      "place": 136585124998723,
+      "playing": 1032,
+      "votes": 10997,
+      "like": 94,
+      "age_d": 38,
+      "visits": 2341553,
+      "url": "https://www.roblox.com/games/136585124998723",
+      "fake": false
+     },
+     {
+      "name": "Raise Your Shadow Army [W7 Update]",
+      "universe": 10169128378,
+      "place": 112965229701442,
+      "playing": 1,
+      "votes": 25133,
+      "like": 95,
+      "age_d": 206,
+      "visits": 1398937,
+      "url": "https://www.roblox.com/games/112965229701442",
+      "fake": false
+     },
+     {
+      "name": "[⚔️] Shadow Army Tycoon",
+      "universe": 204532,
+      "place": 107364,
+      "playing": 1,
+      "votes": 7418,
+      "like": 94,
+      "age_d": 7060,
+      "visits": 1138549,
+      "url": "https://www.roblox.com/games/107364",
+      "fake": false
+     }
+    ],
+    "other": [
+     {
+      "name": "[🛡️CLANS] Voxel Wars",
+      "universe": 10773416193,
+      "place": 78884249003161,
+      "playing": 18537,
+      "votes": 67853,
+      "like": 82,
+      "age_d": 40,
+      "visits": 53944056,
+      "url": "https://www.roblox.com/games/78884249003161",
+      "fake": false
+     },
+     {
+      "name": "Animal Hospital (Anomaly) 🧪",
+      "universe": 10148749921,
+      "place": 78515283254292,
+      "playing": 11230,
+      "votes": 1472351,
+      "like": 93,
+      "age_d": 211,
+      "visits": 2562247200,
+      "url": "https://www.roblox.com/games/78515283254292",
+      "fake": false
+     },
+     {
+      "name": "[🌍W5] +1 Jutsu Evolution",
+      "universe": 10772942575,
+      "place": 74346700213676,
+      "playing": 6396,
+      "votes": 7793,
+      "like": 96,
+      "age_d": 43,
+      "visits": 8873295,
+      "url": "https://www.roblox.com/games/74346700213676",
+      "fake": false
+     },
+     {
+      "name": "Summon a Pet Army 🐲",
+      "universe": 10772133952,
+      "place": 89695026030574,
+      "playing": 5402,
+      "votes": 18370,
+      "like": 89,
+      "age_d": 48,
+      "visits": 11447604,
+      "url": "https://www.roblox.com/games/89695026030574",
+      "fake": false
+     }
+    ],
+    "top": [
+     {
+      "name": "+1 Shadow Army",
+      "universe": 10773842965,
+      "place": 136585124998723,
+      "playing": 1032,
+      "votes": 10997,
+      "like": 94,
+      "age_d": 38,
+      "visits": 2341553,
+      "url": "https://www.roblox.com/games/136585124998723",
+      "fake": false
+     },
+     {
+      "name": "Raise Your Shadow Army [W7 Update]",
+      "universe": 10169128378,
+      "place": 112965229701442,
+      "playing": 1,
+      "votes": 25133,
+      "like": 95,
+      "age_d": 206,
+      "visits": 1398937,
+      "url": "https://www.roblox.com/games/112965229701442",
+      "fake": false
+     },
+     {
+      "name": "[⚔️] Shadow Army Tycoon",
+      "universe": 204532,
+      "place": 107364,
+      "playing": 1,
+      "votes": 7418,
+      "like": 94,
+      "age_d": 7060,
+      "visits": 1138549,
+      "url": "https://www.roblox.com/games/107364",
+      "fake": false
+     }
+    ]
+   },
+   "steam": {
+    "found": 500,
+    "strong": 13,
+    "strong_recent": 3,
+    "upcoming": 9,
+    "verdict": "забито (+старые хиты)",
+    "top": [
+     {
+      "name": "Secret of Nox",
+      "reviews": 153981,
+      "positive": 90,
+      "release": "March 2027",
+      "released": false,
+      "recent": false,
+      "url": "https://store.steampowered.com/app/5580030/"
+     },
+     {
+      "name": "METAL GEAR SOLID V: THE PHANTOM PAIN",
+      "reviews": 42740,
+      "positive": 91,
+      "release": "Sep 1, 2015",
+      "released": true,
+      "recent": false,
+      "url": "https://store.steampowered.com/app/287700/"
+     },
+     {
+      "name": "Middle-earth™: Shadow of War™",
+      "reviews": 37324,
+      "positive": 88,
+      "release": "Oct 9, 2017",
+      "released": true,
+      "recent": false,
+      "url": "https://store.steampowered.com/app/356190/"
+     },
+     {
+      "name": "Marvel’s Spider-Man: Miles Morales",
+      "reviews": 21753,
+      "positive": 93,
+      "release": "Nov 18, 2022",
+      "released": true,
+      "recent": false,
+      "url": "https://store.steampowered.com/app/1817190/"
+     },
+     {
+      "name": "Age of Mythology: Extended Edition",
+      "reviews": 14270,
+      "positive": 91,
+      "release": "May 8, 2014",
+      "released": true,
+      "recent": false,
+      "url": "https://store.steampowered.com/app/266840/"
+     },
+     {
+      "name": "Bellwright",
+      "reviews": 10681,
+      "positive": 79,
+      "release": "Apr 23, 2024",
+      "released": true,
+      "recent": false,
+      "url": "https://store.steampowered.com/app/1812450/"
+     },
+     {
+      "name": "Tempest Rising",
+      "reviews": 5484,
+      "positive": 87,
+      "release": "Apr 24, 2025",
+      "released": true,
+      "recent": true,
+      "url": "https://store.steampowered.com/app/1486920/"
+     },
+     {
+      "name": "Aragami",
+      "reviews": 4521,
+      "positive": 89,
+      "release": "Oct 4, 2016",
+      "released": true,
+      "recent": false,
+      "url": "https://store.steampowered.com/app/280160/"
+     }
+    ]
+   },
+   "crazygames": {
+    "found": 65,
+    "matching": 0,
+    "strong": 0,
+    "verdict": "пусто",
+    "top": [
+     {
+      "name": "Shadow Ninja Revenge",
+      "rating": 9.2,
+      "votes": 89385,
+      "mobile": false,
+      "url": "https://www.crazygames.com/game/shadow-ninja-revenge",
+      "match": false
+     },
+     {
+      "name": "Samurai's Shadow",
+      "rating": 9.5,
+      "votes": 68732,
+      "mobile": false,
+      "url": "https://www.crazygames.com/game/samurai-s-shadow-qtn",
+      "match": false
+     },
+     {
+      "name": "Epic Army Clash",
+      "rating": 9.3,
+      "votes": 51349,
+      "mobile": true,
+      "url": "https://www.crazygames.com/game/epic-army-clash-jyr",
+      "match": false
+     },
+     {
+      "name": "Shadow Bullet",
+      "rating": 8.8,
+      "votes": 37345,
+      "mobile": true,
+      "url": "https://www.crazygames.com/game/shadow-bullet",
+      "match": false
+     },
+     {
+      "name": "Lethal Sniper 3D: Army Soldier",
+      "rating": 9,
+      "votes": 12099,
+      "mobile": false,
+      "url": "https://www.crazygames.com/game/lethal-sniper-3d-army-soldier",
+      "match": false
+     },
+     {
+      "name": "Shadow Knights",
+      "rating": 8.7,
+      "votes": 4259,
+      "mobile": false,
+      "url": "https://www.crazygames.com/game/shadow-knights-kbg",
+      "match": false
+     },
+     {
+      "name": "Sword Master: Shadow Hunter",
+      "rating": 9.2,
+      "votes": 2264,
+      "mobile": false,
+      "url": "https://www.crazygames.com/game/sword-master-shadow-hunter",
+      "match": false
+     },
+     {
+      "name": "Shadow Survivors",
+      "rating": 9.2,
+      "votes": 1473,
+      "mobile": true,
+      "url": "https://www.crazygames.com/game/shadow-survivors",
+      "match": false
+     }
+    ]
+   },
+   "playgama": {
+    "found": 0,
+    "verdict": "пусто",
+    "top": []
+   }
+  },
+  "arise": {
+   "roblox": {
+    "found": 40,
+    "strong": 0,
+    "young_strong": 0,
+    "verdict": "пусто",
+    "direct": [
+     {
+      "name": "[HEAVEN 😇] ARISE CROSSOVER",
+      "universe": 7074860883,
+      "place": 87039211657390,
+      "playing": 2717,
+      "votes": 1338424,
+      "like": 97,
+      "age_d": 694,
+      "visits": 1019944589,
+      "url": "https://www.roblox.com/games/87039211657390",
+      "fake": false
+     },
+     {
+      "name": "[❄️] +1 Arise a Shadow",
+      "universe": 10773315952,
+      "place": 100162630501347,
+      "playing": 2074,
+      "votes": 5789,
+      "like": 94,
+      "age_d": 41,
+      "visits": 3858100,
+      "url": "https://www.roblox.com/games/100162630501347",
+      "fake": false
+     },
+     {
+      "name": "🦅Arise-Shadow-Hunt🦅 🎃[12.03 Update]🎃",
+      "universe": 7661221876,
+      "place": 115317601829407,
+      "playing": 134,
+      "votes": 67772,
+      "like": 91,
+      "age_d": 578,
+      "visits": 21549382,
+      "url": "https://www.roblox.com/games/115317601829407",
+      "fake": false
+     },
+     {
+      "name": "[⚔️ Hunters] Arise Ragnarok",
+      "universe": 8974769492,
+      "place": 137700422270232,
+      "playing": 28,
+      "votes": 86464,
+      "like": 95,
+      "age_d": 415,
+      "visits": 20788476,
+      "url": "https://www.roblox.com/games/137700422270232",
+      "fake": false
+     },
+     {
+      "name": "[UPD]+1 Arise Evolution",
+      "universe": 10777466694,
+      "place": 78376441793413,
+      "playing": 11,
+      "votes": 27,
+      "like": 89,
+      "age_d": 19,
+      "visits": 11390,
+      "url": "https://www.roblox.com/games/78376441793413",
+      "fake": false
+     },
+     {
+      "name": "[🎅] Arise Shadows ",
+      "universe": 10768522184,
+      "place": 134563097817671,
+      "playing": 8,
+      "votes": 1280,
+      "like": 86,
+      "age_d": 70,
+      "visits": 941287,
+      "url": "https://www.roblox.com/games/134563097817671",
+      "fake": false
+     },
+     {
+      "name": "[UPD 🔥] Arise Army Tycoon🗡️",
+      "universe": 7811316908,
+      "place": 94282122066477,
+      "playing": 4,
+      "votes": 64500,
+      "like": 95,
+      "age_d": 555,
+      "visits": 7594554,
+      "url": "https://www.roblox.com/games/94282122066477",
+      "fake": false
+     },
+     {
+      "name": "[🌍W2]+1 Arise Evolution",
+      "universe": 10770853037,
+      "place": 85103457321110,
+      "playing": 2,
+      "votes": 10,
+      "like": 90,
+      "age_d": 54,
+      "visits": 8445,
+      "url": "https://www.roblox.com/games/85103457321110",
+      "fake": false
+     },
+     {
+      "name": "[NEW] Arise Army Tycoon",
+      "universe": 10772096622,
+      "place": 90364347453466,
+      "playing": 0,
+      "votes": 72,
+      "like": 82,
+      "age_d": 48,
+      "visits": 17218,
+      "url": "https://www.roblox.com/games/90364347453466",
+      "fake": false
+     },
+     {
+      "name": "+1 Arise",
+      "universe": 10775560071,
+      "place": 90617191418789,
+      "playing": 0,
+      "votes": 20,
+      "like": 65,
+      "age_d": 28,
+      "visits": 10991,
+      "url": "https://www.roblox.com/games/90617191418789",
+      "fake": false
+     },
+     {
+      "name": "+1 Arise a Zombie",
+      "universe": 10769199135,
+      "place": 94997472086158,
+      "playing": 0,
+      "votes": 28,
+      "like": 57,
+      "age_d": 65,
+      "visits": 12995,
+      "url": "https://www.roblox.com/games/94997472086158",
+      "fake": false
+     }
+    ],
+    "other": [
+     {
+      "name": "Blox Fruits",
+      "universe": 994732206,
+      "place": 2753915549,
+      "playing": 282279,
+      "votes": 14039624,
+      "like": 92,
+      "age_d": 2882,
+      "visits": 65905381217,
+      "url": "https://www.roblox.com/games/2753915549",
+      "fake": false
+     },
+     {
+      "name": "The Forge [SKILLS]",
+      "universe": 7671049560,
+      "place": 76558904092080,
+      "playing": 17261,
+      "votes": 1693900,
+      "like": 94,
+      "age_d": 576,
+      "visits": 1074074995,
+      "url": "https://www.roblox.com/games/76558904092080",
+      "fake": false
+     },
+     {
+      "name": "+1 Speed Keyboard Escape | Candy & Chocolate",
+      "universe": 9584852943,
+      "place": 95082159892680,
+      "playing": 12293,
+      "votes": 10504470,
+      "like": 97,
+      "age_d": 323,
+      "visits": 6781611373,
+      "url": "https://www.roblox.com/games/95082159892680",
+      "fake": false
+     },
+     {
+      "name": "[Update 1⚡] Vox Seas",
+      "universe": 7174773198,
+      "place": 104067066727140,
+      "playing": 9845,
+      "votes": 228300,
+      "like": 93,
+      "age_d": 675,
+      "visits": 48301219,
+      "url": "https://www.roblox.com/games/104067066727140",
+      "fake": false
+     },
+     {
+      "name": "[🌍W5] +1 Jutsu Evolution",
+      "universe": 10772942575,
+      "place": 74346700213676,
+      "playing": 6396,
+      "votes": 7793,
+      "like": 96,
+      "age_d": 43,
+      "visits": 8873424,
+      "url": "https://www.roblox.com/games/74346700213676",
+      "fake": false
+     }
+    ],
+    "top": [
+     {
+      "name": "[HEAVEN 😇] ARISE CROSSOVER",
+      "universe": 7074860883,
+      "place": 87039211657390,
+      "playing": 2717,
+      "votes": 1338424,
+      "like": 97,
+      "age_d": 694,
+      "visits": 1019944589,
+      "url": "https://www.roblox.com/games/87039211657390",
+      "fake": false
+     },
+     {
+      "name": "[❄️] +1 Arise a Shadow",
+      "universe": 10773315952,
+      "place": 100162630501347,
+      "playing": 2074,
+      "votes": 5789,
+      "like": 94,
+      "age_d": 41,
+      "visits": 3858100,
+      "url": "https://www.roblox.com/games/100162630501347",
+      "fake": false
+     },
+     {
+      "name": "🦅Arise-Shadow-Hunt🦅 🎃[12.03 Update]🎃",
+      "universe": 7661221876,
+      "place": 115317601829407,
+      "playing": 134,
+      "votes": 67772,
+      "like": 91,
+      "age_d": 578,
+      "visits": 21549382,
+      "url": "https://www.roblox.com/games/115317601829407",
+      "fake": false
+     },
+     {
+      "name": "[⚔️ Hunters] Arise Ragnarok",
+      "universe": 8974769492,
+      "place": 137700422270232,
+      "playing": 28,
+      "votes": 86464,
+      "like": 95,
+      "age_d": 415,
+      "visits": 20788476,
+      "url": "https://www.roblox.com/games/137700422270232",
+      "fake": false
+     },
+     {
+      "name": "[UPD]+1 Arise Evolution",
+      "universe": 10777466694,
+      "place": 78376441793413,
+      "playing": 11,
+      "votes": 27,
+      "like": 89,
+      "age_d": 19,
+      "visits": 11390,
+      "url": "https://www.roblox.com/games/78376441793413",
+      "fake": false
+     },
+     {
+      "name": "[🎅] Arise Shadows ",
+      "universe": 10768522184,
+      "place": 134563097817671,
+      "playing": 8,
+      "votes": 1280,
+      "like": 86,
+      "age_d": 70,
+      "visits": 941287,
+      "url": "https://www.roblox.com/games/134563097817671",
+      "fake": false
+     },
+     {
+      "name": "[UPD 🔥] Arise Army Tycoon🗡️",
+      "universe": 7811316908,
+      "place": 94282122066477,
+      "playing": 4,
+      "votes": 64500,
+      "like": 95,
+      "age_d": 555,
+      "visits": 7594554,
+      "url": "https://www.roblox.com/games/94282122066477",
+      "fake": false
+     },
+     {
+      "name": "[🌍W2]+1 Arise Evolution",
+      "universe": 10770853037,
+      "place": 85103457321110,
+      "playing": 2,
+      "votes": 10,
+      "like": 90,
+      "age_d": 54,
+      "visits": 8445,
+      "url": "https://www.roblox.com/games/85103457321110",
+      "fake": false
+     }
+    ]
+   },
+   "steam": {
+    "found": 904,
+    "strong": 2,
+    "strong_recent": 1,
+    "upcoming": 1,
+    "verdict": "лидер (+старые хиты)",
+    "top": [
+     {
+      "name": "Tales of ARISE",
+      "reviews": 11200,
+      "positive": 87,
+      "release": "Nov 8, 2023",
+      "released": true,
+      "recent": false,
+      "url": "https://store.steampowered.com/app/740130/"
+     },
+     {
+      "name": "Solo Leveling: ARISE OVERDRIVE",
+      "reviews": 3372,
+      "positive": 75,
+      "release": "Nov 24, 2025",
+      "released": true,
+      "recent": true,
+      "url": "https://store.steampowered.com/app/2373990/"
+     },
+     {
+      "name": "Arise: A Simple Story",
+      "reviews": 909,
+      "positive": 91,
+      "release": "Dec 3, 2020",
+      "released": true,
+      "recent": false,
+      "url": "https://store.steampowered.com/app/866140/"
+     },
+     {
+      "name": "Lumines Arise",
+      "reviews": 878,
+      "positive": 93,
+      "release": "Nov 11, 2025",
+      "released": true,
+      "recent": true,
+      "url": "https://store.steampowered.com/app/2370000/"
+     },
+     {
+      "name": "Tales of ARISE - Beyond the Dawn Expansion",
+      "reviews": 650,
+      "positive": 50,
+      "release": "Nov 8, 2023",
+      "released": true,
+      "recent": false,
+      "url": "https://store.steampowered.com/app/2391960/"
+     },
+     {
+      "name": "Tales of Justice Academy: Winds Arise",
+      "reviews": 495,
+      "positive": 71,
+      "release": "Apr 28, 2026",
+      "released": true,
+      "recent": true,
+      "url": "https://store.steampowered.com/app/3834880/"
+     },
+     {
+      "name": "Tales of ARISE - SAO Collaboration Pack",
+      "reviews": 99,
+      "positive": 54,
+      "release": "Oct 6, 2021",
+      "released": true,
+      "recent": false,
+      "url": "https://store.steampowered.com/app/1202061/"
+     },
+     {
+      "name": "Solo Leveling:ARISE OVERDRIVE - Deluxe Edition",
+      "reviews": 73,
+      "positive": 71,
+      "release": "Nov 24, 2025",
+      "released": true,
+      "recent": true,
+      "url": "https://store.steampowered.com/app/3638570/"
+     }
+    ]
+   },
+   "crazygames": {
+    "found": 5,
+    "matching": 0,
+    "strong": 0,
+    "verdict": "пусто",
+    "top": [
+     {
+      "name": "Rise Hero",
+      "rating": 9.3,
+      "votes": 24879,
+      "mobile": true,
+      "url": "https://www.crazygames.com/game/risehero",
+      "match": false
+     },
+     {
+      "name": "Arsenal Online",
+      "rating": 8.6,
+      "votes": 20358,
+      "mobile": true,
+      "url": "https://www.crazygames.com/game/arsenal-online",
+      "match": false
+     },
+     {
+      "name": "Streamer Rise",
+      "rating": 9.3,
+      "votes": 4335,
+      "mobile": true,
+      "url": "https://www.crazygames.com/game/streamer-rise",
+      "match": false
+     },
+     {
+      "name": "Rise of the Blobs",
+      "rating": 9.1,
+      "votes": 3075,
+      "mobile": true,
+      "url": "https://www.crazygames.com/game/rise-of-the-blobs-ehk",
+      "match": false
+     },
+     {
+      "name": "Stick Arsenal",
+      "rating": 8.1,
+      "votes": 166,
+      "mobile": true,
+      "url": "https://www.crazygames.com/game/stick-arsenal-qqq",
+      "match": false
+     }
+    ]
+   },
+   "playgama": {
+    "found": 0,
+    "verdict": "пусто",
+    "top": []
+   }
+  }
+ },
+ "diagnosis": {
+  "code": "цепляет, не держит",
+  "gap": 0,
+  "text": "⚠️ визиты были, онлайн упал; без причины остаться повторим спад: +1 Strength to Grow Your Arm 226 онлайн, 96%, 39.8M визитов, 178 д; +1 Strength to Escape 💪 82 онлайн, 86%, 35.4M визитов, 234 д; [💪] +1 Strength Per Click 228 онлайн, 99%, 33.3M визитов, 222 д; +1 Strength for Eggs 229 онлайн, 97%, 29.6M визитов, 86 д"
+ }
+}

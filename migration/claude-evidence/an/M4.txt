@@ -1,0 +1,69 @@
+  ! https://apis.roblox.com/search-api/omni-search?searchQuery=decorate%20room&sessi: HTTP Error 429: Too Many Requests
+
+## «dorm»
+Roblox: лидер · найдено 40, по названию 1, сильных (≥5k онлайн) 1, из них моложе 90 д 1
+      5123 онлайн  79% из 4003 гол  3.71M визитов  20 д  Decorate a Dorm Room  https://www.roblox.com/games/96757543389071
+   другие названия (открой, нет ли прямого аналога): Brookhaven 🏡RP 376026; LifeTogether 🏠 RP 25212; Dubai 🏡 RP [WINTER! ❄️] 14850; DOORS 👁️ 13067; Dreamville 🏡 RP [Winter! ❄️] 12251; Skip School! 7107
+Steam: пусто · найдено 168, сильных (≥1000 отзывов) 0, из них за 2 года 0, не вышли 9
+       250 отз  92%  Dec 19, 2025  LOVEPICAL-POPPY!  https://store.steampowered.com/app/4041240/
+       214 отз  91%  Oct 14, 2021  Ninki Seiyuu: How to Make a Pop Voice Ac  https://store.steampowered.com/app/1777750/
+       199 отз  41%  Jun 18, 2020  The Sims™ 4 Discover University  https://store.steampowered.com/app/1235722/
+        52 отз  34%  Dec 15, 2023  Peeping Dorm Manager Soundtrack  https://store.steampowered.com/app/2714790/
+        25 отз  84%   Dec 4, 2026  University Architect  https://store.steampowered.com/app/5467360/
+CrazyGames: пусто · найдено 31, по названию 1, сильных (≥50k голосов) 0
+       3083 гол  8.5  Ghost Dorm  https://www.crazygames.com/game/ghost-dorm
+       9346 гол  8.3  (не по теме?) Domino Battle  https://www.crazygames.com/game/domino-battle
+       8224 гол  8.6  (не по теме?) Domino Duel  https://www.crazygames.com/game/domino-duel-uit
+       4472 гол  9.2  (не по теме?) Human Dominoes  https://www.crazygames.com/game/human-dominoes
+       2673 гол  8.5  (не по теме?) Social Solitaire  https://www.crazygames.com/game/social-solitaire
+Playgama: пусто · совпадений по названию 0: 
+
+## «decorate room»
+Roblox: нет данных · найдено 0, по названию 0, сильных (≥5k онлайн) 0, из них моложе 90 д 0
+Steam: пусто (+старые хиты) · найдено 1412, сильных (≥1000 отзывов) 2, из них за 2 года 0, не вышли 3
+      2810 отз  81%  Nov 24, 2017  The House of Da Vinci  https://store.steampowered.com/app/522470/
+      1400 отз  73%   Nov 3, 2022  Honey, I Joined a Cult  https://store.steampowered.com/app/841190/
+       548 отз  87%  Nov 24, 2026  PC Store Together  https://store.steampowered.com/app/4990940/
+       436 отз  96%   Nov 3, 2025  NoSlack Pets: Lo-Fi Paws  https://store.steampowered.com/app/3714370/
+       212 отз  80%  Oct 21, 2026  Dearbnb  https://store.steampowered.com/app/4338180/
+CrazyGames: пусто · найдено 62, по названию 0, сильных (≥50k голосов) 0
+     103549 гол  8.6  (не по теме?) Paint Room Escape  https://www.crazygames.com/game/paint-room-escape
+      70239 гол  8.7  (не по теме?) Daily Room Escape  https://www.crazygames.com/game/daily-room-escape
+      50211 гол  9.1  (не по теме?) Room Escape: Strange Case  https://www.crazygames.com/game/room-escape-strange-case
+      41316 гол  8.3  (не по теме?) Home Design: Decorate House  https://www.crazygames.com/game/home-design---decorate-house
+      38955 гол  8.7  (не по теме?) Escape Room: Strange Case 2  https://www.crazygames.com/game/escape-room-strange-case-2
+Playgama: пусто · совпадений по названию 0: 
+
+## «room design»
+Roblox: пусто · найдено 40, по названию 1, сильных (≥5k онлайн) 0, из них моложе 90 д 0
+       871 онлайн  93% из 7401 гол  2.24M визитов  42 д  Tiny Rooms: Design And Decorate  https://www.roblox.com/games/78052435188846
+   другие названия (открой, нет ли прямого аналога): 🌳 Build Outdoor Houses! 16173; Dubai 🏡 RP [WINTER! ❄️] 14755;  [🔨] Block Building Sandbox [P 12183; Decorate a Dorm Room 5092
+Steam: лидер (+старые хиты) · найдено 3689, сильных (≥1000 отзывов) 7, из них за 2 года 2, не вышли 3
+      6842 отз  82%  Mar 30, 2021  The Binding of Isaac: Repentance  https://store.steampowered.com/app/1426300/
+      4086 отз  94%  Oct 19, 2021  Dead Estate  https://store.steampowered.com/app/1484720/
+      3765 отз  91%  Oct 30, 2015  The Binding of Isaac: Afterbirth  https://store.steampowered.com/app/401920/
+      2122 отз  92%  Oct 27, 2025  Escape Simulator 2  https://store.steampowered.com/app/2879840/
+      1885 отз  72%   May 3, 2019  Never Split the Party  https://store.steampowered.com/app/711810/
+CrazyGames: пусто · найдено 1, по названию 1, сильных (≥50k голосов) 0
+        512 гол  9  Soo Match: Room Design  https://www.crazygames.com/game/soo-match-room-design
+Playgama: пусто · совпадений по названию 0: 
+
+## «design my room»
+Roblox: пусто · найдено 40, по названию 1, сильных (≥5k онлайн) 0, из них моложе 90 д 0
+       868 онлайн  93% из 7401 гол  2.24M визитов  42 д  Tiny Rooms: Design And Decorate  https://www.roblox.com/games/78052435188846
+   другие названия (открой, нет ли прямого аналога): 🌳 Build Outdoor Houses! 16163;  [🔨] Block Building Sandbox [P 12236; [🎨] Draw My Avatar 5255; Decorate a Dorm Room 5092
+Steam: лидер (+старые хиты) · найдено 6188, сильных (≥1000 отзывов) 2, из них за 2 года 1, не вышли 4
+      3150 отз  89%  Feb 20, 2023  My Dream Setup  https://store.steampowered.com/app/2200780/
+      1019 отз  95%  May 14, 2026  Hotel Architect  https://store.steampowered.com/app/1602000/
+       410 отз  59%  May 30, 2019  Home Planner - Design Room 3D - Pro  https://store.steampowered.com/app/1066110/
+       199 отз  94%   Dec 2, 2026  SEVEN DAYS: Strange Locked-Room Life  https://store.steampowered.com/app/4996610/
+        68 отз  82%  Aug 12, 2026  A Hole In My Room  https://store.steampowered.com/app/3331450/
+CrazyGames: пусто · найдено 2, по названию 2, сильных (≥50k голосов) 0
+      11750 гол  9.3  Roombox Design  https://www.crazygames.com/game/roombox-design
+        512 гол  9  Soo Match: Room Design  https://www.crazygames.com/game/soo-match-room-design
+Playgama: пусто · совпадений по названию 0: 
+
+## Диагноз Roblox: лидер (пробел +2)
+спрос доказан, нужен заметный твист: Decorate a Dorm Room 5123 онлайн, 79%, 3.7M визитов, 20 д
+
+→ /private/tmp/claude-501/s/379788167572/scratchpad/an/M4.json

@@ -1,0 +1,238 @@
+[00:00:00] It's almost 2024 and honestly, it has
+[00:00:03] never been easier to make a [ __ ] bag
+[00:00:06] off of Roblox. And bro, like this this
+[00:00:08] just shows it. [ __ ] pixel games,
+[00:00:11] okay? So today, we're going to be
+[00:00:13] talking about pixel games and how to
+[00:00:15] make these games cuz I have made pixel
+[00:00:18] games before this entire wave um of
+[00:00:20] pixel games came out. I know exactly um
+[00:00:23] how to make pixel games cuz they're so
+[00:00:26] easy. Pixel games are just pixel data.
+[00:00:29] They use a spreadsheet to show
+[00:00:31] animations. It's so simple. But before
+[00:00:33] we start, today's video is sponsored by
+[00:00:36] Forge GUI. Thank you Forge GUI for
+[00:00:38] sponsoring this video. Um if you don't
+[00:00:40] know what Forge GUI is, basically it is
+[00:00:42] a AI specifically trained for Roblox. So
+[00:00:45] yeah, make sure you guys check it out.
+[00:00:46] Link in the description. But yeah, let
+[00:00:48] me show you guys my game Anime Pixel
+[00:00:50] RNG. This was made back in October,
+[00:00:52] starting of November basically. But
+[00:00:55] yeah, I made this game because I seen
+[00:00:57] literally um Pixel lineage, which is
+[00:00:59] another pixel game. I was like, damn,
+[00:01:01] bro. Um maybe I should make a pixel
+[00:01:03] game. And that was basically the start
+[00:01:06] of the pixel wave. That's why there's so
+[00:01:08] many [ __ ] pixel games cuz whenever
+[00:01:10] someone sees, oh, this trend is popping
+[00:01:13] off, obviously more people are going to
+[00:01:15] be copying the exact same systems, the
+[00:01:18] exact same concept of just making
+[00:01:20] another pixel game, but implementing a
+[00:01:22] different system into it. But yeah, I'm
+[00:01:24] not going to actually go inside the game
+[00:01:26] and play it myself because I'm not
+[00:01:28] trying to waste your time. So I'm just
+[00:01:30] going to show you guys a clip of what my
+[00:01:32] anime pixel game looks like.
+[00:01:47] But yeah, as you guys can see in the
+[00:01:48] video, everything was just pixel art.
+[00:01:50] Every VFX, every animation, it was pixel
+[00:01:53] data, okay? So now I'm going to show you
+[00:01:55] guys exactly how to make something like
+[00:01:57] this. But yeah, here is the figma um for
+[00:01:59] my entire game. This is literally the
+[00:02:02] production of my game right here. This
+[00:02:04] and [ __ ] Claude. It is [ __ ]
+[00:02:07] insane. And I did use Figma because you
+[00:02:09] can mass produce the [ __ ] out of these
+[00:02:11] images. It's insane. I probably made all
+[00:02:14] these images in like 2 days. You can
+[00:02:17] mass produce, even generate like what,
+[00:02:20] 20 images at once with Figma. It's
+[00:02:22] genuinely insane. I knocked down like
+[00:02:25] over 500 characters in a single day.
+[00:02:28] It's It's so simple. So let me show you
+[00:02:30] guys how um how this actually works,
+[00:02:32] right? So look here, we have Usopp,
+[00:02:33] right? Usopp as a anime stickman. So
+[00:02:36] here's here's how it works. So you have
+[00:02:39] one character standing and it's it's
+[00:02:41] just the entire animation you want to
+[00:02:43] show in one single picture. So AI can
+[00:02:46] generate this entire thing as one
+[00:02:48] picture. And there you go. Your first
+[00:02:50] character [ __ ] done. Then when you
+[00:02:52] have your first character done and you
+[00:02:54] like the style of that um first
+[00:02:56] character, you repeat the exact same
+[00:02:58] [ __ ] process and you just literally
+[00:03:01] have to transfer it over to 500
+[00:03:03] different characters or whatever, okay?
+[00:03:05] You can use sub agents. I used up to 10
+[00:03:08] different sub agents to uh generate 10
+[00:03:10] different images at the same time. So I
+[00:03:13] mass produced all these images in a
+[00:03:15] single day. All right, let's actually
+[00:03:17] analyze this a bit more. So the first
+[00:03:19] line, this line right here where my
+[00:03:21] mouse is, right? This is the running
+[00:03:22] animation. So you have 1 2 3 4 four
+[00:03:26] frames for the running animation, right?
+[00:03:28] This we have the attacking animation. So
+[00:03:31] this entire line here is attacking. And
+[00:03:33] then you have the hitting animation of
+[00:03:35] the character getting hit and finally
+[00:03:38] the character getting um down and dying.
+[00:03:41] So this is the dying animation, right?
+[00:03:43] And these are really high quality pixel
+[00:03:45] art. You can make insane pixel art with
+[00:03:48] just Figma, ChatGPT. You can use
+[00:03:50] ChatGPT, but I would use Figma just
+[00:03:53] because of how [ __ ] fast and how much
+[00:03:55] you can produce. Cuz yes, you can use
+[00:03:57] ChatGPT for something like this, but
+[00:03:59] it's just going to take longer. I would
+[00:04:01] personally use Figma. So just [ __ ]
+[00:04:03] use Figma, please. Try it out. Um it's
+[00:04:06] 10 times faster. It's so much faster
+[00:04:08] than ChatGPT. I I tried it with ChatGPT.
+[00:04:12] I tried it with Figma, and Figma was the
+[00:04:14] one that worked out for me. So But
+[00:04:16] here's my other game, Dead Pixel, using
+[00:04:18] the exact same concept. This was
+[00:04:20] actually my first pixel game before the
+[00:04:22] anime pixel um RNG. This was made also
+[00:04:25] in October. So I literally mass produced
+[00:04:28] [ __ ] three different pixel games in a
+[00:04:29] week. But yeah, this game is basically
+[00:04:31] like a zombie wave game um where you
+[00:04:34] just, you know, go into a party with
+[00:04:37] different people and you can fight with
+[00:04:39] zombies and stuff.
+[00:04:40] And I had a lot of different classes
+[00:04:42] like necromancer, gunner, medic,
+[00:04:44] engineer, um berserker, paladin,
+[00:04:47] different classes like that. Yeah, but
+[00:04:49] it's basically like a zombie survival
+[00:04:51] game, right? And you might be wondering,
+[00:04:53] Chad, why did you keep this method? It's
+[00:04:55] because I low-key wanted to make pixel
+[00:04:57] games before um it started popping off,
+[00:05:00] but it's too late now. There's already
+[00:05:01] too many pixel games, so I'm just going
+[00:05:03] to [ __ ] leak the method. I don't
+[00:05:04] really give a [ __ ] anymore. But yeah,
+[00:05:06] this entire move set made with [ __ ]
+[00:05:08] Claude, made with [ __ ] um Figma, and
+[00:05:12] everything this game was just made with
+[00:05:13] complete AI.
+[00:05:15] Now, should you be making pixel games
+[00:05:17] and launching them in a week? Obviously
+[00:05:19] not, okay? You need to test your game.
+[00:05:21] You need to make sure there's no bugs.
+[00:05:23] You need to make sure it's fun. You need
+[00:05:25] to make sure the progression is good,
+[00:05:26] onboarding, everything like that still
+[00:05:28] does matter um especially for a game
+[00:05:31] like this because players do not get to
+[00:05:33] interact with the game. It's just UI and
+[00:05:36] [ __ ] pixels, right? They do not
+[00:05:38] actually get to um interact uh with this
+[00:05:41] game than like a 3D game where they can
+[00:05:43] [ __ ] walk around, you know, see
+[00:05:45] what's going on in the actual game.
+[00:05:47] With this stuff, you can't really do
+[00:05:48] that, right? So you have to really make
+[00:05:50] sure your game is actually playable. And
+[00:05:53] the reason why these two games failed
+[00:05:54] and flopped was because I didn't really
+[00:05:57] know [ __ ] back then. I was just trying
+[00:05:58] to get into um making games and stuff,
+[00:06:01] um especially with the new Claude Opus
+[00:06:03] 5.5. But yeah, this game flopped because
+[00:06:07] I didn't plan it out properly. The
+[00:06:08] different systems low-key sucked. And
+[00:06:10] the CTR, the thumbnails are dog [ __ ] It
+[00:06:13] was like 1.2%.
+[00:06:15] It will probably be higher now since the
+[00:06:16] pixel niche has been popping the [ __ ]
+[00:06:18] off. And if you just combine anime and
+[00:06:20] whatever system, new system, doesn't
+[00:06:23] matter, your game is automatically going
+[00:06:25] to [ __ ] pop off. And that's literally
+[00:06:27] the method, right? You search up 2D
+[00:06:28] games on your phone in the App Store,
+[00:06:30] you know, whatever phone you use, or
+[00:06:32] just, you know, different pixel games
+[00:06:34] you used to play as a kid. And I know a
+[00:06:35] lot of people played um Fireboy and
+[00:06:37] Watergirl back then, the two-player
+[00:06:39] obby. You can literally make that now in
+[00:06:41] Roblox. There is so many OG pixel games
+[00:06:45] that you can recreate in Roblox and pop
+[00:06:47] off. And that has been shown all over
+[00:06:49] Roblox. Anime Pixel Legends, they
+[00:06:51] created a anime game, a anime version of
+[00:06:55] just [ __ ] um what's it called? AFK
+[00:06:58] Arena on my phone. I used to play that
+[00:07:00] [ __ ] back in the days. They literally
+[00:07:02] just recreated a anime version. And
+[00:07:04] that's the thing with Roblox, right?
+[00:07:06] There is a infinite amount of ideas that
+[00:07:09] you can implement into Roblox that you
+[00:07:11] can't with other um platforms, okay?
+[00:07:13] Now, obviously with all this AI and how
+[00:07:16] saturated Roblox development right now,
+[00:07:18] um it's honestly just a battle of who is
+[00:07:21] smarter, who can implement systems that
+[00:07:24] are addicting and would actually make
+[00:07:26] players stay. The biggest problem on
+[00:07:28] Roblox has been solved, which is
+[00:07:30] literally developing the game. So now
+[00:07:32] what is restricting you from making
+[00:07:34] money is your brain, okay? You're not
+[00:07:36] smart enough to implement systems that
+[00:07:38] makes players stay, you know, that makes
+[00:07:40] players spend money, that makes players
+[00:07:42] want to come back to your game and play
+[00:07:44] your game, right? So don't go out
+[00:07:46] saying, oh, Roblox is so hard, it's so
+[00:07:48] saturated, that's why I'm not making
+[00:07:50] money, that's why my game is not popping
+[00:07:52] off. There's obviously certain systems
+[00:07:55] and metrics that Roblox look for. Like
+[00:07:56] I'm not scared to say it. My games
+[00:07:58] flopped because they were complete dog
+[00:08:00] [ __ ] Playing it now, they are dog [ __ ]
+[00:08:02] okay? As a player playing my game, I
+[00:08:06] feel like my game is dog [ __ ] And
+[00:08:08] that's exactly why my games didn't do
+[00:08:10] well, is because I didn't properly plan
+[00:08:12] out the game. And it's not just 2D games
+[00:08:15] AI is good at now, it's also Voxel
+[00:08:17] games. Voxel is basically pixel games
+[00:08:20] but 3D, right? For example, Survival
+[00:08:22] Cycle is completely made with Claude. If
+[00:08:24] you didn't know, this game popped off
+[00:08:26] pretty good because it was um Cyberpunk
+[00:08:29] and it was really a really good
+[00:08:31] Cyberpunk game, honestly. But as you can
+[00:08:33] see, the animations here, this is pixel.
+[00:08:35] This is pixel data. It's Voxel. It So
+[00:08:38] basically, it's just 3D pixel games. You
+[00:08:41] can make this with AI now. You can make
+[00:08:43] insane good games with AI. But yeah,
+[00:08:46] guys, that's all I really wanted to talk
+[00:08:47] about in this video, so go [ __ ] lock
+[00:08:50] in. Go lock in, make a bag, and I
+[00:08:52] believe in you guys. So yeah, and make
+[00:08:54] sure you guys join my Discord, um link
+[00:08:56] in the description and inside the
+[00:08:57] comments. I'm going to put it in the
+[00:08:58] comments. And yeah, I'll see you guys in
+[00:09:00] the next video. Bye-bye.

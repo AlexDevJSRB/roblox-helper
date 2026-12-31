@@ -1,0 +1,401 @@
+{
+  "checked_at": "2026-12-23T09:43:28+02:00",
+  "since": "2026-12-21",
+  "channels": [
+    {
+      "name": "Tizzy RBLX",
+      "id": "UCb0CbfnzYo6mLreJIXDxMtQ",
+      "feed": "https://www.youtube.com/feeds/videos.xml?channel_id=UCb0CbfnzYo6mLreJIXDxMtQ",
+      "error": "HTTP Error 503: Service Unavailable",
+      "videos": []
+    },
+    {
+      "name": "RapstrikeDev",
+      "id": "UCRxymGLB2pYoN4_l04ULnAQ",
+      "feed": "https://www.youtube.com/feeds/videos.xml?channel_id=UCRxymGLB2pYoN4_l04ULnAQ",
+      "error": "HTTP Error 503: Service Unavailable",
+      "videos": []
+    },
+    {
+      "name": "Bacondev12",
+      "id": "UCDb9oLw17YKFG8zK1QPlAyw",
+      "feed": "https://www.youtube.com/feeds/videos.xml?channel_id=UCDb9oLw17YKFG8zK1QPlAyw",
+      "error": "HTTP Error 503: Service Unavailable",
+      "videos": []
+    },
+    {
+      "name": "rasdevblox",
+      "id": "UC6PYu-QBpxJRr4si5LYgXbA",
+      "feed": "https://www.youtube.com/feeds/videos.xml?channel_id=UC6PYu-QBpxJRr4si5LYgXbA",
+      "error": "HTTP Error 503: Service Unavailable",
+      "videos": []
+    },
+    {
+      "name": "ItsTaptify",
+      "id": "UCNb_ad3Qpo1uKZp2ZwfPIrw",
+      "feed": "https://www.youtube.com/feeds/videos.xml?channel_id=UCNb_ad3Qpo1uKZp2ZwfPIrw",
+      "error": "HTTP Error 503: Service Unavailable",
+      "videos": []
+    },
+    {
+      "name": "Dev Deved",
+      "id": "UCn0pQZFzT5HK7ttiMKzU1Ng",
+      "feed": "https://www.youtube.com/feeds/videos.xml?channel_id=UCn0pQZFzT5HK7ttiMKzU1Ng",
+      "error": "HTTP Error 503: Service Unavailable",
+      "videos": []
+    },
+    {
+      "name": "MedoDeveloper",
+      "id": "UCe50kvdIEfKOhTykNr5STwg",
+      "feed": "https://www.youtube.com/feeds/videos.xml?channel_id=UCe50kvdIEfKOhTykNr5STwg",
+      "error": null,
+      "videos": [
+        {
+          "id": "lPxIFv1FgjI",
+          "title": "Someone Stole My Game...",
+          "published": "2026-12-20T14:00:21+02:00",
+          "url": "https://www.youtube.com/watch?v=lPxIFv1FgjI",
+          "transcript_in_cache": false
+        },
+        {
+          "id": "v5k23zbRJHs",
+          "title": "I Spent 1 Year Making Roblox Games, Here's How Much I Made",
+          "published": "2026-12-19T14:00:03+02:00",
+          "url": "https://www.youtube.com/watch?v=v5k23zbRJHs",
+          "transcript_in_cache": true
+        },
+        {
+          "id": "jHtehkAT2vo",
+          "title": "My Roblox Game Went VIRAL. Here's What It Made!",
+          "published": "2026-12-05T14:00:34+02:00",
+          "url": "https://www.youtube.com/watch?v=jHtehkAT2vo",
+          "transcript_in_cache": true
+        },
+        {
+          "id": "dt6BXC9FDYg",
+          "title": "I Made a 200,000 Robux Game!",
+          "published": "2026-11-21T14:00:00+02:00",
+          "url": "https://www.youtube.com/watch?v=dt6BXC9FDYg",
+          "transcript_in_cache": true
+        },
+        {
+          "id": "hL8-rUgtavQ",
+          "title": "Day 11 of scripting your funniest roblox ideas!",
+          "published": "2026-11-11T19:00:08+02:00",
+          "url": "https://www.youtube.com/watch?v=hL8-rUgtavQ",
+          "transcript_in_cache": true
+        },
+        {
+          "id": "KpvlZwCY7o4",
+          "title": "Day 10 of scripting your funniest roblox ideas!",
+          "published": "2026-11-10T19:00:04+02:00",
+          "url": "https://www.youtube.com/watch?v=KpvlZwCY7o4",
+          "transcript_in_cache": true
+        },
+        {
+          "id": "L6vyxwSN6q0",
+          "title": "Day 9 of scripting your funniest roblox ideas!",
+          "published": "2026-11-08T19:00:02+02:00",
+          "url": "https://www.youtube.com/watch?v=L6vyxwSN6q0",
+          "transcript_in_cache": true
+        },
+        {
+          "id": "wdGTD1c5xfs",
+          "title": "Day 8 of scripting your funniest roblox ideas!",
+          "published": "2026-11-07T21:00:36+02:00",
+          "url": "https://www.youtube.com/watch?v=wdGTD1c5xfs",
+          "transcript_in_cache": true
+        },
+        {
+          "id": "qTqc9OKNPJI",
+          "title": "Day 7 of scripting your funniest roblox ideas!",
+          "published": "2026-11-06T19:00:12+02:00",
+          "url": "https://www.youtube.com/watch?v=qTqc9OKNPJI",
+          "transcript_in_cache": true
+        },
+        {
+          "id": "Dc0xFEN71bg",
+          "title": "Day 6 of scripting your funniest roblox ideas!",
+          "published": "2026-11-05T19:00:35+02:00",
+          "url": "https://www.youtube.com/watch?v=Dc0xFEN71bg",
+          "transcript_in_cache": true
+        },
+        {
+          "id": "Iam358fG0-I",
+          "title": "I Made MURDER MYSTERY 2 in 24 HOURS! (For 10,000 Robux)",
+          "published": "2026-11-05T19:00:07+02:00",
+          "url": "https://www.youtube.com/watch?v=Iam358fG0-I",
+          "transcript_in_cache": true
+        },
+        {
+          "id": "6YG6a741PM8",
+          "title": "Day 5 of scripting your funniest roblox ideas!",
+          "published": "2026-11-04T19:00:36+02:00",
+          "url": "https://www.youtube.com/watch?v=6YG6a741PM8",
+          "transcript_in_cache": true
+        },
+        {
+          "id": "6p3E8jlhMu4",
+          "title": "Day 4 of scripting your funniest roblox ideas!",
+          "published": "2026-11-03T19:00:14+02:00",
+          "url": "https://www.youtube.com/watch?v=6p3E8jlhMu4",
+          "transcript_in_cache": true
+        },
+        {
+          "id": "pGoiXj06NeE",
+          "title": "Day 3 of scripting your funniest roblox ideas!",
+          "published": "2026-11-02T19:00:17+02:00",
+          "url": "https://www.youtube.com/watch?v=pGoiXj06NeE",
+          "transcript_in_cache": true
+        },
+        {
+          "id": "yu1t17DJZXA",
+          "title": "Day 2 of scripting your funniest roblox ideas!",
+          "published": "2026-11-01T19:00:18+02:00",
+          "url": "https://www.youtube.com/watch?v=yu1t17DJZXA",
+          "transcript_in_cache": true
+        }
+      ]
+    },
+    {
+      "name": "Seibo",
+      "id": "UCRfdZCt8XDXzM4HyeGNle1Q",
+      "feed": "https://www.youtube.com/feeds/videos.xml?channel_id=UCRfdZCt8XDXzM4HyeGNle1Q",
+      "error": "HTTP Error 503: Service Unavailable",
+      "videos": []
+    },
+    {
+      "name": "Alex Builds Games",
+      "id": "UCGSQ8A_CqesrMH0M9WDHwdw",
+      "feed": "https://www.youtube.com/feeds/videos.xml?channel_id=UCGSQ8A_CqesrMH0M9WDHwdw",
+      "error": null,
+      "videos": [
+        {
+          "id": "rmuK_o0gxW0",
+          "title": "How much I make from a 40,000 CCU game",
+          "published": "2026-11-21T17:25:56+02:00",
+          "url": "https://www.youtube.com/watch?v=rmuK_o0gxW0",
+          "transcript_in_cache": false
+        },
+        {
+          "id": "ntjVykMw0As",
+          "title": "my dead roblox game hit 11,000 ccu in 5 days",
+          "published": "2026-10-09T21:37:12+03:00",
+          "url": "https://www.youtube.com/watch?v=ntjVykMw0As",
+          "transcript_in_cache": true
+        },
+        {
+          "id": "x_SflcuSi1w",
+          "title": "the roblox monetization tierlist nobody is honest about",
+          "published": "2026-06-16T23:25:30+03:00",
+          "url": "https://www.youtube.com/watch?v=x_SflcuSi1w",
+          "transcript_in_cache": false
+        },
+        {
+          "id": "TMYUcNSPru0",
+          "title": "your roblox game is making half the robux it should. i fixed mine in a day",
+          "published": "2026-06-05T00:25:37+03:00",
+          "url": "https://www.youtube.com/watch?v=TMYUcNSPru0",
+          "transcript_in_cache": false
+        },
+        {
+          "id": "6rNer7ybunU",
+          "title": "my roblox game makes me $8k a month and i don't touch it",
+          "published": "2026-05-25T23:47:00+03:00",
+          "url": "https://www.youtube.com/watch?v=6rNer7ybunU",
+          "transcript_in_cache": true
+        },
+        {
+          "id": "AEirMlsQY4I",
+          "title": "i got 120,000 visits in a day by changing one thing (not the game)",
+          "published": "2026-05-20T00:44:47+03:00",
+          "url": "https://www.youtube.com/watch?v=AEirMlsQY4I",
+          "transcript_in_cache": false
+        },
+        {
+          "id": "wb8XBVFI2i4",
+          "title": "how to get your Roblox game recommended by the algorithm (explained simply)",
+          "published": "2026-05-17T01:15:07+03:00",
+          "url": "https://www.youtube.com/watch?v=wb8XBVFI2i4",
+          "transcript_in_cache": false
+        },
+        {
+          "id": "Ty0IVOpNtik",
+          "title": "how to find a winning roblox game idea (before you waste 3 months)",
+          "published": "2026-05-15T01:10:31+03:00",
+          "url": "https://www.youtube.com/watch?v=Ty0IVOpNtik",
+          "transcript_in_cache": false
+        },
+        {
+          "id": "FDUlEekehFM",
+          "title": "Direktesending fra infonted",
+          "published": "2021-11-30T21:15:18+02:00",
+          "url": "https://www.youtube.com/watch?v=FDUlEekehFM",
+          "transcript_in_cache": false
+        },
+        {
+          "id": "XoS-sqLu4ug",
+          "title": "Fortnite GamePlay",
+          "published": "2019-10-25T19:57:47+03:00",
+          "url": "https://www.youtube.com/watch?v=XoS-sqLu4ug",
+          "transcript_in_cache": false
+        },
+        {
+          "id": "gOViKbqjppw",
+          "title": "We called animals for Dinnerbone! We found jeb! Little Face Reval :\\",
+          "published": "2019-07-21T23:03:17+03:00",
+          "url": "https://www.youtube.com/watch?v=gOViKbqjppw",
+          "transcript_in_cache": false
+        },
+        {
+          "id": "m1x9lR2HWCw",
+          "title": "Minecraft gameplay #1 MiserablePlay",
+          "published": "2019-07-21T22:27:46+03:00",
+          "url": "https://www.youtube.com/watch?v=m1x9lR2HWCw",
+          "transcript_in_cache": false
+        },
+        {
+          "id": "jjYowBGAFiY",
+          "title": "Direktesending fra MiserblePlay",
+          "published": "2019-03-10T14:57:07+02:00",
+          "url": "https://www.youtube.com/watch?v=jjYowBGAFiY",
+          "transcript_in_cache": false
+        }
+      ]
+    },
+    {
+      "name": "CallMeDogey",
+      "id": "UC0p_PNRDZJEIS-6FB4nsPSA",
+      "feed": "https://www.youtube.com/feeds/videos.xml?channel_id=UC0p_PNRDZJEIS-6FB4nsPSA",
+      "error": null,
+      "videos": [
+        {
+          "id": "Z6nOe7hIPe4",
+          "title": "How to Make High CTR Roblox Thumbnails",
+          "published": "2026-12-21T16:00:31+02:00",
+          "url": "https://www.youtube.com/watch?v=Z6nOe7hIPe4",
+          "transcript_in_cache": false
+        },
+        {
+          "id": "59tHOudTZdw",
+          "title": "How To Advertise Your Roblox Games",
+          "published": "2026-11-21T20:00:05+02:00",
+          "url": "https://www.youtube.com/watch?v=59tHOudTZdw",
+          "transcript_in_cache": false
+        },
+        {
+          "id": "C37zsRbmYTQ",
+          "title": "Best AI Tools to Make Roblox 3D Models in 2026",
+          "published": "2026-07-07T16:00:16+03:00",
+          "url": "https://www.youtube.com/watch?v=C37zsRbmYTQ",
+          "transcript_in_cache": false
+        },
+        {
+          "id": "TyzzrLyUIS0",
+          "title": "Can AI Make a VIRAL Roblox Game?",
+          "published": "2026-05-09T16:00:55+03:00",
+          "url": "https://www.youtube.com/watch?v=TyzzrLyUIS0",
+          "transcript_in_cache": false
+        },
+        {
+          "id": "SjjPGduApZU",
+          "title": "How to ACTUALLY Make High CTR Roblox Thumbnails",
+          "published": "2026-04-25T16:00:50+03:00",
+          "url": "https://www.youtube.com/watch?v=SjjPGduApZU",
+          "transcript_in_cache": true
+        },
+        {
+          "id": "gYkm5-OG4MQ",
+          "title": "This AI can make INSANE Roblox GUI...",
+          "published": "2026-03-28T15:00:00+02:00",
+          "url": "https://www.youtube.com/watch?v=gYkm5-OG4MQ",
+          "transcript_in_cache": false
+        },
+        {
+          "id": "7QfaQe4rsq8",
+          "title": "How to ACTUALLY Advertise Your Roblox Game",
+          "published": "2026-03-06T23:00:06+02:00",
+          "url": "https://www.youtube.com/watch?v=7QfaQe4rsq8",
+          "transcript_in_cache": true
+        },
+        {
+          "id": "IQm6zE2fKUI",
+          "title": "Stop Selling Your Roblox Games...",
+          "published": "2026-02-20T16:00:26+02:00",
+          "url": "https://www.youtube.com/watch?v=IQm6zE2fKUI",
+          "transcript_in_cache": false
+        },
+        {
+          "id": "es88XeIuGcU",
+          "title": "What Is The BEST AI For BUILDING Roblox Games?",
+          "published": "2026-02-06T16:01:09+02:00",
+          "url": "https://www.youtube.com/watch?v=es88XeIuGcU",
+          "transcript_in_cache": false
+        },
+        {
+          "id": "cy1MCgG3LPY",
+          "title": "What Is The BEST AI For Making Roblox Games?",
+          "published": "2025-10-24T16:01:20+03:00",
+          "url": "https://www.youtube.com/watch?v=cy1MCgG3LPY",
+          "transcript_in_cache": false
+        },
+        {
+          "id": "YuPOaqz6SE8",
+          "title": "Can I Make A VIRAL Roblox Game With AI?",
+          "published": "2025-07-04T16:01:19+03:00",
+          "url": "https://www.youtube.com/watch?v=YuPOaqz6SE8",
+          "transcript_in_cache": false
+        },
+        {
+          "id": "ZAfE-Row9tU",
+          "title": "I Sold My Roblox Game… BIG Mistake",
+          "published": "2025-05-09T18:00:54+03:00",
+          "url": "https://www.youtube.com/watch?v=ZAfE-Row9tU",
+          "transcript_in_cache": true
+        },
+        {
+          "id": "rHyiN2GV-J0",
+          "title": "I remade Dead Rails in 7 Days but better",
+          "published": "2025-03-22T04:00:45+02:00",
+          "url": "https://www.youtube.com/watch?v=rHyiN2GV-J0",
+          "transcript_in_cache": false
+        },
+        {
+          "id": "Cn_m9tamq4g",
+          "title": "Turning $2,000,000 Robux into REAL MONEY with Roblox Devex",
+          "published": "2025-02-06T03:00:10+02:00",
+          "url": "https://www.youtube.com/watch?v=Cn_m9tamq4g",
+          "transcript_in_cache": false
+        },
+        {
+          "id": "USJC5l_wpuY",
+          "title": "How and Why I made Lebron Clicker",
+          "published": "2025-01-15T17:56:44+02:00",
+          "url": "https://www.youtube.com/watch?v=USJC5l_wpuY",
+          "transcript_in_cache": true
+        }
+      ]
+    },
+    {
+      "name": "CuliRBLX",
+      "id": "UCNwC0v4N-9JyAMXmFk1rRVA",
+      "feed": "https://www.youtube.com/feeds/videos.xml?channel_id=UCNwC0v4N-9JyAMXmFk1rRVA",
+      "error": "HTTP Error 503: Service Unavailable",
+      "videos": []
+    },
+    {
+      "name": "Kradez",
+      "id": "UC2fClybNVvQo_JPaKRXx_lw",
+      "feed": "https://www.youtube.com/feeds/videos.xml?channel_id=UC2fClybNVvQo_JPaKRXx_lw",
+      "error": "HTTP Error 503: Service Unavailable",
+      "videos": []
+    },
+    {
+      "name": "VuukStudios",
+      "id": "UC373RfD8X7e0xg-iWp40z6A",
+      "feed": "https://www.youtube.com/feeds/videos.xml?channel_id=UC373RfD8X7e0xg-iWp40z6A",
+      "error": "HTTP Error 503: Service Unavailable",
+      "videos": []
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+ "id": "com.kosanstudio.juragankosan.prototype",
+ "t": "Pak Kos : Kost Simulator 3D",
+ "dev": "sawit studio",
+ "dev_id": "7397908145625217556",
+ "real": 1503,
+ "installs": "1,000+",
+ "score": 0,
+ "ratings": 0,
+ "released": "Dec 7, 2026",
+ "age": 21,
+ "updated": null,
+ "genre": "Simulation",
+ "gid": "GAME_SIMULATION",
+ "ads": true,
+ "iap": true,
+ "iap_range": "Rp 10.000 - Rp 100.000 per item",
+ "video": null,
+ "summary": "Become a 3D boarding house owner! Manage rooms, meet residents, open a cafe and laundry.",
+ "url": "https://play.google.com/store/apps/details?id=com.kosanstudio.juragankosan.prototype"
+}

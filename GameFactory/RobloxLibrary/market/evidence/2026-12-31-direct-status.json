@@ -1,0 +1,160 @@
+{
+  "results": [
+    {
+      "requested_id": 10783202440,
+      "source": "https://games.roblox.com/v1/games?universeIds=10783202440",
+      "response": {
+        "data": [
+          {
+            "id": 10783202440,
+            "rootPlaceId": 138528152638785,
+            "name": "Make Them Fit! ✂️",
+            "description": "Drag blocks onto the board to complete the puzzle 🧩\n\nSadly some blocks are just too big and need a little cutting ✂️\n\nTags: Block Puzzle, Puzzle",
+            "sourceName": null,
+            "sourceDescription": null,
+            "creator": {
+              "id": 1071189987,
+              "name": "KiziGames",
+              "type": "Group",
+              "isRNVAccount": false,
+              "hasVerifiedBadge": false
+            },
+            "price": null,
+            "allowedGearGenres": [
+              "All"
+            ],
+            "allowedGearCategories": [
+
+            ],
+            "isGenreEnforced": false,
+            "copyingAllowed": false,
+            "playing": 808,
+            "visits": 11464247,
+            "maxPlayers": 50,
+            "created": "2026-12-09T21:54:17.815Z",
+            "updated": "2026-12-30T23:07:47.339Z",
+            "studioAccessToApisAllowed": false,
+            "createVipServersAllowed": false,
+            "universeAvatarType": "MorphToR15",
+            "genre": "All",
+            "genre_l1": "Puzzle",
+            "genre_l2": "",
+            "untranslated_genre_l1": "puzzle",
+            "isAllGenre": true,
+            "isFavoritedByUser": false,
+            "favoritedCount": 48046,
+            "canonicalUrlPath": "/games/138528152638785/Make-Them-Fit",
+            "isContentRestricted": false,
+            "isOfficiallyLicensed": false,
+            "isCommunityLicensed": false
+          }
+        ]
+      },
+      "checked_at": "2026-12-31T09:46:23+02:00"
+    },
+    {
+      "requested_id": 10787551808,
+      "source": "https://games.roblox.com/v1/games?universeIds=10787551808",
+      "response": {
+        "data": [
+          {
+            "id": 10787551808,
+            "rootPlaceId": 110419815124197,
+            "name": "[🐦‍🔥] Cut To Fit ",
+            "description": "Fit every block into the frame. Cut the ones that don't fit.\n\nDrag the wooden blocks into the frame until no square is empty. When a block is too big, snip it to size. The blocks you don't need go in the bin when the level is done.\n\n• Endless levels, from small 4x4 frames to big 7x7 ones\n• Two styles to pick from: CHAOS and CUTE\n• Hints show your next move when you're stuck\n• Dark mode for late-night puzzling\n• Daily gifts and play-time gifts\n• Plays on phone, tablet, computer and console\n\nHow far can you get?",
+            "sourceName": null,
+            "sourceDescription": null,
+            "creator": {
+              "id": 988613879,
+              "name": "is that boin?",
+              "type": "Group",
+              "isRNVAccount": false,
+              "hasVerifiedBadge": false
+            },
+            "price": null,
+            "allowedGearGenres": [
+              "All"
+            ],
+            "allowedGearCategories": [
+
+            ],
+            "isGenreEnforced": false,
+            "copyingAllowed": false,
+            "playing": 11029,
+            "visits": 30126578,
+            "maxPlayers": 6,
+            "created": "2026-12-14T16:08:39.106Z",
+            "updated": "2026-12-31T02:03:45.058Z",
+            "studioAccessToApisAllowed": false,
+            "createVipServersAllowed": false,
+            "universeAvatarType": "MorphToR15",
+            "genre": "All",
+            "genre_l1": "Puzzle",
+            "genre_l2": "",
+            "untranslated_genre_l1": "puzzle",
+            "isAllGenre": true,
+            "isFavoritedByUser": false,
+            "favoritedCount": 265540,
+            "canonicalUrlPath": "/games/110419815124197/Cut-To-Fit",
+            "isContentRestricted": false,
+            "isOfficiallyLicensed": false,
+            "isCommunityLicensed": false
+          }
+        ]
+      },
+      "checked_at": "2026-12-31T09:46:24+02:00"
+    },
+    {
+      "requested_id": 10777937910,
+      "source": "https://games.roblox.com/v1/games?universeIds=10777937910",
+      "response": {
+        "data": [
+          {
+            "id": 10777937910,
+            "rootPlaceId": 87128315317117,
+            "name": "[UPD] Hero City",
+            "description": "🦸 Welcome to Hero City!\n\nHero City is an open-world superhero simulator and roleplay game where you can become a HERO or a VILLAIN! Unlock superpowers, create your own superhero suit, fight powerful enemies, and explore a massive city with friends.\n\n⚡ SUPERPOWERS\nDiscover new DNA strains, unlock unique abilities, fly, swing between buildings, and run at superspeed!\n\n🦹 HERO OR VILLAIN?\nStop criminals and protect civilians or steal cars, commit robberies, and escape the police. Your actions affect your honor level and how NPCs react to you!\n\n🏙️ CITY ROLEPLAY\nDrive supercars, own luxury apartments, fly planes, sail yachts, and keep your superhero identity a secret.\n\n💥 BATTLES & EVENTS\nFight epic bosses, survive alien invasions, and defend the city from disasters!\n\n⭐ BECOME A LEGEND\nCreate a crew, gain fans, sign autographs, and build your reputation.\n\n🎁 FREE REWARDS\n• Claim daily login rewards\n• Earn cash while offline\n\n👍 Like the game and join our community for future updates!",
+            "sourceName": null,
+            "sourceDescription": null,
+            "creator": {
+              "id": 128188171,
+              "name": "Hero City Inc",
+              "type": "Group",
+              "isRNVAccount": false,
+              "hasVerifiedBadge": false
+            },
+            "price": null,
+            "allowedGearGenres": [
+              "All"
+            ],
+            "allowedGearCategories": [
+
+            ],
+            "isGenreEnforced": false,
+            "copyingAllowed": false,
+            "playing": 1554,
+            "visits": 1361891,
+            "maxPlayers": 20,
+            "created": "2026-11-20T01:26:04.251Z",
+            "updated": "2026-12-30T16:21:51.506Z",
+            "studioAccessToApisAllowed": false,
+            "createVipServersAllowed": false,
+            "universeAvatarType": "MorphToR15",
+            "genre": "All",
+            "genre_l1": "Simulation",
+            "genre_l2": "",
+            "untranslated_genre_l1": "simulation",
+            "isAllGenre": true,
+            "isFavoritedByUser": false,
+            "favoritedCount": 17716,
+            "canonicalUrlPath": "/games/87128315317117/Hero-City",
+            "isContentRestricted": false,
+            "isOfficiallyLicensed": false,
+            "isCommunityLicensed": false
+          }
+        ]
+      },
+      "checked_at": "2026-12-31T09:46:25+02:00"
+    }
+  ]
+}

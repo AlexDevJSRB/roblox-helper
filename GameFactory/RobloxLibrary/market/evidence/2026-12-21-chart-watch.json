@@ -1,0 +1,839 @@
+{
+  "timestamp": "2026-12-21T07:51:17+00:00",
+  "selection": [],
+  "games": {
+    "10781159079": {
+      "meta": {
+        "id": 10781159079,
+        "rootPlaceId": 100439867534934,
+        "name": "Siren: INVASION",
+        "description": "SIREN: INVASION\n\nThree nights ago, something fell from the sky over the hills outside Ashford County.\n\nIt is taller than the buildings, it imitates what it hears, and it is listening for you. Survival depends on staying out of its sight.\n\nChoose your role:\n\nSurvivor: No weapons. Hide and move carefully.\n\nMilitary: Rifles, armoured vehicles and air support. Kill it.\n\nSiren: Take control of the thing everyone is running from.\n\nFeatures:\nEarn weapons from supply crates\nDeploy in the Humvee, JLTV, Hawkei and Terradyne Gurkha\nAdvance through ranks in every class\nIncreased XP during the night\nTrigger tornadoes, missile strikes and earthquakes\nDaily rewards and missions\nDeploy alongside your squad\n\nSiren: INVASION is not connected to, or endorsed by, the creators of any other game, story or character.",
+        "sourceName": null,
+        "sourceDescription": null,
+        "creator": {
+          "id": 126535656,
+          "name": "Dark x Clofe",
+          "type": "Group",
+          "isRNVAccount": false,
+          "hasVerifiedBadge": false
+        },
+        "price": null,
+        "allowedGearGenres": [
+          "All"
+        ],
+        "allowedGearCategories": [],
+        "isGenreEnforced": false,
+        "copyingAllowed": false,
+        "playing": 27180,
+        "visits": 13754481,
+        "maxPlayers": 80,
+        "created": "2026-12-04T21:02:06.462Z",
+        "updated": "2026-12-20T23:52:19.72Z",
+        "studioAccessToApisAllowed": false,
+        "createVipServersAllowed": false,
+        "universeAvatarType": "MorphToR15",
+        "genre": "All",
+        "genre_l1": "Action",
+        "genre_l2": "Open World Action",
+        "untranslated_genre_l1": "action",
+        "isAllGenre": true,
+        "isFavoritedByUser": false,
+        "favoritedCount": 720498,
+        "canonicalUrlPath": "/games/100439867534934/Siren-INVASION",
+        "isContentRestricted": false,
+        "isOfficiallyLicensed": false,
+        "isCommunityLicensed": false
+      },
+      "votes": {
+        "id": 10781159079,
+        "upVotes": 10303,
+        "downVotes": 1996
+      },
+      "history_retrieval": {
+        "at": "2026-12-21T07:51:19+00:00",
+        "error": "HTTP Error 401: Unauthorized"
+      }
+    },
+    "10780237328": {
+      "meta": {
+        "id": 10780237328,
+        "rootPlaceId": 97517793711454,
+        "name": "[RELEASE] Reverse Tower Defense",
+        "description": "You've defended the base a thousand times. Now it's your turn to destroy it.\n\nIn Reverse TD, the towers are the enemy. Build your squad, send your units down the path and take down the Main Base before your energy runs out.\n\n⚔️ Collect and upgrade lots of unique units\n🗺️ Conquer maps with rising difficulty\n🌳 Unlock powerful upgrades in the Skill Tree\n🏆 Earn titles and climb the leaderboards\n🤝 Team up with friends and invade together\n🔍 Discover secrets hidden around the lobby\n\n💰 Join the ・Void Squad・ group for +20% Gold from completion rewards!\n\nThe towers have had it easy for too long. 💀",
+        "sourceName": null,
+        "sourceDescription": null,
+        "creator": {
+          "id": 14061029,
+          "name": "・Void Squad・",
+          "type": "Group",
+          "isRNVAccount": false,
+          "hasVerifiedBadge": false
+        },
+        "price": null,
+        "allowedGearGenres": [
+          "All"
+        ],
+        "allowedGearCategories": [],
+        "isGenreEnforced": false,
+        "copyingAllowed": false,
+        "playing": 31829,
+        "visits": 16918692,
+        "maxPlayers": 30,
+        "created": "2026-12-01T17:50:04.892Z",
+        "updated": "2026-12-21T02:06:42.241Z",
+        "studioAccessToApisAllowed": false,
+        "createVipServersAllowed": false,
+        "universeAvatarType": "MorphToR15",
+        "genre": "All",
+        "genre_l1": "Strategy",
+        "genre_l2": "",
+        "untranslated_genre_l1": "strategy",
+        "isAllGenre": true,
+        "isFavoritedByUser": false,
+        "favoritedCount": 51040,
+        "canonicalUrlPath": "/games/97517793711454/Reverse-Tower-Defense",
+        "isContentRestricted": false,
+        "isOfficiallyLicensed": false,
+        "isCommunityLicensed": false
+      },
+      "votes": {
+        "id": 10780237328,
+        "upVotes": 17694,
+        "downVotes": 1502
+      },
+      "history_retrieval": {
+        "at": "2026-12-21T07:51:21+00:00",
+        "error": "HTTP Error 401: Unauthorized"
+      }
+    },
+    "10780320827": {
+      "meta": {
+        "id": 10780320827,
+        "rootPlaceId": 92528719214375,
+        "name": "Ragdoll Prison (MULTIPLAYER)",
+        "description": "Ragdoll Prison is a single-player, physics-driven prison sandbox. Every punch lands on a wobbly ragdoll that reacts to where it was hit: inmates stagger, see stars, nurse a sore arm and hobble off to the infirmary.\n\nLive the daily routine on Irongate Island: roll call, meals, yard time, work shifts and lights-out. Make friends, hold grudges, join a gang and trade at the commissary. Step out of line and the guards come for you. The alarm rises, solitary waits, and the judge can add days to your sentence.\n\nServe your time... or find a way over the wall.\n\n- Ragdoll brawls with knockouts, bruises and slings\n- Inmates and guards who remember what you did\n- Court, solitary, riots and escape routes\n- Cartoon purple blood (adjustable or off in Settings)\n- PC and mobile controls",
+        "sourceName": null,
+        "sourceDescription": null,
+        "creator": {
+          "id": 502476408,
+          "name": "Ragdoll Prison Game",
+          "type": "Group",
+          "isRNVAccount": false,
+          "hasVerifiedBadge": false
+        },
+        "price": null,
+        "allowedGearGenres": [
+          "All"
+        ],
+        "allowedGearCategories": [],
+        "isGenreEnforced": false,
+        "copyingAllowed": false,
+        "playing": 24609,
+        "visits": 20372367,
+        "maxPlayers": 1,
+        "created": "2026-12-02T00:26:05.406Z",
+        "updated": "2026-12-21T05:37:10.289Z",
+        "studioAccessToApisAllowed": false,
+        "createVipServersAllowed": false,
+        "universeAvatarType": "MorphToR15",
+        "genre": "All",
+        "genre_l1": "Simulation",
+        "genre_l2": "Physics Sim",
+        "untranslated_genre_l1": "simulation",
+        "isAllGenre": true,
+        "isFavoritedByUser": false,
+        "favoritedCount": 71632,
+        "canonicalUrlPath": "/games/92528719214375/Ragdoll-Prison",
+        "isContentRestricted": false,
+        "isOfficiallyLicensed": false,
+        "isCommunityLicensed": false
+      },
+      "votes": {
+        "id": 10780320827,
+        "upVotes": 16818,
+        "downVotes": 10363
+      },
+      "history_retrieval": {
+        "at": "2026-12-21T07:51:22+00:00",
+        "error": "HTTP Error 401: Unauthorized"
+      }
+    },
+    "10781957975": {
+      "meta": {
+        "id": 10781957975,
+        "rootPlaceId": 132831063119847,
+        "name": "[UPD] Be a teacher!",
+        "description": "🍎 Run your own classroom and work your way up to Principal! 🏫\n\n📋 Call the register and mark who's in\n✏️ Teach lessons and pick the right hands-up answers\n📝 Hand out tests, catch cheaters and set homework\n💯 Mark papers at the end of the day and get paid\n🏃 Stop students sneaking out of detention!\n🔔 Lead your class outside when the fire alarm goes off\n\n⭐ RANK UP TO UNLOCK MORE\n🪑 Teacher: make a seating plan and shout students back to their seats\n💼 Head of Department: your own office, covers and parent meetings\n📻 Vice Principal & Principal: run the whole school with radio calls, gate duty and assemblies\n\n🛍️ Spend your pay in the Staff Shop on outfits, posters, plants, an axolotl tank and more!\n\nEvery player gets their own class, so nobody gets in your way. 👩‍🏫👨‍🏫\n\n👍 Like and ⭐ favourite for updates!",
+        "sourceName": null,
+        "sourceDescription": null,
+        "creator": {
+          "id": 32969456,
+          "name": "Vast Studios!",
+          "type": "Group",
+          "isRNVAccount": false,
+          "hasVerifiedBadge": false
+        },
+        "price": null,
+        "allowedGearGenres": [
+          "All"
+        ],
+        "allowedGearCategories": [],
+        "isGenreEnforced": false,
+        "copyingAllowed": false,
+        "playing": 18894,
+        "visits": 21623819,
+        "maxPlayers": 6,
+        "created": "2026-12-06T21:57:03.833Z",
+        "updated": "2026-12-21T04:20:18.132Z",
+        "studioAccessToApisAllowed": false,
+        "createVipServersAllowed": false,
+        "universeAvatarType": "MorphToR15",
+        "genre": "All",
+        "genre_l1": "Simulation",
+        "genre_l2": "Incremental Simulator",
+        "untranslated_genre_l1": "simulation",
+        "isAllGenre": true,
+        "isFavoritedByUser": false,
+        "favoritedCount": 61574,
+        "canonicalUrlPath": "/games/132831063119847/Be-a-teacher",
+        "isContentRestricted": false,
+        "isOfficiallyLicensed": false,
+        "isCommunityLicensed": false
+      },
+      "votes": {
+        "id": 10781957975,
+        "upVotes": 8399,
+        "downVotes": 1551
+      },
+      "history_retrieval": {
+        "at": "2026-12-21T07:51:24+00:00",
+        "error": "HTTP Error 401: Unauthorized"
+      }
+    },
+    "10778675848": {
+      "meta": {
+        "id": 10778675848,
+        "rootPlaceId": 135410206508285,
+        "name": "[👽] The Last Train [Anomaly]",
+        "description": "👽 THE PORTAL IS OPEN!\n\n🚂 Build and upgrade your train with friends through the Wild West.\n👀 Check tickets, spot strange passengers, and decide who stays aboard.\n🔥 Keep the furnace burning and fight off the creatures hunting you.\n🌅 Can your crew make it to the last station?",
+        "sourceName": null,
+        "sourceDescription": null,
+        "creator": {
+          "id": 252627266,
+          "name": "TRAINWRECK COWBOYS",
+          "type": "Group",
+          "isRNVAccount": false,
+          "hasVerifiedBadge": false
+        },
+        "price": null,
+        "allowedGearGenres": [
+          "All"
+        ],
+        "allowedGearCategories": [],
+        "isGenreEnforced": false,
+        "copyingAllowed": false,
+        "playing": 22740,
+        "visits": 8624058,
+        "maxPlayers": 16,
+        "created": "2026-11-23T15:01:53.213Z",
+        "updated": "2026-12-21T01:19:24.107Z",
+        "studioAccessToApisAllowed": false,
+        "createVipServersAllowed": false,
+        "universeAvatarType": "MorphToR15",
+        "genre": "All",
+        "genre_l1": "Survival",
+        "genre_l2": "",
+        "untranslated_genre_l1": "survival",
+        "isAllGenre": true,
+        "isFavoritedByUser": false,
+        "favoritedCount": 199331,
+        "canonicalUrlPath": "/games/135410206508285/The-Last-Train",
+        "isContentRestricted": false,
+        "isOfficiallyLicensed": false,
+        "isCommunityLicensed": false
+      },
+      "votes": {
+        "id": 10778675848,
+        "upVotes": 2041,
+        "downVotes": 699
+      },
+      "history_retrieval": {
+        "at": "2026-12-21T07:51:26+00:00",
+        "error": "HTTP Error 401: Unauthorized"
+      }
+    },
+    "10774761250": {
+      "meta": {
+        "id": 10774761250,
+        "rootPlaceId": 115015965869678,
+        "name": "911 operator simulator",
+        "description": "911 operator allow you to become a operator of emergency response\nAnswer calls, send police, firefighters, ambulance, wherever needed\nManage your units and your budget\n\nMost of voices are AI\nWe are hiring voice actors to replace some AI calls by real ones, join the community server",
+        "sourceName": null,
+        "sourceDescription": null,
+        "creator": {
+          "id": 209948163,
+          "name": "CineStars",
+          "type": "Group",
+          "isRNVAccount": false,
+          "hasVerifiedBadge": true
+        },
+        "price": null,
+        "allowedGearGenres": [
+          "All"
+        ],
+        "allowedGearCategories": [],
+        "isGenreEnforced": false,
+        "copyingAllowed": false,
+        "playing": 4750,
+        "visits": 9260762,
+        "maxPlayers": 6,
+        "created": "2026-11-05T05:11:21.415Z",
+        "updated": "2026-12-21T02:37:07.483Z",
+        "studioAccessToApisAllowed": false,
+        "createVipServersAllowed": false,
+        "universeAvatarType": "MorphToR15",
+        "genre": "All",
+        "genre_l1": "Simulation",
+        "genre_l2": "",
+        "untranslated_genre_l1": "simulation",
+        "isAllGenre": true,
+        "isFavoritedByUser": false,
+        "favoritedCount": 89863,
+        "canonicalUrlPath": "/games/115015965869678/911-operator-simulator",
+        "isContentRestricted": false,
+        "isOfficiallyLicensed": false,
+        "isCommunityLicensed": false
+      },
+      "votes": {
+        "id": 10774761250,
+        "upVotes": 26051,
+        "downVotes": 1862
+      },
+      "history_retrieval": {
+        "at": "2026-12-21T07:51:27+00:00",
+        "error": "HTTP Error 401: Unauthorized"
+      }
+    },
+    "10779094138": {
+      "meta": {
+        "id": 10779094138,
+        "rootPlaceId": 124397259633893,
+        "name": "[VEHICLES] Ragdoll Restaurant",
+        "description": "🚗 VEHICLES UPDATE! Cars, trucks, scooters, a motorcycle, a tank and a plane! Use code VEHICLES for a reward\n\nCause chaos in a fast-food restaurant with realistic ragdoll physics! 🍔💥\n\n🚗 VEHICLES: drive cars, trucks, scooters, bikes and a motorcycle. Pop wheelies, fly a plane or roll out in a tank. Fill up at the gas station!\n👥 MULTIPLAYER: up to 12 players. Punch, kick and launch your friends (knockback only).\n🧍 RAGDOLLS: Zombie customers stagger, slip on spills, tumble over tables and get back up to fight you.\n✋ GRAB ANYTHING: drag ragdolls by the arm, throw trays and kick chairs.\n🔫 WEAPONS: fists, pistols, an SMG, a shotgun, a bow, knives, a flamethrower, a taser and more.\n🎯 DUMMIES: spawn dummies, pick how tough they are and test your moves.\n🧰 SANDBOX (Solo): 90+ props, gravity, slow motion and more.\n\n🐶 Next week: ANIMALS and a new map!\n👍 Like and ⭐ favorite for updates!",
+        "sourceName": null,
+        "sourceDescription": null,
+        "creator": {
+          "id": 4491593,
+          "name": "Splitting Point Studios",
+          "type": "Group",
+          "isRNVAccount": false,
+          "hasVerifiedBadge": true
+        },
+        "price": null,
+        "allowedGearGenres": [
+          "All"
+        ],
+        "allowedGearCategories": [],
+        "isGenreEnforced": false,
+        "copyingAllowed": false,
+        "playing": 7657,
+        "visits": 13477511,
+        "maxPlayers": 1,
+        "created": "2026-11-26T01:10:01.688Z",
+        "updated": "2026-12-21T01:42:45.374Z",
+        "studioAccessToApisAllowed": false,
+        "createVipServersAllowed": false,
+        "universeAvatarType": "MorphToR15",
+        "genre": "All",
+        "genre_l1": "Simulation",
+        "genre_l2": "Physics Sim",
+        "untranslated_genre_l1": "simulation",
+        "isAllGenre": true,
+        "isFavoritedByUser": false,
+        "favoritedCount": 61495,
+        "canonicalUrlPath": "/games/124397259633893/Ragdoll-Restaurant",
+        "isContentRestricted": false,
+        "isOfficiallyLicensed": false,
+        "isCommunityLicensed": false
+      },
+      "votes": {
+        "id": 10779094138,
+        "upVotes": 10530,
+        "downVotes": 1816
+      },
+      "history_retrieval": {
+        "at": "2026-12-21T07:51:29+00:00",
+        "error": "HTTP Error 401: Unauthorized"
+      }
+    },
+    "10782324981": {
+      "meta": {
+        "id": 10782324981,
+        "rootPlaceId": 115997190865666,
+        "name": "Become The Boss!",
+        "description": "Start as an ordinary intern and climb your way to the top of the career ladder!\n\n🧹 Complete office tasks!\n📋 Handle your daily duties!\n📈 Get promoted every day!\n💼 Unlock new positions!\n👑 Go from an intern to the ultimate boss!\n\nCan you become the boss of the office? 🔥",
+        "sourceName": null,
+        "sourceDescription": null,
+        "creator": {
+          "id": 869288877,
+          "name": "Become The Boss !",
+          "type": "Group",
+          "isRNVAccount": false,
+          "hasVerifiedBadge": false
+        },
+        "price": null,
+        "allowedGearGenres": [
+          "All"
+        ],
+        "allowedGearCategories": [],
+        "isGenreEnforced": false,
+        "copyingAllowed": false,
+        "playing": 10568,
+        "visits": 2554830,
+        "maxPlayers": 30,
+        "created": "2026-12-08T10:44:17.15Z",
+        "updated": "2026-12-18T11:13:11.824Z",
+        "studioAccessToApisAllowed": false,
+        "createVipServersAllowed": false,
+        "universeAvatarType": "MorphToR15",
+        "genre": "All",
+        "genre_l1": "Simulation",
+        "genre_l2": "",
+        "untranslated_genre_l1": "simulation",
+        "isAllGenre": true,
+        "isFavoritedByUser": false,
+        "favoritedCount": 17943,
+        "canonicalUrlPath": "/games/115997190865666/Become-The-Boss",
+        "isContentRestricted": false,
+        "isOfficiallyLicensed": false,
+        "isCommunityLicensed": false
+      },
+      "votes": {
+        "id": 10782324981,
+        "upVotes": 1757,
+        "downVotes": 406
+      },
+      "history_retrieval": {
+        "at": "2026-12-21T07:51:31+00:00",
+        "error": "HTTP Error 401: Unauthorized"
+      }
+    },
+    "10783202440": {
+      "meta": {
+        "id": 10783202440,
+        "rootPlaceId": 138528152638785,
+        "name": "Make Them Fit! ✂️",
+        "description": "Drag blocks onto the board to complete the puzzle 🧩\n\nSadly some blocks are just too big and need a little cutting ✂️\n\nTags: Block Puzzle, Puzzle",
+        "sourceName": null,
+        "sourceDescription": null,
+        "creator": {
+          "id": 1071189987,
+          "name": "KiziGames",
+          "type": "Group",
+          "isRNVAccount": false,
+          "hasVerifiedBadge": false
+        },
+        "price": null,
+        "allowedGearGenres": [
+          "All"
+        ],
+        "allowedGearCategories": [],
+        "isGenreEnforced": false,
+        "copyingAllowed": false,
+        "playing": 11268,
+        "visits": 2297027,
+        "maxPlayers": 50,
+        "created": "2026-12-09T21:54:17.815Z",
+        "updated": "2026-12-20T03:05:19.446Z",
+        "studioAccessToApisAllowed": false,
+        "createVipServersAllowed": false,
+        "universeAvatarType": "MorphToR15",
+        "genre": "All",
+        "genre_l1": "Puzzle",
+        "genre_l2": "",
+        "untranslated_genre_l1": "puzzle",
+        "isAllGenre": true,
+        "isFavoritedByUser": false,
+        "favoritedCount": 11360,
+        "canonicalUrlPath": "/games/138528152638785/Make-Them-Fit",
+        "isContentRestricted": false,
+        "isOfficiallyLicensed": false,
+        "isCommunityLicensed": false
+      },
+      "votes": {
+        "id": 10783202440,
+        "upVotes": 3019,
+        "downVotes": 1829
+      },
+      "history_retrieval": {
+        "at": "2026-12-21T07:51:32+00:00",
+        "error": "HTTP Error 401: Unauthorized"
+      }
+    },
+    "10777975337": {
+      "meta": {
+        "id": 10777975337,
+        "rootPlaceId": 89144409092527,
+        "name": "Cross Country 🚗 [Road Trip]",
+        "description": "Your town is gone. Mom's house is on the other side of the country.\n\nGet in the station wagon with up to three friends and drive west. Stop for gas, food and parts, patch up the car when it breaks down, and deal with the zombies that get in the way.\n\nGood luck. \n\nJoin our community for codes!",
+        "sourceName": null,
+        "sourceDescription": null,
+        "creator": {
+          "id": 5630835,
+          "name": "Albie's Arcade",
+          "type": "Group",
+          "isRNVAccount": false,
+          "hasVerifiedBadge": true
+        },
+        "price": null,
+        "allowedGearGenres": [
+          "All"
+        ],
+        "allowedGearCategories": [],
+        "isGenreEnforced": false,
+        "copyingAllowed": false,
+        "playing": 18949,
+        "visits": 29369282,
+        "maxPlayers": 16,
+        "created": "2026-11-20T08:36:24.416Z",
+        "updated": "2026-12-19T19:12:36.822Z",
+        "studioAccessToApisAllowed": false,
+        "createVipServersAllowed": false,
+        "universeAvatarType": "MorphToR15",
+        "genre": "All",
+        "genre_l1": "Adventure",
+        "genre_l2": "",
+        "untranslated_genre_l1": "adventure",
+        "isAllGenre": true,
+        "isFavoritedByUser": false,
+        "favoritedCount": 87907,
+        "canonicalUrlPath": "/games/89144409092527/Cross-Country",
+        "isContentRestricted": false,
+        "isOfficiallyLicensed": false,
+        "isCommunityLicensed": false
+      },
+      "votes": {
+        "id": 10777975337,
+        "upVotes": 6665,
+        "downVotes": 1423
+      },
+      "history_retrieval": {
+        "at": "2026-12-21T07:51:34+00:00",
+        "error": "HTTP Error 401: Unauthorized"
+      }
+    },
+    "10774538332": {
+      "meta": {
+        "id": 10774538332,
+        "rootPlaceId": 105806886567421,
+        "name": "Clean a Pool!💦",
+        "description": "Grab your skimmer and turn a messy pool into sparkling blue water! Scoop up floating trash, scrub away grime, and dive for lost treasures. Keep an eye out for the little yellow duck! 🐤\n\n🧽 Clean pools across different maps\n🔎 Discover lost items beneath the surface\n🪙 Earn Coins and upgrade your cleaning tools\n\nFrom backyard pools to bigger cleanup jobs, there’s always another pool to make shine.",
+        "sourceName": null,
+        "sourceDescription": null,
+        "creator": {
+          "id": 469361514,
+          "name": "Mandem Gs",
+          "type": "Group",
+          "isRNVAccount": false,
+          "hasVerifiedBadge": false
+        },
+        "price": null,
+        "allowedGearGenres": [
+          "All"
+        ],
+        "allowedGearCategories": [],
+        "isGenreEnforced": false,
+        "copyingAllowed": false,
+        "playing": 19604,
+        "visits": 35861212,
+        "maxPlayers": 24,
+        "created": "2026-11-03T17:39:14.883Z",
+        "updated": "2026-12-20T11:48:23.06Z",
+        "studioAccessToApisAllowed": false,
+        "createVipServersAllowed": false,
+        "universeAvatarType": "MorphToR15",
+        "genre": "All",
+        "genre_l1": "Simulation",
+        "genre_l2": "Incremental Simulator",
+        "untranslated_genre_l1": "simulation",
+        "isAllGenre": true,
+        "isFavoritedByUser": false,
+        "favoritedCount": 990836,
+        "canonicalUrlPath": "/games/105806886567421/Clean-a-Pool",
+        "isContentRestricted": false,
+        "isOfficiallyLicensed": false,
+        "isCommunityLicensed": false
+      },
+      "votes": {
+        "id": 10774538332,
+        "upVotes": 17780,
+        "downVotes": 3291
+      },
+      "history_retrieval": {
+        "at": "2026-12-21T07:51:36+00:00",
+        "error": "HTTP Error 401: Unauthorized"
+      }
+    },
+    "10780276483": {
+      "meta": {
+        "id": 10780276483,
+        "rootPlaceId": 94916318916766,
+        "name": "Mouse Hide & Seek",
+        "description": "🐭 Hide as a mouse or hunt as the cat in Mouse Hide & Seek!\n\n🐭 PLAY AS A MOUSE\nFind a clever hiding spot and stay out of sight. If the cat spots you, make a run for it!\n\n🐱 PLAY AS THE CAT\nThink like a mouse, search every corner, and catch every last one!\n\n⭐ Enjoyed the chase? Leave a like and add the game to your favorites!",
+        "sourceName": null,
+        "sourceDescription": null,
+        "creator": {
+          "id": 602214825,
+          "name": "KGGames x Cat & Mouse",
+          "type": "Group",
+          "isRNVAccount": false,
+          "hasVerifiedBadge": false
+        },
+        "price": null,
+        "allowedGearGenres": [
+          "All"
+        ],
+        "allowedGearCategories": [],
+        "isGenreEnforced": false,
+        "copyingAllowed": false,
+        "playing": 13768,
+        "visits": 4011850,
+        "maxPlayers": 12,
+        "created": "2026-12-01T21:39:29.484Z",
+        "updated": "2026-12-20T20:48:51.393Z",
+        "studioAccessToApisAllowed": false,
+        "createVipServersAllowed": false,
+        "universeAvatarType": "MorphToR15",
+        "genre": "All",
+        "genre_l1": "Party & Casual",
+        "genre_l2": "Childhood Game",
+        "untranslated_genre_l1": "party_and_casual",
+        "isAllGenre": true,
+        "isFavoritedByUser": false,
+        "favoritedCount": 376050,
+        "canonicalUrlPath": "/games/94916318916766/Mouse-Hide-Seek",
+        "isContentRestricted": false,
+        "isOfficiallyLicensed": false,
+        "isCommunityLicensed": false
+      },
+      "votes": {
+        "id": 10780276483,
+        "upVotes": 1274,
+        "downVotes": 281
+      },
+      "history_retrieval": {
+        "at": "2026-12-21T07:51:37+00:00",
+        "error": "HTTP Error 401: Unauthorized"
+      }
+    },
+    "10774051115": {
+      "meta": {
+        "id": 10774051115,
+        "rootPlaceId": 126221718321318,
+        "name": "Clean The Ballpit! ",
+        "description": "Welcome to Clean The Ballpit! A game about picking up colorful plastic balls, a lot of them.\n\n💪Play with your friends to clean faster!\n🧹Relax, sit back, clean, sweep, organize & clean everything!\n🔥Collect rare objects, speedrun and complete fun stories!\n\n👍Like the game for more maps & updates!\n\n🏡Maps To Clean & Updates:\n\n-The House (Launch) -Nov 4th\n-BloxMart (Lost Items) - Nov 5th\n-The Fun Fair (Rares) - Nov 6th\n-The Beach Boardwalk (Pets) -Nov 8th \n-Bloxton Museum - Nov 10th\n-The Starlight Cruise (Speedruns) - Nov 13th\n-The Space Station - Nov 16th\n-Medieval Kingdom - Nov 20th\n-The Atlantis (Swim mode) - Nov 24th\n-Neon City (Vehicles) - Nov 28th\n-Pet Accesories, Treasures & Matchmaking - Dec 2nd\n-Christmas Event (5 Maps, Advent Calendar, Quests, Story) - Dec 5th\n-The Skyscraper - Dec 8th\n-The Ski Resort - Dec 12th\n-Sakura Academy - Dec 19th\n\n📫Use the mailbox to give us feedback & ideas!\n💾Progress Auto-Saves",
+        "sourceName": null,
+        "sourceDescription": null,
+        "creator": {
+          "id": 35792303,
+          "name": "Mutrix Games",
+          "type": "Group",
+          "isRNVAccount": false,
+          "hasVerifiedBadge": true
+        },
+        "price": null,
+        "allowedGearGenres": [
+          "All"
+        ],
+        "allowedGearCategories": [],
+        "isGenreEnforced": false,
+        "copyingAllowed": false,
+        "playing": 7986,
+        "visits": 66839088,
+        "maxPlayers": 6,
+        "created": "2026-10-31T18:50:48.862Z",
+        "updated": "2026-12-19T15:58:14.124Z",
+        "studioAccessToApisAllowed": false,
+        "createVipServersAllowed": false,
+        "universeAvatarType": "MorphToR15",
+        "genre": "All",
+        "genre_l1": "Simulation",
+        "genre_l2": "Incremental Simulator",
+        "untranslated_genre_l1": "simulation",
+        "isAllGenre": true,
+        "isFavoritedByUser": false,
+        "favoritedCount": 825519,
+        "canonicalUrlPath": "/games/126221718321318/Clean-The-Ballpit",
+        "isContentRestricted": false,
+        "isOfficiallyLicensed": false,
+        "isCommunityLicensed": false
+      },
+      "votes": {
+        "id": 10774051115,
+        "upVotes": 29080,
+        "downVotes": 2616
+      },
+      "history_retrieval": {
+        "at": "2026-12-21T07:51:39+00:00",
+        "error": "HTTP Error 401: Unauthorized"
+      }
+    },
+    "10776249452": {
+      "meta": {
+        "id": 10776249452,
+        "rootPlaceId": 87976997054785,
+        "name": "[UPD🏄] Lifeguard Sim🌊",
+        "description": "🏖️ Be a lifeguard on a busy beach! Spot swimmers in trouble, paddle out on your rescue board and save them. Rank up to jet skis, boats and helicopters.\n\n🌊 Update 3: Surf Beach\n• Unlock Surf HQ and patrol the new Surf Beach\n• Ride your rescue board and jump waves on a jet ski\n• 28 new calls, from surf races to a beached whale\n• Reach the new top rank: Deputy Chief\n\n🔭 Scan the water through your binoculars for anyone drowning\n💓 Revive anyone who's stopped breathing with CPR and the AED\n📻 Take HQ's calls: capsized kayaks, lilos blown out to sea, kitesurfers in trouble and boats that need a tow\n🚨 Big incidents for everyone on duty: a plane down in the bay, a shark, a beached whale\n⛈️ Storms, heatwaves and safety flags change the whole beach\n🎖️ Eleven ranks from trainee to Deputy Chief\n👕 Unlock new looks for your uniform, rescue board and vehicles\n👥 Patrol with everyone in your server, or on your own\n🤝 Play with a friend for 10% more XP\n📱 Play on phone, tablet, PC and console",
+        "sourceName": null,
+        "sourceDescription": null,
+        "creator": {
+          "id": 780290249,
+          "name": "Palmside Games",
+          "type": "Group",
+          "isRNVAccount": false,
+          "hasVerifiedBadge": true
+        },
+        "price": null,
+        "allowedGearGenres": [
+          "All"
+        ],
+        "allowedGearCategories": [],
+        "isGenreEnforced": false,
+        "copyingAllowed": false,
+        "playing": 6863,
+        "visits": 47863975,
+        "maxPlayers": 10,
+        "created": "2026-11-12T23:31:30.073Z",
+        "updated": "2026-12-21T00:33:30.587Z",
+        "studioAccessToApisAllowed": false,
+        "createVipServersAllowed": false,
+        "universeAvatarType": "MorphToR15",
+        "genre": "All",
+        "genre_l1": "Simulation",
+        "genre_l2": "",
+        "untranslated_genre_l1": "simulation",
+        "isAllGenre": true,
+        "isFavoritedByUser": false,
+        "favoritedCount": 716278,
+        "canonicalUrlPath": "/games/87976997054785/Lifeguard-Sim",
+        "isContentRestricted": false,
+        "isOfficiallyLicensed": false,
+        "isCommunityLicensed": false
+      },
+      "votes": {
+        "id": 10776249452,
+        "upVotes": 19003,
+        "downVotes": 2853
+      },
+      "history_retrieval": {
+        "at": "2026-12-21T07:51:41+00:00",
+        "error": "HTTP Error 401: Unauthorized"
+      }
+    },
+    "10780711325": {
+      "meta": {
+        "id": 10780711325,
+        "rootPlaceId": 127201779012941,
+        "name": "[ UPD🎄] Bike Engine",
+        "description": "🏍️ Experience realistic soft-body motorcycle physics like never before! Push your bike to its limits, perform insane stunts and crash into anything. Watch your motorcycle dynamically bend, deform and tear apart with every impact.\n\n🎁 Use code \"PRESENT\" for a free reward!\n\nFEATURES:\n• Realistic soft-body physics and dynamic destruction.\n• Unique engine sounds, weight and handling for every motorcycle.\n• Realistic suspension, traction, drifting and tyre marks.\n• Detailed crashes with bending frames, deforming wheels and detachable parts.\n• Perform wheelies, jumps and extreme stunts.\n• Place obstacles, experiment with physics and create your own crash scenarios.\n• Rewind your crashes and enjoy the destruction with friends in private servers.\n\nHow far can you push your bike before it completely falls apart?\n\n👍 Like and favourite the game to support future updates!\n\nTags: Motorcycle, Motorbike, Dirt Bike, Bike, Softbody, Flexbody, Destruction, Physics, Beam, Crash, Simulator, Realis",
+        "sourceName": null,
+        "sourceDescription": null,
+        "creator": {
+          "id": 242451192,
+          "name": "BikeNG",
+          "type": "Group",
+          "isRNVAccount": false,
+          "hasVerifiedBadge": false
+        },
+        "price": null,
+        "allowedGearGenres": [
+          "All"
+        ],
+        "allowedGearCategories": [],
+        "isGenreEnforced": false,
+        "copyingAllowed": false,
+        "playing": 10304,
+        "visits": 37634115,
+        "maxPlayers": 8,
+        "created": "2026-12-03T09:45:52.842Z",
+        "updated": "2026-12-20T23:35:50.853Z",
+        "studioAccessToApisAllowed": false,
+        "createVipServersAllowed": false,
+        "universeAvatarType": "MorphToR15",
+        "genre": "All",
+        "genre_l1": "Simulation",
+        "genre_l2": "Vehicle Sim",
+        "untranslated_genre_l1": "simulation",
+        "isAllGenre": true,
+        "isFavoritedByUser": false,
+        "favoritedCount": 456190,
+        "canonicalUrlPath": "/games/127201779012941/Bike-Engine",
+        "isContentRestricted": false,
+        "isOfficiallyLicensed": false,
+        "isCommunityLicensed": false
+      },
+      "votes": {
+        "id": 10780711325,
+        "upVotes": 51099,
+        "downVotes": 2935
+      },
+      "history_retrieval": {
+        "at": "2026-12-21T07:51:42+00:00",
+        "error": "HTTP Error 401: Unauthorized"
+      }
+    },
+    "10789991794": {
+      "meta": {
+        "id": 10789991794,
+        "rootPlaceId": 71589465531690,
+        "name": "Santa Doesn't Knock [HORROR]",
+        "description": "🎄 Christmas Eve, 1997.\n\nYou've been hired to babysit a little boy while his parents are away for the evening.\n\nBake Christmas cookies, tuck him into bed, and make sure he's asleep before Santa arrives.\n\nEverything is going perfectly until you hear a knock at the front door.\n\nSanta's here.\n\n🎧 Headphones recommended\n👥 1–3 Players\n📱 PC, Mobile & Console\n\n⚠️ Contains intense jumpscares, flashing lights and disturbing imagery.",
+        "sourceName": null,
+        "sourceDescription": null,
+        "creator": {
+          "id": 851937710,
+          "name": "VENEBRIS",
+          "type": "Group",
+          "isRNVAccount": false,
+          "hasVerifiedBadge": true
+        },
+        "price": null,
+        "allowedGearGenres": [
+          "All"
+        ],
+        "allowedGearCategories": [],
+        "isGenreEnforced": false,
+        "copyingAllowed": false,
+        "playing": 5107,
+        "visits": 2157208,
+        "maxPlayers": 15,
+        "created": "2026-12-18T19:01:16.843Z",
+        "updated": "2026-12-20T09:52:20.945Z",
+        "studioAccessToApisAllowed": false,
+        "createVipServersAllowed": false,
+        "universeAvatarType": "MorphToR15",
+        "genre": "All",
+        "genre_l1": "Survival",
+        "genre_l2": "",
+        "untranslated_genre_l1": "survival",
+        "isAllGenre": true,
+        "isFavoritedByUser": false,
+        "favoritedCount": 12490,
+        "canonicalUrlPath": "/games/71589465531690/Santa-Doesnt-Knock",
+        "isContentRestricted": false,
+        "isOfficiallyLicensed": false,
+        "isCommunityLicensed": false
+      },
+      "votes": {
+        "id": 10789991794,
+        "upVotes": 2096,
+        "downVotes": 296
+      },
+      "history_retrieval": {
+        "at": "2026-12-21T07:51:44+00:00",
+        "error": "HTTP Error 401: Unauthorized"
+      }
+    }
+  },
+  "errors": []
+}

@@ -1,0 +1,404 @@
+[00:00:00] This is the most valuable Roblox
+[00:00:01] algorithm video. Roblox actually
+[00:00:03] published how its algorithm picks games,
+[00:00:05] but most devs have never read it. So, in
+[00:00:07] this video, I'm going to talk about all
+[00:00:09] of it. You publish your Roblox game,
+[00:00:10] right? You spend weeks and months
+[00:00:12] building it. You're so excited. You go
+[00:00:13] to sleep, you wake up, and there's zero
+[00:00:15] players the next day, and you probably
+[00:00:17] tell yourself that Roblox hates my game.
+[00:00:20] Well, the issue is Roblox does not hate
+[00:00:22] your game. Roblox wrote down how it
+[00:00:25] works. There's a bunch of documents, of
+[00:00:26] course, and uh you can check out
+[00:00:28] reblock.com as well. It's my website
+[00:00:30] with tons of Roblox tools like a front
+[00:00:31] page test. You can see what games are
+[00:00:33] popping right now and I'm going to use
+[00:00:34] throughout the video. I'm going to talk
+[00:00:35] about how Roblox picks games and how to
+[00:00:36] get yours picked and there are about
+[00:00:38] eight steps. There is a plan about how
+[00:00:40] to actually make a game. And so we're
+[00:00:42] going to go through all of it right now.
+[00:00:44] So the first one is how the algorithm
+[00:00:46] actually work. Before anything starts,
+[00:00:48] you actually have to look at the front
+[00:00:49] page and wonder how do you even have
+[00:00:52] games at the front page. This is how it
+[00:00:54] works. There's a spark that will start
+[00:00:56] the game like ads, uh, Roblox search,
+[00:00:59] your friends telling you, finding the
+[00:01:01] game on Tik Tok, maybe finding the game
+[00:01:03] on my website, whatever. And then Roblox
+[00:01:05] will test your game on a small group on
+[00:01:07] the homepage. As people engage with your
+[00:01:09] game, could probably expand your game
+[00:01:12] and bring in more players just like the
+[00:01:13] people who played your game. So, what is
+[00:01:15] the test? The most important things that
+[00:01:16] are on the test is obviously the
+[00:01:18] playthrough rate, the first play bounce,
+[00:01:20] the play days, Robux per user, and every
+[00:01:23] part of this video. We'll talk about all
+[00:01:24] this, of course, and also counts the
+[00:01:26] amount of days you play with friends,
+[00:01:27] qualified play sessions, uh the spend
+[00:01:30] days per user, and Robux spent per user.
+[00:01:32] Obviously, I'm going to go more in
+[00:01:33] depth. And this is also per player, not
+[00:01:35] total. So, small games have an even
+[00:01:38] playing field just like big games
+[00:01:39] because big games are just going to have
+[00:01:40] a lot of players. So, if we look at the
+[00:01:42] individual players themselves, it gives
+[00:01:44] your games like hours smaller games a
+[00:01:46] chance to play in the in the playing
+[00:01:48] field. In June 2026, Roblox went from a
+[00:01:50] 7-day view to 28 days. So, like those
+[00:01:53] games that are like they pop and die or
+[00:01:55] going to have a harder time, but that's
+[00:01:57] how that's how Roblox looks at games.
+[00:01:59] Now, also, I want to say that there is
+[00:02:01] no penalty for games that didn't blow up
+[00:02:03] at first. So, let's say you uploaded a
+[00:02:04] game and it just didn't go crazy. Well,
+[00:02:06] luckily for you, still have a chance to
+[00:02:08] make it onto the scene. So, the second
+[00:02:10] step is finding an idea. Find an idea
+[00:02:12] that players already want. You have to
+[00:02:14] steal like an artist. So, the thing is,
+[00:02:16] if you have a copy of a game, like Steal
+[00:02:19] an Egg, you copy that game, you're not
+[00:02:20] going to make it. You're absolutely
+[00:02:21] going to die. And if you make an
+[00:02:23] original idea, well, guess what? You're
+[00:02:24] also going to die. Your game is not
+[00:02:26] going to pop. So, the question is, what
+[00:02:27] do you do? Well, you find an idea that
+[00:02:29] players already want. When you're
+[00:02:31] copying games or you're trying to find
+[00:02:32] inspiration, you have to steal the
+[00:02:34] reason people play, not the game itself.
+[00:02:36] You have to look at the underlying
+[00:02:38] reasons as to why people are playing
+[00:02:40] this game in the first place. So for
+[00:02:41] example, you have to look at the core
+[00:02:43] loop of a game. You can change the
+[00:02:45] theme, you can twist it around, uh
+[00:02:47] change the world, but as long as you
+[00:02:49] look at why what the core loop is, that
+[00:02:51] is like an aspect that you can steal. So
+[00:02:53] for example, here are games that have
+[00:02:55] inspiration like doors came from rooms,
+[00:02:58] tower defense simulator came from tower
+[00:03:00] battles, balloons TD, fish, came
+[00:03:02] from fishing simulator and jailbreak of
+[00:03:04] course redwood prison. And these are all
+[00:03:06] games that have worked in the past and
+[00:03:07] they're going to continue to be games in
+[00:03:09] the future that are based off of Doors,
+[00:03:10] Tower Defense Simulator, Fishit, etc.
+[00:03:12] Even remixing it because they went from
+[00:03:14] Pet Simulator 2 to Pet Simulator X and
+[00:03:16] look at the numbers. Bubblegum Simulator
+[00:03:18] to BGS Infinity and look at those
+[00:03:20] numbers. Or like you could do the verb a
+[00:03:22] noun trend, right, where it's steal an
+[00:03:23] egg or steal an Eilmon egg, whatever
+[00:03:26] that even means. Like I've never even I
+[00:03:28] don't know what eilmon is. But this is
+[00:03:30] an example of getting what works and
+[00:03:32] slightly twisting it to what other
+[00:03:33] people like. So the question is where do
+[00:03:35] you find what's working now? You could
+[00:03:36] either use the Roblox front page or you
+[00:03:38] could try my website. There is a
+[00:03:40] homepage. There's a discover page as
+[00:03:41] well exploding now to see what the
+[00:03:43] fastest growing games are and a whole
+[00:03:45] bunch of tools again you can try and see
+[00:03:47] what ideas are working. There's also a
+[00:03:49] clone tracker. See what what games are
+[00:03:51] being cloned. And that's true. You also
+[00:03:53] have to ask yourself when you're
+[00:03:54] creating a game or you have a game, you
+[00:03:56] need to ask yourself two questions.
+[00:03:57] What's the proven reason to play? What
+[00:04:00] what part of your game is already
+[00:04:02] existing in other games? And what part
+[00:04:04] about your game is specific to only you?
+[00:04:06] Like what makes it different to from
+[00:04:08] other games that makes it uniquely
+[00:04:10] yours? And if you're unable to answer
+[00:04:11] both questions, just uh wrap it up. Wrap
+[00:04:14] it up or start making changes as soon as
+[00:04:16] possible. But not yet though, cuz
+[00:04:17] there's still a lot left. So the next
+[00:04:18] part is the click. The click is the most
+[00:04:20] important thing because people always
+[00:04:22] judge a book by its cover. So after you
+[00:04:24] get the idea, we can look at playthrough
+[00:04:26] rate, which is the number one signal on
+[00:04:28] Roblox. Okay. How many people who see
+[00:04:30] your game click on it and press play?
+[00:04:32] The thing is, no one's seen your game
+[00:04:34] yet because they've only seen the icon
+[00:04:35] and the name and that's all they have to
+[00:04:37] judge. So, if that's all they have to
+[00:04:39] see, you have to start playing the game,
+[00:04:41] right? So, here are icons that are
+[00:04:42] winning right now. Adopt Me, Hus Valley,
+[00:04:45] Rivals, and Steal an Egg. You can see
+[00:04:46] they're very, very simplistic, very
+[00:04:49] colorful, and they show what the game is
+[00:04:51] about. So, let's look at Rivals. It's
+[00:04:53] very simple. It's one idea. You could
+[00:04:55] see two guys, one with a gun, one that's
+[00:04:57] hiding. You immediately know exactly
+[00:04:58] what's going to work. Also, the colors
+[00:05:00] are very easy to spot. a red on top of
+[00:05:02] white. It is so simple, very easy. Next
+[00:05:05] one is show the action. A lot of games
+[00:05:07] will show you what you're supposed to
+[00:05:09] do. Like Hus Valley, you could see what
+[00:05:10] you're supposed to do. Run like at each
+[00:05:12] other and dodge them and steal an egg.
+[00:05:14] You're stealing an egg from a mob. A
+[00:05:16] mob, I think. Is that the word? Or am I
+[00:05:17] old? Am I thinking of Minecraft? Or
+[00:05:19] another style is having a giant
+[00:05:21] character that represents your game,
+[00:05:22] which is very interesting. I mean, this
+[00:05:23] looks super cool. I know this Adopt Me
+[00:05:25] is not a horror game, but this is just
+[00:05:27] one example out of many. And uh a lot of
+[00:05:29] the titles are very important as well
+[00:05:31] because you could see that if you put
+[00:05:33] like an icon or something like saying
+[00:05:36] update or whatever it will show that the
+[00:05:38] game is fresh that you want to play it
+[00:05:39] and yada yada yada yada. Now when it
+[00:05:41] comes to ads there is a 40% increase in
+[00:05:44] playthrough when sponsored ads switch to
+[00:05:46] wider 16x9 thumbnails. So make sure you
+[00:05:49] work on those thumbnails as well instead
+[00:05:51] of just the icons. And uh looking I have
+[00:05:53] a front page test tool as well. You can
+[00:05:55] see test it with a bunch of other Roblox
+[00:05:57] games as well. just put in your icon,
+[00:05:59] your title. You could try it out and
+[00:06:00] see. And if it doesn't stand out, you
+[00:06:01] got to get back to the drawing board.
+[00:06:02] I'm going to be real. Now, the next
+[00:06:04] thing after you create the icon, the
+[00:06:06] thumbnail, the title. Now, you have to
+[00:06:08] make sure people are actually going to
+[00:06:10] stay. And by staying, we have to win
+[00:06:11] their hearts over within the first
+[00:06:13] minute cuz people have very low
+[00:06:14] attention spans. We're all on TikTok. We
+[00:06:16] need something to stimulate us
+[00:06:17] immediately, me included. So, the first
+[00:06:19] signal, the first play bounce rate,
+[00:06:21] which is how fast first time players
+[00:06:23] leave. This is the top signal, and it
+[00:06:24] directly plays against you. I mean, if
+[00:06:26] people leave your games, like for real,
+[00:06:28] then it's actual damage. One thing I
+[00:06:30] want to talk about is the loading menu.
+[00:06:31] Get that out of here, man. People need
+[00:06:33] to be in in and having fun the second
+[00:06:35] they play your game. Come on, man. We
+[00:06:36] don't got time for this. We want to play
+[00:06:38] the game. I want to play your game. I
+[00:06:39] don't want the loading screen. I don't
+[00:06:40] want a tutorial. I want to be able to go
+[00:06:42] in. And I know this is very like, oh,
+[00:06:44] you're thinking like a caveman.
+[00:06:46] Whatever. Whatever. You're you just
+[00:06:47] don't want to think. That's exactly it.
+[00:06:49] I'm not even I'm going to be real honest
+[00:06:50] with you guys. This is You guys don't
+[00:06:52] like it, but you have to capture
+[00:06:53] attention. There are lots of kids
+[00:06:54] playing Roblox. And if you want the
+[00:06:56] biggest audience, it's going to be kids.
+[00:06:57] So, let's stop playing. For example,
+[00:06:59] let's look at Hus Valley. This game is
+[00:07:00] absolutely killing it on Roblox right
+[00:07:02] now. And you could clearly see this game
+[00:07:04] is fully understood in one second. You
+[00:07:06] literally when you join the game, you're
+[00:07:07] running already. You get caught and you
+[00:07:08] join the chasers. You're never like
+[00:07:10] sitting out. And the first thing that
+[00:07:11] someone does when they play your game is
+[00:07:13] the fun thing. Don't waste time with a
+[00:07:15] tutorial, character customization, yada
+[00:07:17] yada yada. You can add it later if you'd
+[00:07:19] like to so people can customize their
+[00:07:21] characters later into the game. But
+[00:07:23] having a long boring tutorial is boring.
+[00:07:26] You you would want a tutorial while it's
+[00:07:28] happening. Now the next thing is making
+[00:07:29] your players come back. Let's say you
+[00:07:30] have a lover and they leave you. You
+[00:07:32] want them to come back. Your players are
+[00:07:33] you should care about your players. You
+[00:07:35] want them to come back. So how do you do
+[00:07:36] that? So there are two signals when it
+[00:07:38] comes to this. Play days, which is how
+[00:07:39] many different days each players come
+[00:07:41] back or each player specifically comes
+[00:07:42] back. And the play time, which is how
+[00:07:43] long they play for. These are very
+[00:07:45] important signals. So 60 minutes is the
+[00:07:48] cap when it comes to play time per
+[00:07:49] player. Um if a player plays more than
+[00:07:51] 60 minutes, it doesn't really count. So
+[00:07:53] a game that does this really well is
+[00:07:55] grow a garden. Your crops grow while
+[00:07:57] you're gone. So then you have to come
+[00:07:58] back and you want to come back the next
+[00:08:00] day to see what really changed with your
+[00:08:02] game. And this was really effective. I
+[00:08:03] mean, I played this game a lot and I
+[00:08:05] kept coming back just to see how my
+[00:08:06] plants are doing. Games are also very
+[00:08:08] successful with friends. Like solo games
+[00:08:10] on Roblox don't really do too well. Like
+[00:08:12] for example, Hus Valley, you could play
+[00:08:14] with your friends. you can play by
+[00:08:16] yourself. As long as you're playing with
+[00:08:17] people and making the game social, it's
+[00:08:18] very important. And so, here are things
+[00:08:20] that can bring your players back
+[00:08:21] tomorrow that you can implement into
+[00:08:22] your game, which is progress at saves,
+[00:08:24] making something happen while they're
+[00:08:26] gone. Daily rewards, weekly updates and
+[00:08:28] events, tons of them. Make sure your
+[00:08:30] game is at least every week an update, I
+[00:08:32] would say, or a cool update. And if you
+[00:08:33] can't do that, every two weeks on a nice
+[00:08:35] quality update, and make sure that your
+[00:08:37] friends, like players friends are
+[00:08:39] included. I also want to say that this
+[00:08:41] isn't on the script, but make sure you
+[00:08:43] have the utmost quality when it comes to
+[00:08:45] your game. A lot of people like to use
+[00:08:47] claw, whatever, whatever, and it's cool,
+[00:08:49] but they forget the most important thing
+[00:08:51] about high quality games versus
+[00:08:52] lowquality games, and it's the quality.
+[00:08:54] The biggest part that I think everyone's
+[00:08:56] really waiting for is making money the
+[00:08:58] right way. So, how do you do that? Two
+[00:08:59] metrics to this are spend days, which is
+[00:09:01] how many different days each player buys
+[00:09:03] something, and Robux per user, how much
+[00:09:05] each player spends. There are multiple
+[00:09:06] ways to get people to buy stuff. So, you
+[00:09:09] can use boosts, spins, cosmetic, like
+[00:09:12] what can a player buy again tomorrow
+[00:09:14] that they bought today that will set
+[00:09:16] them slightly ahead, give them a slight
+[00:09:17] advantage. Every game does this. A lot
+[00:09:19] of games are paid to win, but players
+[00:09:20] are really sick of that. Me included.
+[00:09:22] I'm also a Roblox player. Don't do like
+[00:09:24] a pay to use sprint or pay to scare.
+[00:09:27] It's really lame. It's very boring. Make
+[00:09:28] sure pay for things that do not obstruct
+[00:09:30] your gameplay because your game is going
+[00:09:32] to go from being fun to just being
+[00:09:33] annoying. Now, let's talk about ads. At
+[00:09:36] this point, your game should be ready,
+[00:09:37] but now it's time for the ads, which is
+[00:09:38] a little confusing. So, there are two
+[00:09:40] ways for your games to be seen, which is
+[00:09:42] the recommended for you in the front
+[00:09:44] page. And there's also sponsored as
+[00:09:46] well. All right, so ads can't really buy
+[00:09:48] you like a ranking onto the front page,
+[00:09:50] but they give you players and data that
+[00:09:52] Roblox can use. So, here's a weird thing
+[00:09:54] that can happen. Your players can go up,
+[00:09:55] but your home impressions can go down.
+[00:09:57] It's totally possible, but the thing is,
+[00:09:59] ads still bring in real players. So 21
+[00:10:02] out of 21 campaigns brought players who
+[00:10:04] would have come with an increase of 14%
+[00:10:07] more play sessions and 10% more players
+[00:10:10] still around on day 7, which is pretty
+[00:10:11] good. So ads are pretty effective. One
+[00:10:13] thing I do want to say is better games
+[00:10:14] pay less per play. As long as your game
+[00:10:16] is better, you get better ad
+[00:10:17] distribution. I mean, of course, the
+[00:10:19] better your game is, the better it does.
+[00:10:20] But you should be focused on making the
+[00:10:22] best game possible, not the most money
+[00:10:24] hungry game ever, because people are
+[00:10:26] sick of that. I'm sick of it. And we're
+[00:10:28] here to make good games, good and
+[00:10:29] popular games. Okay, a simple like path
+[00:10:31] could look like spending $60, getting 2
+[00:10:33] million impressions and then like 6K
+[00:10:35] clicks and then a,000 plays and then
+[00:10:38] nothing happen. That pretty much means
+[00:10:39] your game sucks. Like there's just no
+[00:10:41] other way around it. Your game is just
+[00:10:42] bums. You got to fix your game. Just
+[00:10:43] because more people saw your game does
+[00:10:44] not mean more people are going to play
+[00:10:45] it. Like this was a quote I put in. If
+[00:10:47] your players leave fast, then the ads
+[00:10:49] that you paid for will just get people
+[00:10:52] more people to leave even faster. Kind
+[00:10:54] of wasted everyone's time because your
+[00:10:55] game is buns. You got to be focusing on
+[00:10:57] making the most popular game. Roblox.
+[00:10:58] So, Roblox Kids and Select. It used to
+[00:11:00] be 500 highly engaged players, which was
+[00:11:02] like a whole ordeal, but now it's 250
+[00:11:05] players. It's not as bad. Uh, also, this
+[00:11:07] was changed in August of this year, I
+[00:11:10] believe. And you get 10 thumbnails per
+[00:11:12] campaign. Now, here comes actually
+[00:11:14] interpreting the data, what like what it
+[00:11:16] means and what you need to double down
+[00:11:18] on. Ad data is up to 48 hours and plays
+[00:11:21] credited up to 30 days later. So, first
+[00:11:23] afternoon tells you almost nothing about
+[00:11:25] your game. Don't judge it too quickly
+[00:11:27] and say, "Oh, this game is doing
+[00:11:28] terrible. It's not going to work." You
+[00:11:29] can find what's hurting you. I mean, I
+[00:11:31] have a feature called Game Doctor to
+[00:11:32] find out what's going on with your game,
+[00:11:34] what's hurting, you can try it out. If
+[00:11:35] it works, find why your game has spiked.
+[00:11:38] So, you'll see like like a certain
+[00:11:39] update that you'll push or whatever.
+[00:11:41] You'll get like a spike of players. Find
+[00:11:42] out what that thing is. Put it into AI.
+[00:11:44] I know people are going to be so mad.
+[00:11:46] No, AI is bad. AI is bad. AI is the
+[00:11:48] future. I'm here to single-handedly tell
+[00:11:50] you that AI is actually going to change
+[00:11:52] the world, how we do things
+[00:11:53] fundamentally. And so put it into AI,
+[00:11:56] see what what what is working with your
+[00:11:57] game. Do more of whatever worked and
+[00:12:00] make sure people click, stay, and come
+[00:12:02] back. That's pretty much what your main
+[00:12:05] goal is supposed to be when it comes to
+[00:12:06] making these games. If you guys enjoyed
+[00:12:08] the video, let me know. Check out
+[00:12:09] Reblocks. I have a bunch of features on
+[00:12:11] there that could help you as a
+[00:12:12] developer. Anyways, peace.

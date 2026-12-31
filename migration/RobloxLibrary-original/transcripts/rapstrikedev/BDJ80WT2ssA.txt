@@ -1,0 +1,167 @@
+[00:00] Bro, this is actually insane. Today, I'm going to find out if I can make a viral subway runner
+[00:06] in Roblox using Claude Opus 5.5, and I'm going to be supercharging it with Forge GUI.
+[00:12] And for this challenge, I'm making the trains, the city, and the guy chasing you
+[00:17] all inside of Roblox. And before we start, make sure you guys hit that like and subscribe
+[00:23] button. First things first, I have us in Roblox Studio, and to connect Claude,
+[00:28] I just click the assistant, then the three dots, then settings, then MCP servers,
+[00:32] and I copy this command over. Alright guys, now that we're all connected, it is time to make
+[00:37] a subway runner. Okay, the first prompt is ready, but before I send it, let me show you exactly
+[00:46] how I wrote it, because this is the part that decides everything. First, I tell it what we're
+[00:51] making, an endless city runner called City Dash. Giving it a name right away means it
+[00:56] never has to guess. And I tell it to keep everything original so we get the feel of a
+[01:02] subway runner and not somebody else's game. Next is the core loop. A lobby with a play button,
+[01:07] you run forward forever, you dodge, you grab coins, you get caught, and you go again.
+[01:12] Then the movement. Three lanes, jump and roll, and I tell it to move the player with C
+[01:16] frame so every lane switch feels snappy and exact. Then the chaser. A big guy in a green
+[01:23] jacket runs right behind you. Bump into something once and he closes in. Do it twice and he catches
+[01:28] you. Then the obstacles. Park trains, trains coming straight at you, ramps to run up onto
+[01:34] the roofs, low barriers to jump, and high bars to roll under. For the map, one city theme in
+[01:39] stud style with three rail tracks and overhead wires repeated forever. Mixing themes is the
+[01:44] fastest way to make a game look cheap. For the screen, I pointed at my UI pack, so
+[01:49] the shop and the inventory look like a real game and not something made in five minutes.
+[01:55] Also, if you want to hang out with me and a bunch of other devs, join my discord server,
+[01:59] the link is down in the description. I'll see you in there. And then my favorite part,
+[02:04] forge GUI generates the train and the chaser so nothing is some random free model. Last,
+[02:10] I tell it what done actually means, a full run. Start to finish with zero errors and it
+[02:15] has to test it itself. Alright, I'm sending it in. Claude planned it out first, the movement,
+[02:23] the chaser, the obstacles, the city, and the lobby one piece at a time. Then it built
+[02:28] everything inside Roblox Studio and it tested a full run by itself. Okay, the first version
+[02:34] is done. Let's go check this out. This is what Claude built from one single prompt.
+[02:42] A full lobby with a play button, your best score and the shop and inventory from my UI pack.
+[02:48] Hit play and you're sprinting down a stud city with three train tracks.
+[02:52] Every building is a different color. And look, there are overhead wires and street lamps
+[02:57] everywhere. Trains are parked in the lanes, so you switch left and right to dodge them.
+[03:02] And that switch is instant because Claude moves you with C frame, not physics.
+[03:07] Bump into something twice and the green guy catches you. Game over screen, your score,
+[03:12] your coins, and you go again. Instant restart, no loading, straight back in.
+[03:17] Low barriers, you jump. High bars, you roll right under them. And here's my favorite part.
+[03:22] Ramps that launch you straight up onto the train roofs. Running across the roofs is so
+[03:26] satisfying and the coins up here are basically free. Every row has something in it so there's
+[03:32] no free lane to hide in. The camera sits low and fast behind you, just like a real mobile
+[03:37] runner. Hazard stripes on the bars, warning lights on the barriers. It is so clean.
+[03:43] And the green guy is a Forge GUI model made just for this game. Coins are lined up to
+[03:49] guide you down the safest lane. Then you are back on the train roofs collecting everything up.
+[03:55] Benches, cones, trees, awnings, the whole street is packed with details.
+[03:59] And the trains themselves are Forge GUI models too. For one prompt though,
+[04:04] this is honestly insane. Watch this run. Jump, roll, switch lanes, and grab every coin.
+[04:10] The score climbs every second you stay alive. Trains on both sides so I stay right in the
+[04:15] middle. Up the ramp again and back onto the roofs. This is the best run so far.
+[04:21] But here's the problem. When the chaser catches up, he stands right in front of
+[04:25] the camera. I literally cannot see where I'm going. And that's another run gone.
+[04:31] So here's what I noted. The chaser blocks the screen. And there's nothing to collect except coins.
+[04:38] So for prompt two, I want power ups and I want that chaser to feel way scarier.
+[04:44] If you guys are enjoying the content, please consider subscribing. It helps me out so much.
+[04:51] Anyway, let's get back to the video.
+[04:54] Alright, prompt number two. I just played it. I took some notes and now I'm going to
+[04:58] yap every single thing into Claude. First, I want coin lines that guide you
+[05:03] and a coin magnet that pulls every coin straight to you. Then a jet pack
+[05:08] so you can fly over the trains and grab the coins up in the sky.
+[05:12] Then a near miss bonus so dodging a train at the last second actually gives you points.
+[05:18] And the chaser has to feel scarier with a warning and camera shake when he's right
+[05:23] behind you. Notice I'm explaining why and not just what. That way it knows
+[05:27] what the fix is supposed to feel like. Sending it. Claude added the magnet,
+[05:34] the jet pack, the near miss bonus, and the warning. Then it tested all of them.
+[05:38] Okay, let's see if it pulled it off. Version two. And it's a massive upgrade.
+[05:44] Near miss. Dodge a train at the last second and you get bonus points.
+[05:48] Coin magnet. Every coin in your lane flies straight into you.
+[05:52] Near miss, near miss, near miss. It's so addicting. The chaser got faster too.
+[05:57] One mistake and he's on you. But you get right back into it.
+[06:01] Squeezing between the trains feels way better now because every close call pays you.
+[06:06] Over the roofs, under the bars, and another near miss.
+[06:09] The near miss text pops up in the middle of the screen so you always know you nailed it.
+[06:14] This is what playtesting is all about. Every fix came straight from the first run.
+[06:19] Then this happens. He's right behind you. A red warning flashes and the whole camera shakes.
+[06:25] It actually makes you panic. And when you escape, the near misses start stacking up.
+[06:31] The trains, the city, the coins. It all just works together now.
+[06:35] And now look at this. Jet pack. You fly up above the whole city.
+[06:39] Look at this view. You can see the entire track from up here.
+[06:43] And there's a line of coins waiting for you in the sky.
+[06:47] Flying past the trains is honestly the best feeling in this game.
+[06:50] And when the jet pack runs out, you drop right back into the action.
+[06:54] Behind you, the warning keeps flashing so you never feel safe.
+[06:58] The magnet even pulls coins from the whole lane up on the roofs too.
+[07:03] Land, grab another magnet, and keep the combo going.
+[07:06] That's my best run by far. Two power ups at once.
+[07:09] Magnet and jet pack. This is chaos.
+[07:12] Then the warning goes off again. And he catches me right there.
+[07:15] One more try. Coin magnet, my favorite power up.
+[07:18] That warning is so good. Claude nailed the panic.
+[07:21] Prompt two fixed everything I asked for. Another jet pack.
+[07:25] But for the last prompt, I want to go completely all out.
+[07:30] A last prompt and this is where we go all out.
+[07:33] First, a hoverboard that saves you from one crash.
+[07:37] Second, the city turns into night part way through a run and all the neon lights switch on.
+[07:42] That way, the game changes while you are playing.
+[07:44] So the second half of a run feels brand new.
+[07:48] And third, a double score power up so every point counts twice.
+[07:52] And every one of them gets a big banner on the screen so you always know what just happened.
+[07:57] Every one of these is a moment you'd want to clip.
+[08:00] And that's the whole idea behind a viral game.
+[08:03] Alright, sending it. Claude added the hoverboard,
+[08:08] the night city, and the double score all in one go.
+[08:11] This is the final version. Let's get into it.
+[08:14] And here it is, the last build. It is still the same city.
+[08:19] But trust me, this version gets crazy.
+[08:21] First, the hoverboard. Grab it and it saves you from one crash.
+[08:25] The board glows under your feet so you always know it is active.
+[08:29] But then the sky starts changing.
+[08:31] And the whole city turns into night.
+[08:34] Every window lights up and neon stripes glow on every building.
+[08:38] This looks insane. It doesn't even feel like the same game.
+[08:41] The night switches on part way through every run.
+[08:44] So the second half always feels brand new.
+[08:47] Coin magnet in the neon city. Look at the coins flying.
+[08:50] Even the trains look better at night.
+[08:52] Another hoverboard and then he catches me.
+[08:55] So it's back to daytime for the next run.
+[08:58] Daytime and the near misses keep coming.
+[09:01] Ramps, roofs, near misses.
+[09:03] And the night kicks in again.
+[09:05] Coin magnet and its raining coins.
+[09:07] Neon lights, coins, trains.
+[09:09] This is my favorite part of the whole game.
+[09:12] Then the double score power up.
+[09:14] Every point counts twice with a big banner on the screen.
+[09:18] And it stacks with the magnet so the points get crazy fast.
+[09:23] Back in and here comes the night again.
+[09:25] He is right behind me and the screen is flashing red.
+[09:28] But watch this run.
+[09:29] Hoverboard and he's right behind me.
+[09:31] But I've got the board.
+[09:33] Night city.
+[09:34] Look at these colors, pink, blue, yellow.
+[09:36] Every building is glowing.
+[09:38] Then I crash into a train, but the board saves me.
+[09:41] That would have ended the run.
+[09:43] The score keeps climbing.
+[09:44] This is the best run in the whole video.
+[09:47] Every run gets faster and the city keeps changing around you.
+[09:50] Caught right at the end.
+[09:52] One last run.
+[09:53] Hoverboard, night city, coins everywhere.
+[09:56] From three prompts, this turned out absolutely insane.
+[10:00] So can AI make a viral subway runner in Roblox?
+[10:03] Honestly, I think it can.
+[10:05] It is not perfect.
+[10:06] Every train is still red and the green guy still covers the screen sometimes.
+[10:11] But for three prompts, I am giving it a 9 out of 10.
+[10:14] Here is what actually made this work.
+[10:17] First, the master prompt.
+[10:18] I gave it a name, a core loop, and a clear list of features.
+[10:21] So Claude never had to guess.
+[10:23] Second, Forge GUI.
+[10:25] The train and the chaser were generated just for this game.
+[10:28] So nothing looks like a random free model.
+[10:31] Third, play testing between every prompt.
+[10:34] Every fix in prompt two came straight from what I saw in play test one.
+[10:38] If I had one more prompt, I would give every train its own color
+[10:42] and move the chaser so he never blocks the camera.
+[10:45] And if you want to try this yourself,
+[10:46] connect Claude to Roblox Studio,
+[10:48] write one big detailed prompt and play test after every single change.
+[10:53] And that's it.
+[10:54] Three prompts and we've got a full subway runner with trains, ramps,
+[10:58] a jetpack, a hoverboard, and a whole neon city.
+[11:01] Comment the next game you want me to make with AI and I might pick yours.
+[11:06] If you enjoyed the video, hit like and subscribe
+[11:09] and I'll see you guys in the next one.

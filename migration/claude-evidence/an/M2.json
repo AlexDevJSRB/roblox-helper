@@ -1,0 +1,680 @@
+{
+ "date": "2026-12-07",
+ "keywords": {
+  "type a word": {
+   "roblox": {
+    "found": 40,
+    "strong": 0,
+    "young_strong": 0,
+    "verdict": "пусто",
+    "direct": [],
+    "other": [
+     {
+      "name": "[📝] Cheat During The Test",
+      "universe": 10773311103,
+      "place": 105124493334322,
+      "playing": 16593,
+      "votes": 11672,
+      "like": 82,
+      "age_d": 41,
+      "visits": 16302072,
+      "url": "https://www.roblox.com/games/105124493334322",
+      "fake": false
+     },
+     {
+      "name": "+1 Speed Keyboard Escape | Candy & Chocolate",
+      "universe": 9584852943,
+      "place": 95082159892680,
+      "playing": 13102,
+      "votes": 10504443,
+      "like": 97,
+      "age_d": 323,
+      "visits": 6781549879,
+      "url": "https://www.roblox.com/games/95082159892680",
+      "fake": false
+     }
+    ],
+    "top": []
+   },
+   "steam": {
+    "found": 1239,
+    "strong": 4,
+    "strong_recent": 2,
+    "upcoming": 4,
+    "verdict": "лидер (+старые хиты)",
+    "top": [
+     {
+      "name": "NGU IDLE",
+      "reviews": 11001,
+      "positive": 95,
+      "release": "Oct 1, 2019",
+      "released": true,
+      "recent": false,
+      "url": "https://store.steampowered.com/app/1147690/"
+     },
+     {
+      "name": "Warhammer 40,000: Boltgun - Words of Vengeance",
+      "reviews": 1552,
+      "positive": 92,
+      "release": "May 22, 2025",
+      "released": true,
+      "recent": true,
+      "url": "https://store.steampowered.com/app/3533730/"
+     },
+     {
+      "name": "Glyphica: Typing Survival",
+      "reviews": 1271,
+      "positive": 92,
+      "release": "Oct 9, 2024",
+      "released": true,
+      "recent": false,
+      "url": "https://store.steampowered.com/app/2400160/"
+     },
+     {
+      "name": "Anomalous Coffee Machine 2",
+      "reviews": 1063,
+      "positive": 84,
+      "release": "Dec 12, 2025",
+      "released": true,
+      "recent": true,
+      "url": "https://store.steampowered.com/app/3797340/"
+     },
+     {
+      "name": "RoadCraft – Invictus Type A Scout",
+      "reviews": 101,
+      "positive": 64,
+      "release": "Mar 24, 2026",
+      "released": true,
+      "recent": true,
+      "url": "https://store.steampowered.com/app/3470710/"
+     },
+     {
+      "name": "Ultima™ VII: The Complete Edition",
+      "reviews": 38,
+      "positive": 84,
+      "release": "Nov 5, 2026",
+      "released": true,
+      "recent": true,
+      "url": "https://store.steampowered.com/app/3067540/"
+     },
+     {
+      "name": "Louder Than Words ~The Story of a Field Trip~",
+      "reviews": 27,
+      "positive": 81,
+      "release": "Oct 29, 2021",
+      "released": true,
+      "recent": false,
+      "url": "https://store.steampowered.com/app/1766830/"
+     },
+     {
+      "name": "Word Typing Game",
+      "reviews": 24,
+      "positive": 62,
+      "release": "Apr 5, 2018",
+      "released": true,
+      "recent": false,
+      "url": "https://store.steampowered.com/app/820320/"
+     }
+    ]
+   },
+   "crazygames": {
+    "found": 2,
+    "matching": 0,
+    "strong": 0,
+    "verdict": "пусто",
+    "top": [
+     {
+      "name": "Death Note Type",
+      "rating": 9.5,
+      "votes": 24806,
+      "mobile": false,
+      "url": "https://www.crazygames.com/game/death-note-type",
+      "match": false
+     },
+     {
+      "name": "Battle Typer",
+      "rating": 8.5,
+      "votes": 3247,
+      "mobile": false,
+      "url": "https://www.crazygames.com/game/battle-typer",
+      "match": false
+     }
+    ]
+   },
+   "playgama": {
+    "found": 0,
+    "verdict": "пусто",
+    "top": []
+   }
+  },
+  "word becomes real": {
+   "roblox": {
+    "found": 40,
+    "strong": 0,
+    "young_strong": 0,
+    "verdict": "пусто",
+    "direct": [],
+    "other": [
+     {
+      "name": "[📝] Cheat During The Test",
+      "universe": 10773311103,
+      "place": 105124493334322,
+      "playing": 16593,
+      "votes": 11672,
+      "like": 82,
+      "age_d": 41,
+      "visits": 16303531,
+      "url": "https://www.roblox.com/games/105124493334322",
+      "fake": false
+     },
+     {
+      "name": "🌎 In This World",
+      "universe": 10774725421,
+      "place": 98272441761103,
+      "playing": 13959,
+      "votes": 100881,
+      "like": 86,
+      "age_d": 33,
+      "visits": 30396259,
+      "url": "https://www.roblox.com/games/98272441761103",
+      "fake": false
+     },
+     {
+      "name": "+1 Speed Keyboard Escape | Candy & Chocolate",
+      "universe": 9584852943,
+      "place": 95082159892680,
+      "playing": 13075,
+      "votes": 10504443,
+      "like": 97,
+      "age_d": 323,
+      "visits": 6781551654,
+      "url": "https://www.roblox.com/games/95082159892680",
+      "fake": false
+     },
+     {
+      "name": "🎄 Survive Your Ideas",
+      "universe": 10769671316,
+      "place": 77900175935766,
+      "playing": 9648,
+      "votes": 146615,
+      "like": 88,
+      "age_d": 62,
+      "visits": 219418516,
+      "url": "https://www.roblox.com/games/77900175935766",
+      "fake": false
+     }
+    ],
+    "top": []
+   },
+   "steam": {
+    "found": 10148,
+    "strong": 6,
+    "strong_recent": 3,
+    "upcoming": 4,
+    "verdict": "забито (+старые хиты)",
+    "top": [
+     {
+      "name": "Cult of the Lamb",
+      "reviews": 62139,
+      "positive": 96,
+      "release": "Aug 11, 2022",
+      "released": true,
+      "recent": false,
+      "url": "https://store.steampowered.com/app/1313140/"
+     },
+     {
+      "name": "Disco Elysium - The Final Cut",
+      "reviews": 58810,
+      "positive": 92,
+      "release": "Oct 15, 2019",
+      "released": true,
+      "recent": false,
+      "url": "https://store.steampowered.com/app/632470/"
+     },
+     {
+      "name": "Aniimo",
+      "reviews": 17046,
+      "positive": 73,
+      "release": "Sep 15, 2026",
+      "released": true,
+      "recent": true,
+      "url": "https://store.steampowered.com/app/4126040/"
+     },
+     {
+      "name": "Sniper 3D Assassin: Free to Play",
+      "reviews": 1754,
+      "positive": 64,
+      "release": "Sep 19, 2018",
+      "released": true,
+      "recent": false,
+      "url": "https://store.steampowered.com/app/922320/"
+     },
+     {
+      "name": "Wagotabi: A Japanese Journey",
+      "reviews": 1710,
+      "positive": 98,
+      "release": "Aug 13, 2025",
+      "released": true,
+      "recent": true,
+      "url": "https://store.steampowered.com/app/2701720/"
+     },
+     {
+      "name": "Bogos Binted?",
+      "reviews": 1355,
+      "positive": 92,
+      "release": "Jan 28, 2026",
+      "released": true,
+      "recent": true,
+      "url": "https://store.steampowered.com/app/3588490/"
+     },
+     {
+      "name": "Cursed Words: The Word Game That Isn't",
+      "reviews": 868,
+      "positive": 96,
+      "release": "Apr 2, 2026",
+      "released": true,
+      "recent": true,
+      "url": "https://store.steampowered.com/app/3856460/"
+     },
+     {
+      "name": "Annihilated",
+      "reviews": 742,
+      "positive": 98,
+      "release": "Nov 9, 2026",
+      "released": true,
+      "recent": true,
+      "url": "https://store.steampowered.com/app/2638080/"
+     }
+    ]
+   },
+   "crazygames": {
+    "found": 117,
+    "matching": 0,
+    "strong": 0,
+    "verdict": "пусто",
+    "top": [
+     {
+      "name": "Words of Wonders",
+      "rating": 8.7,
+      "votes": 512811,
+      "mobile": true,
+      "url": "https://www.crazygames.com/game/words-of-wonders",
+      "match": false
+     },
+     {
+      "name": "Word Wipe",
+      "rating": 7.3,
+      "votes": 54091,
+      "mobile": true,
+      "url": "https://www.crazygames.com/game/word-wipe",
+      "match": false
+     },
+     {
+      "name": "Wordmeister",
+      "rating": 7.7,
+      "votes": 22873,
+      "mobile": true,
+      "url": "https://www.crazygames.com/game/wordmeister",
+      "match": false
+     },
+     {
+      "name": "Word Search",
+      "rating": 8.9,
+      "votes": 19504,
+      "mobile": true,
+      "url": "https://www.crazygames.com/game/word-search-lyg",
+      "match": false
+     },
+     {
+      "name": "Word Finder",
+      "rating": 8.1,
+      "votes": 4949,
+      "mobile": true,
+      "url": "https://www.crazygames.com/game/word-finder-wyn",
+      "match": false
+     },
+     {
+      "name": "Associations - Word Connect",
+      "rating": 8.7,
+      "votes": 4046,
+      "mobile": true,
+      "url": "https://www.crazygames.com/game/associations---word-connect",
+      "match": false
+     },
+     {
+      "name": "Card Solitaire: Word Game",
+      "rating": 8.7,
+      "votes": 2963,
+      "mobile": true,
+      "url": "https://www.crazygames.com/game/card-solitaire-word-game",
+      "match": false
+     },
+     {
+      "name": "Wording",
+      "rating": 7.7,
+      "votes": 2611,
+      "mobile": true,
+      "url": "https://www.crazygames.com/game/wording",
+      "match": false
+     }
+    ]
+   },
+   "playgama": {
+    "found": 0,
+    "verdict": "пусто",
+    "top": []
+   }
+  },
+  "natural disaster survival": {
+   "roblox": {
+    "found": 0,
+    "strong": 0,
+    "young_strong": 0,
+    "verdict": "нет данных",
+    "direct": [],
+    "other": [],
+    "top": []
+   },
+   "steam": {
+    "found": 3931,
+    "strong": 10,
+    "strong_recent": 6,
+    "upcoming": 6,
+    "verdict": "забито (+старые хиты)",
+    "top": [
+     {
+      "name": "Resident Evil 4",
+      "reviews": 75148,
+      "positive": 96,
+      "release": "Jan 24, 2019",
+      "released": true,
+      "recent": false,
+      "url": "https://store.steampowered.com/app/2050650/"
+     },
+     {
+      "name": "Resident Evil Requiem",
+      "reviews": 59027,
+      "positive": 96,
+      "release": "Feb 26, 2026",
+      "released": true,
+      "recent": true,
+      "url": "https://store.steampowered.com/app/3764200/"
+     },
+     {
+      "name": "Zenless Zone Zero",
+      "reviews": 11801,
+      "positive": 91,
+      "release": "Jun 16, 2026",
+      "released": true,
+      "recent": true,
+      "url": "https://store.steampowered.com/app/4162040/"
+     },
+     {
+      "name": "RoadCraft",
+      "reviews": 7058,
+      "positive": 71,
+      "release": "May 20, 2025",
+      "released": true,
+      "recent": true,
+      "url": "https://store.steampowered.com/app/2104890/"
+     },
+     {
+      "name": "Tropico 4",
+      "reviews": 5024,
+      "positive": 91,
+      "release": "Sep 1, 2011",
+      "released": true,
+      "recent": false,
+      "url": "https://store.steampowered.com/app/57690/"
+     },
+     {
+      "name": "Mycopunk",
+      "reviews": 4007,
+      "positive": 91,
+      "release": "Oct 20, 2026",
+      "released": true,
+      "recent": true,
+      "url": "https://store.steampowered.com/app/3247750/"
+     },
+     {
+      "name": "Scam With Your Friends",
+      "reviews": 3768,
+      "positive": 83,
+      "release": "Oct 15, 2026",
+      "released": true,
+      "recent": true,
+      "url": "https://store.steampowered.com/app/4954910/"
+     },
+     {
+      "name": "Atomfall",
+      "reviews": 3342,
+      "positive": 77,
+      "release": "Mar 27, 2025",
+      "released": true,
+      "recent": true,
+      "url": "https://store.steampowered.com/app/801800/"
+     }
+    ]
+   },
+   "crazygames": {
+    "found": 60,
+    "matching": 0,
+    "strong": 0,
+    "verdict": "пусто",
+    "top": [
+     {
+      "name": "Survive the Disasters: Obby",
+      "rating": 8.3,
+      "votes": 125718,
+      "mobile": true,
+      "url": "https://www.crazygames.com/game/survive-the-disasters-obby",
+      "match": false
+     },
+     {
+      "name": "Real War: Not Fake",
+      "rating": 8.4,
+      "votes": 62419,
+      "mobile": true,
+      "url": "https://www.crazygames.com/game/real-war-not-fake-sno",
+      "match": false
+     },
+     {
+      "name": "Dead Land: Survival",
+      "rating": 8.7,
+      "votes": 58136,
+      "mobile": true,
+      "url": "https://www.crazygames.com/game/dead-land-survival",
+      "match": false
+     },
+     {
+      "name": "Gun Hero: Cat Survival",
+      "rating": 9,
+      "votes": 13860,
+      "mobile": true,
+      "url": "https://www.crazygames.com/game/gun-hero-cat-survival",
+      "match": false
+     },
+     {
+      "name": "Real Survival: Not Fake",
+      "rating": 8.8,
+      "votes": 5884,
+      "mobile": true,
+      "url": "https://www.crazygames.com/game/real-survival-not-fake",
+      "match": false
+     },
+     {
+      "name": "Zombie War Survival",
+      "rating": 8.8,
+      "votes": 5509,
+      "mobile": true,
+      "url": "https://www.crazygames.com/game/zombie-war-survival",
+      "match": false
+     },
+     {
+      "name": "Real War: Survival Games",
+      "rating": 8.4,
+      "votes": 5477,
+      "mobile": true,
+      "url": "https://www.crazygames.com/game/real-war-survival-games",
+      "match": false
+     },
+     {
+      "name": "Fashion Disaster Fix",
+      "rating": 8.8,
+      "votes": 639,
+      "mobile": true,
+      "url": "https://www.crazygames.com/game/fashion-disaster-fix",
+      "match": false
+     }
+    ]
+   },
+   "playgama": {
+    "found": 0,
+    "verdict": "пусто",
+    "top": []
+   }
+  },
+  "spawn anything": {
+   "roblox": {
+    "found": 0,
+    "strong": 0,
+    "young_strong": 0,
+    "verdict": "нет данных",
+    "direct": [],
+    "other": [],
+    "top": []
+   },
+   "steam": {
+    "found": 241,
+    "strong": 7,
+    "strong_recent": 1,
+    "upcoming": 5,
+    "verdict": "лидер (+старые хиты)",
+    "top": [
+     {
+      "name": "Garry's Mod",
+      "reviews": 545139,
+      "positive": 97,
+      "release": "Nov 29, 2006",
+      "released": true,
+      "recent": false,
+      "url": "https://store.steampowered.com/app/4000/"
+     },
+     {
+      "name": "Dead by Daylight",
+      "reviews": 267114,
+      "positive": 79,
+      "release": "Jun 14, 2016",
+      "released": true,
+      "recent": false,
+      "url": "https://store.steampowered.com/app/381210/"
+     },
+     {
+      "name": "Teardown",
+      "reviews": 77502,
+      "positive": 95,
+      "release": "Apr 21, 2022",
+      "released": true,
+      "recent": false,
+      "url": "https://store.steampowered.com/app/1167630/"
+     },
+     {
+      "name": "Conan Exiles Enhanced",
+      "reviews": 40122,
+      "positive": 79,
+      "release": "May 8, 2018",
+      "released": true,
+      "recent": false,
+      "url": "https://store.steampowered.com/app/440900/"
+     },
+     {
+      "name": "GoreBox",
+      "reviews": 8744,
+      "positive": 88,
+      "release": "Jul 21, 2023",
+      "released": true,
+      "recent": false,
+      "url": "https://store.steampowered.com/app/2027330/"
+     },
+     {
+      "name": "JBMod",
+      "reviews": 2902,
+      "positive": 60,
+      "release": "Oct 22, 2022",
+      "released": true,
+      "recent": false,
+      "url": "https://store.steampowered.com/app/2158860/"
+     },
+     {
+      "name": "Brickadia",
+      "reviews": 1305,
+      "positive": 81,
+      "release": "Jul 11, 2025",
+      "released": true,
+      "recent": true,
+      "url": "https://store.steampowered.com/app/2199420/"
+     },
+     {
+      "name": "Warudo",
+      "reviews": 718,
+      "positive": 91,
+      "release": "Jul 14, 2023",
+      "released": true,
+      "recent": false,
+      "url": "https://store.steampowered.com/app/2079120/"
+     }
+    ]
+   },
+   "crazygames": {
+    "found": 4,
+    "matching": 0,
+    "strong": 0,
+    "verdict": "пусто",
+    "top": [
+     {
+      "name": "Forest Nothing",
+      "rating": 9.4,
+      "votes": 6313,
+      "mobile": true,
+      "url": "https://www.crazygames.com/game/forest-nothing",
+      "match": false
+     },
+     {
+      "name": "Pawn to Don",
+      "rating": 8.8,
+      "votes": 1943,
+      "mobile": true,
+      "url": "https://www.crazygames.com/game/pawn-to-don-qbi",
+      "match": false
+     },
+     {
+      "name": "Nothing2Lose",
+      "rating": 9.4,
+      "votes": 1276,
+      "mobile": true,
+      "url": "https://www.crazygames.com/game/nothing2lose",
+      "match": false
+     },
+     {
+      "name": "Real or Fake: Pawn Shop",
+      "rating": 9.1,
+      "votes": 688,
+      "mobile": true,
+      "url": "https://www.crazygames.com/game/real-or-fake-pawn-shop",
+      "match": false
+     }
+    ]
+   },
+   "playgama": {
+    "found": 0,
+    "verdict": "пусто",
+    "top": []
+   }
+  }
+ },
+ "diagnosis": {
+  "code": "прямых нет",
+  "gap": 4,
+  "text": "по этим словам пусто; проверь другие названия и спрос рядом (тот же цикл ≥ 10k онлайн под другой темой или Steam ≥ 3k), без него пробел = 0"
+ }
+}

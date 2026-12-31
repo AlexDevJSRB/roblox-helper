@@ -1,0 +1,196 @@
+[00:00:00] This Roblox game is getting over 50,000
+[00:00:02] players right now and it's outperforming
+[00:00:05] all the games 10 times its size. Most
+[00:00:07] devs spend months and they can't crack a
+[00:00:09] couple hundred players, but this game
+[00:00:11] specifically is destroying the
+[00:00:13] algorithm. So, after reverse-engineering
+[00:00:15] this game, we can find out exactly why
+[00:00:18] this game is blowing up. I'm going to
+[00:00:19] tell you guys in the video and by the
+[00:00:20] end you'll know the exact formula that
+[00:00:22] got these players to 50,000 players a
+[00:00:24] day because the question is how does
+[00:00:27] something this small that came out this
+[00:00:28] recently win? So, we have to look at the
+[00:00:30] game itself. We can clearly see the game
+[00:00:32] is called Illegal Soccer. That's the
+[00:00:34] concept. However, you're probably
+[00:00:36] thinking it's so simple, how is it
+[00:00:38] getting so many players? It's even
+[00:00:40] getting more players than Driving
+[00:00:42] Empire, my personal favorite Roblox
+[00:00:44] game. But the reason why it's blowing up
+[00:00:46] is because of four reasons that devs
+[00:00:48] usually ignore. So, the first thing I
+[00:00:49] want to talk about is the idea. The idea
+[00:00:52] is the star of this. Packaging is the
+[00:00:55] one of the most important things when it
+[00:00:57] comes to your Roblox game as people
+[00:00:58] judge a book by its cover, people will
+[00:01:00] be scrolling through the front page and
+[00:01:02] then they will see your game for about a
+[00:01:05] fraction of a second and either move on
+[00:01:07] or click. So, looking at the game, you
+[00:01:09] have to realize what is the idea. We
+[00:01:11] have to break it down. So, Illegal
+[00:01:12] Soccer is mainly a combination of two
+[00:01:15] types of games that have blown up in the
+[00:01:17] past. Number one is Rematch. Rematch is
+[00:01:19] a competitive soccer game that we've
+[00:01:21] seen online. It's on Steam. I'm pretty
+[00:01:23] sure it's on console as well. It's like
+[00:01:25] a third-person FIFA type of game. This
+[00:01:27] game blew up a little while back in 2025
+[00:01:30] and it's it was really popular, which is
+[00:01:32] a pretty good thing to steal from. But
+[00:01:33] what else did this game steal from?
+[00:01:35] Well, believe it or not, they got
+[00:01:37] inspiration from Mario Kart. Now guys,
+[00:01:40] I'm not saying take my word on it. There
+[00:01:42] are other games that have these
+[00:01:43] mechanics as well and I am not friends
+[00:01:45] with the people who made this game at
+[00:01:47] all. I don't know them, they don't know
+[00:01:48] me. I'm just making my best guess as to
+[00:01:51] what they got inspiration from. And if
+[00:01:53] you want to see what ideas are popping
+[00:01:56] off right now, if you go to rblx, you
+[00:01:58] can see just discovered and it'll show
+[00:02:00] you all the games popping right now. As
+[00:02:02] you can see, these are just discovered
+[00:02:04] games that are beating the algorithm.
+[00:02:06] You can see what's exploding now and
+[00:02:07] even top earning. And the reason why I
+[00:02:09] say Mario Kart is because around the map
+[00:02:12] while you play the game, there are these
+[00:02:13] random items that you can pick up and
+[00:02:15] it'll give you a power. And it's very
+[00:02:17] chaotic, it's very randomized, and it's
+[00:02:20] it's pretty much like like I said,
+[00:02:22] rematch and Mario Kart put together. So,
+[00:02:24] what what tactic did they employ here?
+[00:02:27] The tactic that these guys employed is a
+[00:02:29] tactic that I've been preaching for a
+[00:02:30] very long time. And that is stealing
+[00:02:32] like an artist. Stealing like an artist
+[00:02:34] isn't going to one game and copying it
+[00:02:36] word for word. It's not like you go to
+[00:02:37] Driving Empire and you make the exact
+[00:02:39] same game twice. No. Stealing like an
+[00:02:41] Empire is when you get two or more ideas
+[00:02:44] from external sources and you combine it
+[00:02:46] into one thing. And that's what these
+[00:02:48] people did. They got these two ideas,
+[00:02:50] Mario Kart and rematch, and combined it
+[00:02:52] into one Roblox game. They didn't clone
+[00:02:54] the game. They didn't copy. They
+[00:02:56] combined two amazing ideas that already
+[00:03:00] work. Now, if we look at the description
+[00:03:01] of the game, it says the world's most
+[00:03:03] popular sport with guns, grappling hook
+[00:03:06] grappling hooks, jetpacks, and more. And
+[00:03:07] the description is so simple. That's
+[00:03:09] another thing I want to talk about.
+[00:03:11] Their description is very simple and a
+[00:03:12] lot of these games that are blowing up
+[00:03:14] that are actually good have very simple
+[00:03:16] descriptions because that's what makes a
+[00:03:18] game blow up. It has to be simple.
+[00:03:20] Everything simple blows up. Now, I'm
+[00:03:21] going to be honest with you guys, okay?
+[00:03:23] There are lots of things that you can do
+[00:03:25] outside of the game to get it to blow
+[00:03:26] up. But at the end of the day, this game
+[00:03:29] and any other game on the Roblox
+[00:03:30] platform, no matter how good the
+[00:03:32] packaging is, you have to have a great
+[00:03:34] game in order to retain players. And
+[00:03:35] that's the one thing about this game.
+[00:03:37] This game is actually fun and I had a
+[00:03:38] great time playing it before recording
+[00:03:40] this video. As you can see in the
+[00:03:41] background footage. This game is really
+[00:03:44] good. The next thing I want to talk
+[00:03:45] about is the packaging. Now, I want to
+[00:03:47] talk about the title and the icon. So,
+[00:03:49] looking at the title, Illegal Soccer,
+[00:03:50] it's intriguing. Illegal Soccer, what
+[00:03:53] could that entail? And obviously,
+[00:03:54] illegal soccer, when you think about it,
+[00:03:56] is being rough, getting fouls, doing all
+[00:04:00] things you're not supposed to do. That
+[00:04:01] idea in it of itself is super fun. And
+[00:04:03] then let's look at the icon. The icon
+[00:04:05] shows a guy holding a soccer ball with a
+[00:04:07] gun. Now, if that doesn't seem
+[00:04:09] intriguing to you, I don't care because
+[00:04:11] that seems intriguing to me and it's
+[00:04:13] actually the whole reason why I even
+[00:04:14] made this video in the first place. That
+[00:04:16] looks so cool and so fun. But now we got
+[00:04:18] to analyze the icon. You can see a guy
+[00:04:20] in a red shirt that bounces off the blue
+[00:04:23] and green background. The green from the
+[00:04:24] grass of the pitch and the blue from the
+[00:04:26] sky. This is a perfect contrast so
+[00:04:29] people can see the character very
+[00:04:31] quickly, very easily. And you can see
+[00:04:33] the big old gun in our face as well.
+[00:04:35] That single-handedly puts all of our
+[00:04:37] attention on the gun showing what the
+[00:04:39] illegal part is. You don't even have to
+[00:04:40] read the description. Now, the reason
+[00:04:42] why we're also looking at this game is
+[00:04:44] because this game was created this year,
+[00:04:46] which means it's very new, which means
+[00:04:47] that they know what they're doing. Also,
+[00:04:49] you can see the expression on the
+[00:04:51] character showing him angry, having
+[00:04:53] expressions. It's always good to have
+[00:04:54] expression. So, we can see when the game
+[00:04:56] is paired with a very simple idea that
+[00:04:58] they got from sharing, that they got
+[00:05:00] from combining ideas and a good icon,
+[00:05:02] they're able to blow up. You can even do
+[00:05:04] a front page test to see if your own
+[00:05:06] icon stacks up against everyone else's
+[00:05:09] icons on the front page. It's very
+[00:05:10] simple, very easy to use. So, now the
+[00:05:13] question is, what can you take from this
+[00:05:15] and how can you apply it to your game?
+[00:05:17] So, the things that you can do, first of
+[00:05:18] all, is have a good idea. And having a
+[00:05:21] good idea, you're probably wondering,
+[00:05:22] how do I do that? It's very simple. Get
+[00:05:24] two proven ideas and combine it into
+[00:05:27] one. Exactly like how they did it. They
+[00:05:29] got two proven ideas. So, what where can
+[00:05:31] you find ideas? You can find ideas
+[00:05:32] anywhere. You can find ideas from games
+[00:05:34] we used to play as children like freeze
+[00:05:36] tag or you can get inspiration from your
+[00:05:38] favorite games. For me it would be Call
+[00:05:40] of Duty Black Ops 3 and Fortnite. Those
+[00:05:42] two are my favorite games of all time.
+[00:05:45] I'm pretty sure if you combine the
+[00:05:46] ideas, you're going to have a great
+[00:05:48] time. You're going to create something
+[00:05:49] new. Icons always have to pop up pop
+[00:05:51] out. So, make sure you have contrasting
+[00:05:53] colors, just like the one here with red
+[00:05:55] and green in the background. Make sure
+[00:05:58] there isn't much text on your icon
+[00:06:00] because the more text, the harder it is
+[00:06:02] to see what the actual content is about.
+[00:06:04] Make sure that your game is actually
+[00:06:06] good. No matter what you do, the game
+[00:06:08] actually has to be good. If you guys
+[00:06:09] enjoyed this video, let me know. If you
+[00:06:11] guys want to check out Legal Soccer,
+[00:06:13] it's on Roblox. If I forget to put it in
+[00:06:14] the description, it's actually a pretty
+[00:06:15] fun game. I think it deserves all the
+[00:06:17] all the hype that it has right now. So,
+[00:06:19] it's a great game. I I enjoy it.
+[00:06:21] Anyways, peace.

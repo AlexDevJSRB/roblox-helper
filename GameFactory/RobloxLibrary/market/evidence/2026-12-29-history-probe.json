@@ -1,0 +1,59 @@
+{
+  "timestamp": "2026-12-29T07:52:56+00:00",
+  "selection": [],
+  "games": {
+    "10780756298": {
+      "meta": {
+        "id": 10780756298,
+        "rootPlaceId": 80903798759215,
+        "name": "[NEW] Juragan Kost Simulator",
+        "description": "🏠 Mulai dari kost kecil, jadilah juragan kost paling sukses di gang!\n\nTerima penghuni, tagih sewa, perbaiki kamar, lalu kembangkan kostmu jadi kompleks besar. Hati-hati, kadang ada maling!\n\n🔑 Cek KTP dan pilih calon penghuni\n💰 Tagih sewa lewat tunai, kartu, atau HP\n🛠️ Perbaiki lampu putus, pipa bocor, sampai kamar penuh kecoa\n🛋️ Upgrade kamar dan tambah fasilitas\n👷 Rekrut karyawan untuk membantumu\n🚨 Kejar maling dan pantau kost lewat CCTV\n🎉 Adakan pesta dan ngobrol di grup chat kost\n🏢 Beli petak baru dan perluas kostmu\n\n👥 Avatar temanmu bisa muncul jadi penghuni kost!\n💾 Tersedia 3 slot simpanan\n🎮 Maksimal 6 pemain per server\n\n👍 Suka gamenya? Klik Like dan Favorite, ya!\n\nTag: kost, tycoon, simulator, Indonesia, juragan, rumah",
+        "sourceName": null,
+        "sourceDescription": null,
+        "creator": {
+          "id": 2862716383,
+          "name": "DR_TINZ",
+          "type": "User",
+          "isRNVAccount": false,
+          "hasVerifiedBadge": false
+        },
+        "price": null,
+        "allowedGearGenres": [
+          "All"
+        ],
+        "allowedGearCategories": [],
+        "isGenreEnforced": false,
+        "copyingAllowed": false,
+        "playing": 61360,
+        "visits": 4216433,
+        "maxPlayers": 6,
+        "created": "2026-12-03T15:07:59.942Z",
+        "updated": "2026-12-04T21:39:57.681Z",
+        "studioAccessToApisAllowed": false,
+        "createVipServersAllowed": false,
+        "universeAvatarType": "MorphToR15",
+        "genre": "All",
+        "genre_l1": "Simulation",
+        "genre_l2": "Tycoon",
+        "untranslated_genre_l1": "simulation",
+        "isAllGenre": true,
+        "isFavoritedByUser": false,
+        "favoritedCount": 12012,
+        "canonicalUrlPath": "/games/80903798759215/Juragan-Kost-Simulator",
+        "isContentRestricted": false,
+        "isOfficiallyLicensed": false,
+        "isCommunityLicensed": false
+      },
+      "votes": {
+        "id": 10780756298,
+        "upVotes": 3499,
+        "downVotes": 133
+      },
+      "history_retrieval": {
+        "at": "2026-12-29T07:52:57+00:00",
+        "error": "HTTP Error 401: Unauthorized"
+      }
+    }
+  },
+  "errors": []
+}

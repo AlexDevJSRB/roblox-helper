@@ -1,0 +1,21 @@
+>100%    k=4 n= 119 weq ratio L(t+k)/L(t): median 2.26 p25 1.23 p75 3.51 p10 0.85 p90 5.28
+>100%    k=6 n= 107 weq ratio L(t+k)/L(t): median 2.15 p25 1.07 p75 4.19 p10 0.74 p90 6.32
+>100%    k=8 n=  96 weq ratio L(t+k)/L(t): median 2.23 p25 1.19 p75 3.90 p10 0.69 p90 7.12
+50-100%  k=4 n= 272 weq ratio L(t+k)/L(t): median 1.67 p25 1.11 p75 2.53 p10 0.69 p90 3.96
+50-100%  k=6 n= 249 weq ratio L(t+k)/L(t): median 1.65 p25 1.11 p75 2.74 p10 0.61 p90 4.41
+50-100%  k=8 n= 217 weq ratio L(t+k)/L(t): median 1.70 p25 1.08 p75 3.20 p10 0.52 p90 5.02
+25-50%   k=4 n= 422 weq ratio L(t+k)/L(t): median 1.21 p25 0.89 p75 1.70 p10 0.65 p90 2.41
+25-50%   k=6 n= 393 weq ratio L(t+k)/L(t): median 1.28 p25 0.87 p75 1.88 p10 0.60 p90 2.90
+25-50%   k=8 n= 363 weq ratio L(t+k)/L(t): median 1.28 p25 0.88 p75 1.99 p10 0.60 p90 3.27
+10-25%   k=4 n= 839 weq ratio L(t+k)/L(t): median 1.02 p25 0.80 p75 1.32 p10 0.66 p90 1.92
+10-25%   k=6 n= 768 weq ratio L(t+k)/L(t): median 1.05 p25 0.81 p75 1.45 p10 0.66 p90 2.23
+10-25%   k=8 n= 702 weq ratio L(t+k)/L(t): median 1.09 p25 0.81 p75 1.58 p10 0.62 p90 2.42
+3-10%    k=4 n= 914 weq ratio L(t+k)/L(t): median 0.95 p25 0.79 p75 1.15 p10 0.67 p90 1.39
+3-10%    k=6 n= 825 weq ratio L(t+k)/L(t): median 0.93 p25 0.77 p75 1.19 p10 0.63 p90 1.53
+3-10%    k=8 n= 754 weq ratio L(t+k)/L(t): median 0.93 p25 0.72 p75 1.21 p10 0.58 p90 1.65
+±3%      k=4 n=1133 weq ratio L(t+k)/L(t): median 0.95 p25 0.81 p75 1.14 p10 0.68 p90 1.44
+±3%      k=6 n=1018 weq ratio L(t+k)/L(t): median 0.94 p25 0.78 p75 1.15 p10 0.63 p90 1.46
+±3%      k=8 n= 941 weq ratio L(t+k)/L(t): median 0.90 p25 0.72 p75 1.14 p10 0.58 p90 1.51
+<-3%     k=4 n=1953 weq ratio L(t+k)/L(t): median 0.97 p25 0.82 p75 1.17 p10 0.67 p90 1.48
+<-3%     k=6 n=1745 weq ratio L(t+k)/L(t): median 0.91 p25 0.75 p75 1.12 p10 0.60 p90 1.43
+<-3%     k=8 n=1531 weq ratio L(t+k)/L(t): median 0.86 p25 0.67 p75 1.11 p10 0.52 p90 1.49

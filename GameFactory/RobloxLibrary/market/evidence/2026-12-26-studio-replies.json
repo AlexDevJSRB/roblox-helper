@@ -1,0 +1,32 @@
+{
+  "checked_at": "2026-12-26T09:45:02+02:00",
+  "source": "https://devforum.roblox.com/t/5038555/100.json",
+  "topic_id": 5038555,
+  "title": "[Early Access Program] Headless Roblox Studio MCP",
+  "posts": [
+    {
+      "id": 15178658,
+      "post_number": 99,
+      "created_at": "2026-12-25T22:52:17.998Z",
+      "updated_at": "2026-12-25T22:52:17.998Z",
+      "username": "DevOdysseus",
+      "staff": true,
+      "moderator": true,
+      "admin": false,
+      "post_url": "/t/early-access-program-headless-roblox-studio-mcp/5038555/99",
+      "text": "Hey @astrozzyz - I’m seeing on our side that you’re in the program. Make sure you’ve opted in at the bottom of your account settings."
+    },
+    {
+      "id": 15178671,
+      "post_number": 100,
+      "created_at": "2026-12-25T22:55:32.292Z",
+      "updated_at": "2026-12-25T22:55:32.292Z",
+      "username": "DevOdysseus",
+      "staff": true,
+      "moderator": true,
+      "admin": false,
+      "post_url": "/t/early-access-program-headless-roblox-studio-mcp/5038555/100",
+      "text": "Hi all – happy holidays! We’ve been regularly adding creators to the program; thanks for all of the feedback so far. Once we’re fully back from the holidays, we should have more updates on this. On the topic of publishing through MCP… For creators looking to publish an existing Team Create place through MCP, you can ask your agent to use execute_luau in the Edit datamodel and run: game:GetService(“AssetService”):SavePlaceAsync({SaveWithoutPublish = false}) Ensure your agent has the appropriate permissions and confirm the destination place before publishing. We’re working on making publishing more seamless and discoverable for agents in the upcoming releases."
+    }
+  ]
+}

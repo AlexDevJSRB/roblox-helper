@@ -1,0 +1,21 @@
+{
+ "id": "com.horus.war.survival.last.shooter",
+ "t": "War Survival : Last Shooter",
+ "dev": "Horus Entertainment Limited",
+ "dev_id": "7346339116531034929",
+ "real": 841764,
+ "installs": "500,000+",
+ "score": 4.5,
+ "ratings": 16141,
+ "released": "Aug 7, 2026",
+ "age": 143,
+ "updated": "2026-12-21",
+ "genre": "Action",
+ "gid": "GAME_ACTION",
+ "ads": true,
+ "iap": true,
+ "iap_range": "$1.99 - $9.99 per item",
+ "video": null,
+ "summary": "Fight, upgrade weapons to survive every battlefield!",
+ "url": "https://play.google.com/store/apps/details?id=com.horus.war.survival.last.shooter"
+}

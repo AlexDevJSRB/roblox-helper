@@ -1,0 +1,237 @@
+[00:00:01] Your Roblox game might be fun for two
+[00:00:01] minutes, then suddenly gets boring. Here
+[00:00:03] are five fixes, including one most
+[00:00:05] developers forget.
+[00:00:07] Look at what's happening in my zombie
+[00:00:08] game. Wave one starts, I shoot zombies,
+[00:00:10] collect cash, and wait for the next
+[00:00:12] wave. Then wave two starts. I shoot more
+[00:00:14] zombies, collect more cash, and do the
+[00:00:16] exact same thing again. Now here's the
+[00:00:18] problem. The numbers are changing, but
+[00:00:20] the decisions I'm making aren't. I'm not
+[00:00:21] learning anything new. I'm not changing
+[00:00:23] my strategy. I'm just repeating the same
+[00:00:25] action until I get bored. This is where
+[00:00:27] developers can make a huge mistake.
+[00:00:28] [music] They think adding more enemies
+[00:00:30] automatically makes their game more
+[00:00:31] interesting. Sometimes it just means
+[00:00:33] doing the same boring thing for longer.
+[00:00:35] So here's what I would change. Instead
+[00:00:37] of making every wave a slightly harder
+[00:00:38] copy of the previous one, introduce
+[00:00:40] situations that demand different
+[00:00:41] decisions. Maybe one wave contains fast
+[00:00:43] zombies that force you to keep [music]
+[00:00:45] moving. Another introduces tougher
+[00:00:47] enemies that are easier to handle with a
+[00:00:48] different weapon. And another forces you
+[00:00:50] to defend a barricade instead of just
+[00:00:52] surviving. In Studio, [music] I can
+[00:00:53] control these encounters through the
+[00:00:54] wave configuration. Each wave can select
+[00:00:56] different enemy types, quantities, and
+[00:00:58] objectives. Now the player isn't simply
+[00:01:00] shooting whatever walks towards them.
+[00:01:02] They're constantly adjusting how they
+[00:01:03] play, and that's the difference. A good
+[00:01:05] gameplay loop should be familiar enough
+[00:01:07] to understand, but vary enough to stay
+[00:01:08] interesting. But even with more variety,
+[00:01:11] there's another problem. What happens
+[00:01:12] when every upgrade feels exactly the
+[00:01:15] Watch what happens when I buy this
+[00:01:16] upgrade. My weapon does more damage.
+[00:01:19] That's useful, but look at the gameplay
+[00:01:21] afterward. I'm still standing in the
+[00:01:22] same position, using the same weapon,
+[00:01:24] shooting the same zombies in the exactly
+[00:01:26] same way. The upgrade made me stronger,
+[00:01:28] but it didn't give me anything new to
+[00:01:29] do. That's not automatically a bad
+[00:01:31] upgrade. Numbers can be satisfying,
+[00:01:33] especially when they're connected to
+[00:01:34] something players care about. But if
+[00:01:36] every reward is just a slightly bigger
+[00:01:37] number, progression can start feeling
+[00:01:40] So let's make one upgrade actually
+[00:01:41] change the experience. Instead of buying
+[00:01:43] another small damage increase, I can
+[00:01:45] unlock a turret. Now I have a decision
+[00:01:46] to make. Do I place it near the entrance
+[00:01:48] where most zombies appear, or save it
+[00:01:50] for the area that's harder to defend? I
+[00:01:51] could also spend my cash on a barricade
+[00:01:53] or buy a medkit and take a more
+[00:01:55] aggressive approach. These purchases
+[00:01:56] create different strategies, and that's
+[00:01:58] much more interesting than simply making
+[00:02:00] number bigger. In studio, I the existing
+[00:02:02] shop and change what happens when an
+[00:02:04] item is purchased. The server checks
+[00:02:06] players cash, confirms the purchase, and
+[00:02:08] creates the turret in a low location.
+[00:02:10] Now the upgrade introduces a new
+[00:02:11] mechanic instead of only changing the
+[00:02:13] statistic. Here's the rule. The best
+[00:02:15] upgrades don't just make players
+[00:02:16] stronger. They give players new ways to
+[00:02:18] play. Once upgrades feel meaningful,
+[00:02:20] another question becomes important. Are
+[00:02:22] players actually excited to earn them?
+[00:02:25] Look at this shop.
+[00:02:26] There's a turret I really want, but
+[00:02:27] after several waves, I'm still nowhere
+[00:02:29] near being able to afford it. So what am
+[00:02:31] I supposed to do? Keep shooting the same
+[00:02:33] zombies until the number finally gets
+[00:02:34] big enough. That's not much of a reason
+[00:02:36] to say.
+[00:02:37] Long-term goals are useful, but the
+[00:02:39] players also need to feel that they're
+[00:02:40] making progress along the way. So here's
+[00:02:42] how I fix it. First, I look at how
+[00:02:44] quickly players earn cash compared with
+[00:02:46] the price of their next meaningful
+[00:02:47] purchase. I wouldn't just make
+[00:02:49] everything cheaper. I'd make sure there
+[00:02:51] are worthwhile decisions between the
+[00:02:52] small rewards and the expensive ones.
+[00:02:54] Maybe I can afford a berry kit early. A
+[00:02:56] little later, I can upgrade my defenses,
+[00:02:58] and eventually I can work toward that
+[00:03:00] turret. Now the player has something
+[00:03:02] achievable to work toward without losing
+[00:03:04] the sight of the bigger goal.
+[00:03:05] You can do the same thing in your own
+[00:03:07] game. Think about your rewards as a
+[00:03:08] series of milestones. Not every reward
+[00:03:11] needs to be huge, but each one should
+[00:03:13] feel worthwhile. And if you want to test
+[00:03:15] whether this is a problem, watch how
+[00:03:16] long players go without earning anything
+[00:03:18] meaningful. You can't always spot the
+[00:03:20] same problem when you already know your
+[00:03:21] game inside out. If players spend too
+[00:03:23] long working towards something they
+[00:03:25] don't understand or care about, the
+[00:03:26] reward might not be motivating them at
+[00:03:28] all. A useful rule is to give players a
+[00:03:30] reason to care about the next [music]
+[00:03:31] milestone, not just the final one.
+[00:03:33] But now we've created an interesting
+[00:03:35] problem. Our player is getting stronger.
+[00:03:37] What happens when the enemies stop being
+[00:03:41] Look at this.
+[00:03:42] I've upgraded my weapon. I've placed a
+[00:03:43] turret, and the zombies barely stand a
+[00:03:45] chance. At first, that feels amazing,
+[00:03:47] but after a while, there's nothing left
+[00:03:49] to overcome. I don't need to move. I
+[00:03:50] don't need to change weapons. I don't
+[00:03:52] even need to think about [music] where
+[00:03:53] the enemies are coming from. The problem
+[00:03:55] isn't that the player became too
+[00:03:56] powerful. That's a part of the [music]
+[00:03:57] reward for making progress. The problem
+[00:03:59] is that the game never gave them a new
+[00:04:02] So instead of only increasing zombie
+[00:04:03] health, I'd introduce challenges that
+[00:04:05] test different skills. A faster enemy
+[00:04:07] might force players to reposition. A
+[00:04:09] special wave could send enemies toward
+[00:04:11] multiple [music] entrances, or a mini
+[00:04:12] boss could require players to learn new
+[00:04:14] attack patterns. The important thing is
+[00:04:16] that the challenge changes how players
+[00:04:18] respond, and the difficulty should build
+[00:04:20] in a way that makes sense. [music] If
+[00:04:21] players have just unlocked stronger
+[00:04:23] weapons, give them opportunities to
+[00:04:25] enjoy that power, then gradually
+[00:04:26] introduce something that tests it. In
+[00:04:28] Studio, these encounters could use
+[00:04:29] different enemy configurations and
+[00:04:31] attack behaviors. You don't need a
+[00:04:32] completely new map every few minutes.
+[00:04:34] Sometimes a different combination of
+[00:04:36] existing enemies is enough to make a
+[00:04:38] familiar area interesting again. The
+[00:04:40] lesson is simple. Progression should
+[00:04:41] create new challenges, not remove every
+[00:04:43] challenge from the game.
+[00:04:45] But even a well-balanced game can
+[00:04:47] eventually lose someone's interest for
+[00:04:48] one final reason, and this one is easy
+[00:04:50] to overlook.
+[00:04:52] Look at our players now. They understand
+[00:04:53] the combat, they bought some useful
+[00:04:55] upgrades, and they've survived several
+[00:04:57] waves. But what are they actually
+[00:04:58] working toward?
+[00:05:00] If the only answer is to survive another
+[00:05:01] wave and earn more cash, that might not
+[00:05:03] be enough, especially once players have
+[00:05:05] already experienced most of what your
+[00:05:06] game offers. This is different from
+[00:05:08] having a clear objective when someone
+[00:05:09] first joins. We're talking about giving
+[00:05:11] experienced players a reason to keep
+[00:05:13] improving. For our zombie game, I'd add
+[00:05:15] a longer-term goals tied to what players
+[00:05:17] already enjoy doing. Maybe surviving a
+[00:05:19] certain wave unlocks a new area,
+[00:05:21] defeating a mini boss could unlock a new
+[00:05:22] weapon, and completing a difficult
+[00:05:24] [music] challenge could give players a
+[00:05:25] cosmetic reward that shows what they've
+[00:05:27] accomplished. Now, every session can
+[00:05:28] move the player toward something.
+[00:05:30] [music] Even if they don't finish the
+[00:05:31] entire goals today, they can understand
+[00:05:33] their progress. In Studio, I track
+[00:05:35] completed milestones on the server and
+[00:05:37] unlock rewards only when their
+[00:05:38] conditions are met. For persistent
+[00:05:40] progress, those unlocks would also need
+[00:05:42] to be saved with the player's existing
+[00:05:44] data system. But there's an important
+[00:05:45] balance. You don't want the game to feel
+[00:05:47] like an endless list of chores. The goal
+[00:05:49] is to give players something they're
+[00:05:50] excited to work toward, not pressure
+[00:05:52] them into playing what they don't want
+[00:05:54] This is the fifth mistake. Developers
+[00:05:56] sometimes spend all their time creating
+[00:05:58] things players can do, but forget to
+[00:05:59] give them a reason to care about doing
+[00:06:01] them. Now, let's put all five changes
+[00:06:04] Here's our original game. The works, but
+[00:06:06] the experience barely changes.
+[00:06:08] Now watch the improved version.
+[00:06:10] The player has to make decisions. Their
+[00:06:12] upgrades create new strategies. They
+[00:06:14] have achievable rewards to work toward.
+[00:06:16] The difficulty introduces new
+[00:06:17] challenges, [music]
+[00:06:18] and there's a clear goal beyond the
+[00:06:20] current wave. We can demonstrate those
+[00:06:22] differences [music] inside studio, but
+[00:06:23] whether they improve real player
+[00:06:25] attention is something we still need to
+[00:06:26] measure after release. That's how you
+[00:06:28] turn a repetitive loop into an
+[00:06:30] experience with more variety,
+[00:06:31] progression, and purpose.
+[00:06:34] A game doesn't stay interesting just
+[00:06:35] because players have more things to do.
+[00:06:37] It stays interesting when those things
+[00:06:38] give players reason to care. What's the
+[00:06:40] biggest problem with your game
+[00:06:41] progression right now?
+[00:06:43] Subscribe for more practical Roblox
+[00:06:44] development videos. And if your gameplay
+[00:06:46] still feels unfinished, watch this video
+[00:06:48] next. I'll show you seven small changes
+[00:06:50] that can make your game feel much

@@ -1,0 +1,251 @@
+[00:00:00] Okay, guys. In today's video, I'm going
+[00:00:01] to talk about how much do slop games
+[00:00:02] actually make? Honestly, they make some
+[00:00:04] insane amounts of cash. Like, Steal a
+[00:00:06] Brain Rot, they've made so much money in
+[00:00:07] their time, especially having a peak of
+[00:00:09] 25 plus million players. And even with
+[00:00:12] over 100,000 players daily, they still
+[00:00:14] make so much money. The thing is, I want
+[00:00:15] to preface in this video is that none of
+[00:00:17] these games have actually said how much
+[00:00:19] they've made. Steal a Brain Rot, Grow a
+[00:00:20] Garden, Steal an Egg, 99 Eyes in the
+[00:00:22] Forest, there are no actual official
+[00:00:24] numbers. So, everything is just
+[00:00:25] calculations that I got from my website.
+[00:00:27] I track over 4,500 Roblox games every
+[00:00:30] day. I track their revenue and how much
+[00:00:32] they make. And by the end of this video,
+[00:00:33] you'll know how much these games
+[00:00:34] actually make, all the tricks that they
+[00:00:36] use, and which ones you can still
+[00:00:37] implement in your game so you can make
+[00:00:39] thousands or even millions of dollars if
+[00:00:41] you have a super viral game. So, the
+[00:00:42] first part is what counts as slop. So,
+[00:00:44] slop games are fast-made trend-riding
+[00:00:46] games that that copy a format and swap
+[00:00:48] one thing. For example, Steal an Egg
+[00:00:50] becomes something for eggs, like Climb a
+[00:00:52] Ladder for Eggs. It just changes the
+[00:00:54] verbs. And this is on Roblox search. As
+[00:00:56] you can see, Four Eggs has like 100,000
+[00:00:59] copies out there. You have Bike for
+[00:01:00] Eggs, Break and Steal an Egg, Garden for
+[00:01:02] Egg, Dig for Eggs, Drill for Eggs, Lift
+[00:01:04] Rocks for Egg. It's just Anything for
+[00:01:06] Eggs. Go to Sleep for Eggs. It's
+[00:01:08] honestly ridiculous. Devs usually keep
+[00:01:10] 70%of the Robux. And I'm going to break
+[00:01:12] down how a purchase actually works that
+[00:01:15] a player makes. So, a player will pay $5
+[00:01:18] for Robux, which then will turn into 400
+[00:01:20] Robux. And then the devs keep 70%. It
+[00:01:23] turns into a dollar and $0.06 that is
+[00:01:25] going to the dev. So, 21%of what players
+[00:01:28] spend reaches the devs. So, this is how
+[00:01:30] much they really make. So, Blue Lock
+[00:01:31] Rivals made about $5 a month. Now, this
+[00:01:34] isn't every month. They're obviously not
+[00:01:36] making $5 a month from 13K CCU. But,
+[00:01:39] they made $5 a month with their peak
+[00:01:41] player base, which was I think about a
+[00:01:43] million. Another game is Fish, make
+[00:01:45] about $400,000 a month at around 36,000
+[00:01:48] players, which is honestly insane. Build
+[00:01:50] a Boat Base and Steal, $100,000 a month,
+[00:01:52] 25 25K players. And this is Robux per
+[00:01:55] player per day for each game. Build a
+[00:01:57] base and steal is roughly 30 Robux per
+[00:01:59] player per day. Tell me is 24. So, the
+[00:02:01] question is why was there a gap between
+[00:02:03] the numbers? So, a lot of games have
+[00:02:04] different types of items you can buy.
+[00:02:06] The first type are items that you can
+[00:02:07] buy over and over and over again like
+[00:02:09] spins, boost items. There's another
+[00:02:11] section where it's like game passes
+[00:02:12] where you buy one time and it sticks for
+[00:02:14] you sticks with you forever. As you can
+[00:02:15] see, Build a Boat and Steal, they
+[00:02:17] probably have items that you can
+[00:02:18] consistently buy to give you a boost,
+[00:02:20] spins, and advantage over other players,
+[00:02:22] and things that you just keep on having
+[00:02:24] to buy to stay they ahead of the curve
+[00:02:25] or to make your playing experience a lot
+[00:02:28] easier and faster. So, here are just uh
+[00:02:30] couple of games that I have put numbers
+[00:02:32] for. So, so Steal an Egg at 1.1 million
+[00:02:34] players makes roughly 3.3 million a
+[00:02:36] month. So, $100,000 a day, which is
+[00:02:38] absolutely insane numbers. Next, we have
+[00:02:40] Choppa Forest. This game is pretty new.
+[00:02:42] Makes about 100,000 110,000. By the way,
+[00:02:44] this is not accurate. These are all
+[00:02:45] estimates. So, if you have a game that's
+[00:02:47] making money, let us know in the
+[00:02:49] comments down below and we can estimate.
+[00:02:51] Here comes the other side or the dark
+[00:02:52] side of making Robux. So, there was a
+[00:02:54] game out there where the developer spent
+[00:02:56] $12,000 making the game, which was a
+[00:02:58] huge investment, huge risk, and they
+[00:03:00] only made back $3,000. So, that is a
+[00:03:03] $9,000 loss on the game. Another game
+[00:03:06] spent 15,000 Robux on ads, and they only
+[00:03:08] got 2,000 Robux back from the ads, which
+[00:03:11] was terrible. So, what a dev makes in a
+[00:03:13] year? According to Roblox, the top 10
+[00:03:15] devs, the average that they make is $65
+[00:03:16] million a year. The median dev who
+[00:03:19] cashes out makes around 1,500. And the
+[00:03:21] thing about these games that they rise
+[00:03:23] quickly, but they die just as quickly as
+[00:03:25] they rise. So, Grow a Garden, they had
+[00:03:26] 20 million, and they'll go down to 7.6
+[00:03:28] million, which is still a lot of
+[00:03:29] players. But then eventually, the game
+[00:03:31] right now, if we look at it, it's not
+[00:03:33] doing too hot. And Steal a Brain Rot, it
+[00:03:34] is nowhere near its peak, even though
+[00:03:36] it's still one of the biggest games on
+[00:03:37] Roblox. These games fall just as quickly
+[00:03:40] as they rise. So, a clones game will
+[00:03:42] kind of look like this. There will be a
+[00:03:43] launch spike. At the beginning, there
+[00:03:45] will be so many players. In about 3
+[00:03:47] weeks time, players are roughly half
+[00:03:49] gone, and eventually, the game will
+[00:03:51] fizzle out. So, now it's time for the 10
+[00:03:53] tricks that all of them use that you
+[00:03:55] guys can incorporate into your game and
+[00:03:57] make so much money in this golden era of
+[00:03:59] Roblox. So, what people do is copy a
+[00:04:02] format and change one thing. So, you can
+[00:04:04] see what's blowing up on my Roblox page.
+[00:04:06] You can see break and steal an egg,
+[00:04:08] climb for animal eggs, lift rock for
+[00:04:09] eggs, don't steal my eggs. They're all
+[00:04:11] doing something egg related. So, what
+[00:04:13] these people do is find a game that's
+[00:04:15] blowing up this week and they just keep
+[00:04:16] the loop and swap like one thing. Next
+[00:04:18] thing is a title. These titles will
+[00:04:20] fully explain what's going on like build
+[00:04:22] the war base, build your base, build to
+[00:04:24] survive, build to defend Lou. A lot of
+[00:04:26] these games have kind of lost the art of
+[00:04:28] naming your game something creative and
+[00:04:30] instead just tell you exactly what the
+[00:04:32] game is about just like how YouTube
+[00:04:33] videos are. So, it's kind of just like a
+[00:04:35] verb plus a noun thing. So, it'll be
+[00:04:36] verb plus so, run for house, run for
+[00:04:39] eggs, whatever. And the next thing is
+[00:04:41] once you get people into your game after
+[00:04:43] changing the title or whatever is sell
+[00:04:45] thing that people sell things that
+[00:04:47] people will have to buy over and over
+[00:04:49] and over again. So, that includes spins,
+[00:04:51] boosts, eggs, a restock, uh just
+[00:04:54] anything that you can use maybe a
+[00:04:55] 5-minute, you know, two times money.
+[00:04:57] Just don't sell I mean, you can sell
+[00:04:59] one-time passes, but again, there's a
+[00:05:01] reason why it's a one-time pass. You buy
+[00:05:03] it one time and you're never getting
+[00:05:04] money again from people. You want to
+[00:05:06] unfortunately, as evil as as it sounds,
+[00:05:08] you would want to keep taking money from
+[00:05:10] people multiple times to maximize your
+[00:05:12] profits. Sounds terrible, but that's
+[00:05:14] just how it is. Next thing are numbers.
+[00:05:16] In games, it's pretty satisfying for
+[00:05:17] players to see numbers just go up
+[00:05:19] especially huge numbers like oh my god,
+[00:05:21] you're making 900 million dollars a
+[00:05:22] second, you're making a million dollars
+[00:05:25] a minute. Like it's just crazy numbers
+[00:05:27] that feel satisfying and feel like
+[00:05:28] they're making real progress when
+[00:05:30] they're better off putting this effort
+[00:05:31] into a real job. But that's not the
+[00:05:32] point of this video. The point of this
+[00:05:33] video is to make as much money as
+[00:05:35] possible from people on the internet.
+[00:05:37] Now, here other things that games do.
+[00:05:39] Number five, we have luck, rarities, and
+[00:05:41] timed events. Timed events will keep
+[00:05:42] people hooked onto the game and waiting
+[00:05:44] for an event. Rarities and luck you know
+[00:05:47] what? This is kind of considered
+[00:05:48] gambling, but I'm not here to talk about
+[00:05:50] moralities. Uh Roblox has a ton of
+[00:05:52] gambling on the platform and they allow
+[00:05:54] it because it's making them so much
+[00:05:55] money. So, a lot of the games have so
+[00:05:57] many luck things where you want to keep
+[00:05:59] spinning and try to get something new
+[00:06:01] and better every time, which will then
+[00:06:02] cause people to spend Robux on said
+[00:06:04] thing. Uh a cheap first purchase would
+[00:06:06] be nice for players get their foot in
+[00:06:08] the door, get them okay with spending a
+[00:06:10] little bit of money in your game. It's
+[00:06:11] not bad. Next is rewarding the whole
+[00:06:13] server. This one is pretty nice. I
+[00:06:16] recommend you try this in your game as
+[00:06:17] well. In the chat, a lot of games what
+[00:06:18] they will do is show that a player would
+[00:06:20] have unlocked something new and
+[00:06:22] announcing this to other players makes
+[00:06:24] other players want to be like, "Hey, I
+[00:06:25] want to get that, too." If this player
+[00:06:26] can get that, then I want to get it as
+[00:06:28] well and it's going to promote other
+[00:06:29] people spinning, doing things to try to
+[00:06:33] get better better stuff and eventually
+[00:06:34] going to end up spinning more money. Uh
+[00:06:36] making your game built for YouTubers is
+[00:06:38] also pretty good. Making a game simple,
+[00:06:39] just look at what's trending, what
+[00:06:41] YouTubers are playing and try to make a
+[00:06:42] game like that that could be clipped on
+[00:06:44] YouTube because the more exposure you
+[00:06:45] have for your game, the more people who
+[00:06:46] are going to join your game and the more
+[00:06:48] people who are going to spend on your
+[00:06:49] game. And the next thing is shipping
+[00:06:51] fast. Don't waste time, you know,
+[00:06:53] wasting time making your game. 90%of the
+[00:06:55] success or I'll say, yeah, 90%of the
+[00:06:57] success that comes from your game is the
+[00:06:59] planning that happened beforehand. So,
+[00:07:00] do as much planning as possible. Make
+[00:07:02] the game quickly. I mean, there are so
+[00:07:03] many ways to make Roblox games now that
+[00:07:05] it doesn't really take that long and
+[00:07:07] launch it quickly, advertise it, you
+[00:07:09] know, don't waste 5 months on a game and
+[00:07:11] then it doesn't blow up. Well, of
+[00:07:12] course, it's not going to blow up
+[00:07:13] because you spent more time develop-ing
+[00:07:15] the game than actually planning the game
+[00:07:16] itself, which is your entire which is
+[00:07:18] your loss. People don't really talk
+[00:07:19] about that, which I will talk about in
+[00:07:20] another video, how to actually succeed
+[00:07:23] on Roblox and make a very popular game.
+[00:07:25] So, when you release a game, you have to
+[00:07:27] release a game very quickly and ride
+[00:07:28] whatever trend is popping and that will
+[00:07:31] get you the players, but you have to
+[00:07:32] keep updating your game, which will help
+[00:07:34] you sustain the money long-term or as
+[00:07:36] long as possible. But anyways, guys,
+[00:07:37] that is the end of my video. You guys
+[00:07:39] enjoyed this video, let me know. Next
+[00:07:41] videos are going to be hype. I'll be
+[00:07:42] talking about everything.

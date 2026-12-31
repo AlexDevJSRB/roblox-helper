@@ -1,0 +1,111 @@
+{
+  "timestamp": "2026-12-16T07:45:14+00:00",
+  "selection": [],
+  "games": {
+    "10774769300": {
+      "meta": {
+        "id": 10774769300,
+        "rootPlaceId": 92700843475315,
+        "name": "[🏆 RANKED] River Hunter",
+        "description": "🏆 Major Update on December 12th - Ranked Mode is now available!\n⚔️ Red Team vs Blue Team Fishing Competition (5 vs 5) - Rank Climbing (8 Levels) - Season 0\n👑 Boss spawn time is almost up! Fight for points and change the game's outcome!\n💰 Random Money Mode: Buy your own items, use bat, water guns, firecrackers, and disrupt the opposing team!\n🔑 Create a play room with friends using a code\n🏠 Multiple houses, various styles for decoration\n🚓 Volunteer Police! Chase down fish thieves with stun guns and handcuffs\n\nRiver Hunter: A Thai-style fishing game where you hunt local bosses, build your own home, and raise fish in your personal tanks.\n\nWhat's in the game\n- Various fishing rods: For striking artificial baits, targeting shallow water fish, bottom feeders, and jigging. Features a wide selection of reels, lines, and baits.\n- Many Thai fish species have rare colors, giant sizes, and dedicated fish collection books.\n- Large local bosses in each zone. Engage in long battles and compete for the fastest records throughout the game.\n- Build a house, decorate it, dig a soil pond, set up an aquarium, and rebirth to upgrade your house and unlock new areas.\n- Large map with multiple zones, including clear stream park, giant waterfall, and lake.\n- Drive cars, ride boats, ride elephants, and go fishing across the map.\n- At night, be careful of people sneaking in to steal fish. Set up guards and traps to protect the house.\n\nIf you find any bugs or have ideas, please let us know on the game's Discord server (RiverHunter).",
+        "sourceName": null,
+        "sourceDescription": null,
+        "creator": {
+          "id": 6105713161,
+          "name": "Mitangsuangchin",
+          "type": "User",
+          "isRNVAccount": false,
+          "hasVerifiedBadge": false
+        },
+        "price": null,
+        "allowedGearGenres": [
+          "All"
+        ],
+        "allowedGearCategories": [],
+        "isGenreEnforced": false,
+        "copyingAllowed": false,
+        "playing": 14923,
+        "visits": 19422545,
+        "maxPlayers": 8,
+        "created": "2026-11-05T07:08:16.537Z",
+        "updated": "2026-12-15T18:52:19.772Z",
+        "studioAccessToApisAllowed": false,
+        "createVipServersAllowed": false,
+        "universeAvatarType": "MorphToR15",
+        "genre": "All",
+        "genre_l1": "Adventure",
+        "genre_l2": "",
+        "untranslated_genre_l1": "adventure",
+        "isAllGenre": true,
+        "isFavoritedByUser": false,
+        "favoritedCount": 11759,
+        "canonicalUrlPath": "/games/92700843475315/River-Hunter",
+        "isContentRestricted": false,
+        "isOfficiallyLicensed": false,
+        "isCommunityLicensed": false
+      },
+      "votes": {
+        "id": 10774769300,
+        "upVotes": 5244,
+        "downVotes": 616
+      },
+      "history_retrieval": {
+        "at": "2026-12-16T07:45:16+00:00",
+        "error": null
+      }
+    },
+    "10774764208": {
+      "meta": {
+        "id": 10774764208,
+        "rootPlaceId": 127888232241302,
+        "name": "Anime Pixel Legends",
+        "description": "⚔️ ANIME PIXEL LEGENDS ⚔️\nSummon anime-inspired pixel heroes, build your dream team and fight through the story, raids and endless waves!\n\n⭐ 90+ heroes, from Rare all the way up to Secret and Divine\n🔥 Awaken them, gear them up and roll crests\n🐉 Team up for raid bosses, up to ABYSS difficulty\n🌍 A global World Boss that every server fights together\n💀 Boss Rush, Elemental Rush, a secret boss and Infinite Mode\n🛡️ Guilds with a guild boss, weekly quests and a guild shop\n🐾 Hatch pets and Beast Eggs, and hunt for shinies\n💰 Trade with friends or sell in the Auction House\n🥊 Challenge other players to live duels\n🎮 Auto or manual battles: fire your ultimates yourself\n💤 Earn rewards even while you're offline\n\n🆕 UPDATE 3 IS LIVE! Full update log below\n\n💬 Codes, updates and bug reports: link in the Social Links below\n👍 Like and ⭐ favorite to support the game. More heroes and updates are on the way!",
+        "sourceName": null,
+        "sourceDescription": null,
+        "creator": {
+          "id": 52278791,
+          "name": "FairsGames",
+          "type": "Group",
+          "isRNVAccount": false,
+          "hasVerifiedBadge": false
+        },
+        "price": null,
+        "allowedGearGenres": [
+          "All"
+        ],
+        "allowedGearCategories": [],
+        "isGenreEnforced": false,
+        "copyingAllowed": false,
+        "playing": 1126118,
+        "visits": 172426678,
+        "maxPlayers": 24,
+        "created": "2026-11-05T05:55:17.95Z",
+        "updated": "2026-12-16T02:22:20.036Z",
+        "studioAccessToApisAllowed": false,
+        "createVipServersAllowed": false,
+        "universeAvatarType": "MorphToR15",
+        "genre": "All",
+        "genre_l1": "RPG",
+        "genre_l2": "Turn-based RPG",
+        "untranslated_genre_l1": "rpg",
+        "isAllGenre": true,
+        "isFavoritedByUser": false,
+        "favoritedCount": 124611,
+        "canonicalUrlPath": "/games/127888232241302/Anime-Pixel-Legends",
+        "isContentRestricted": false,
+        "isOfficiallyLicensed": false,
+        "isCommunityLicensed": false
+      },
+      "votes": {
+        "id": 10774764208,
+        "upVotes": 153174,
+        "downVotes": 10922
+      },
+      "history_retrieval": {
+        "at": "2026-12-16T07:45:18+00:00",
+        "error": null
+      }
+    }
+  },
+  "errors": []
+}

@@ -1,0 +1,21 @@
+{
+ "id": "com.CircleGames.TidyRoom",
+ "t": "Tidy Room!",
+ "dev": "Circle Games Teknoloji A.Ş.",
+ "dev_id": "Circle+Games+Teknoloji+A.%C5%9E.",
+ "real": 8472348,
+ "installs": "5,000,000+",
+ "score": 4.56,
+ "ratings": 147568,
+ "released": "Nov 11, 2026",
+ "age": 47,
+ "updated": "2026-12-18",
+ "genre": "Puzzle",
+ "gid": "GAME_PUZZLE",
+ "ads": true,
+ "iap": true,
+ "iap_range": "$1.99 - $99.99 per item",
+ "video": null,
+ "summary": "Tidy messy rooms. Find the items each basket asks for and clear the clutter.",
+ "url": "https://play.google.com/store/apps/details?id=com.CircleGames.TidyRoom"
+}

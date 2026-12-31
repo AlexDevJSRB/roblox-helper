@@ -1,0 +1,47 @@
+{
+  "checked_at": "2026-12-26T09:47:15+02:00",
+  "source": "https://games.roblox.com/v1/games?universeIds=10776692342",
+  "game": {
+    "id": 10776692342,
+    "rootPlaceId": 134649509355224,
+    "name": "Snipe For Animals",
+    "description": "🦁 Welcome to Snipe for Animals!\n\nHow to Play:\n🎯 Snipe an animal from as far as you can\n💰 Keep them in your pen to earn money\n🔫 Buy better guns to catch rarer animals\n💪 Train on dummy stands to boost your Range\n🌍 Reach new areas with stronger and rarer animals",
+    "sourceName": null,
+    "sourceDescription": null,
+    "creator": {
+      "id": 943135088,
+      "name": "Marde Studios",
+      "type": "Group",
+      "isRNVAccount": false,
+      "hasVerifiedBadge": true
+    },
+    "price": null,
+    "allowedGearGenres": [
+      "All"
+    ],
+    "allowedGearCategories": [
+
+    ],
+    "isGenreEnforced": false,
+    "copyingAllowed": false,
+    "playing": 128106,
+    "visits": 320004671,
+    "maxPlayers": 6,
+    "created": "2026-11-14T19:03:12.724Z",
+    "updated": "2026-12-26T00:37:53.349Z",
+    "studioAccessToApisAllowed": false,
+    "createVipServersAllowed": false,
+    "universeAvatarType": "MorphToR15",
+    "genre": "All",
+    "genre_l1": "Simulation",
+    "genre_l2": "Tycoon",
+    "untranslated_genre_l1": "simulation",
+    "isAllGenre": true,
+    "isFavoritedByUser": false,
+    "favoritedCount": 5597612,
+    "canonicalUrlPath": "/games/134649509355224/Snipe-For-Animals",
+    "isContentRestricted": false,
+    "isOfficiallyLicensed": false,
+    "isCommunityLicensed": false
+  }
+}

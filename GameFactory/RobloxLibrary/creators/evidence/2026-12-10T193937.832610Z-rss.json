@@ -1,0 +1,83 @@
+{
+  "checked_at": "2026-12-10T21:39:37+02:00",
+  "since": "2026-12-08",
+  "channels": [
+    {
+      "name": "Tizzy RBLX",
+      "id": "UCb0CbfnzYo6mLreJIXDxMtQ",
+      "feed": "https://www.youtube.com/feeds/videos.xml?channel_id=UCb0CbfnzYo6mLreJIXDxMtQ",
+      "error": "идентификатор в ленте отличается от запрошенного",
+      "videos": []
+    },
+    {
+      "name": "RapstrikeDev",
+      "id": "UCRxymGLB2pYoN4_l04ULnAQ",
+      "feed": "https://www.youtube.com/feeds/videos.xml?channel_id=UCRxymGLB2pYoN4_l04ULnAQ",
+      "error": "идентификатор в ленте отличается от запрошенного",
+      "videos": []
+    },
+    {
+      "name": "Bacondev12",
+      "id": "UCDb9oLw17YKFG8zK1QPlAyw",
+      "feed": "https://www.youtube.com/feeds/videos.xml?channel_id=UCDb9oLw17YKFG8zK1QPlAyw",
+      "error": "идентификатор в ленте отличается от запрошенного",
+      "videos": []
+    },
+    {
+      "name": "rasdevblox",
+      "id": "UC6PYu-QBpxJRr4si5LYgXbA",
+      "feed": "https://www.youtube.com/feeds/videos.xml?channel_id=UC6PYu-QBpxJRr4si5LYgXbA",
+      "error": "идентификатор в ленте отличается от запрошенного",
+      "videos": []
+    },
+    {
+      "name": "ItsTaptify",
+      "id": "UCNb_ad3Qpo1uKZp2ZwfPIrw",
+      "feed": "https://www.youtube.com/feeds/videos.xml?channel_id=UCNb_ad3Qpo1uKZp2ZwfPIrw",
+      "error": "идентификатор в ленте отличается от запрошенного",
+      "videos": []
+    },
+    {
+      "name": "Seibo",
+      "id": "UCRfdZCt8XDXzM4HyeGNle1Q",
+      "feed": "https://www.youtube.com/feeds/videos.xml?channel_id=UCRfdZCt8XDXzM4HyeGNle1Q",
+      "error": "идентификатор в ленте отличается от запрошенного",
+      "videos": []
+    },
+    {
+      "name": "Alex Builds Games",
+      "id": "UCGSQ8A_CqesrMH0M9WDHwdw",
+      "feed": "https://www.youtube.com/feeds/videos.xml?channel_id=UCGSQ8A_CqesrMH0M9WDHwdw",
+      "error": "идентификатор в ленте отличается от запрошенного",
+      "videos": []
+    },
+    {
+      "name": "CallMeDogey",
+      "id": "UC0p_PNRDZJEIS-6FB4nsPSA",
+      "feed": "https://www.youtube.com/feeds/videos.xml?channel_id=UC0p_PNRDZJEIS-6FB4nsPSA",
+      "error": "идентификатор в ленте отличается от запрошенного",
+      "videos": []
+    },
+    {
+      "name": "CuliRBLX",
+      "id": "UCNwC0v4N-9JyAMXmFk1rRVA",
+      "feed": "https://www.youtube.com/feeds/videos.xml?channel_id=UCNwC0v4N-9JyAMXmFk1rRVA",
+      "error": "идентификатор в ленте отличается от запрошенного",
+      "videos": []
+    },
+    {
+      "name": "Kradez",
+      "id": "UC2fClybNVvQo_JPaKRXx_lw",
+      "feed": "https://www.youtube.com/feeds/videos.xml?channel_id=UC2fClybNVvQo_JPaKRXx_lw",
+      "error": "идентификатор в ленте отличается от запрошенного",
+      "videos": []
+    },
+    {
+      "name": "VuukStudios",
+      "id": "UC373RfD8X7e0xg-iWp40z6A",
+      "feed": "https://www.youtube.com/feeds/videos.xml?channel_id=UC373RfD8X7e0xg-iWp40z6A",
+      "error": "идентификатор в ленте отличается от запрошенного",
+      "videos": []
+    }
+  ]
+}

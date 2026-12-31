@@ -1,0 +1,119 @@
+{
+ "daily": "RoTerminal 28 and 29 December 2026 ET. Fetch 2026-12-30 after 21:22 UTC. Figures for Thrift Off rounded by site. Per-game URLs in trend.json. daily fields: avg, peak, change vs week ago.",
+ "evenings": [
+  "2026-12-29T22:09 Europe/Vilnius",
+  "2026-12-30T23:23 Europe/Vilnius"
+ ],
+ "search": "Roblox omni search, first game results page, 19 queries excluding sponsorship, 30 December 2026 21:23 UTC. Narrow rental loop for the two leaders. Groups from 29 December checked again against Games API, snapshot live.json.",
+ "games": [
+  {
+   "id": "10780756298",
+   "url": "https://www.roblox.com/games/80903798759215",
+   "evening": [
+    9254,
+    7864
+   ]
+  },
+  {
+   "id": "10779740667",
+   "url": "https://www.roblox.com/games/120936826455871",
+   "evening": [
+    9085,
+    9321
+   ]
+  },
+  {
+   "id": "10779111683",
+   "url": "https://www.roblox.com/games/137507173301352",
+   "evening": [
+    76664,
+    56790
+   ]
+  },
+  {
+   "id": "10790264741",
+   "url": "https://www.roblox.com/games/109198498098714",
+   "evening": [
+    39664,
+    38202
+   ]
+  },
+  {
+   "id": "10785898290",
+   "url": "https://www.roblox.com/games/118491569200856",
+   "evening": [
+    23872,
+    32094
+   ]
+  },
+  {
+   "id": "10786884968",
+   "url": "https://www.roblox.com/games/98440368952605",
+   "evening": [
+    74374,
+    72107
+   ]
+  },
+  {
+   "id": "10791341545",
+   "url": "https://www.roblox.com/games/103768140718781",
+   "evening": [
+    32183,
+    48182
+   ]
+  },
+  {
+   "id": "10779859122",
+   "url": "https://www.roblox.com/games/111608858745844",
+   "evening": [
+    173879,
+    187197
+   ]
+  },
+  {
+   "id": "10780225739",
+   "url": "https://www.roblox.com/games/87939973969989",
+   "evening": [
+    29362,
+    33314
+   ]
+  }
+ ],
+ "verified": [
+  "https://roterminal.co/g/10786884968-phonk-chess",
+  "https://roterminal.co/g/10790264741-color-mix",
+  "https://roterminal.co/g/10779111683-be-the-worst-student",
+  "https://roterminal.co/g/10785898290-one-armed-drivers",
+  "https://roterminal.co/g/10779740667-grow-an-apartment",
+  "https://roterminal.co/g/10780225739-lucy-says",
+  "https://roterminal.co/g/10791341545-surf-giant-wave",
+  "https://roterminal.co/g/10779859122-thrift-off",
+  "https://roterminal.co/g/10780756298-juragan-kost-simulator",
+  "https://www.roblox.com/charts",
+  "https://www.roblox.com/discover",
+  "https://www.youtube.com/watch?v=J4Bfgs8utZ8&t=477s",
+  "https://create.roblox.com/docs/discovery",
+  "https://store.steampowered.com/app/1009560/The_Tenants/",
+  "https://store.steampowered.com/app/437920/Tricky_Towers/",
+  "https://www.roblox.com/games/192800",
+  "https://games.roblox.com/docs",
+  "https://roterminal.co/trends",
+  "https://create.roblox.com/docs/production/publishing/kids-and-select",
+  "https://devforum.roblox.com/t/homepage-recommendation-eligibility-now-requires-a-custom-thumbnail/4945086/1",
+  "https://create.roblox.com/docs/production/publishing/thumbnails",
+  "https://create.roblox.com/docs/production/analytics/funnel-events",
+  "https://create.roblox.com/docs/production/analytics/acquisition",
+  "https://create.roblox.com/docs/production/analytics/analytics-dashboard",
+  "https://create.roblox.com/docs/production/analytics/retention",
+  "https://create.roblox.com/docs/production/promotion/share-links",
+  "https://create.roblox.com/docs/production/promotion/ads-manager",
+  "https://devforum.roblox.com/t/beta-new-ad-goal-for-longer-play-sessions-playtest-with-real-players/5035700",
+  "https://www.youtube.com/watch?v=eWdWrFqbHxs&t=307s",
+  "https://www.youtube.com/watch?v=qjRxykNJ1uk&t=30s",
+  "https://www.youtube.com/watch?v=DDEq74xn-RM&t=184s",
+  "https://www.youtube.com/watch?v=Ywwa7d89ecs&t=110s",
+  "https://create.roblox.com/docs/discovery",
+  "https://create.roblox.com/docs/production/analytics/analytics-dashboard"
+ ],
+ "recommendation": "Тест заселения и соседских конфликтов. Предел $30 для первой рекламы после бесплатной проверки. Масштабирование по возвратам и фактической экономике. Расход 0."
+}

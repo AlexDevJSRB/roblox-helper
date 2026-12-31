@@ -1,0 +1,173 @@
+[00:00] what's up boys in this video i'm going to be explaining to you how to hit the 500 highly
+[00:04] engaged players requirement everything that you need to know what your game needs to contain
+[00:09] and basically what this means for future of roblox game development i'm going to show you an
+[00:14] example of my game that has hit this and it went from 16 plus to current reach which is all ages
+[00:20] what we did to actually expedite this and also how you can pay our refundable publishing
+[00:26] to actually make this process a lot faster if you have roblox i'm going to be also showing you that
+[00:31] so we're going to go right in on the actual document and i'm going to be going over everything you need
+[00:36] to know but before we do that hopefully you guys can subscribe and turn notifications on because
+[00:40] i pump out a lot of similar content to this if you are curious in roblox development make sure
+[00:45] you check out the first link in the description it's going to be my launchpad where i basically
+[00:48] teach everything from zero to here on roblox but yeah let's get straight into the video so we're
+[00:52] also going to be going over some statistics of like what actually made the 500 engaging players
+[00:58] go by faster and why you need to actually hit the algo if you do want to get the 16 plus thing
+[01:05] removed because without your game hitting the algo you're gonna have a very hard time getting
+[01:10] these players i'm going to actually explain what these highly engaged players actually mean
+[01:15] and what counts as a highly engaged player so first of all i'm going to explain what these
+[01:20] players are and how you can actually get them in your game so with the recent updates that roblox
+[01:26] has been pushing out your game every game that you make is going to start off at 16 plus so every
+[01:32] single game is going to basically be locked to only users that are age verified in 16 plus now
+[01:37] that is something i really don't like about these things uh something that people do like about
+[01:44] this update is that it does remove the sloppier types of games or like brain rot slop or
+[01:48] like those types of games that hit the algo very easily now with this change your game needs to
+[01:55] actually be for both the genres of 16 plus and actually earlier so if you are starting to make
+[02:01] like slob games that are only like targeting kids you're gonna have a harder time going through
+[02:06] and that's something i don't really like because roblox is mainly a kids platform
+[02:10] you can bypass that which i'm gonna talk about after this with a publishing fee but other than
+[02:16] that all you need to know is with the new algorithm your game starts off at 16 plus and you have that
+[02:20] 500 player gap uh until you can unlock all ages now there's something that has changed over with
+[02:27] the algorithm on how long it takes to actually unlock this and everything so we're going to
+[02:31] also be talking about that but what a highly engaged player is is basically an age verified
+[02:36] user who is 16 or older who has met minimum purchase thresholds anywhere in the platform in
+[02:40] the last 60 days so it is someone who plays roblox constantly has spent money to buy roblox and is
+[02:48] 16 plus or older and you need 500 of these now is that a big number yes and it's not easy to get
+[02:56] this at all i'd argue it's way harder now to publish games for smaller creators if you don't
+[03:02] have money to pay for the publishing fee which i'm going to show it is kind of very hard to
+[03:08] push your game out there and get your game out there so you need to kind of be utilizing
+[03:12] some other methods in order to actually bypass this i have all actually on the game that i'm showing
+[03:17] you i paid 100k but i've hit the 500 requirement before even that was processed so technically
+[03:24] i wasted 100k it does get refunded after um three months which is what i'm going to be talking
+[03:29] about right here and i'm going to show you right now we're going to swap over to the page
+[03:32] i'm going to tell you exact things that will get you these highly engaged players so how can you get
+[03:38] this requirement and there's only two ways you can get it which is basically paying an organic
+[03:43] but it's a very specific type of organic you have to hit the algorithm and get home recommendations
+[03:46] without that you're definitely not hitting this highly engaged player count not with ads so
+[03:51] do not expect to hit this 500 count with ads all right so there's two ways you can get
+[03:56] this 500 player gap so first is 100k robux publishing fee that is refunded into you
+[04:02] after three months if your game is in good standing now a bad thing is if you have something in your
+[04:08] game that doesn't meet the all ages requirement like some sort of event or like something that
+[04:14] is just not complying with roblox terms you will have this 100k stolen from you bro so you
+[04:21] will not get that back so you need to make sure that your game is fully clean before you
+[04:25] actually pay this and that your game is in compliance with all roblox to us your game
+[04:29] does have any disturbing like things images so that's why i stay against um paying this unless
+[04:37] your game is like a more oriented towards kids if your games like a horror 16 plus game like
+[04:42] some hangout game i don't know some fighting game where you have to punch do not pay this because
+[04:47] it there's a high chance they're gonna like deny it like because they're just looking for
+[04:52] things to deny so you can't pay this publishing fee and if your game is against
+[04:56] standing after three months being good standing you'll get this 100k back i don't know why it takes
+[05:01] three months it's kind of stupid but other than that i recommend this only for games that are
+[05:05] kind of catering more towards the younger audience and then you have the home recommendations
+[05:09] i'll go this is the way i've hit with my game and i also did as i told you guys paid but
+[05:15] first things first with the publishing fee the bad thing is if first of all it takes
+[05:18] them 48 hours to actually review the payment and after 48 hours they review it and they take
+[05:25] two days to even like process it so by the time i bought this i already hit 500 players so
+[05:32] it is pretty stupid um sometimes you don't even need to buy it like it's just a complete waste of
+[05:37] money but sometimes it can't help you like go through that process faster it takes them
+[05:42] 48 hours to review it and it takes them like one to two days to actually push out all
+[05:46] ages requirement and i'd say again as i told you guys just please use it for games that are not
+[05:52] oriented towards the older audience something that you need the younger audience to test
+[05:58] and a bad thing about this is it does delay the algorithm so like if you want to get big
+[06:02] players it will delay that because there's a as far as i've noticed there's a different algorithm
+[06:08] for the 16 plus and for all ages um when i've went into 16 plus and we hit the algo there
+[06:16] when we open up for all ages it was kind of a different algorithm where it took a lot more
+[06:20] time in order to get more players which is kind of a bad thing now you know basically what the
+[06:25] 100k publishing fee is now home recommendation so i'll go we're going to be going over stats
+[06:28] for my game and showing you why i hit the home recommendations and also what they basically
+[06:32] are so you guys know okay when i hit this i don't have to pay this publishing fee but if
+[06:36] i don't then there's no way you're getting 500 players you cannot get 500 players with ads only
+[06:41] so you need to you basically just need to know that you need to either hit the algo or need to
+[06:45] pay that 100k publishing fee there's really no other ways which kind of sucks for new developers
+[06:50] the more experienced ones they have but just they'll pay the 100k fee like no problem
+[06:54] and they'll just go on with the game other guys you need to hit the algo it's just now
+[07:00] i'm going to filter out more garbage games not the garbage games are not going to get
+[07:04] shown on the platform as much anymore so right here when you are in this audience reach you're
+[07:08] going to have this sort of graph and it's going to be filling up as you go the bad thing is that
+[07:13] this takes like two days to update so as you can see now is the 15 last update but during the
+[07:19] time of testing it actually took sometimes two to three days so you could hit this very well in 500
+[07:26] but it's not going to update like the last three days you're going to have to wait even
+[07:30] more to actually so it does take around almost two weeks to hit this like one week is ideal
+[07:36] but it can't take you like two weeks to actually hit the 500 player engagement like really so as
+[07:43] you guys can see i paid this 100k publishing fee and as you guys can see it is refundable
+[07:48] on the 10th which today is the 7th so it will take around three months and you can basically
+[07:54] request a refund here once this is available and you get the 100k back but that's only
+[07:59] three months and as you guys can see now it opens up everything to all ages but again make
+[08:04] sure that when you're paying you know that it'll take 48 hours plus to actually get it through so
+[08:08] don't expect you to pay and like it's so if your game is already like the fifth sixth day
+[08:13] please don't pay like you only pay like i'd recommend on the first day or like as soon as
+[08:18] you open it if you really want to um but other than that i don't recommend after a few days
+[08:22] just don't because you'll hit the 500 if your game is good enough so i'm gonna go over the
+[08:27] overview real quick and just show you why this game is hitting the algo and then i'm going to show
+[08:31] you the acquisitions um it still hasn't picked up any crazy players as of yet but hopefully
+[08:36] will soon and then it didn't really be because the game is what was it it was made it like
+[08:42] 10 days ago eight eight days ago it hit the algo like a few days ago so
+[08:46] it's starting to pick up players so hopefully soon it'll actually pop off even further
+[08:50] but other than that playtime uh if you have want to have any chance to hit the algo your
+[08:55] playtime needs to be above 10 minutes 14 it was 13 sometimes 14 minutes 15 was the tops
+[09:01] it's not anything too crazy honestly there's games that make 25 plus minutes which is really good
+[09:06] but this is like decent enough for you to pick up algo usage now our payer conversion rate and
+[09:12] revenue per paying user is amazing um it was even in the 90th percentile like upon a few days of
+[09:19] release this is a seven-day average but this is what i'm good at really with my games i'm good at
+[09:25] just drawing out the maximum amount of profits with the least amount of players like i just
+[09:29] know very well when to put monetization where and that is just through years of me
+[09:35] experiencing roblox development and not just roblox development i also worked in other
+[09:38] industries like i've done anything you can imagine i've done like drop shipping i've
+[09:43] done smma i've done like literally all those like kind of business models i've done sales
+[09:48] i've like closed its sales calls and like closed sales deals so i know what is the art of sales
+[09:55] and that is something very important that's going to actually push your game out even
+[09:58] further if your payer conversion rate and average revenue is really good especially
+[10:02] in a low amount of players you're going to get a great great return on home algorithm
+[10:08] and actually getting your game pushed out further play through rate is decent it was
+[10:11] actually in the 80 percentile fell off now but play through rate is pretty pretty decent
+[10:16] 2.3 percent um 2 to 3 percent is very good 4 percent is amazing um other than that day one
+[10:22] and day seven so what i really like about this game is that day seven is better than day one
+[10:28] and what that tells you is more people will come back on the seventh day like constantly
+[10:32] playing that on day one which is amazing because what this tells you is that this game has a
+[10:37] potential coming back now is this like anything crazy of a statistics not really it's like
+[10:42] in the lower percentiles but the game is still fresh it recently got open to all ages so
+[10:47] you need account for that you need to have it more have it just take more time for these
+[10:52] statistics to form out properly as you can see all of them are getting like phrased up like
+[10:56] six percent sixteen three hundred percent fifty percent twenty one percent six percent so it's
+[11:01] all starting to go up as soon as we get more and more users like the user curve is starting
+[11:05] to go upwards so hopefully this will do good but now let me go ahead and get into acquisition
+[11:10] i'm going to show you guys in the last 56 days which i mean the game was out 10 days ago so
+[11:15] as you can see once you start getting these home recommendations during your sixth seventh day
+[11:21] or like eighth day whatever it might be you can expect to hit these 500 engaging players
+[11:27] because once you hit home wrecks if your game is at 16 plus and you hit home recommendations
+[11:31] you will get the 500 players easily if you're not seeing home recommendations after like i don't know
+[11:36] a few days or like five six seven days eight days like a week or even more that's when i'd say like
+[11:44] it's it's kind of not looking good because if you don't hit home wrecks you're not going to get the
+[11:49] 500 engage players and therefore your game is not going to open up so if that doesn't happen
+[11:54] please don't buy the expedition fee because if your game didn't hit home wrecks like by itself
+[12:00] like even without the all ages you don't really have any chance of your game hitting the algo so
+[12:06] you need to make sure that your retention is good your day one day seven is good
+[12:10] and everything like that and once home recommendations are taken over which pretty
+[12:14] soon they'll surpass sponsor ads ads have been off for about a few days now since we did get
+[12:19] home wrecks like a big wave so we shut off ads and now we're just letting the game run
+[12:23] through home recommendations only by itself so yeah basically in a nutshell that is how you get
+[12:28] 500 highly engaged players i'm also going to show you guys some results of some of my students
+[12:33] actually getting these 500 engaging players and also getting uh five six eight k ccu and stuff like
+[12:39] that because in the roblox launchpad that i told you guys about i do teach basically all of this
+[12:45] also i mean you guys can watch my videos and see all of this but i go more in depth basically
+[12:50] in the launchpad because there's like so many lessons that you can go over um well uh yeah
+[12:54] this guy just joined today and he purchased lifetime access he was in the academy before on
+[12:58] a monthly access but uh yeah earn zero the hero is awesome there's just so many courses that you
+[13:04] can go through um that basically teach you everything like you need to know from scripting
+[13:09] like animating vfx game creation like how to actually hit the algo game from scratch making
+[13:13] a game from scratch game formulas how to formulate ideas and stuff like that and we had some pretty
+[13:18] cool wins kestrel right here at 6.8k players was a ak kestrel getting verified um this this is the
+[13:25] same thing uh yep they will have someone getting commissions 45 dollar commission we have current
+[13:30] hello uh 5.5k pretty pretty cool we got elmes getting a 750 dollar commission so not only
+[13:37] just making games there's also people like doing commissions and stuff like that like i can like
+[13:41] keep on scrolling this is kestrel's other game 1.3k um a lot a lot of things uh there's right here
+[13:48] elmes getting more commissions so it's not only just making games but also doing work for other
+[13:55] people doing commissions if you want to go that route or just like any sort of way on roblox
+[14:00] that you can imagine we do everything make games uh do commissions so if you are interested in
+[14:06] leveling up your own roblox journey and want to learn stuff more in depth then even for starters or
+[14:13] for any skill level honestly i recommend the launch pad um i talk about it in my other videos
+[14:18] more in depth so if you want to go over that today's video was basically more of just
+[14:22] that 500 engaged players uh on how to actually get it but other than that hope you guys
+[14:27] enjoyed this video uh hope you liked it if you are interested in the launch pad i'll leave
+[14:30] it in the first link in the description so you guys can check it out but without further
+[14:33] ado hope you guys enjoyed this video uh hope you guys subscribe and turn notifications on
+[14:37] also drop a comment uh if you have any questions i'll be answering them in the comments below
+[14:41] but without further ado thank you guys so much for watching and i'll catch you boys in the next one peace

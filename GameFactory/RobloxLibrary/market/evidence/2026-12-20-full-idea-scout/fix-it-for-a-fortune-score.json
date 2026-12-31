@@ -1,0 +1,58 @@
+{
+  "criteria": {
+    "demand": {
+      "score": 8,
+      "evidence": "Probably Stolen 41771 Steam now; Flip for Profit 23860 avg; Fix and Sell Cars 48 playing, Fix My ASMR 1.",
+      "anchored": true,
+      "market_fact": true
+    },
+    "gap": {
+      "score": 5,
+      "evidence": "Поисковые результаты и ограничения — полный отчёт, https://store.steampowered.com/app/4348910/",
+      "anchored": true,
+      "market_fact": true
+    },
+    "retention": {
+      "score": 8,
+      "evidence": "Гипотеза цикла: Реставрировать разнообразные вещи, восстановить функцию и показать в музее или продать NPC.; проверка 6/10 самостоятельно восстановят первый предмет, 5/10 возьмут второй.",
+      "anchored": true,
+      "market_fact": false
+    },
+    "roblox_fit": {
+      "score": 9,
+      "evidence": "Продуктовый сценарий и мобильный тест: 6/10 самостоятельно восстановят первый предмет, 5/10 возьмут второй.",
+      "anchored": true,
+      "market_fact": false
+    },
+    "virality": {
+      "score": 9,
+      "evidence": "Гипотеза: первый кадр показывает действие и результат; https://store.steampowered.com/app/4348910/",
+      "anchored": true,
+      "market_fact": false
+    },
+    "speed": {
+      "score": 6,
+      "evidence": "Оценка сроков: 3–4 д. / 13–16 рабочих дней, $150; объём определяется карточкой",
+      "anchored": true,
+      "market_fact": false
+    },
+    "monetization": {
+      "score": 6,
+      "evidence": "Оценка цены косметики и наблюдаемый продуктовый контекст: https://www.roblox.com/games/85908534123135",
+      "anchored": true,
+      "market_fact": false
+    },
+    "updates": {
+      "score": 8,
+      "evidence": "Гипотеза: новые предметы/задачи, частота в полном отчёте",
+      "anchored": true,
+      "market_fact": false
+    },
+    "timing": {
+      "score": 9,
+      "evidence": "Проверяемый рыночный момент: Probably Stolen 41771 Steam now; Flip for Profit 23860 avg; Fix and Sell Cars 48 playing, Fix My ASMR 1.",
+      "anchored": true,
+      "market_fact": false
+    }
+  }
+}

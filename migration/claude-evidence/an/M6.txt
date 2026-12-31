@@ -1,0 +1,54 @@
+  ! https://apis.roblox.com/search-api/omni-search?searchQuery=chess&sessionId=4f7d0: HTTP Error 429: Too Many Requests
+
+## «chess»
+Roblox: нет данных · найдено 0, по названию 0, сильных (≥5k онлайн) 0, из них моложе 90 д 0
+Steam: пусто (+старые хиты) · найдено 1929, сильных (≥1000 отзывов) 5, из них за 2 года 0, не вышли 5
+     31640 отз  85%  Jul 16, 2022  FPS Chess  https://store.steampowered.com/app/2021910/
+      6644 отз  96%  Jul 22, 2020  5D Chess With Multiverse Time Travel  https://store.steampowered.com/app/1349230/
+      1852 отз  76%  Jun 21, 2017  Chess Ultra  https://store.steampowered.com/app/518060/
+      1604 отз  93%   Feb 1, 2024  Chess for idiots  https://store.steampowered.com/app/2121150/
+      1037 отз  65%   Dec 7, 2022  Auto Chess  https://store.steampowered.com/app/1530300/
+CrazyGames: забито · найдено 20, по названию 6, сильных (≥50k голосов) 3
+     240243 гол  9  Chess Free  https://www.crazygames.com/game/chess-free
+     109336 гол  8.9  Chess Online Multiplayer  https://www.crazygames.com/game/chess-online-multiplayer-game
+      82480 гол  8.3  Master Chess  https://www.crazygames.com/game/master-chess
+      37509 гол  8.6  Chessformer  https://www.crazygames.com/game/chessformer
+      16347 гол  8.2  Chess Master  https://www.crazygames.com/game/chess-master
+Playgama: забито · совпадений по названию 15: master-chess, chess-online-playing, chess-2, chess-online-multiplayer, chess-pro
+
+## «ranked chess»
+Roblox: пусто · найдено 40, по названию 0, сильных (≥5k онлайн) 0, из них моложе 90 д 0
+   другие названия (открой, нет ли прямого аналога): RoChess! 7576
+Steam: пусто (+старые хиты) · найдено 208, сильных (≥1000 отзывов) 1, из них за 2 года 0, не вышли 6
+      1852 отз  76%  Jun 21, 2017  Chess Ultra  https://store.steampowered.com/app/518060/
+       724 отз  84%  Jan 15, 2024  Just Xiangqi  https://store.steampowered.com/app/2248180/
+       481 отз  73%  May 15, 2025  Monster Battles  https://store.steampowered.com/app/3141720/
+       234 отз  73%   Sep 9, 2016  Pure Chess Grandmaster Edition  https://store.steampowered.com/app/300630/
+        55 отз  94%   Nov 4, 2026  Chess: Three Kingdom  https://store.steampowered.com/app/4584470/
+CrazyGames: пусто · найдено 20, по названию 0, сильных (≥50k голосов) 0
+     240243 гол  9  (не по теме?) Chess Free  https://www.crazygames.com/game/chess-free
+     109336 гол  8.9  (не по теме?) Chess Online Multiplayer  https://www.crazygames.com/game/chess-online-multiplayer-game
+      82480 гол  8.3  (не по теме?) Master Chess  https://www.crazygames.com/game/master-chess
+      37509 гол  8.6  (не по теме?) Chessformer  https://www.crazygames.com/game/chessformer
+      26472 гол  8.8  (не по теме?) Knight of Chess  https://www.crazygames.com/game/knight-of-chess
+Playgama: пусто · совпадений по названию 0: 
+
+## «chess online»
+Roblox: пусто · найдено 40, по названию 2, сильных (≥5k онлайн) 0, из них моложе 90 д 0
+        28 онлайн  50% из 18 гол  0.01M визитов  28 д  Chess Online  https://www.roblox.com/games/108715639608883
+         1 онлайн  84% из 19 гол  0.01M визитов  12 д  Chess Online! [♟️]  https://www.roblox.com/games/97899147868148
+   другие названия (открой, нет ли прямого аналога): RoChess! 7481
+Steam: пусто (+старые хиты) · найдено 348, сильных (≥1000 отзывов) 4, из них за 2 года 0, не вышли 2
+     32374 отз  95%   Jun 5, 2015  Tabletop Simulator  https://store.steampowered.com/app/286160/
+     31638 отз  85%  Jul 16, 2022  FPS Chess  https://store.steampowered.com/app/2021910/
+      6644 отз  96%  Jul 22, 2020  5D Chess With Multiverse Time Travel  https://store.steampowered.com/app/1349230/
+      1852 отз  76%  Jun 21, 2017  Chess Ultra  https://store.steampowered.com/app/518060/
+       813 отз  91%  Feb 22, 2021  Chess Evolved Online  https://store.steampowered.com/app/1064340/
+CrazyGames: лидер · найдено 1, по названию 1, сильных (≥50k голосов) 1
+     109336 гол  8.9  Chess Online Multiplayer  https://www.crazygames.com/game/chess-online-multiplayer-game
+Playgama: пусто · совпадений по названию 2: chess-online-playing, chess-online-multiplayer
+
+## Диагноз Roblox: слабое исполнение (пробел +0)
+⚠️ игры слабые или их никто не видел, вывод об идее делать рано: Chess Online 28 онлайн, 50%, 0.0M визитов, 28 д; Chess Online! [♟️] 1 онлайн, 84%, 0.0M визитов, 12 д
+
+→ /private/tmp/claude-501/s/379788167572/scratchpad/an/M6.json

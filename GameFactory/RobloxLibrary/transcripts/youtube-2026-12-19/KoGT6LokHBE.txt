@@ -1,0 +1,630 @@
+[00:00:00] Okay, this is actually how you make a
+[00:00:02] Roblox game, a profitable Roblox game
+[00:00:05] with AI. And as you guys saw in the
+[00:00:07] title, this is no [ __ ] This is
+[00:00:09] actually the method. I'm going to be
+[00:00:11] spilling sauce, but you guys got to
+[00:00:13] listen to me. But yeah, I'm going to
+[00:00:14] keep the intro short. I'm just going to
+[00:00:16] get right into it. First, first step,
+[00:00:18] okay? First step, stop thinking your
+[00:00:21] game is going to be the next big thing.
+[00:00:23] You're not going to get anywhere
+[00:00:25] thinking that your your game is going to
+[00:00:27] be the next big thing or copying another
+[00:00:30] big game and it's going to go viral.
+[00:00:31] It's not going to happen. There is a lot
+[00:00:33] of people trying to get into Roblox
+[00:00:36] development. They don't know [ __ ] about
+[00:00:38] modeling, scripting, anything. And
+[00:00:40] personally, I don't know [ __ ] about that
+[00:00:42] [ __ ] either.
+[00:00:43] Um, I just use AI and Claude and other
+[00:00:46] AI agents to actually help me. First of
+[00:00:49] all, this is where everyone starts to
+[00:00:51] get everything wrong. They go look at
+[00:00:54] [ __ ] steal an egg, steal a brain rot,
+[00:00:56] and they're like, oh, what if I made
+[00:00:58] steal a sushi?
+[00:00:59] Steal a steal a [ __ ] bird. It's not
+[00:01:02] going to work. And you got to understand
+[00:01:03] like this niche, the steal an egg, steal
+[00:01:06] a whatever niche, this egg, this egg,
+[00:01:08] that animal, this animal, that.
+[00:01:10] Like it it could work, but it's just
+[00:01:13] like your your games are [ __ ] okay?
+[00:01:15] Let's be honest. Your games are [ __ ]
+[00:01:16] It's just another rip off of the [ __ ]
+[00:01:18] most popular game on Roblox. You're not
+[00:01:20] going to hit 500k CCU like stealing egg.
+[00:01:23] You're not going to hit a million CCU.
+[00:01:25] Like it's not going to happen.
+[00:01:26] Understand what niche you're trying to
+[00:01:28] get into. And steal the games are not
+[00:01:30] even the best [ __ ] niches on Roblox.
+[00:01:33] I don't know why people are chasing big
+[00:01:35] CCU numbers. CCU does not equal to
+[00:01:38] profit. I promise you guys. Here's a
+[00:01:41] very good example. This was my first
+[00:01:43] game, incremental piece. It was not a
+[00:01:46] steal an egg, steal a brain rot, none of
+[00:01:48] that [ __ ] This was my first game that I
+[00:01:51] made and I was actually profitable by
+[00:01:53] making this game. And let me show you
+[00:01:55] guys the amount of [ __ ] money I've
+[00:01:58] made from this game. Before I you guys
+[00:02:00] the actual number, I know I'm kind of
+[00:02:02] edging you right now, but this game had
+[00:02:04] a peak CCU of a hundred players.
+[00:02:08] A hundred players peak CCU. And I'm
+[00:02:11] going to show you guys how much money I
+[00:02:12] made from this game. Boom. 1.9
+[00:02:15] million Robux. 1.9 million Robux from
+[00:02:19] 100 CCU. And if you put that into the
+[00:02:22] DevEx calculator, let me show you how
+[00:02:24] much money that is. Is that 1.9 million?
+[00:02:26] Hold on. One Hold on. Hold on, guys.
+[00:02:29] Stick with me now. That's not yet.
+[00:02:31] That's 1.9 million. That is 7,000 USD.
+[00:02:35] And let me show you guys, this game is
+[00:02:36] still making 8,000 Robux in the last
+[00:02:40] week. The last month, it made 92,000
+[00:02:43] Robux. And guess what? Guess what? Guess
+[00:02:45] what? That's not even the crazy part.
+[00:02:47] The crazy part is that this game is at
+[00:02:49] zero CCU. I mean, it's at one CC right
+[00:02:51] now. But look at the daily average.
+[00:02:53] There's about five players playing
+[00:02:55] average, and it's making 90,000 Robux a
+[00:02:58] month. You might be wondering why this
+[00:03:01] is even possible. How did you make a 100
+[00:03:03] CCU game and made 2 million Robux,
+[00:03:06] right? So let me show you guys the
+[00:03:08] actual game. This is Incremental Piece.
+[00:03:10] It was made back in April 2026, which is
+[00:03:13] not that long ago. That's like 6 months
+[00:03:15] ago. It has only 500k visits, which is
+[00:03:18] not too bad. It's It's a pretty good
+[00:03:20] amount. And the reason why this game
+[00:03:22] made so much money was because we
+[00:03:24] targeted a specific age group that's not
+[00:03:28] kids. If you really think about it, kids
+[00:03:30] don't really spend that much Robux on
+[00:03:32] games. The people that are spending
+[00:03:34] Robux like thousands of Robux on games
+[00:03:37] are usually teenagers to like adults,
+[00:03:40] okay?
+[00:03:40] Those are the people with money. Those
+[00:03:42] are the people with their own bank
+[00:03:43] accounts that they can spend. And kids,
+[00:03:46] they have to go ask their parents for
+[00:03:47] Robux. So you're not going to make a lot
+[00:03:49] of money um from kids. And I'm not
+[00:03:52] saying you can't make money from games.
+[00:03:53] You can make a stellar [ __ ] game and
+[00:03:55] make mad money from it, but it's just
+[00:03:58] way harder. Why put yourself in such a
+[00:04:01] competitive niche that you can't compete
+[00:04:03] in. And yes, you can have a good remake
+[00:04:06] of steal an egg and have a good concept
+[00:04:08] and your [ __ ] still won't go viral. Why?
+[00:04:11] Because you actually need money to make
+[00:04:14] a Roblox game. And that's one of the
+[00:04:16] things that people don't tell you. If
+[00:04:18] you don't have money to invest in your
+[00:04:20] games to run ads, to bypass the 250
+[00:04:23] engagement players, you're not going
+[00:04:26] anywhere. And let's say you don't have
+[00:04:28] 50k Robux to buy the publishing fee.
+[00:04:30] Okay, that's fine. At least have enough
+[00:04:33] money or ad credits to spend ads on your
+[00:04:35] game. If you think, oh, I can just buy a
+[00:04:38] Claude Pro plan, make a [ __ ] game and
+[00:04:41] release it with no ads, it's not going
+[00:04:43] anywhere.
+[00:04:44] For example, look, steal a fossil is
+[00:04:46] running ads right now. You can tell. Um,
+[00:04:48] they're getting paid. You can you tell
+[00:04:50] by this like icon here. If I click on
+[00:04:52] their game, if it says 16 plus, yes, it
+[00:04:55] does say 16 plus. This is what I'm
+[00:04:56] talking about. What 16 year old is going
+[00:04:58] to play [ __ ] steal a fossil? This is
+[00:05:01] you're targeting the wrong age group. It
+[00:05:03] has zero CCU, 800 visits, and they're
+[00:05:06] running ads on it. There is no [ __ ]
+[00:05:08] 16 year old, unless you're you're some
+[00:05:10] stupid ass, um, I don't want to say the
+[00:05:13] word. Unless you're unless you got
+[00:05:15] special needs, you no one is going to
+[00:05:16] play your [ __ ] game if they're over
+[00:05:18] the age of 16.
+[00:05:19] So what I'm saying is this game steal a
+[00:05:21] fossil is trying to target kids. They're
+[00:05:24] trying to target a kid audience, but
+[00:05:26] their game is restricted to 16 plus. So
+[00:05:29] only 16 plus users are seeing their
+[00:05:31] game. And tell me this, what [ __ ] 16
+[00:05:34] year old is going to play your game? And
+[00:05:35] I apologize for uh swearing so much.
+[00:05:38] That's just uh my personality, but I'm
+[00:05:40] just saying guys, if you're making a
+[00:05:41] kids game and you're pushing that [ __ ]
+[00:05:44] out to 16 plus users, really use your
+[00:05:47] minds. Use your minds. You don't have
+[00:05:49] enough Robux to pay the publishing fee.
+[00:05:51] You you can only spend like what, $16 a
+[00:05:54] day on ads? It's not going anywhere. No
+[00:05:57] one's going to click on your game. And
+[00:05:58] and plus the whole entire stealing niche
+[00:06:01] is so saturated. This is literally every
+[00:06:04] single [ __ ] Roblox developer that's
+[00:06:06] trying to get AI to do their work. So
+[00:06:08] first they find idea. Oh, throw food for
+[00:06:11] animals, 100k CCU. Wait, what if I sp-
+[00:06:13] what if I make throw food for horses?
+[00:06:16] Throw food for [ __ ] bats. That's a
+[00:06:18] smart idea. No one's ever done that. And
+[00:06:20] then you go ahead and search up throw
+[00:06:22] food for on [ __ ] Roblox. And then you
+[00:06:26] probably see, yep, throw food for
+[00:06:28] [ __ ] verity. Throw food for anime.
+[00:06:30] There is already hundreds of [ __ ]
+[00:06:32] copies of this game. And this game
+[00:06:35] literally recently came out. It recently
+[00:06:37] got popular. And look how many copies
+[00:06:40] there are. The same [ __ ] thumbnail,
+[00:06:42] the same concept. It's just different
+[00:06:44] names. Why would someone play [ __ ]
+[00:06:46] throw food for monsters if this is the
+[00:06:48] same thumbnail?
+[00:06:50] Literally the same thumb- oh, they
+[00:06:52] didn't even try. They didn't even try.
+[00:06:54] They have they have a different Phoenix
+[00:06:56] model and it says Infernic. Like what
+[00:06:58] the [ __ ] So let's say you do make a
+[00:07:00] very nice game. It has a good concept.
+[00:07:03] Let's say throw food for something and
+[00:07:05] it's the smartest idea ever. Look at
+[00:07:07] what you're competing against. Think of
+[00:07:09] your game thumbnail on this page right
+[00:07:11] now. How many players are actually going
+[00:07:14] to click on your [ __ ] game? There's
+[00:07:16] already hundreds of uh throw food throw
+[00:07:19] food games and they're going to click on
+[00:07:21] yours specifically. Why? Why are they
+[00:07:23] clicking on yours? Okay, here's actually
+[00:07:25] how you make a AI game, okay? We got
+[00:07:28] past the step one, which is a good idea.
+[00:07:30] Just don't make a [ __ ] copy of a kids
+[00:07:32] game. It's never going to work if you
+[00:07:33] don't have money. If you don't if you
+[00:07:35] don't have money and you only have money
+[00:07:37] to spend on ads, go for a older audience
+[00:07:40] cuz the games are going to push to a 16
+[00:07:42] plus audience. It's [ __ ] common
+[00:07:44] sense. If you're if you don't have money
+[00:07:46] to pay for the publishing fee to bypass
+[00:07:48] the 250 engagement players, then you
+[00:07:51] should make a game that targets 16 plus
+[00:07:54] users, shouldn't you?
+[00:07:55] Okay, let's move on. We got past the
+[00:07:57] idea, the the first step of the um
+[00:08:00] video, which is finding a good idea,
+[00:08:02] finding a profitable niche that isn't
+[00:08:04] saturated so you don't have to compete
+[00:08:06] against other people making hundreds of
+[00:08:09] copies of the same game. And yeah,
+[00:08:11] that's literally all you need, a good
+[00:08:13] idea, a good niche, and a profitable
+[00:08:15] game. Think about monetization, think
+[00:08:17] about the idea, think about how unique
+[00:08:20] it is, cuz all those stats actually do
+[00:08:22] matter. Here's three tools you will
+[00:08:24] actually need. First, you need Claude.
+[00:08:27] Either the pro plan, if you're just
+[00:08:28] trying to start out, use get the pro
+[00:08:30] plan, guys. If you're just trying to
+[00:08:32] start out, get the pro plan.
+[00:08:34] Learn how to prompt, learn the basics,
+[00:08:37] learn how to make a Roblox game, and
+[00:08:40] then move on to a max plan, and then
+[00:08:42] move on to a 20 max, 20 x max plan,
+[00:08:46] which is like the highest tier you can
+[00:08:48] get on Claude. And if you're even
+[00:08:50] crazier, get multiple Claude accounts.
+[00:08:53] Okay, the next tool you need is
+[00:08:55] Obsidian, okay? Obsidian actually helps
+[00:08:57] you. It's not propaganda. It's it's just
+[00:09:00] like a workflow memory system. You can
+[00:09:03] go tell your Claude like, remember what
+[00:09:05] we did from this game? Go look in the
+[00:09:07] Obsidian from what we did from this game
+[00:09:09] and copy it over to this game. Like,
+[00:09:11] let's say you had a really good system
+[00:09:13] from one game, you can tell Claude to
+[00:09:16] search through Obsidian vault for that
+[00:09:18] exact same system and apply it to your
+[00:09:20] new game.
+[00:09:21] That's how Obsidian works. Its workflow
+[00:09:23] is a memory storage system where Claude
+[00:09:26] can storage every step, everything it
+[00:09:28] does into the vault. And here's what my
+[00:09:31] Obsidian vault looks like. I'm not
+[00:09:32] showing you guys [ __ ] cuz I'm
+[00:09:33] gatekeeping the [ __ ] out of this vault.
+[00:09:35] This vault is good as [ __ ] Every game
+[00:09:37] I've made, every system, every video I
+[00:09:40] told to analyze, every VFX concept,
+[00:09:43] modeling, animations, everything is put
+[00:09:46] in here. So let me give you guys an
+[00:09:48] example of how you can use Obsidian
+[00:09:50] vault. Let's say I'm trying to think of
+[00:09:52] a game idea, right? And I can't think of
+[00:09:55] [ __ ] cuz I'm stupid as [ __ ] And all I
+[00:09:57] can think of is steal a [ __ ] egg
+[00:09:58] copies, right?
+[00:10:00] Go tell Claude to analyze YouTube
+[00:10:02] videos. You guys love watching [ __ ]
+[00:10:04] YouTube videos on Roblox developments.
+[00:10:06] They get mad views. They get mad views.
+[00:10:09] If you love it so much, go actually
+[00:10:12] analyze it with Claude and say read the
+[00:10:16] transcripts cuz Claude can't watch
+[00:10:17] videos, so it needs to read the
+[00:10:19] transcripts of the video and say
+[00:10:22] remember everything this guy said. A
+[00:10:24] really good YouTuber out there, Tizi
+[00:10:26] Roblox. I think you guys probably seen
+[00:10:28] him before, but the [ __ ] he says is
+[00:10:30] actually facts and love the guy, bro. He
+[00:10:33] He's such a good guy. He He puts out all
+[00:10:35] the sauce out there. He gives you guys
+[00:10:37] He basically makes the most transparent
+[00:10:39] and the most uncensored content on
+[00:10:42] Roblox development. And yeah, the guy's
+[00:10:44] just amazing guy. He puts out all the
+[00:10:46] sauce. He tells you how to make a good
+[00:10:48] game. So, after you watch this video, go
+[00:10:50] watch some Tizi Roblox. I'll also link
+[00:10:52] his channel down below if you guys want
+[00:10:54] to go and study like analytics, anything
+[00:10:57] that makes a good game he has talking
+[00:10:59] about. So, I actually did this with my
+[00:11:01] Claude in Obsidian as well. I went and
+[00:11:03] said, go study every single one of
+[00:11:06] Tizi's video. And one of the videos were
+[00:11:08] how to make a good game or how to come
+[00:11:10] up with a game idea. I forgot the name
+[00:11:12] of the video, but it was something like
+[00:11:13] that. And in the video, it talks about
+[00:11:15] how you need to have a very strong
+[00:11:17] fantasy. Kids want to play your games
+[00:11:20] when they can visualize your fantasy
+[00:11:22] just off of the name of your game and
+[00:11:24] the thumbnail of your game. If you can
+[00:11:26] perfect this fantasy that you want to
+[00:11:27] give out to kids, your game ideas will
+[00:11:30] be a hundred times better. So yeah, I
+[00:11:32] told Claude to read the transcripts of
+[00:11:34] the entire video.
+[00:11:35] It is now in my Obsidian vault. So every
+[00:11:37] time I say help me research and find me
+[00:11:40] a good game idea, it would look through
+[00:11:42] Obsidian vault, remember what Tizi said
+[00:11:45] in this video. It'll give me a whole
+[00:11:47] list of ideas that I can go off of. And
+[00:11:49] don't just pick the best idea Claude
+[00:11:51] gives you. Actually look at idea, see
+[00:11:54] how much potential it has.
+[00:11:56] See if there's a good winning game out
+[00:11:58] there with around the same concept. So,
+[00:12:00] when I was making incremental piece,
+[00:12:02] there was this game called Fruit Piece
+[00:12:04] Incremental, right?
+[00:12:06] Um it has over 4.9
+[00:12:08] million visits. I know this guy made so
+[00:12:10] much money. I actually know the owner,
+[00:12:12] um Dragon. He's a pretty good guy. He
+[00:12:14] invested in my game. So I know this guy
+[00:12:17] and he's made a [ __ ] ton of money, guys.
+[00:12:20] He's made a [ __ ] ton of money from this
+[00:12:22] game.
+[00:12:22] And I saw this game, right? And I
+[00:12:24] actually played this game on stream um
+[00:12:26] back in the days. I don't know if the
+[00:12:28] stream is up, but I played this game my
+[00:12:30] viewers and I was like, damn, bro, this
+[00:12:32] is like [ __ ] Cookie Clicker, but with
+[00:12:34] One Piece and Roblox. This is the
+[00:12:36] smartest [ __ ] ever. And after like a
+[00:12:38] month, the game kind of died down and it
+[00:12:41] was around like what, like 20 CCU. Then
+[00:12:44] I told my friend, what if we made a
+[00:12:46] incremental piece, a anime incremental
+[00:12:49] piece for our first game? It's it's not
+[00:12:51] the hardest game to make. You can make
+[00:12:53] it with AI, but AI was so [ __ ] back
+[00:12:55] then. Holy [ __ ] Opus 4.5. I forgot what
+[00:12:59] model it was. It was the shittiest thing
+[00:13:00] ever. I I would never go back. I'd
+[00:13:02] rather die. And there was another
+[00:13:04] popular incremental game called JJK
+[00:13:06] Incremental. I also know the owner of
+[00:13:08] this game as well. Um I don't know if
+[00:13:10] it's still here. Um I think it's this
+[00:13:12] one. Both of these JJK games, um
+[00:13:15] incremental games are really, really
+[00:13:17] popular. This one got 1.1 million visits
+[00:13:20] and this one got over eight million
+[00:13:23] eight million visits, guys. Eight
+[00:13:25] million visits off of a [ __ ] 2D game.
+[00:13:28] Incremental games are the easiest games
+[00:13:30] on Roblox, on Roblox, especially if it's
+[00:13:33] [ __ ] 2D. So going back to Fruit Piece
+[00:13:35] Incremental, we saw the game was kind of
+[00:13:37] dying down and we're like, yo, what if
+[00:13:40] we made another One Piece incremental,
+[00:13:43] but make it 10 times better? Make the
+[00:13:45] VFX actually good. Actually spend time
+[00:13:47] on the systems. Have unique systems in
+[00:13:50] our game. And our game actually had a
+[00:13:52] really unique system, a summoning
+[00:13:55] system. We had a summoning system which
+[00:13:57] no incremental have because yes, they
+[00:13:59] played Fruit Piece Incremental. What
+[00:14:01] makes our game different is that we made
+[00:14:03] it 100 times better. We have concepts
+[00:14:05] that other incrementals never seen
+[00:14:07] before. So when players join your game,
+[00:14:09] they're like, damn, bro, this is another
+[00:14:11] One Piece incremental. But then they
+[00:14:13] look through the tabs and they see
+[00:14:14] summoning. Like, oh [ __ ] Wait, I've
+[00:14:17] never seen summoning system in an
+[00:14:19] incremental game. Instantly they're
+[00:14:21] going to want to play the game.
+[00:14:22] Instantly they see the quality of this
+[00:14:24] incremental. It's not another [ __ ]
+[00:14:26] slot game that doesn't have unique
+[00:14:28] systems, just another copy of the
+[00:14:30] original incremental games, right? This
+[00:14:32] is the third tool you need, Figma.
+[00:14:35] Please, please, please use Figma. I'm
+[00:14:39] begging you, try it out. You don't even
+[00:14:41] need a [ __ ] subscription. You just
+[00:14:44] need the free version because you get
+[00:14:46] 500 um AI credits, I think. I don't
+[00:14:49] remember, but you get free generations
+[00:14:51] using the free Figma version. So it's
+[00:14:54] completely free. This is what you use
+[00:14:56] Figma for. You connect Claude to Figma
+[00:14:59] using Figma MCP and you tell Claude,
+[00:15:02] let's say, oh, I want to generate some
+[00:15:04] thumbnails or I want to generate some
+[00:15:07] [ __ ] icons, generate UI, even UI. As
+[00:15:10] you can see here, I made some UI with
+[00:15:12] Figma and they actually look pretty
+[00:15:14] good. All you need is a reference.
+[00:15:17] That's I'm sorry, I was going to
+[00:15:19] continue the list, but that's literally
+[00:15:20] all you need. You just need a reference,
+[00:15:22] bro. You can make insane art with Figma.
+[00:15:25] Here's some anime cards I made for a
+[00:15:28] anime card game that's coming out soon.
+[00:15:30] Um but yeah, this is insane. Guys, I
+[00:15:33] made this in less than an hour. I made
+[00:15:35] this in less than an hour because I used
+[00:15:37] multiple Claude agents to generate
+[00:15:40] multiple cards at once. So I made around
+[00:15:43] 250
+[00:15:45] cards in less than an hour.
+[00:15:46] So if you're making a game that needs
+[00:15:49] art, that needs like cards like anime
+[00:15:51] card games, it's a very good niche. If
+[00:15:53] your game needs that, Figma is a really,
+[00:15:56] really good tool. It's also really good
+[00:15:58] for planning as well. If you have a full
+[00:16:00] dev team, Figma can be really useful
+[00:16:03] with um planning the game, the concepts,
+[00:16:05] the core loop, anything. Figma can do
+[00:16:08] anything. It just can't make your game.
+[00:16:10] It can make anything from assets, um
+[00:16:13] model inspiration.
+[00:16:16] Literally it it helps you plan out your
+[00:16:17] game and helps you make pictures. That's
+[00:16:19] literally it. And when people say you
+[00:16:22] can't use AI for thumbnails, no one's
+[00:16:24] going to click on it. Yes, you can.
+[00:16:26] Yes, you can. All you need to do is
+[00:16:28] research your niche. Please research
+[00:16:31] your niche. This is one of my games, uh
+[00:16:33] Survive the Kaiju. It's kind of dead
+[00:16:35] now. Um they spent over like 700 USD on
+[00:16:40] ads, which is a lot of [ __ ] money.
+[00:16:42] But look at look at the CTR. 6.9,
+[00:16:45] 6.1, 5.4, 5.4, 5.2. This is really good
+[00:16:51] CTR. I think average CTR is like 1 to 2%
+[00:16:56] and then like where it gets good is like
+[00:16:59] 3, 4, 5%. And this is very good CTR.
+[00:17:02] Here are the thumbnails I made with AI.
+[00:17:05] So we got this thumbnail, which actually
+[00:17:07] looks pretty good cuz I told it to study
+[00:17:09] like the art brushes, the strokes of
+[00:17:12] another thumbnail and then copy the
+[00:17:14] entire art style onto my Kaiju game.
+[00:17:17] Here's another thumbnail that has really
+[00:17:19] high CTR. Yes, this one looks like [ __ ]
+[00:17:21] It looks like AI, but you got to think
+[00:17:23] about it. You got to have thumbnails
+[00:17:25] that attract kids and an older audience
+[00:17:28] as well. Like I would think this
+[00:17:30] thumbnail attracts a lot of kids cuz
+[00:17:31] they see you're running away from a
+[00:17:33] Kaiju. It's a military guy running away
+[00:17:36] from a Kaiju. And Ghidorah is one of the
+[00:17:39] most popular Kaijus out there other than
+[00:17:42] like [ __ ] probably Kong and Godzilla.
+[00:17:45] So you really got to study the game and
+[00:17:46] the niche you're going into. Like this
+[00:17:48] thumbnail already tells the fantasy of,
+[00:17:51] you know, you got to survive from
+[00:17:53] [ __ ] Ghidorah. You know what I mean?
+[00:17:55] So when people see this thumbnail with
+[00:17:58] the title Survive the Kaiju, instantly
+[00:18:00] they think, oh, I probably have to
+[00:18:02] survive the Kaiju. This is why this
+[00:18:05] thumbnail has really good CTR. Same with
+[00:18:08] this one, guys. Same with this one. This
+[00:18:10] one looks like dog [ __ ] In my opinion,
+[00:18:12] it looks like [ __ ] trash. I would
+[00:18:14] never play a game like this if it had
+[00:18:15] this on the thumbnail. But it's not
+[00:18:17] about me, okay? It's about the kids and
+[00:18:19] the players that actually want to play.
+[00:18:21] So, this one got 5.1% CTR. And you can't
+[00:18:25] say that none of these got impressions.
+[00:18:27] Look, all of these had over 100k
+[00:18:29] impressions. This This one had 700,000
+[00:18:32] impressions. This one had 600,000
+[00:18:34] impressions, and it has 4.7 CTR, which
+[00:18:37] is really, really good. And if you use
+[00:18:40] Figma and actually spend time making
+[00:18:42] thumbnails. And guys, I promise you, I
+[00:18:44] make over a hundred thumbnails for every
+[00:18:48] single game, and I pick like the best 10
+[00:18:50] thumbnails and I run ads on those 10
+[00:18:52] thumbnails. You have to really make a
+[00:18:55] lot of thumbnails cuz AI is not going to
+[00:18:57] get you the first time. It's not going
+[00:18:59] to get you the second time, but it might
+[00:19:00] get you the third time. So, if you
+[00:19:02] generate 100 thumbnails, maybe out of
+[00:19:04] the 100, there's 10 thumbnails that are
+[00:19:06] actually good. You got to look at it.
+[00:19:08] You got to do a QA test. What a QA test
+[00:19:11] is, you got to look at it on a screen,
+[00:19:14] you know, maybe have AI generate picture
+[00:19:16] of all your thumbnails together, and
+[00:19:18] which one stands out to you the most?
+[00:19:20] Look through the thumbnails, see which
+[00:19:21] one actually catches your attention and
+[00:19:24] see if you would actually click on that
+[00:19:26] game um by seeing that thumbnail. Here's
+[00:19:29] the mistake I made on this game I
+[00:19:31] recently made uh called Anime Stickman
+[00:19:33] RNG.
+[00:19:34] Uh my investor spent around 200 USD on
+[00:19:38] ads and, you know, the CTR was dog [ __ ]
+[00:19:41] except these two. Um 2.8 and 2.3 is not
+[00:19:44] that bad.
+[00:19:45] But look, a thousand clicks and only 25
+[00:19:50] players played. Why do you guys think a
+[00:19:52] thousand people clicked on the game but
+[00:19:54] never played it? It's because I realized
+[00:19:56] that this game didn't have a [ __ ]
+[00:19:59] video.
+[00:20:00] Oh my gosh, I feel so stupid. I actually
+[00:20:03] feel stupid. And I realized that having
+[00:20:05] a video for your game is so important.
+[00:20:09] People look at your page and they see
+[00:20:11] the video.
+[00:20:12] Instantly, they're seeing what the game
+[00:20:14] content, the gameplay, and that's what
+[00:20:17] makes them play. If they're just seeing
+[00:20:19] thumbnails and reading the description,
+[00:20:21] it might be boring. You know, want to
+[00:20:24] see actually with a video so they can
+[00:20:26] visualize it. They can see themselves
+[00:20:28] playing this game. So, I'm telling you
+[00:20:30] guys this right now. Don't make the same
+[00:20:32] mistake as me.
+[00:20:33] Please put a video in your game. Please.
+[00:20:37] If you look at the Kaiju game, this game
+[00:20:39] has a video. Look, 400 clicks, about 300
+[00:20:43] plays. So, that's around like 80% of
+[00:20:45] people actually play the game. Look,
+[00:20:47] 1,800 clicks, 900 plays. That's half.
+[00:20:51] That's half of the people that saw the I
+[00:20:53] mean, clicked on the game and actually
+[00:20:55] pressed play.
+[00:20:56] But yeah, one thing about prompting when
+[00:20:58] you're making your games, guys, is when
+[00:21:00] you're prompting using Claude, please
+[00:21:03] write down write it down in the essay.
+[00:21:06] Go to ChatGPT. Say, enhance this prompt
+[00:21:09] for me for Claude. I promise you it
+[00:21:12] works. It'll give you a longer, more
+[00:21:14] detailed prompt. And just keep
+[00:21:16] prompting, okay? Keep prompting until
+[00:21:18] your game is good. I'm not going to talk
+[00:21:20] much about prompting in this video um
+[00:21:23] cuz I'm running out of time. This
+[00:21:24] [ __ ] recording is already 30 minutes
+[00:21:26] long. I'm probably going to edit it. Um
+[00:21:28] it's going to be a long ass video.
+[00:21:29] I might make another video about
+[00:21:31] prompting, how to actually use Claude to
+[00:21:33] prompt. But this is just like the first
+[00:21:35] step. You guys got to really think of a
+[00:21:38] good game idea. Think about the three
+[00:21:40] tools I talk about. Think about how to
+[00:21:43] find a good game idea. You guys need to
+[00:21:45] be in a good profitable niche. Don't
+[00:21:49] think about the most popular niche.
+[00:21:50] Think about what actually can make you
+[00:21:53] profit.
+[00:21:54] What can get you maybe 500 CCU, but
+[00:21:57] you're making [ __ ] 2 million Robux a
+[00:21:59] [ __ ] month from 500 CCU, which is
+[00:22:02] possible if you're targeting a specific
+[00:22:05] audience, if you're making your
+[00:22:07] monetization good.
+[00:22:08] One thing I learned about monetization
+[00:22:10] is if you made game passes a must need
+[00:22:14] to buy, people are going to buy it. So,
+[00:22:17] for incremental piece, that would be
+[00:22:19] every single game pass. We had a auto
+[00:22:21] play game pass. We had a [ __ ] I
+[00:22:24] don't know, two times gems game pass. We
+[00:22:26] had bundles that gave you gems, that
+[00:22:28] gave you [ __ ] hockey scrolls, which
+[00:22:31] you use to spin your hockey, spin your
+[00:22:33] race. We had all these dev products
+[00:22:36] inside of monetization that puts players
+[00:22:39] in a situation where they're like, [ __ ]
+[00:22:41] I'm going to have to buy this [ __ ] If I
+[00:22:43] don't buy this, I can't progress in this
+[00:22:45] game faster than this guy. Roblox is
+[00:22:48] really competitive and you really have
+[00:22:50] to think outside of the box to even have
+[00:22:54] a profitable game. You don't need
+[00:22:55] 100,000 CCU to make a profit. You don't
+[00:22:58] need [ __ ] you don't even need a
+[00:22:59] thousand CCU. You can make a good
+[00:23:01] profitable game that makes 2K a month
+[00:23:04] off of literally 100 CCU. I promise you
+[00:23:07] guys. I promise you. Also, if you guys
+[00:23:09] want to join my Discord community, um
+[00:23:12] I'm going to be helping some people out,
+[00:23:13] but I'm not going to help too much
+[00:23:14] people cuz that's really annoying. I
+[00:23:16] don't have time for that [ __ ] But I'm
+[00:23:17] going to be helping some people out with
+[00:23:18] their games, you know, analytics,
+[00:23:20] anything you guys need. But yeah, join
+[00:23:22] my community. Um maybe you guys will
+[00:23:24] meet some new people too. You know, one
+[00:23:26] thing about Discord communities like
+[00:23:28] Roblox development, Roblox communities,
+[00:23:30] is not for the sauce, it's not for the
+[00:23:32] information.
+[00:23:33] It's for the connections, the
+[00:23:36] networking. You can find new developers.
+[00:23:38] You might be able to find investors that
+[00:23:40] want to invest your game. This is really
+[00:23:42] good to be in a Roblox development um
+[00:23:45] Discord.
+[00:23:46] But yeah, I'm just going to be making
+[00:23:47] one real quick and I'll send it in the
+[00:23:49] description of this video.

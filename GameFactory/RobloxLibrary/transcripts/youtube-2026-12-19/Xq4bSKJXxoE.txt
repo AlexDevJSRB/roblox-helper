@@ -1,0 +1,478 @@
+[00:00:00] Okay, guys. In today's video, we're
+[00:00:01] going to be looking at the ultimate AI
+[00:00:03] playbook for Roblox. Everything AI can
+[00:00:05] do for your game, how the people who
+[00:00:07] actually use it every day use it because
+[00:00:10] right now without AI, it's almost
+[00:00:12] impossible to compete. And this isn't a
+[00:00:14] typical video where I teach you about
+[00:00:16] what AI to use and and how to plug it in
+[00:00:18] and the technical aspects. I'm going to
+[00:00:20] teach you exactly how to beat out your
+[00:00:22] competition using the exact same AI that
+[00:00:25] they use because everyone has the same
+[00:00:26] tools, but I'm going to teach you guys
+[00:00:28] how to use it better than everybody else
+[00:00:30] on the platform. So in September, a
+[00:00:32] Roblox game called Break and Steal an
+[00:00:33] Egg absolutely blew up and it was mostly
+[00:00:35] made with AI. And this took Roblox by
+[00:00:38] storm, but so did other games. And
+[00:00:40] another game I really want to talk about
+[00:00:41] that was made mostly with AI, you guys
+[00:00:43] might know, is Huzz Valley. So you guys
+[00:00:46] are probably thinking that, you know,
+[00:00:47] it's easy to get rich. You just get an
+[00:00:49] AI like Claude, ChatGPT, you make a game
+[00:00:52] and then you get rich. And the issue is
+[00:00:54] that AI made Roblox games grew over 50%
+[00:00:58] in the last quarter. That means
+[00:00:59] everybody is making AI games. So
+[00:01:03] everyone has the same tools now. And
+[00:01:05] real quick, I know you guys want
+[00:01:06] players, but most games don't get any
+[00:01:08] because they're not built for anyone. So
+[00:01:09] that's why I made Reblock. It shows you
+[00:01:11] what players are playing right now so
+[00:01:13] you don't spend a month building the
+[00:01:14] wrong game. The link is in the
+[00:01:15] description down below. And by the end
+[00:01:17] of this video, you'll know everything
+[00:01:19] your AI can do for your game, how the
+[00:01:21] pros actually use AI, how to pick a game
+[00:01:23] people will play with AI, and what AI
+[00:01:26] can't do for you. Because unfortunately,
+[00:01:28] as cool as AI is and the amount of
+[00:01:30] things that it does for you, there's a
+[00:01:31] good amount of things that AI still
+[00:01:33] cannot do for you. So the one thing that
+[00:01:35] I want to talk about that this whole
+[00:01:36] video is built on is don't let AI make
+[00:01:39] your game. You have to make it with AI.
+[00:01:42] You see those AI hits that worked? It's
+[00:01:44] because these people thought with AI.
+[00:01:46] They worked with AI. They didn't let AI
+[00:01:48] do it for them, right? You make the
+[00:01:49] calls, but the AI will build for you. So
+[00:01:52] what is the difference? What am I
+[00:01:53] talking about? You see, most people will
+[00:01:55] say something like, make me a game and
+[00:01:57] then just go to sleep. And then when
+[00:01:58] they wake up in the they have an AI Slop
+[00:02:00] game that everyone hates. AI Slop has
+[00:02:02] absolutely destroyed the Roblox
+[00:02:04] platform, and that's not what we're here
+[00:02:05] to make. We're here to make actual good
+[00:02:06] quality games. So what you have to do is
+[00:02:09] tell AI, here's my idea, and ask it,
+[00:02:11] what's wrong with it? You're the one who
+[00:02:13] plans everything. The AI is just there
+[00:02:14] to build it. So if you make poor
+[00:02:16] decisions and poor choices, you're going
+[00:02:18] to get a poor game. All right, so you've
+[00:02:19] connected your AI to Studio, but most
+[00:02:21] people only use it to write scripts and
+[00:02:23] make low quality games. But here's
+[00:02:24] everything else AI can do that you can
+[00:02:26] use to accelerate and make your games
+[00:02:28] even better. The first thing are 3D
+[00:02:30] models. 3D models are so important. I've
+[00:02:32] seen people make games with Claude, and
+[00:02:34] Claude will literally just get a bunch
+[00:02:35] of Roblox like blocks and put them
+[00:02:36] together to create a fake object. But
+[00:02:39] what you really need to do is put 3D
+[00:02:41] models that feel high quality so people
+[00:02:43] can know that they're playing a game of
+[00:02:44] quality. So an example is like Roblox
+[00:02:48] Assistant. They have a feature called
+[00:02:49] Generate Mesh, and I just generated a
+[00:02:51] mesh basketball, and it worked like just
+[00:02:53] like that. But when you ask it to make a
+[00:02:56] basketball without, you know, a 3D
+[00:02:58] model, it's going to look terrible. I
+[00:02:59] also asked for a crystal glowing sword,
+[00:03:01] and both came out textured. And there
+[00:03:04] are also websites out there that make 3D
+[00:03:06] models, and 3D models are an important
+[00:03:08] thing to add to your game. Also, here's
+[00:03:10] a cool little feature. You can ask the
+[00:03:12] AI assistant to make models that have
+[00:03:14] changeable settings. So you can change
+[00:03:16] the size. So for example, well, I asked
+[00:03:18] for a goat cart. It kind of looks like a
+[00:03:19] tractor, but I asked it with size,
+[00:03:22] color, and seat height, things that you
+[00:03:23] can change, and it built it out of
+[00:03:25] parts, and I just changed a number or a
+[00:03:27] color, right? So I can add bigger
+[00:03:28] wheels, bigger body, whatever. Now let's
+[00:03:30] be real, it didn't come out perfect, but
+[00:03:32] like I said, you don't have to use
+[00:03:34] Roblox's assistant. You can go online,
+[00:03:35] find websites. Materials are also
+[00:03:37] important too, and using the same Roblox
+[00:03:39] Assistant Studio, I asked for this dark
+[00:03:42] lava material with glowing lava cracks,
+[00:03:45] and it came out pretty good. So this is
+[00:03:46] also important because a lot of your
+[00:03:48] game, there's just so much that goes
+[00:03:49] into a game, like something as small as
+[00:03:51] materials is actually extremely
+[00:03:52] important. But you don't have to make
+[00:03:54] the materials yourself is what I'm
+[00:03:55] trying to get at. But this is not
+[00:03:56] something people think about all the
+[00:03:57] time. Animations as well. Animations are
+[00:03:59] actually very important when it comes to
+[00:04:01] a game, when it comes to the feel of a
+[00:04:03] game. And you can just make it with AI.
+[00:04:05] You can make it with assistant, with
+[00:04:07] Claude, whatever you prefer to use. And
+[00:04:09] another feature that's coming out that's
+[00:04:10] also really important, the play testing
+[00:04:12] feature. Pretty much what Roblox is
+[00:04:13] doing is adding an agent that play tests
+[00:04:15] your game to make sure that it's doesn't
+[00:04:17] have bugs. It fixes all the bugs for
+[00:04:19] you. But this does not replace making
+[00:04:21] your game fun. This is something AI
+[00:04:23] can't do and I'm going to talk about it
+[00:04:24] later in the video. But it's really
+[00:04:26] important and I want to stress it enough
+[00:04:28] because this single thing will make your
+[00:04:30] game your game's quality so much better.
+[00:04:33] And the next thing I want to talk about
+[00:04:35] is the UI. The UI is super important,
+[00:04:37] but the issue is people try to describe
+[00:04:39] their UI and it comes out trash. If you
+[00:04:41] want to make good UI, a lot of the
+[00:04:43] people who use AI say that the best way
+[00:04:45] to make a UI is to give it inspiration.
+[00:04:48] So what you want to do is go into
+[00:04:50] popular Roblox games, look at their UIs,
+[00:04:52] take screenshots, and tell the AI to
+[00:04:54] make an a UI that looks just like this.
+[00:04:55] Now here is a pro move that a lot of the
+[00:04:58] top users make and that it's called
+[00:05:00] reverse prompting. Pretty much you don't
+[00:05:02] tell the AI what to do first. You tell
+[00:05:04] it what you want and then you ask it to
+[00:05:06] interview you. So an example would be I
+[00:05:08] want to make a Roblox game about this.
+[00:05:10] But before you build anything, ask me
+[00:05:12] questions until you understand it. So
+[00:05:14] then the AI gets a deeper understanding
+[00:05:15] into what you're trying to build because
+[00:05:17] if you don't give it context, if you
+[00:05:18] don't give AI a deeper understanding of
+[00:05:20] what you're trying to build, it's going
+[00:05:21] to make things up. It's going to get
+[00:05:22] things wrong. Your vision is going to be
+[00:05:24] obscured. AI works best with a lot of
+[00:05:26] context and a lot of detail. Or else
+[00:05:28] it's just going to make stuff up. Your
+[00:05:29] game is going to look like trash. It's
+[00:05:31] going to look like the rest of the AI
+[00:05:32] slop on the platform. And we are not
+[00:05:34] with that anymore. Roblox is changing
+[00:05:35] their algorithm to prefer and pay for
+[00:05:38] games, pay more for games that are not
+[00:05:40] AI slop, that are original ideas that
+[00:05:42] keep players. So pro move number two,
+[00:05:43] you do not need a giant prompt that is
+[00:05:46] longer than anything else in the world.
+[00:05:47] You need specific criteria that your
+[00:05:49] prompts hit. And every plan that people
+[00:05:52] make should hit these five things. So
+[00:05:54] first of all, the genre of the game and
+[00:05:56] the two other games it should feel like
+[00:05:58] because those other games should be
+[00:06:00] popular games that people think are fun,
+[00:06:02] that feel good to play. The next thing
+[00:06:04] is what you do in the first 30 seconds.
+[00:06:06] Roblox tracks whether or not people
+[00:06:08] leave your game within the first minute,
+[00:06:10] and unfortunately, your game has to be
+[00:06:11] fun within the first 30 seconds or
+[00:06:13] people are going to leave immediately,
+[00:06:15] and your game is going to be hurt in the
+[00:06:16] long run. The third thing is why people
+[00:06:18] would want to come back tomorrow and the
+[00:06:20] day after and the day after. They have
+[00:06:21] to have something to come back to. Your
+[00:06:23] game should not be a game you play for
+[00:06:24] one day and never play again because
+[00:06:26] your game will never blow up. The fourth
+[00:06:28] thing are what players pay for, and the
+[00:06:30] fifth thing are four milestones to build
+[00:06:32] it, and I will get deeper into that
+[00:06:34] later. But all of these things, like I
+[00:06:36] said, you don't have to do it yourself,
+[00:06:37] but you do have to plan it out with AI.
+[00:06:40] And this is something that a majority of
+[00:06:41] people who make games do not do. They
+[00:06:42] don't think about this simply. Now the
+[00:06:44] next thing I want to talk about that a
+[00:06:45] lot of people don't really talk about in
+[00:06:48] the Roblox space is about context. You
+[00:06:50] see, with AI, there's a very popular
+[00:06:52] line that people talk about, and it's
+[00:06:54] that context is like milk. It's best
+[00:06:56] served fresh. So every time a chat gets
+[00:06:58] long, the AI that you're using gets
+[00:07:00] worse considerably. So you have to start
+[00:07:02] a new chat for every feature and save
+[00:07:05] your game every time the feature works.
+[00:07:07] This is the best way to go about it. Do
+[00:07:08] not put all your stuff into one chat.
+[00:07:10] Now the fourth move I want to talk about
+[00:07:12] is talking to your AI. Don't type to it.
+[00:07:15] Speaking is about three times faster
+[00:07:17] than typing. So when it's easy to
+[00:07:18] explain, you give way more detail when
+[00:07:21] you're speaking than when you're typing
+[00:07:22] cuz nobody wants to type all that. And I
+[00:07:24] personally talk to the AI. I use voice
+[00:07:26] dictation majority of the time. And the
+[00:07:29] fifth move I would do is give your game
+[00:07:31] a memory, right? Put it somewhere, maybe
+[00:07:33] into a notion or into a file that your
+[00:07:35] AI will read, and it gives specific
+[00:07:36] rules every time it wants to do
+[00:07:38] something. So this is an example right
+[00:07:40] here, and if we look at the last line,
+[00:07:42] it says ask me before deleting anything.
+[00:07:44] This is extremely important because a
+[00:07:46] lot of the times the AI will do things
+[00:07:47] that you don't ask it to, or it will
+[00:07:49] decide that something is the best move,
+[00:07:51] and for whatever stupid reason, it will
+[00:07:53] do something without you knowing, and
+[00:07:55] you won't discover it until way further
+[00:07:57] down the line when AI is working off of
+[00:07:59] something that you never even said. So
+[00:08:01] rules like this are actually very
+[00:08:03] important. And then certain pros
+[00:08:04] actually take the memory thing a lot
+[00:08:06] further. You see, the biggest trend
+[00:08:08] right now in AI and game development in
+[00:08:09] Roblox is using a second brain, which
+[00:08:11] is, you know, obsidian. So, it blew up
+[00:08:13] this year when Andre, one of the most
+[00:08:15] famous AI researchers, shared how he
+[00:08:17] keeps his notes in an obsidian vault.
+[00:08:19] And for a Roblox game, it's OneNote
+[00:08:21] stock. The idea, the plan, every
+[00:08:23] decision, every bug, everything you said
+[00:08:25] not to do, everything you said to do is
+[00:08:27] all saved into a single chat that the AI
+[00:08:29] reads every session. Like it updates the
+[00:08:31] notes when you're done so it remembers
+[00:08:32] it so you don't have to restart from
+[00:08:34] zero every time you make a new chat. And
+[00:08:35] this is what the people who use AI every
+[00:08:37] day, I mean the top of the top like
+[00:08:39] professionals do, which is make your AI
+[00:08:42] learn from its mistakes. Every time the
+[00:08:43] AI gets something wrong, you have to
+[00:08:45] tell it to fix it and then write down
+[00:08:47] not to make this mistake again or how to
+[00:08:49] prevent from making this mistake in the
+[00:08:50] future. A guy named Boris Cherny, who is
+[00:08:53] the guy who built Claude code, says his
+[00:08:55] team does this exactly every week. So,
+[00:08:57] if the creators of Claude are doing this
+[00:08:59] every single week, you better get to it
+[00:09:01] so your AI actually ends up getting
+[00:09:03] better the longer you use it. Now, pro
+[00:09:05] move number six that something I want to
+[00:09:07] talk about is not starting from zero.
+[00:09:08] When something or like a feature that
+[00:09:10] you made works, like the prompt that you
+[00:09:12] use or just anything that you made with
+[00:09:14] AI, save it as a skill and reuse it in
+[00:09:17] your next game because I know in Roblox
+[00:09:18] people are making multiple games and
+[00:09:20] nobody is just going to make one game
+[00:09:22] and leave the platform. And there are
+[00:09:23] free Roblox skill packs on GitHub. There
+[00:09:25] are ones with many skills covering
+[00:09:27] things like game ideas to monetization
+[00:09:30] and there's so much out there. Be
+[00:09:31] careful what you download on the
+[00:09:32] internet though. And the next pro move,
+[00:09:34] something only the top pros do. So, if
+[00:09:35] you want to be a top pro, you have to
+[00:09:36] subscribe to stay ahead of the curve.
+[00:09:38] I'm teaching you guys exactly what's
+[00:09:39] happening at the current moment, how the
+[00:09:41] Roblox algorithm is changing, and I'm
+[00:09:43] keeping you guys way ahead of your
+[00:09:44] competition. So, if you guys enjoy these
+[00:09:46] videos, subscribe. Now, the next thing I
+[00:09:48] want to talk about that's actually
+[00:09:49] extremely important that you need to do
+[00:09:51] with AI is finding out what to build.
+[00:09:54] You see, the way people used to do it
+[00:09:56] and the thing that honestly does create
+[00:09:58] passion projects but does not create the
+[00:10:00] most success is building what you think
+[00:10:01] is cool or just making something that
+[00:10:03] you think is fun. A lot of the times
+[00:10:06] stuff like this doesn't blow up. If you
+[00:10:07] really want to do this, you have to just
+[00:10:08] be okay with not blowing up And it I'm
+[00:10:10] not saying you will never blow up, but
+[00:10:12] majority of the time it doesn't. But
+[00:10:13] what you have to do now is build where
+[00:10:15] players are moving. You have to get AI
+[00:10:18] what people are playing, where the
+[00:10:19] trends are moving to have the highest
+[00:10:20] chance of success. I also want to talk
+[00:10:22] about what changed this year. In April,
+[00:10:24] Roblox changed its algorithm to care
+[00:10:25] more about players coming back than how
+[00:10:28] much they spend. Roblox actually lost
+[00:10:30] about 10 million players. This was to
+[00:10:33] push more games that people actually
+[00:10:35] stick with. And it watches your games
+[00:10:37] longer now. So day one is important.
+[00:10:39] Days two to seven, do they come back?
+[00:10:40] And days eight to 28, do they stay and
+[00:10:42] play your game? So if you're making an
+[00:10:44] AI generated game that is a hit for
+[00:10:46] about a day and then people don't come
+[00:10:47] back and play, it's not going to work.
+[00:10:49] And that's why a lot of the old AI hits
+[00:10:50] are crashing because the Roblox
+[00:10:52] algorithm is changing. And that's what
+[00:10:53] I'm trying to tell you guys. The Roblox
+[00:10:55] algorithm is changing. The space is
+[00:10:57] changing so quick. You can literally
+[00:10:58] take a day off of the internet and
+[00:11:00] you're about done, right? You're already
+[00:11:02] behind. Okay, so here's what AI actually
+[00:11:04] did to the market. It made the easy
+[00:11:05] games even easier to make. So everyone
+[00:11:07] made them. So with my data, Idle Tycoon
+[00:11:10] games lost about 72% of their players in
+[00:11:12] the last 30 days, Brain Rot Tycoons
+[00:11:14] about 79% and Clicker Obbies roughly
+[00:11:17] 70%. But let's look at what's growing.
+[00:11:20] Escape rooms are up 114%, music games
+[00:11:23] are up 62%, action RPGs are up 26%. And
+[00:11:27] one thing I want to talk about to prove
+[00:11:28] my point of what I was saying earlier
+[00:11:30] that you have to build on trends. At the
+[00:11:32] biggest game developer conference this
+[00:11:34] year, the creators of Bee Swarm
+[00:11:35] Simulator and 99 Nights, two of the
+[00:11:37] biggest Roblox games to ever come out,
+[00:11:39] said something extremely smart. And it's
+[00:11:41] that Roblox trends grow out of Roblox's
+[00:11:43] own mechanics, like physics. Ragdoll
+[00:11:46] games are a perfect example. If you just
+[00:11:48] drag in a genre, a big genre from a
+[00:11:50] different platform from just somewhere
+[00:11:52] completely different, those are called
+[00:11:53] alien trends and they usually do not
+[00:11:55] even blow up.
+[00:11:57] So the original problem that I had when
+[00:11:59] I was making this video, everyone has
+[00:12:00] the exact same tools, but nobody knows
+[00:12:03] what to build. So one way you can find
+[00:12:05] out what to build is obviously looking
+[00:12:06] at the Roblox website, seeing what's
+[00:12:08] popular. But the thing is when you see
+[00:12:10] something popular, the chance of that
+[00:12:12] trend being the one to copy is low. That
+[00:12:15] trend has already passed and that game
+[00:12:17] is on top for a reason. Good things only
+[00:12:19] happen one time. There are new trends
+[00:12:21] and new things coming out, but you have
+[00:12:22] to have access to them. So I plugged my
+[00:12:24] site straight into your AI. As far as I
+[00:12:27] know, Roblox is the first site on the
+[00:12:29] internet with an MCP that tells your AI
+[00:12:32] what to build. My website already has
+[00:12:34] data on brand new trending Roblox games
+[00:12:37] that already help developers find out
+[00:12:39] what's trending and now that you can
+[00:12:40] connect your AI to the website to
+[00:12:42] Roblox, you have access to trends before
+[00:12:45] other people know and it can tell you
+[00:12:46] what to build and how to build it. The
+[00:12:48] next thing I want to talk about is what
+[00:12:50] AI should you use. Now there are
+[00:12:51] different things and different aspects
+[00:12:53] that I talked about earlier, 3D model
+[00:12:54] generation, coding, texturing, so many
+[00:12:58] things. So what AI should you use? So
+[00:13:00] there's Studio Assistant in Roblox in
+[00:13:02] Roblox Studio. I personally don't
+[00:13:04] recommend this. I don't know people who
+[00:13:07] use this a lot. Majority people actually
+[00:13:09] use Claude and if you're using Claude, a
+[00:13:11] lot of people are on the $20
+[00:13:12] subscription, but if you want to build a
+[00:13:13] whole game, I recommend you get the max
+[00:13:15] plan. It's a little expensive. It is
+[00:13:16] $100 a month and I know a lot of people
+[00:13:18] cannot afford that, but your competition
+[00:13:20] is affording it, so you got to find a
+[00:13:22] way to afford it. You can do You can use
+[00:13:23] Codex and there are other tools as well.
+[00:13:25] I personally recommend Claude. I'm not
+[00:13:27] sponsored, but I think it's honestly the
+[00:13:28] best way to go about it. So this is the
+[00:13:30] most important part that I recommend you
+[00:13:33] guys actually pay attention. If you
+[00:13:34] haven't been paying attention, then lock
+[00:13:35] in. But I know everyone watching this
+[00:13:37] video are hungry and they want to make
+[00:13:38] successful games, so I have nothing to
+[00:13:40] worry about. I just want to say that
+[00:13:41] tech will not protect you. For example,
+[00:13:44] you can make a bomb game. Everyone's
+[00:13:45] playing this game. It's so fire and then
+[00:13:48] someone can just copy your game with AI.
+[00:13:50] So what's going to stop them? So here
+[00:13:51] are things that cannot be copied with
+[00:13:53] AI, no matter how much you try. Number
+[00:13:54] one is talking to your players. Talking
+[00:13:57] to your players gives you an
+[00:13:58] understanding of what they like, what
+[00:13:59] they enjoy, what they want to see. The
+[00:14:01] second thing is updating on time.
+[00:14:03] Updating your game on time will prevent
+[00:14:04] it from dying out because people think
+[00:14:06] it's old or people don't care about it.
+[00:14:08] Updates communicate more than just
+[00:14:09] quality. It tells people and it conveys
+[00:14:12] that you care about your game. Number
+[00:14:14] three are characters in the game that
+[00:14:15] people love, and number four is a name
+[00:14:17] that they follow. So, you know, you put
+[00:14:19] a name like the creator of your game,
+[00:14:20] it's you. People want to follow you
+[00:14:22] because you created such a cool game.
+[00:14:23] People want to see more from you because
+[00:14:25] you're, you know, a genius. So, your AI
+[00:14:27] can build a game, but Blox can tell you
+[00:14:29] what to build. And if you don't want to
+[00:14:31] use Blox, it doesn't matter. You can go
+[00:14:32] on the internet, find other ways, but
+[00:14:34] Blox is the easiest way. And a lot of
+[00:14:35] you guys have been saying that my videos
+[00:14:36] are valuable. Honestly, if they're this
+[00:14:38] valuable, I'm going to have to start
+[00:14:39] taking them down after a limited amount
+[00:14:40] of times. You guys got to watch them as
+[00:14:42] fast as possible before they go down.
+[00:14:44] You don't know which video can go down.
+[00:14:46] But if you guys enjoy this video, let me
+[00:14:48] know. Like and subscribe. This is my
+[00:14:49] third time recording this video. I'm
+[00:14:51] tired. Day two. The audio has been
+[00:14:53] cooked every time.

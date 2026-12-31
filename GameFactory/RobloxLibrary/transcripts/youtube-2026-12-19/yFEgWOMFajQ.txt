@@ -1,0 +1,6 @@
+[00:00:00] Making a game using only your comments day 5.
+[00:00:03] Today's comment, when you punch a bag you get fatter.
+[00:00:05] I grabbed a punching bag from the toolbox.
+[00:00:08] I found punching animation and wired it all up with a new tool.
+[00:00:12] Now every time you punch you get fatter.
+[00:00:14] What stupid feature should I add next?

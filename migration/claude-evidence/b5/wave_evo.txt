@@ -1,0 +1,19 @@
+! +1 evolution https://apis.roblox.com/search-api/omni-search?searchQuery=%2B1%20evolution&sessionId=4670: HTTP Error 429: Too Many Requests
+! +1 muscle evolution https://apis.roblox.com/search-api/omni-search?searchQuery=%2B1%20muscle%20evolution&sessi: HTTP Error 429: Too Many Requests
+До волны (предки, по визитам): Brainrot Evolution 03.2025 1900.1M, 1184 онлайн · Capybara Evolution 12.2024 163.8M, 101 онлайн · Squid Evolution 05.2025 84.1M, 139 онлайн · Toilet Crew Evolution 08.2025 57.1M, 203 онлайн
+Волна с 01.01: 53 игр в поиске, ≥1k 13 (24 %), ≥5k 1 (1 %)
+  23.09 ≥10k 07.11 | гаснет (15 % пика) | 1665 | 97% | +1 Power Fruit Evolution | https://www.roblox.com/games/109238145423218
+  05.10 ≥10k 20.10 | гаснет (12 % пика) | 3390 | 97% | [XMAS🎄] +1 Venom Evolution | https://www.roblox.com/games/116448925875915
+  22.10 ≥10k — | держится | 2579 | 95% | [W3🌍] +1 Cat Evolution | https://www.roblox.com/games/83855269216949
+  24.10 ≥10k — | держится | 1237 | 93% | +1 Stickman Evolution | https://www.roblox.com/games/74839641911648
+  25.10 ≥10k 28.11 | держится | 6247 | 96% | [🌍W5] +1 Jutsu Evolution | https://www.roblox.com/games/74346700213676
+  31.10 ≥10k 05.12 | держится | 3944 | 83% | [W3] +1 Scary Evolution | https://www.roblox.com/games/99932265350241
+  01.11 ≥10k — | гаснет (37 % пика) | 1122 | 89% | [👑MONARCH👑] +1 Leviathan Evolution | https://www.roblox.com/games/73435402573922
+  02.11 ≥10k — | держится | 2438 | 97% | [W4👹]+1 Slayer Evolution | https://www.roblox.com/games/74393633879893
+  05.11 ≥10k — | держится | 2153 | 82% | [🎡]  +1 Hedgehog Evolve | https://www.roblox.com/games/70444385926758
+  07.11 ≥10k — | держится | 2839 | 97% | [W2] +1 Iron Man Evolution | https://www.roblox.com/games/82530812164008
+  15.11 ≥10k — | держится | 1044 | 88% | [W2] +1 Alien Evolution | https://www.roblox.com/games/105574332803012
+  17.11 ≥10k — | гаснет (41 % пика) | 1461 | 67% | [🪱] Worm Evolution | https://www.roblox.com/games/83237331436372
+  21.11 ≥10k — | на пике | 2810 | 73% | +1 Stand Evolution | https://www.roblox.com/games/85462550428477
+Корень ≥10k с 20.10 (49 дн.). После него вышло 25 игр, живы ≥1k 11.
+Окно: ПОЗДНО для той же формулы: брать модификатор в другой жанр

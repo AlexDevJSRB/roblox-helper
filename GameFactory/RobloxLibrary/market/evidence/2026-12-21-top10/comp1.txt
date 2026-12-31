@@ -1,0 +1,43 @@
+  ! https://apis.roblox.com/search-api/omni-search?searchQuery=make%20boba&sessionId: HTTP Error 429: Too Many Requests
+
+## «boba simulator»
+Roblox: пусто · найдено 40, по названию 0, сильных (≥5k онлайн) 0, из них моложе 90 д 0
+   другие названия (открой, нет ли прямого аналога): Build a Bakery 🥐 49880; 911 operator simulator 26033
+
+## «make boba»
+Roblox: нет данных · найдено 0, по названию 0, сильных (≥5k онлайн) 0, из них моложе 90 д 0
+
+## «bubble tea»
+Roblox: нет данных · найдено 0, по названию 0, сильных (≥5k онлайн) 0, из них моложе 90 д 0
+
+## «ramp car»
+Roblox: нет данных · найдено 0, по названию 0, сильных (≥5k онлайн) 0, из них моложе 90 д 0
+
+## «ramp buggy»
+Roblox: нет данных · найдено 0, по названию 0, сильных (≥5k онлайн) 0, из них моложе 90 д 0
+
+## «launch cars»
+Roblox: нет данных · найдено 0, по названию 0, сильных (≥5k онлайн) 0, из них моложе 90 д 0
+
+## «concert simulator»
+Roblox: нет данных · найдено 0, по названию 0, сильных (≥5k онлайн) 0, из них моложе 90 д 0
+
+## «stage light»
+Roblox: нет данных · найдено 0, по названию 0, сильных (≥5k онлайн) 0, из них моложе 90 д 0
+
+## «music tycoon»
+Roblox: нет данных · найдено 0, по названию 0, сильных (≥5k онлайн) 0, из них моложе 90 д 0
+
+## «moon cleaning»
+Roblox: нет данных · найдено 0, по названию 0, сильных (≥5k онлайн) 0, из них моложе 90 д 0
+
+## «space junk»
+Roblox: нет данных · найдено 0, по названию 0, сильных (≥5k онлайн) 0, из них моложе 90 д 0
+
+## «moon mining»
+Roblox: нет данных · найдено 0, по названию 0, сильных (≥5k онлайн) 0, из них моложе 90 д 0
+
+## Диагноз Roblox: прямых нет (пробел +0)
+по этим словам пусто; проверь другие названия и спрос рядом (тот же цикл ≥ 10k онлайн под другой темой или Steam ≥ 3k), без него пробел = 0; ⚠ поиск упал по 11 из 12 фраз (make boba, bubble tea, ramp car, ramp buggy, launch cars, concert simulator, stage light, music tycoon, moon cleaning, space junk, moon mining) — «прямых нет» не доказано
+
+→ /Users/mac/Documents/Codex/2026-12-19/https-www-youtube-com-devdeved-https/work/top10-2026-12-21/comp1.json

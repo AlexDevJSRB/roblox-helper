@@ -1,0 +1,288 @@
+[00:00:00] Someone stole my Roblox game, so I
+[00:00:02] bought it back. I rebuilt it in seven
+[00:00:04] days and I ran ads, and then it blew up.
+[00:00:08] Bro, what is going on? So for the next
+[00:00:11] 30 days, I'm releasing a new update
+[00:00:13] every week to try and hit one million
+[00:00:17] Robux.
+[00:00:21] It all started one morning when I woke
+[00:00:23] up and I saw this. Boys, our game has 46
+[00:00:27] players. It's all from homepage
+[00:00:30] impressions and look at the graph. Look
+[00:00:31] at this. Oh my god. This means that I
+[00:00:34] need to make an update fast. Now we
+[00:00:37] actually have players and we need to
+[00:00:39] keep them entertained. So I got started
+[00:00:42] on my first update. The biggest problem
+[00:00:44] right now is that we don't have enough
+[00:00:46] content. So I made three new desert team
+[00:00:49] turrets. I resized each one. I added a
+[00:00:52] spot for rockets to shoot from. I cut
+[00:00:54] out the background with free Adobe tool
+[00:00:56] and then added an outline in Photoshop.
+[00:00:59] But the turrets still don't work. So I
+[00:01:01] set them up in our script with the
+[00:01:03] prices and the pictures. When we tested
+[00:01:06] the game, we had three new turrets in
+[00:01:08] the shop. While we were working on them,
+[00:01:11] the game has hit yet another high peak.
+[00:01:14] Oh my god, it just changed again. We hit
+[00:01:16] 200 active players. That is crazy. Oh my
+[00:01:20] god. And man, this added a ton of
+[00:01:23] pressure. [music] We all know how fast
+[00:01:25] the Roblox players move on to the next
+[00:01:27] game. So if we want any chance at one
+[00:01:30] million Robux, we better finish this
+[00:01:33] update fast. To reach our goal, the game
+[00:01:36] needs more ways to make money. So I
+[00:01:38] added a new turret pack. The idea is
+[00:01:41] very simple. You spend less Robux for a
+[00:01:44] chance at the best turret in the game,
+[00:01:46] but it's not guaranteed. Luckily, I
+[00:01:49] already made this system in my other
+[00:01:51] game. So I just updated the menu to fit
+[00:01:53] this one. And now you can buy one or
+[00:01:56] three turret packs at once.
+[00:01:59] But players have no rush buy it. So I
+[00:02:01] added a big red timer that makes you
+[00:02:03] think the world will end if you don't
+[00:02:05] buy it.
+[00:02:08] I'm sorry. I don't know who that greedy
+[00:02:10] guy was, but that wasn't me for sure.
+[00:02:12] But what if a player never opens the
+[00:02:14] Roblox shop menu? Then they'll never see
+[00:02:16] the desert pack. So I redid the map and
+[00:02:19] put a giant desert pack displayed right
+[00:02:21] in the middle. That will definitely grab
+[00:02:24] their attention. And the best part is if
+[00:02:26] they come close to it, the Roblox shop
+[00:02:28] menu opens automatically. Finally, to
+[00:02:31] make sure the game works on every single
+[00:02:34] device, especially phones, I had to
+[00:02:36] optimize the turret meshes. Honestly, I
+[00:02:38] should have done that before release,
+[00:02:40] but it's better to do it now than never.
+[00:02:43] With that, our first update was
+[00:02:45] officially done.
+[00:02:50] So far we made 28,000
+[00:02:53] Robux, but then something unbelievable
+[00:02:55] happened. What the
+[00:02:58] Oh my god. Look at that. 600 to two.
+[00:03:02] This is actually insane. What? I was
+[00:03:04] speechless. My dream of owning a viral
+[00:03:07] game was happening right in front of my
+[00:03:10] eyes. But you know what they say, when
+[00:03:12] your game gets big, big companies come
+[00:03:14] to take it away from you. I am just
+[00:03:16] kidding, but we did get some interesting
+[00:03:19] offers later [music] in the video.
+[00:03:23] To give us the best chance at 1 million
+[00:03:26] Robux, I started by adding console
+[00:03:28] support. Honestly, this was the most
+[00:03:30] boring feature in the whole game, but it
+[00:03:32] had to be done. I set up controller
+[00:03:35] buttons for all of our main features.
+[00:03:37] Now if you play on the PlayStation, you
+[00:03:39] see controls on the screen. And for
+[00:03:41] Xbox, I even added their own pictures so
+[00:03:44] they match the controller you're
+[00:03:46] holding. [music] Next, we need to add
+[00:03:48] another three more turrets, this time
+[00:03:50] with lava theme, [music] and they look
+[00:03:53] absolutely amazing. Then I went through
+[00:03:55] the whole process again, resizing,
+[00:03:58] adding the rocket spots, making the
+[00:03:59] pictures, setting up the script. But
+[00:04:02] then I got really really sick.
+[00:04:07] Boys, I'm very sick. Oh my God, I sound
+[00:04:10] like that. What
+[00:04:11] With only four days to finish this
+[00:04:14] update, I spent two of them just
+[00:04:16] sleeping in my bed. When I finally had
+[00:04:18] enough strength, [music] I got back to
+[00:04:20] work. First, I swapped the desert pack
+[00:04:22] for our new lava pack with new pictures
+[00:04:25] and everything. Then I had to do the
+[00:04:27] same in the middle of the map. Out with
+[00:04:29] the old and in with the new. The update
+[00:04:32] was almost ready. Three new turrets, new
+[00:04:35] lava pack, and console support. I wish I
+[00:04:37] could have done more, but I was just way
+[00:04:40] too sick. But then this turned into one
+[00:04:43] of the best days of my life. Oh my God,
+[00:04:46] 1,000 players. You can hear how sick I
+[00:04:50] sound here. So after that, I just went
+[00:04:53] back to bed. I couldn't trust anymore
+[00:04:55] knowing we had so many active players. I
+[00:04:58] found just a little more strength and
+[00:05:00] figured out a way to add one more thing,
+[00:05:03] a new limited stock turret. Anything to
+[00:05:06] give us a better shot at making 1
+[00:05:08] million Robux. So I made this amazing
+[00:05:11] turret, scaled it up, added effects, and
+[00:05:13] so on. Once it was working, I updated
+[00:05:15] the frame and replaced the old turret
+[00:05:17] statue with the new one. Now we are
+[00:05:20] ready to release our second update while
+[00:05:23] we're in the game and the update is
+[00:05:26] happening in six minutes. I really hope
+[00:05:29] that this goes well. Oh my God, restart
+[00:05:32] servers.
+[00:05:33] Restart.
+[00:05:36] Oh my God, oh my God, oh my God, new
+[00:05:38] update. Oh my God. We peaked at 1,400
+[00:05:42] players. That's honestly mind-blowing.
+[00:05:45] But let's see how much the game made
+[00:05:47] this week. This week we made 204,000
+[00:05:52] Robux. With two weeks left, we have a
+[00:05:54] real shot at 1 million Robux. But can we
+[00:05:59] actually do it?
+[00:06:03] At the start of our third week, I woke
+[00:06:05] to a message from a friend. He knew
+[00:06:07] someone who wanted to make an offer on
+[00:06:09] our game. And with nothing to lose, I
+[00:06:12] let them look at our game stats, and
+[00:06:14] they came back with an offer.
+[00:06:16] They said our game was worth $15,000.
+[00:06:22] That's about 4 million Robux. But here's
+[00:06:25] the catch. They would only pay us for
+[00:06:27] 30% of that, which is about 1.2 million
+[00:06:32] Robux. Wait, that's more than our whole
+[00:06:34] goal. Honestly, this was an amazing
+[00:06:36] offer, and it was definitely worth
+[00:06:38] taking. But I just couldn't bring myself
+[00:06:41] to do it. I want to keep working on my
+[00:06:43] games. I want to learn what makes a game
+[00:06:46] good and what makes it bad. Even if we
+[00:06:48] don't make as much money as they
+[00:06:50] offered, I think what I learned is worth
+[00:06:53] a lot more. So I said no.
+[00:06:57] Then I checked on the game, and all
+[00:07:00] 1,000 copies of our limited stock
+[00:07:02] turrets were sold out. First thing
+[00:07:04] first, we need a new one. And thanks to
+[00:07:06] this video sponsor, for GUI, that's
+[00:07:09] really easy. I gave it a picture of the
+[00:07:11] turret I wanted, and within 2 minutes,
+[00:07:13] we had an amazing turret model. It was
+[00:07:16] ready to go into Roblox. So I just
+[00:07:18] scaled it up, set up where the rockets
+[00:07:20] come out, and added some cool effects.
+[00:07:23] Now every plot has a new limited stock
+[00:07:26] turret. Thanks for GUI for sponsoring
+[00:07:28] this video. The link is in the
+[00:07:30] description. Now it's time for our third
+[00:07:33] update. I noticed that our players
+[00:07:34] started dropping a little this week. So
+[00:07:37] it got me thinking, what can we add to
+[00:07:40] keep players playing? And then it hit
+[00:07:43] me, a skill tree. It's a menu where you
+[00:07:45] unlock upgrades one by one, and some of
+[00:07:47] the biggest games on Roblox use this.
+[00:07:50] But I didn't want to be bothered making
+[00:07:52] it from scratch. So I found someone who
+[00:07:54] already made one, and he sold it to me
+[00:07:57] for only 2.5 K Robux. Now we have
+[00:08:00] something to start from. I added a
+[00:08:01] button that opens the upgrades menu.
+[00:08:04] Then I restyled everything to match the
+[00:08:06] rest of the game. The first version
+[00:08:07] already looked pretty good, [music] but
+[00:08:09] it wasn't good enough for me. So I spent
+[00:08:12] the next 24 hours polishing and remaking
+[00:08:15] [music] basically everything until I had
+[00:08:18] this. But there were only two types of
+[00:08:21] upgrades. I had to add more. We added
+[00:08:23] faster shooting, better shop lock, and
+[00:08:26] more money while you're offline.
+[00:08:28] Honestly, I think this is the best
+[00:08:30] feature I made for this game, but sadly
+[00:08:32] it might already be too late.
+[00:08:35] Boys, as you can see, our players are
+[00:08:38] constantly just dropping. Our Android
+[00:08:40] users are still crashing, so I need to
+[00:08:43] figure that out. And sadly, if you go to
+[00:08:46] our recent daily stats, everything has
+[00:08:49] been dropping lately. Hopefully the new
+[00:08:52] update changes things around for us.
+[00:08:54] Still, even though the players were
+[00:08:56] dropping, I was determined to finish
+[00:08:58] this update. I opened Forge GUI again
+[00:09:01] and made a new limited turret. I think
+[00:09:03] it's the best looking one yet. This time
+[00:09:05] I increased the copies to 2,000 and to
+[00:09:09] tie the whole update together, I added
+[00:09:11] three new turrets to the turret shop.
+[00:09:13] This time with a void theme. I mean,
+[00:09:15] just look at this menu. It looks
+[00:09:17] amazing. Then it was time to release our
+[00:09:20] third update. So I did. And honestly, it
+[00:09:23] went better than I expected. We reached
+[00:09:25] over 800 players at once. Even with
+[00:09:28] fewer players, we were making more money
+[00:09:30] than ever. So how much did we make this
+[00:09:33] week? This week the game made 262,000
+[00:09:37] Robux and it brings our total to almost
+[00:09:40] half a million Robux. I knew the goal
+[00:09:42] was a stretch, but we're actually
+[00:09:44] getting close.
+[00:09:48] But when it was time to start on our
+[00:09:50] fourth update, the players started
+[00:09:52] leaving. Our numbers were slowly falling
+[00:09:55] and we kept losing more and more
+[00:09:57] players. Honestly, I didn't know if I'd
+[00:10:00] even want to make this last update, but
+[00:10:03] then Janice told me something.
+[00:10:05] >> You got to follow through, man.
+[00:10:07] >> So with that, I got started on our final
+[00:10:10] update. For the last update, I decided
+[00:10:13] to add rebirths. It just felt the right.
+[00:10:16] First, I needed the menu. So, I took the
+[00:10:18] rebirth menu from my other game. I
+[00:10:20] changed it a bit to match this game.
+[00:10:22] When you rebirth, you lose half of your
+[00:10:24] bases and all of your cash. But in
+[00:10:26] return, you unlock new turrets in the
+[00:10:28] shop and get permanent cash [music]
+[00:10:30] boost. There's just one problem. We
+[00:10:32] don't have any new turrets. But thanks
+[00:10:34] to our sponsor Fort GUI, that isn't a
+[00:10:36] problem. I made three new turrets,
+[00:10:38] brought them into Roblox, and set them
+[00:10:40] up as usual. Now, when you open the
+[00:10:42] shop, there are five new locked turrets.
+[00:10:45] Each one unlocks at a different rebirth.
+[00:10:48] While I was doing this, I noticed that
+[00:10:50] our limited stock turret had sold out
+[00:10:52] again. So, I quickly jumped into the
+[00:10:53] game and added more stock. When
+[00:10:55] everything was ready, it was time to
+[00:10:57] test. And honestly, I loved how this
+[00:11:00] update turned out. But I didn't have
+[00:11:02] high hopes. We were already under 300
+[00:11:05] players. Still, I followed through and
+[00:11:07] released the update. Here is our last
+[00:11:10] update's [music] result. 477 players.
+[00:11:14] Not the best, but yeah. Like I expected,
+[00:11:18] the game wasn't doing great. But did we
+[00:11:21] hit 1 million Robux? In the first three
+[00:11:25] weeks, we made half a million Robux,
+[00:11:28] about $1,900.
+[00:11:31] And this week, we made another 144,000
+[00:11:36] Robux. That's way better than I
+[00:11:38] expected. We didn't hit 1 million Robux,
+[00:11:41] but we weren't that far off either. Over
+[00:11:44] a month ago, someone stole this game
+[00:11:46] from me. And now, it's made over half a
+[00:11:49] million Robux in profit. Could I have
+[00:11:51] taken that offer of 1.2 million Robux?
+[00:11:55] Yes. But I don't regret saying no. I
+[00:11:57] learned more from those 30 days that any
+[00:12:00] amount of Robux could teach me. And
+[00:12:02] Janice was right. Following through is
+[00:12:04] always worth it. If you enjoyed this
+[00:12:07] video, please consider subscribing. I'm
+[00:12:09] trying to hit 50,000 subscribers before
+[00:12:12] the end of the year. Thank so much for
+[00:12:13] watching and I'll see you guys in my
+[00:12:15] next video.

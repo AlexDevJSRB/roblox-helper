@@ -1,0 +1,129 @@
+[00:00:00] Everybody makes their first game, slaps
+[00:00:01] an icon, uploads it to Roblox, and calls
+[00:00:03] it a day, but nobody plays. So, today's
+[00:00:06] video, I'm going to teach you how to
+[00:00:07] make viral Roblox games. I'm going to
+[00:00:09] show you the exact workflow that you
+[00:00:10] need as a beginner or as anyone, really.
+[00:00:12] So, step one, don't invent. Steal from
+[00:00:14] what's already winning. Okay, in your
+[00:00:15] head, you probably have an amazing game
+[00:00:17] idea. You're probably thinking, "This is
+[00:00:18] the one that's going to dominate the
+[00:00:19] Roblox page." And there's a chance that
+[00:00:21] it could, but nine times out of 10, that
+[00:00:23] is just not the case, unfortunately.
+[00:00:25] Okay, the things that blow up are based
+[00:00:27] off of other things that already blew
+[00:00:28] up, okay? So, to be honest, you have to
+[00:00:30] look at what's already working on
+[00:00:32] Roblox. So, you can go to the Roblox
+[00:00:33] front page. You can check the charts.
+[00:00:34] You can see what's working, right? You
+[00:00:36] can see all the types of games, Animal
+[00:00:38] Hospital, Chameleon, Drain the Lake, or
+[00:00:40] you can go to Reblocks, and if you go to
+[00:00:42] discover, you can see that this website
+[00:00:44] will cluster all the games that are
+[00:00:45] trending. For example, there are a lot
+[00:00:47] of mixed, you know, there are a lot of
+[00:00:48] escape games, like Keyboard Escape,
+[00:00:50] Escape Tsunami, Backflip Obby Escape.
+[00:00:51] You can see all the player counts. Or if
+[00:00:53] you scroll down, you'll see other tower
+[00:00:55] types of games. Or even if you scroll
+[00:00:57] down, you can see all the soccer games.
+[00:00:58] So, this website will literally take all
+[00:01:00] the new trending games that are copies
+[00:01:01] of copies of copies of each other and
+[00:01:03] show them in front of you. Now, that
+[00:01:04] doesn't mean take this stuff and copy it
+[00:01:06] directly. What you need to do is take
+[00:01:08] what's already being copied and mix it
+[00:01:09] with something else to create something
+[00:01:11] brand new, just so you can dominate the
+[00:01:13] Roblox front page, okay? A lot of people
+[00:01:15] don't think this way, and if you just
+[00:01:16] shift your thinking from direct copying
+[00:01:18] competitors to copying somebody and
+[00:01:20] adding a twist, you will go far. So, the
+[00:01:23] lesson from this The lesson from this
+[00:01:25] first step is to pick a trend that's
+[00:01:26] already working. And as you can see, I
+[00:01:28] already have all the trends listed here.
+[00:01:30] So, you can check out Reblocks if you
+[00:01:31] want to see like games that are already
+[00:01:33] trending, or you can check Roblox or
+[00:01:35] their website. It literally doesn't
+[00:01:36] matter where you check as long as you
+[00:01:37] know what's working. The next thing you
+[00:01:39] need to do, and this is going to be
+[00:01:40] weird advice, but you have to make the
+[00:01:41] icon before you make the game. If you
+[00:01:43] cannot make a clickable icon before you
+[00:01:44] design the game and code and do all the
+[00:01:47] rigorous and tedious things that are
+[00:01:49] required to make a game, you don't make
+[00:01:50] the icon, then there's genuinely no
+[00:01:52] point because the icon will get people
+[00:01:54] to click. No one's going to click your
+[00:01:55] game if the icon is trash but the game
+[00:01:56] is amazing. Okay? If the game is
+[00:01:58] amazing, there's a chance people may
+[00:01:59] click on it, but it's a lot harder than
+[00:02:01] if you have a good icon and a mid game,
+[00:02:03] okay? In order to find out if you have a
+[00:02:04] good icon, uh I recommend, you know,
+[00:02:06] people make their icons with AI
+[00:02:08] nowadays. And um if you want to do it
+[00:02:10] that way, you should. Do I recommend?
+[00:02:11] No, but yeah, do what you want. And
+[00:02:13] after you make your icon, if you want to
+[00:02:14] know whether or not it's good, you can
+[00:02:15] drop it into, you know, you can either
+[00:02:17] use the criteria like criteria itself to
+[00:02:19] see if one if it stands out, two if it
+[00:02:21] looks good, and three if it's like
+[00:02:23] really simple, or you can just drop it
+[00:02:24] into this AI design to see if your icon
+[00:02:27] is even worth clicking. And it will it
+[00:02:28] will score your icon. After that, you
+[00:02:30] can do a front page test to see if your
+[00:02:32] icon will stand out compared to other
+[00:02:34] games that are already trending on
+[00:02:36] Roblox. Now, this is a really useful
+[00:02:37] tool if you want to check it out. If
+[00:02:39] not, cool. Um you know, you can do it in
+[00:02:40] Photoshop as well if you screenshot
+[00:02:42] Roblox, you put it in. But I feel like
+[00:02:43] this is a lot easier, a lot simpler. And
+[00:02:45] that's just a a tip that I don't think
+[00:02:47] people have really talked about. You got
+[00:02:48] to make your icon before the game, okay?
+[00:02:50] Now, after you find out what's trending,
+[00:02:52] what's clickable, you can also, if you
+[00:02:54] really want, click on a game that's
+[00:02:55] already working. You can scroll down.
+[00:02:57] You could say, "Make a game like this."
+[00:02:59] Um I'm not going to talk about this
+[00:03:00] feature too much cuz you can use it if
+[00:03:01] you want. And yeah, but another way to
+[00:03:03] make a very simple game, and it'll have
+[00:03:04] it all listed out for you, is if you go
+[00:03:06] to game builder. And this feature will
+[00:03:08] help you build a game. I'm not going to
+[00:03:09] talk too much about it. You can check it
+[00:03:10] out if you like. If not, it's whatever.
+[00:03:12] But these are tips that people will not
+[00:03:13] talk about. Making your icon before your
+[00:03:15] game, I promise you will save you a lot
+[00:03:17] of headache cuz then if you use a front
+[00:03:18] page test, you score it, it will save
+[00:03:20] you a lot of time. And then looking at
+[00:03:22] games that are already working will be
+[00:03:23] very good. If it survives the front
+[00:03:25] page, you're going to survive anything.
+[00:03:26] So, if you guys enjoyed this quick and
+[00:03:28] simple video, let me know. Um I've got
+[00:03:30] nothing much to say. Watch the next
+[00:03:31] video if you like. Peace.

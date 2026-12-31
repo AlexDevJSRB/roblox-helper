@@ -1,0 +1,186 @@
+[00:00:00] Okay, these are 10 easy ways to make the
+[00:00:02] Roblox algorithm push your game. Number
+[00:00:04] one is nailing your icon. You see,
+[00:00:06] having a good icon will definitely
+[00:00:08] change the percentage of your CTR,
+[00:00:10] meaning the click-through rate. If you
+[00:00:12] have a really bad icon, unfortunately,
+[00:00:14] people will not click like a lot of
+[00:00:16] people on the platform tend to judge a
+[00:00:17] book by its cover. And if unfortunately,
+[00:00:19] you don't have a good icon, no one's
+[00:00:21] going to click it. And if no one clicks
+[00:00:22] your game, the Roblox algorithm will
+[00:00:24] stop pushing your game. So, a couple
+[00:00:25] rules that you need to keep in mind, you
+[00:00:27] need to have one focal point, high
+[00:00:28] contrast, like a readable emotion, and
+[00:00:31] overall just make it enticing to click,
+[00:00:33] make it a little weird, make it a little
+[00:00:35] different, whatever the case may be.
+[00:00:37] Don't don't make it bland, okay? It has
+[00:00:38] to vary, it has to stand out. Now, the
+[00:00:40] next one is hooking players in the first
+[00:00:42] like eight to 10 seconds, 15 seconds,
+[00:00:45] okay? Roblox attention span is quite
+[00:00:47] low. A lot of kids are on this platform.
+[00:00:49] You can see the state of Roblox right
+[00:00:50] now. And a lot of kids have really low
+[00:00:53] attention span. That could be things to
+[00:00:54] Tik Tok, Instagram Reels, YouTube Reels,
+[00:00:56] YouTube Shorts, whatever the case may
+[00:00:58] be. But it doesn't matter. Make sure you
+[00:00:59] don't have a tutorial. Cuz if you have a
+[00:01:01] tutorial, then people are going to get
+[00:01:02] bored and they're going to leave very
+[00:01:03] quickly. And what you have to do is have
+[00:01:05] instant fun, instant playability,
+[00:01:07] instant rewards. And I know this sounds
+[00:01:09] like all like that sounds so boring, I
+[00:01:11] don't want to do that. Unfortunately,
+[00:01:12] it's what you got to do if you want to
+[00:01:13] keep the players. And an example of this
+[00:01:14] was Slap Battles. You literally join,
+[00:01:16] you get straight to slapping. No
+[00:01:17] tutorial needed, no nothing needed. It's
+[00:01:19] just get to slapping. Now, the next
+[00:01:21] thing I want to talk about is building a
+[00:01:23] real core loop. A core loop is just a
+[00:01:25] set of actions that you do in a game.
+[00:01:27] Like for example, you let's say you do
+[00:01:28] an action, you slap someone, you get a
+[00:01:30] reward, you repeat, and you rebirth, and
+[00:01:32] whatever the case may be. And this loop
+[00:01:34] is what keeps session time high, which
+[00:01:36] is what the algorithm loves. Having good
+[00:01:38] retention at people stay in your game,
+[00:01:40] play it, come back. And if you don't
+[00:01:42] have good progress in your games, and
+[00:01:44] the game feels the same in the first 10
+[00:01:46] minutes as it does in the first minute,
+[00:01:48] then it's kind of dead. Like every
+[00:01:49] action has to have progress, okay? You
+[00:01:51] could get faster, you get so Every game
+[00:01:52] is like this, right? Like this keyboard
+[00:01:54] escape game, the more you play, the
+[00:01:55] faster you get. You just the same things
+[00:01:56] over and over and over again, but you
+[00:01:58] feel progress. And that's [music] how it
+[00:01:59] is. I want to talk about today's
+[00:02:00] sponsor. Today's sponsor is none other
+[00:02:03] than myself, guys. I want to shout out
+[00:02:05] my website Re Blocks. It's a website for
+[00:02:07] Roblox developers filled with tools like
+[00:02:08] the trend finder, seeing what games blow
+[00:02:10] up, an icon generator. You can make it a
+[00:02:12] generator for your icon, a front page
+[00:02:14] test. You can see how your game looks
+[00:02:16] against other people's and a whole bunch
+[00:02:18] of more tools as well. You guys want to
+[00:02:19] check it out. It's free to start. Link
+[00:02:20] is in bio. A little shameless self plug,
+[00:02:22] but back to the video. All right, guys.
+[00:02:24] The next thing I want to add is add a
+[00:02:25] retention hook, okay? The algorithm
+[00:02:27] loves people who come back, who play the
+[00:02:29] game, and have high retention. So, what
+[00:02:31] are some things you can do to have high
+[00:02:32] retention in your game? I'll say one,
+[00:02:33] daily rewards. This definitely worked on
+[00:02:35] me and it still works on me. I'm not
+[00:02:36] going to lie. Daily rewards so people
+[00:02:38] come back the next day and get free
+[00:02:39] stuff cuz who doesn't like free stuff?
+[00:02:41] Have a leaderboard because a lot of
+[00:02:42] people are very competitive and they
+[00:02:43] want to beat everybody else. Trading. Oh
+[00:02:46] my god, trading would go crazy in your
+[00:02:48] game, especially if there like items
+[00:02:50] that are really scarce and very
+[00:02:51] valuable. People will get on and try to
+[00:02:53] find it. Uh progression system like
+[00:02:55] leveling up, prestiging. Like if you
+[00:02:57] remember Call of Duty prestiging, I
+[00:02:58] don't know if people watching this
+[00:02:59] remember that. Probably though. Um like
+[00:03:02] uh rebirths as well. It's just anything
+[00:03:04] to keep people in the game. Speaking of
+[00:03:05] keeping people in the in the game, the
+[00:03:07] next thing I want to talk about is FOMO,
+[00:03:08] which is a fear of missing out. Have
+[00:03:10] limited time events. Have like items
+[00:03:11] that only last for a couple days cuz
+[00:03:13] this is going to make people want to
+[00:03:14] come back, want to play it. Lots of
+[00:03:16] games do this. Um limited items that you
+[00:03:18] can't buy. Like they'll literally run
+[00:03:19] out and you can never buy them again.
+[00:03:21] Pretty sure Driving Empire does this
+[00:03:22] where it's like there are cars you can
+[00:03:23] never buy, right? Uh the next thing I
+[00:03:25] want to talk about is kind of
+[00:03:26] underrated, but asking players to
+[00:03:28] favorite your game while it's in game.
+[00:03:29] It's like a little notification that
+[00:03:30] pops up and not a lot of games do this
+[00:03:32] honestly from what I've seen. Um but
+[00:03:34] some players, if their game if your game
+[00:03:36] shows up in their favorites, chances are
+[00:03:38] they might come back they might spin the
+[00:03:39] block and come back and play your game
+[00:03:40] again if they see it in there, you know,
+[00:03:42] in their favorites. The next thing I
+[00:03:43] want to talk about is feeding your game
+[00:03:44] traffic. Let's say you upload a game, no
+[00:03:46] one's going to see it. You got to
+[00:03:47] advertise it. You got to make Tik Toks
+[00:03:48] about it. You got to tell your friends.
+[00:03:50] Small ads that you you need Robux for
+[00:03:52] and after that after you get to doing
+[00:03:55] all this work for a period of time, you
+[00:03:57] know, it's not easy to blow up but they
+[00:03:59] it just snowballs on its own. You start
+[00:04:00] to get more and more numbers especially
+[00:04:01] if a good game like it's literally a
+[00:04:03] path to success. Now number eight, this
+[00:04:04] one is not really the most popular
+[00:04:06] advice and I would be careful about this
+[00:04:08] one a little bit but it's not a gambling
+[00:04:11] on a totally original idea and instead
+[00:04:13] finding what works. Now if we look at
+[00:04:15] Roblox today, it's clear that everyone's
+[00:04:17] copying each other and that's not what I
+[00:04:19] mean 100%. But if you do All I'm All I'm
+[00:04:21] going to say is look, if you make a
+[00:04:22] totally original game, the chance of you
+[00:04:24] blowing up are kind of hard compared to
+[00:04:25] if you just copy what works and if you
+[00:04:27] do copy what works, try to be different
+[00:04:29] than the other people who copy other
+[00:04:31] people. You know what I mean? Like you
+[00:04:32] can copy certain aspects but make sure
+[00:04:34] you add a twist to it that's actually
+[00:04:36] like creative, you know what I mean? And
+[00:04:38] as long as you do this right, then there
+[00:04:40] shouldn't be an issue. The next part is
+[00:04:41] monetize but don't be scummy, bro. Like
+[00:04:44] sometimes you know when you join those
+[00:04:45] games and they're just a bunch of things
+[00:04:46] everywhere all over your screen and
+[00:04:47] you're just like bro, what the heck is
+[00:04:48] this? Like what are we doing right now?
+[00:04:50] I can't see. Everything costs money,
+[00:04:51] sprinting costs money, teleporting costs
+[00:04:53] Robux. It's just everything costs money
+[00:04:55] and then it turns people off. Like
+[00:04:57] nobody wants to play a game like that so
+[00:04:58] don't do that. And the last one is
+[00:04:59] update consistently. Always always keep
+[00:05:01] updating your game. It could be once a
+[00:05:03] week, it could be once a month, once
+[00:05:04] every two months regardless as long as
+[00:05:06] it's consistent, people won't think your
+[00:05:08] game is dead. A lot of people don't like
+[00:05:09] to play dead games to be honest and
+[00:05:11] yeah, if you guys enjoyed this video,
+[00:05:12] let me know.

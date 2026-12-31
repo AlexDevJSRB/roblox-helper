@@ -1,0 +1,240 @@
+[00:00:00] Today I'm going to make a viral Roblox
+[00:00:01] game only using AI. Oh my god, people
+[00:00:04] are playing. He's almost got 10,000
+[00:00:05] rebirths. Will the tools I use step up
+[00:00:07] to the job and make me rich or will I
+[00:00:09] have to start showing my feet online?
+[00:00:11] I'm going to complete this challenge in
+[00:00:13] three parts. The plan, the execution,
+[00:00:15] and the results. Let's get started with
+[00:00:17] the plan. I'm going to take a game idea
+[00:00:19] that has proven to work and combine it
+[00:00:21] with the theme that works. Of course,
+[00:00:22] that's the brain rot theme because it's
+[00:00:24] the most likely to go viral. With that,
+[00:00:26] I'm going to use Claude to code the game
+[00:00:28] and any models that I can't find in the
+[00:00:30] toolbox made by custom use. I'm going to
+[00:00:32] finish explaining the plan to you while
+[00:00:34] other me gets the game ready in the
+[00:00:36] background. Like I said, I'm going to
+[00:00:38] make a simple but effective brain rot
+[00:00:40] game and I'm going to use as much AI as
+[00:00:42] possible to see if those tools can do it
+[00:00:44] all alone because who doesn't love AI,
+[00:00:46] am I right?
+[00:00:49] Anyway, the game needs to be simple
+[00:00:51] because coding is hard even for the goat
+[00:00:53] Claude. Now that other me has finished
+[00:00:55] setting up the game and you now
+[00:00:56] understand the plan, that's step one
+[00:00:58] complete. Now for the hard part,
+[00:01:00] actually making the game. So firstly, I
+[00:01:02] started with building the map so I can
+[00:01:04] put off the daunting task of coding for
+[00:01:05] later. Here's numerous hours of me
+[00:01:08] building sped up so fast that it looks
+[00:01:10] like stop motion. Anyways, I'm trying to
+[00:01:12] make the map and training zones more
+[00:01:14] linear than the game I took inspiration
+[00:01:16] from which is Aura Ascension. Because
+[00:01:18] this is a brain rot game and the players
+[00:01:20] have no brain. So everything I'm
+[00:01:22] building with is just free assets I
+[00:01:24] stole from the toolbox or from my
+[00:01:26] previous games which also just use the
+[00:01:28] toolbox. Here's what it looks like now.
+[00:01:31] Obviously, the spawn is in the center,
+[00:01:32] then there's four subsections for
+[00:01:34] training zones, each one having three
+[00:01:36] training zones like your classic tongue
+[00:01:38] tongue or whatever.
+[00:01:39] I've only finished six of the 12 zones
+[00:01:41] so far, but that's because I have bigger
+[00:01:42] fish to fry.
+[00:01:44] Also, in the center there's even smaller
+[00:01:46] gray parts around spawn for things like
+[00:01:48] a shop, leaderboards, or whatever other
+[00:01:50] extra content I end up adding to this
+[00:01:52] godforsaken game. Please help me.
+[00:01:55] Taking a break from creating training
+[00:01:56] zones, I want to make a daily rewards
+[00:01:58] chest for the center of the map. And
+[00:02:00] that's where the sponsor of the video
+[00:02:01] comes in, Custom Use. So, today we're
+[00:02:03] using a new feature on Custom Use called
+[00:02:05] the Node Editor, which lets you create
+[00:02:07] entire workflows and pipelines to fit
+[00:02:09] all your needs, from generating textures
+[00:02:12] to images to 3D models and more. So, I
+[00:02:14] set up a text node and made a prompt for
+[00:02:16] our beloved chest. Then, I added three
+[00:02:19] different image generators and connected
+[00:02:21] them to the text prompt like ChatGPT and
+[00:02:23] Nano Banana. And that will give us
+[00:02:26] multiple results and give us some
+[00:02:27] options to choose from. Just like that,
+[00:02:29] after some time, we have three different
+[00:02:31] image generations. Then, extending the
+[00:02:34] pipeline, I chose the best image and
+[00:02:36] made it fork out two different 3D model
+[00:02:38] generations. Only after which did I
+[00:02:40] realize the image generation was uneven
+[00:02:43] and bad. So, the 3D model came out
+[00:02:45] looking funny, too. But at least it did
+[00:02:47] come out close and textured in this
+[00:02:49] bottom option. So, I decided to remake
+[00:02:51] it using a reference image and skipping
+[00:02:53] the image generation because reference
+[00:02:55] images always work best. And it came out
+[00:02:57] pretty good. So, I downloaded the model
+[00:02:59] and brought it into the game. I'll
+[00:03:00] probably remove the texture and add the
+[00:03:02] studs to it so it fits the game better,
+[00:03:04] but I think it came out quite nice. I
+[00:03:06] also wanted to point out that if you use
+[00:03:08] image generation, you can edit the image
+[00:03:10] with prompts or even remove the
+[00:03:12] background. So, if you use the image for
+[00:03:14] a model, you could also use it to make
+[00:03:15] an icon for some kind of UI related to
+[00:03:18] it, which I personally find helpful.
+[00:03:19] Anyway, I went ahead and made another
+[00:03:21] pipeline into 3D model with Custom Use
+[00:03:24] for the leaderboard in game and switched
+[00:03:25] the textures to studs to fit the game
+[00:03:27] better. So, if you want to have your
+[00:03:28] entire text, image, video, and 3D model
+[00:03:32] generation workflow in one place, make
+[00:03:34] sure you check out Custom Use and use
+[00:03:36] their new Node Editor feature. Now, if
+[00:03:38] you think I've done too many sponsored
+[00:03:40] videos lately, then subscribe and
+[00:03:41] comment Doji is a paid shill below.
+[00:03:44] Anyway, it's time for a break from any
+[00:03:46] building because the game needs to be
+[00:03:47] coded. So, I got to work with Claude,
+[00:03:50] kindly asking him to make each and every
+[00:03:52] little part of this game
+[00:03:53] is what they want you to think.
+[00:03:55] Truth is, this was the most painfully
+[00:03:57] excruciating hours and days of my life.
+[00:04:00] I had to beat Claude senseless, tie his
+[00:04:03] family to a radiator, and burn his house
+[00:04:05] down. And then, and only then, was I
+[00:04:08] able to demolish Claude to a pulp for
+[00:04:10] not listening to me.
+[00:04:12] And after a few years of torture in
+[00:04:14] game, I finally had Claude by the
+[00:04:16] throat. And just like that, we now have
+[00:04:18] a fully working game. You gain brain
+[00:04:20] passively, and you can get more by going
+[00:04:22] into these training zones, and you just
+[00:04:24] need a requirement of brain to unlock
+[00:04:26] them.
+[00:04:27] Then, once you have enough brain, you
+[00:04:29] can come over here to a rebirth button
+[00:04:30] and get rebirths that help you gain
+[00:04:32] brain faster. So, there's a lot of
+[00:04:34] brains, as you can tell by this brain
+[00:04:36] rot game. I've even got Udinden workout
+[00:04:39] zone here. We've got daily rewards,
+[00:04:41] that's working. Leaderboards for the
+[00:04:43] brains and for the time played. And even
+[00:04:46] some game pass {slash} dev products
+[00:04:48] where you can buy rebirths and buy
+[00:04:50] permanent brain multiplier on the right
+[00:04:52] side. And now, to finish the game, we
+[00:04:54] have to build six more zones, three here
+[00:04:56] and then three here. And these are going
+[00:04:57] to be your later game progression. And
+[00:04:59] then decorate the map some because
+[00:05:01] there's not a single tree or piece of
+[00:05:02] foliage. All right, I finished making
+[00:05:04] all the zones. We now have a samurai
+[00:05:06] cappuccino place, cappuccino bambu-boo I
+[00:05:09] called it. And then this new beanie
+[00:05:11] piccini. And I got really lazy, so I
+[00:05:14] started adding stuff that I'm not even
+[00:05:15] sure is brain rot, like these lucky
+[00:05:17] blockies.
+[00:05:18] And then we get to the final three, big
+[00:05:20] three that are very, very hard to
+[00:05:21] unlock. The Bombadilo airport. I don't
+[00:05:25] know what this thing is, but I called
+[00:05:26] him the uranium man pool. I kind of like
+[00:05:29] it. Those are definitely not brown
+[00:05:31] sticks, I turned them into green neon.
+[00:05:33] And last but not least, the old 67.
+[00:05:35] Yeah, if any of you comment 67, I'm
+[00:05:38] going to obliterate you. Anyway,
+[00:05:41] that's all the zones done. All that's
+[00:05:44] left before publishing the game is
+[00:05:45] decorating the map a little bit. And to
+[00:05:47] decorate, I went back to custom use to
+[00:05:49] make a couple foliage models as well as
+[00:05:51] grabbed a few from the toolbox. Then, I
+[00:05:53] did my favorite building activity ever,
+[00:05:55] spamming the brush tool plugin to get
+[00:05:57] foliage and trees all over the map so I
+[00:05:59] can be lazy and not put much thought
+[00:06:00] into it. Trust me, this is the greatest
+[00:06:02] game ever made. You just don't see the
+[00:06:04] vision. Yeah, I'm talking to you, noob.
+[00:06:06] Also, for a final touch, I stole a ton
+[00:06:08] of random effects and auras from the
+[00:06:10] toolbox so that the 10 levels at the
+[00:06:12] bottom of the screen here have different
+[00:06:13] auras to be unlocked. Yes, I know none
+[00:06:16] of these are brain rot and make no
+[00:06:17] sense, but who said everything had to be
+[00:06:19] perfect? You try making a game with AI
+[00:06:21] and free assets and tell me how far you
+[00:06:23] get with some of this hoopla. Now, when
+[00:06:24] you reach the max tier, which you can
+[00:06:26] probably only do by spending a bunch of
+[00:06:28] Robux, you get this super awesome effect
+[00:06:30] that covers your entire screen and you
+[00:06:32] can't remove it. So, I think this game's
+[00:06:33] looking really good now. But, that means
+[00:06:35] the game is finally done and it's time
+[00:06:37] for part three, the results. But, to get
+[00:06:40] any results, we have to advertise. So, I
+[00:06:42] made some baloney AI thumbnails.
+[00:06:45] And now I have to tap into my 1 million
+[00:06:47] Robux reserve. I went through and
+[00:06:49] created an ad with the thumbnails that I
+[00:06:51] made and I hit publish. Oh my god,
+[00:06:53] there's four people playing the game and
+[00:06:55] one of them's made it to the bataping
+[00:06:57] prison. They're still learning the
+[00:06:59] zones, but I think it's working. They're
+[00:07:00] at least playing the game. Oh my god,
+[00:07:02] this guy's actually playing. He's almost
+[00:07:03] at 10,000 rebirths. All right, I've
+[00:07:05] waited a while and the game's been out
+[00:07:07] for a bit. It's got two likes. Let's do
+[00:07:09] the grand reveal and see how much Robux
+[00:07:10] we made. 3 2 1 0. We made zero Robux.
+[00:07:16] So, yeah, we failed the challenge. But,
+[00:07:19] I think this shows an important message
+[00:07:20] to new developers. You can't shortcut
+[00:07:23] success. Don't be fooled by the rare
+[00:07:25] game here and there that does become
+[00:07:26] successful just by using AI. You can't
+[00:07:29] confidently make banger games that make
+[00:07:32] you a millionaire by just using AI
+[00:07:33] tools. Most new devs who come to me, one
+[00:07:36] of their first questions is what AI is
+[00:07:38] the best for making games. Well, there's
+[00:07:40] not one. If you just want to make money,
+[00:07:42] you're not going to get it without
+[00:07:44] putting in the time. And if you want to
+[00:07:45] become a game developer in general, you
+[00:07:47] won't do it without putting in the work.
+[00:07:49] There's no shortcut and it's not always
+[00:07:51] easy, but there are people and places
+[00:07:54] where you can get help starting out,
+[00:07:55] like my Discord and many other YouTubers
+[00:07:57] channels, even. Anyway, subscribe so I
+[00:08:00] can feed my doge.

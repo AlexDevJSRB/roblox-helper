@@ -1,0 +1,363 @@
+{
+  "source": "https://games.roblox.com/v1/games?universeIds=10786884968,10784637877,10773907070,10775514530,10780075250,10773837893,10773277140,10778230069",
+  "checked_at": "2026-12-31T09:46:47+02:00",
+  "requested": [
+    10786884968,
+    10784637877,
+    10773907070,
+    10775514530,
+    10780075250,
+    10773837893,
+    10773277140,
+    10778230069
+  ],
+  "missing": [
+
+  ],
+  "games": [
+    {
+      "id": 10786884968,
+      "rootPlaceId": 98440368952605,
+      "name": "Phonk Chess[New Pieces!]",
+      "description": "HE SACRIFICES… THE ROOK! ♟️🔥\n\nEvery brilliant move deserves an edit.\n\nDrop a devastating fork, sacrifice your rook, or deliver a brutal checkmate as the beat drops and the board transforms into a cinematic phonk edit.\n\n⚡ Quick Play – Jump straight into the action.\n⚔️ Challenge Friends – Settle the rivalry on the board.\n🎵 Phonk Edits – Turn your smartest plays into viral-worthy moments.\n👑 Checkmate in Style – Make your opponent regret every move.\n\nThink ahead. Drop the beat. Become the edit.",
+      "sourceName": null,
+      "sourceDescription": null,
+      "creator": {
+        "id": 686474738,
+        "name": "Phonk Chess",
+        "type": "Group",
+        "isRNVAccount": false,
+        "hasVerifiedBadge": false
+      },
+      "price": null,
+      "allowedGearGenres": [
+        "All"
+      ],
+      "allowedGearCategories": [
+
+      ],
+      "isGenreEnforced": false,
+      "copyingAllowed": false,
+      "playing": 61851,
+      "visits": 17138226,
+      "maxPlayers": 50,
+      "created": "2026-12-13T16:31:59.923Z",
+      "updated": "2026-12-31T04:26:54.157Z",
+      "studioAccessToApisAllowed": false,
+      "createVipServersAllowed": false,
+      "universeAvatarType": "MorphToR15",
+      "genre": "All",
+      "genre_l1": "Strategy",
+      "genre_l2": "Board & Card Games",
+      "untranslated_genre_l1": "strategy",
+      "isAllGenre": true,
+      "isFavoritedByUser": false,
+      "favoritedCount": 48084,
+      "canonicalUrlPath": "/games/98440368952605/Phonk-Chess",
+      "isContentRestricted": false,
+      "isOfficiallyLicensed": false,
+      "isCommunityLicensed": false
+    },
+    {
+      "id": 10784637877,
+      "rootPlaceId": 120461142455964,
+      "name": "♟️ Chess with Levy Rozman!",
+      "description": "Play chess against Levy Rozman. He rates every move you make, like a game review: Brilliant, Best, Mistake, Blunder. Play well and he's your biggest fan. Hang a piece and he gets even. He'll laser it off the board, grab it or eat it, and that uses up his turn.\n\nBlunder too many times in one game and he stops being friendly. And once in a while, someone else shows up to play you instead.\n\nOnce you can beat Levy, try Mittens, Snow Leopard and Magnus.\n\nNew to chess? Turn on Easy mode. He plays softer, leaves you mistakes to punish, and gives you tips instead of punishments.\n\nAlso in the game:\n- Quick Play against other people in your server\n- Training puzzles, plus a new puzzle every day\n- Elo rating, titles and badges\n- Board skins and coaches to unlock with coins\n- Daily quests and weekly leaderboards\n\nJoin the group for +50% coins, 750 bonus coins and a chat tag.\n\nFan-made game. Not affiliated with Levy Rozman or GothamChess.",
+      "sourceName": null,
+      "sourceDescription": null,
+      "creator": {
+        "id": 11688640015,
+        "name": "kelpbuh",
+        "type": "User",
+        "isRNVAccount": false,
+        "hasVerifiedBadge": false
+      },
+      "price": null,
+      "allowedGearGenres": [
+        "All"
+      ],
+      "allowedGearCategories": [
+
+      ],
+      "isGenreEnforced": false,
+      "copyingAllowed": false,
+      "playing": 2510,
+      "visits": 1594094,
+      "maxPlayers": 20,
+      "created": "2026-12-11T07:40:26.259Z",
+      "updated": "2026-12-28T03:54:54.784Z",
+      "studioAccessToApisAllowed": false,
+      "createVipServersAllowed": false,
+      "universeAvatarType": "MorphToR15",
+      "genre": "All",
+      "genre_l1": "Puzzle",
+      "genre_l2": "",
+      "untranslated_genre_l1": "puzzle",
+      "isAllGenre": true,
+      "isFavoritedByUser": false,
+      "favoritedCount": 7499,
+      "canonicalUrlPath": "/games/120461142455964/Chess-with-Levy-Rozman",
+      "isContentRestricted": false,
+      "isOfficiallyLicensed": false,
+      "isCommunityLicensed": false
+    },
+    {
+      "id": 10773907070,
+      "rootPlaceId": 130878180532794,
+      "name": "RoChess! [100M ❤️]",
+      "description": "♟️ RoChess! ♟️\nPlay fast, rated chess on Roblox against real people!\n\n♟️ Rated online games across 9 time controls\n🔍 Game Review with accuracy scores, see your excellent moves and blunders!\n🧩 20,000+ rated puzzles\n📊 Analysis Board with a live engine\n🤖 19 bots from Beginner to Master\n📖 3,800+ openings recognised as you play\n🏆 Leaderboards for Bullet, Blitz, Rapid and Puzzles\n\n💡 New to chess? Start with an easy bot and work your way up to master!\n\n👍 Like and ⭐ Favourite to get updates!\n\n⚠️ WARNING: Do not attempt to cheat, our anticheat & moderators will catch you. If caught, you will not be able to play against real players.",
+      "sourceName": null,
+      "sourceDescription": null,
+      "creator": {
+        "id": 991905923,
+        "name": "1 Elo Chess",
+        "type": "Group",
+        "isRNVAccount": false,
+        "hasVerifiedBadge": true
+      },
+      "price": null,
+      "allowedGearGenres": [
+        "All"
+      ],
+      "allowedGearCategories": [
+
+      ],
+      "isGenreEnforced": false,
+      "copyingAllowed": false,
+      "playing": 11255,
+      "visits": 107713799,
+      "maxPlayers": 50,
+      "created": "2026-10-31T00:31:58.935Z",
+      "updated": "2026-12-30T10:33:23.701Z",
+      "studioAccessToApisAllowed": false,
+      "createVipServersAllowed": false,
+      "universeAvatarType": "MorphToR15",
+      "genre": "All",
+      "genre_l1": "Strategy",
+      "genre_l2": "Board & Card Games",
+      "untranslated_genre_l1": "strategy",
+      "isAllGenre": true,
+      "isFavoritedByUser": false,
+      "favoritedCount": 299020,
+      "canonicalUrlPath": "/games/130878180532794/RoChess",
+      "isContentRestricted": false,
+      "isOfficiallyLicensed": false,
+      "isCommunityLicensed": false
+    },
+    {
+      "id": 10775514530,
+      "rootPlaceId": 99228700827400,
+      "name": "Chess Battle",
+      "description": "Play rated chess games, challenge bots, solve puzzles, and sharpen your skills.\n\n⚔️ Compete against real players in rated online matches\n🤖 Challenge bots from beginner to master\n🧩 Solve chess puzzles and improve your tactics\n📊 Review your games and explore positions with the analysis board\n📖 Discover openings as you play\n🥇 Rank up from Bronze to Grand Master and climb the leaderboards\n\n👶 New to chess? Start with a beginner bot and build your skills one move at a time!\n\n👍 Like and ⭐ Favourite for future updates!\n\n⚠️ WARNING: Cheaters will be permanently banned with no second chances, our anticheat & moderators will catch you.\n",
+      "sourceName": null,
+      "sourceDescription": null,
+      "creator": {
+        "id": 446201216,
+        "name": "Forced En Passant",
+        "type": "Group",
+        "isRNVAccount": false,
+        "hasVerifiedBadge": false
+      },
+      "price": null,
+      "allowedGearGenres": [
+        "All"
+      ],
+      "allowedGearCategories": [
+
+      ],
+      "isGenreEnforced": false,
+      "copyingAllowed": false,
+      "playing": 5628,
+      "visits": 29251836,
+      "maxPlayers": 50,
+      "created": "2026-11-09T10:33:42.47Z",
+      "updated": "2026-12-27T17:11:16.262Z",
+      "studioAccessToApisAllowed": false,
+      "createVipServersAllowed": false,
+      "universeAvatarType": "MorphToR15",
+      "genre": "All",
+      "genre_l1": "Strategy",
+      "genre_l2": "Board & Card Games",
+      "untranslated_genre_l1": "strategy",
+      "isAllGenre": true,
+      "isFavoritedByUser": false,
+      "favoritedCount": 43159,
+      "canonicalUrlPath": "/games/99228700827400/Chess-Battle",
+      "isContentRestricted": false,
+      "isOfficiallyLicensed": false,
+      "isCommunityLicensed": false
+    },
+    {
+      "id": 10780075250,
+      "rootPlaceId": 78549770852415,
+      "name": "First Person Chess",
+      "description": "♟️ First Person Chess! ♟️\nChess but every capture is a 1v1 gun duel!\n\n⚔️ Win the duel or lose your piece\n🔫 Every piece has its own gun\n⚡ Use abilities to hop, heal or see through walls\n🌍 Play friends, bots or real players\n🏆 Climb the ranks and leaderboards\n🎨 Unlock skins for your pieces, guns and board\n\n👍 Like and ⭐ Favorite for updates!",
+      "sourceName": null,
+      "sourceDescription": null,
+      "creator": {
+        "id": 304926345,
+        "name": "Party! Games",
+        "type": "Group",
+        "isRNVAccount": false,
+        "hasVerifiedBadge": false
+      },
+      "price": null,
+      "allowedGearGenres": [
+        "All"
+      ],
+      "allowedGearCategories": [
+
+      ],
+      "isGenreEnforced": false,
+      "copyingAllowed": false,
+      "playing": 329,
+      "visits": 2395126,
+      "maxPlayers": 24,
+      "created": "2026-11-30T19:36:15.056Z",
+      "updated": "2026-12-31T01:33:13.527Z",
+      "studioAccessToApisAllowed": false,
+      "createVipServersAllowed": false,
+      "universeAvatarType": "MorphToR15",
+      "genre": "All",
+      "genre_l1": "Strategy",
+      "genre_l2": "Board & Card Games",
+      "untranslated_genre_l1": "strategy",
+      "isAllGenre": true,
+      "isFavoritedByUser": false,
+      "favoritedCount": 29282,
+      "canonicalUrlPath": "/games/78549770852415/First-Person-Chess",
+      "isContentRestricted": false,
+      "isOfficiallyLicensed": false,
+      "isCommunityLicensed": false
+    },
+    {
+      "id": 10773837893,
+      "rootPlaceId": 93365009198479,
+      "name": "Play Chess!",
+      "description": "♟️ Play Chess! ♟️\n⚔️ Play quick, rated chess against players from around the world!\n\n- 🏆 Rated online games in Bullet, Blitz and Rapid\n- 👥 Friend challenges with 10 different time controls\n- 🧩 30,000+ rated puzzles + a new Daily Puzzle every day\n- 📊 Replay your games and discover your best moves and mistakes\n- 🧠 Study board with a live chess engine\n- 🤖 Bots ranging from Beginner to Master\n- 📖 Hundreds of openings named as you play\n- 🥇 Leaderboards for Bullet, Blitz, Rapid and Puzzles\n\nNew to chess? Start in Learn, beat an easy bot, and work your way up!\n\n👍 Like and ⭐ Favourite to get updates!",
+      "sourceName": null,
+      "sourceDescription": null,
+      "creator": {
+        "id": 833743561,
+        "name": "Chess Community",
+        "type": "Group",
+        "isRNVAccount": false,
+        "hasVerifiedBadge": false
+      },
+      "price": null,
+      "allowedGearGenres": [
+        "All"
+      ],
+      "allowedGearCategories": [
+
+      ],
+      "isGenreEnforced": false,
+      "copyingAllowed": false,
+      "playing": 1662,
+      "visits": 23998393,
+      "maxPlayers": 50,
+      "created": "2026-10-30T15:59:40.424Z",
+      "updated": "2026-12-30T03:13:15.445Z",
+      "studioAccessToApisAllowed": false,
+      "createVipServersAllowed": false,
+      "universeAvatarType": "MorphToR15",
+      "genre": "All",
+      "genre_l1": "Strategy",
+      "genre_l2": "Board & Card Games",
+      "untranslated_genre_l1": "strategy",
+      "isAllGenre": true,
+      "isFavoritedByUser": false,
+      "favoritedCount": 19769,
+      "canonicalUrlPath": "/games/93365009198479/Play-Chess",
+      "isContentRestricted": false,
+      "isOfficiallyLicensed": false,
+      "isCommunityLicensed": false
+    },
+    {
+      "id": 10773277140,
+      "rootPlaceId": 89083628291452,
+      "name": "Chess Duels",
+      "description": "♟️ Welcome to Chess Duels\n\nPlay fast, rated chess on Roblox against real people!\n\n⚔️ PLAY: Bullet, Blitz and Rapid games, with ratings and a global leaderboard\n🧩 PUZZLES: Solve more than 2000 puzzles to sharpen your tactics\n📘 LEARN: Master lessons covering openings, tactics and checkmate patterns\n🔍 REVIEW: Find your best moves or your blunders, with explanations\n🎨 CUSTOMIZE: Spend coins on custom boards, piece sets, move trails, capture effects and avatar frames\n🏆 PROGRESS: Level up, finish daily goals, keep your streak going and collect awards\n\nThink you can reach the top of the leaderboard? Make your move! ♟️\n\n(Cheaters are banned without warning. Any rating lost to a cheater is refunded.)",
+      "sourceName": null,
+      "sourceDescription": null,
+      "creator": {
+        "id": 412974991,
+        "name": "Chess Duels Group",
+        "type": "Group",
+        "isRNVAccount": false,
+        "hasVerifiedBadge": true
+      },
+      "price": null,
+      "allowedGearGenres": [
+        "All"
+      ],
+      "allowedGearCategories": [
+
+      ],
+      "isGenreEnforced": false,
+      "copyingAllowed": false,
+      "playing": 857,
+      "visits": 30958205,
+      "maxPlayers": 50,
+      "created": "2026-10-27T13:08:02.234Z",
+      "updated": "2026-12-18T02:05:32.103Z",
+      "studioAccessToApisAllowed": false,
+      "createVipServersAllowed": false,
+      "universeAvatarType": "MorphToR15",
+      "genre": "All",
+      "genre_l1": "Strategy",
+      "genre_l2": "Board & Card Games",
+      "untranslated_genre_l1": "strategy",
+      "isAllGenre": true,
+      "isFavoritedByUser": false,
+      "favoritedCount": 22504,
+      "canonicalUrlPath": "/games/89083628291452/Chess-Duels",
+      "isContentRestricted": false,
+      "isOfficiallyLicensed": false,
+      "isCommunityLicensed": false
+    },
+    {
+      "id": 10778230069,
+      "rootPlaceId": 80635699394381,
+      "name": "ChessBox [UPD 3]",
+      "description": "a pawn can be anything if it keeps pushing forward.\ncheating is not tolerated at all and you will be banned.\n\nCODES\nUPDATE3\nCHESSPASS\nSPECTATE\nNOCLIP\n\n📌 OWNERSHIP NOTICE: ChessBox was acquired by The Quiz Company through a signed, verifiable agreement with its previous owner and was transferred to our group using Roblox's official ownership transfer tool. Any dispute about the game is handled under the terms of that agreement.",
+      "sourceName": null,
+      "sourceDescription": null,
+      "creator": {
+        "id": 598361827,
+        "name": "THE QUIZ COMPANY",
+        "type": "Group",
+        "isRNVAccount": false,
+        "hasVerifiedBadge": false
+      },
+      "price": null,
+      "allowedGearGenres": [
+        "All"
+      ],
+      "allowedGearCategories": [
+
+      ],
+      "isGenreEnforced": false,
+      "copyingAllowed": false,
+      "playing": 788,
+      "visits": 10046417,
+      "maxPlayers": 32,
+      "created": "2026-11-21T14:28:20.315Z",
+      "updated": "2026-12-30T01:26:23.696Z",
+      "studioAccessToApisAllowed": false,
+      "createVipServersAllowed": false,
+      "universeAvatarType": "MorphToR15",
+      "genre": "All",
+      "genre_l1": "Strategy",
+      "genre_l2": "",
+      "untranslated_genre_l1": "strategy",
+      "isAllGenre": true,
+      "isFavoritedByUser": false,
+      "favoritedCount": 37756,
+      "canonicalUrlPath": "/games/80635699394381/ChessBox",
+      "isContentRestricted": false,
+      "isOfficiallyLicensed": false,
+      "isCommunityLicensed": false
+    }
+  ]
+}

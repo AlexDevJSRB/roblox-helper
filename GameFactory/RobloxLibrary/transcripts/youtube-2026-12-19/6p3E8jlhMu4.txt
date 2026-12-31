@@ -1,0 +1,22 @@
+[00:00:00] Day 4 of scripting your funniest throw blocks ideas
+[00:00:03] Oh my god, oh my god, oh my god, oh my god, oh my god
+[00:00:05] Make so when player types meadow in the chat
+[00:00:07] Meadow is chasing the player with a gun
+[00:00:10] Oh my god, this is gonna be so funny
+[00:00:12] Okay, so first I need to add myself
+[00:00:15] Let's call it meadow and move it to items folder
+[00:00:18] I'm officially on item
+[00:00:20] I like the laser gun
+[00:00:22] See if we can use that
+[00:00:23] Let's see if it works quickly
+[00:00:25] Okay, it works
+[00:00:26] I'm gonna put laser gun
+[00:00:28] Inside item folder as well
+[00:00:30] And now we need to somehow make this work
+[00:00:33] Okay boys, let's give this a shot
+[00:00:35] Okay, we need to type something in the chat
+[00:00:37] Let's type meadow in the chat
+[00:00:41] Oh my god
+[00:00:42] Potato gun saved me
+[00:00:43] Oh my god, oh my god, oh my god, oh my god
+[00:00:45] Comment your idea down below

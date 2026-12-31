@@ -1,0 +1,7 @@
+[00:00:00] Day 7 of making a viral Roblox game.
+[00:00:02] Old Ribbert menu was looking terrible.
+[00:00:04] So today we are completely remaking it.
+[00:00:07] First I deleted everything we didn't need and then I applied all new textures, vectors
+[00:00:12] and colors to match our brand new style.
+[00:00:15] Do you think it looks better now?
+[00:00:16] Subscribe to find out what happens next.

@@ -1,0 +1,7 @@
+[00:00:00] Making a game using only your comments Day 12.
+[00:00:02] Today's comment.
+[00:00:03] Every time you click, you get plus one click counter.
+[00:00:06] First I made UI where we will display our clicks counter.
+[00:00:10] Next I added a new script inside the text label.
+[00:00:13] And now, every time you click, a counter counts the clicks for you.
+[00:00:16] What stupid feature should I add next?

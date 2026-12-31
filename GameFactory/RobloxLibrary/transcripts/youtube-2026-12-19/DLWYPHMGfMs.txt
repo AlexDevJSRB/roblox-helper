@@ -1,0 +1,453 @@
+[00:00:00] Okay, guys, in today's video, I will
+[00:00:01] make you disgustingly good at Roblox
+[00:00:04] development. You see, the issue is most
+[00:00:06] devs spend months on a game that nobody
+[00:00:08] plays and they never find out why. If
+[00:00:10] you guys want to know what ideas are
+[00:00:12] working on Roblox right now before
+[00:00:13] everyone else, check out Reblocks. It
+[00:00:15] has all new trending games that people
+[00:00:18] really aren't on right now and you can
+[00:00:20] use these games as ideas. And by the end
+[00:00:22] of this video, I'll teach you guys how
+[00:00:24] to come up with an idea that can grow
+[00:00:26] into a viral game. You can how to build
+[00:00:28] it quickly and how to get players on it
+[00:00:29] as fast as possible. So, I want to start
+[00:00:32] with is how much Roblox games really
+[00:00:34] make just to motivate you guys. And I
+[00:00:36] got an inside scoop on what each rank on
+[00:00:38] Roblox makes in an average month. All
+[00:00:40] right, so this is the distribution. As
+[00:00:42] you can see, the first rank makes around
+[00:00:44] $14 million a month. The second one is
+[00:00:46] $9 million. Rank three, $6 million. And
+[00:00:48] after that, it's $5 million, $4 million.
+[00:00:49] And it even goes down all the way to
+[00:00:51] rank 100, which makes 130k a month,
+[00:00:55] roughly. Like, these are just estimates,
+[00:00:57] like I said, and these can change
+[00:00:59] depending on a bunch of factors, which I
+[00:01:01] will cover in the rest of the video. And
+[00:01:03] $14 million a month for the number one
+[00:01:05] game. And right now, the number one game
+[00:01:07] on Roblox is still Adopt Me. So, they
+[00:01:08] could be making that much money. Now,
+[00:01:10] one thing about certain games, though,
+[00:01:12] is that like some of the games actually
+[00:01:14] might make a lot of money, but have less
+[00:01:16] players. For example, Rivals can have
+[00:01:19] four to eight times more money per
+[00:01:21] player, make tons of money, but Adopt Me
+[00:01:23] can make just as much by simply having a
+[00:01:24] bigger player count. Because Adopt Me,
+[00:01:25] every time I check, it's hovering over a
+[00:01:26] million,
+[00:01:31] while Rivals will have way less than
+[00:01:33] that, probably a quarter of that. But,
+[00:01:35] the players on there spend way more
+[00:01:37] money. Also, the seasons matter for
+[00:01:39] Roblox. Christmas is obviously going to
+[00:01:41] be the biggest month for everyone. I
+[00:01:42] mean, kids are getting Robux, whatever.
+[00:01:44] People are spending a lot more. The
+[00:01:46] summer's also very good because
+[00:01:47] everyone's inside and then everyone's
+[00:01:49] always playing with their iPads or
+[00:01:51] whatever the kids are on, you know what
+[00:01:53] I'm saying? They don't have school.
+[00:01:54] Autumn is quite slow, the fall time,
+[00:01:56] because kids are at school and they
+[00:01:58] don't really have as much time to play
+[00:02:00] or spend as they would in Christmas or
+[00:02:02] during the summer. And guys,
+[00:02:03] monetization is a skill. When an expert
+[00:02:06] takes over the game that's being worked
+[00:02:08] on, they are able to multiply the
+[00:02:10] revenue by three to five times just by
+[00:02:13] doing a few things. Monetization is a
+[00:02:15] skill, and you can increase revenue of
+[00:02:17] your games. This is how I get my Roblox
+[00:02:19] game ideas. I don't want more data. I
+[00:02:21] just wanted to know what to build. So, I
+[00:02:23] made Reblox. Now, in order to find a
+[00:02:25] game idea on Reblox, you go to Reblox,
+[00:02:27] see the games that are trending right
+[00:02:28] now, and you can create a prompt from
+[00:02:30] them, or you can see what exactly is
+[00:02:33] blowing up and trend right off of that.
+[00:02:35] And trends change every week, and Reblox
+[00:02:37] is updated every single day way before
+[00:02:39] other people will know. And so, that's
+[00:02:40] how you spot ideas before other people
+[00:02:42] do. If you want to check it out, the
+[00:02:43] link's going to be in the description.
+[00:02:44] But yeah, next thing is how the
+[00:02:45] algorithm decides who gets players. So,
+[00:02:48] the algorithm is pretty much dissected
+[00:02:50] into five numbers. So, there are the 28
+[00:02:52] days is what Roblox judges you on, not
+[00:02:55] the first 7 days. And the next thing is
+[00:02:57] 60 seconds is how long it takes for
+[00:03:00] Roblox to decide whether or not someone
+[00:03:02] leaving is going to hurt you. If a
+[00:03:03] player joins your game, and they leave
+[00:03:05] within that first minute, you are
+[00:03:08] cooked. That's why you have to you have
+[00:03:11] to you have to engineer the first minute
+[00:03:13] of your Roblox game. Now, what can that
+[00:03:15] look like? I joined a bunch of games
+[00:03:17] myself, and I ran a test. I ran a timer
+[00:03:19] to see how long it takes to have fun.
+[00:03:21] And one thing I found out is that most
+[00:03:24] games will let you have fun within the
+[00:03:25] first 3 seconds. And then, from those 3
+[00:03:28] seconds, the first 3 seconds, to like
+[00:03:30] the whole first minute, you are fully
+[00:03:32] engaged. So, the first minute is so
+[00:03:34] important in your Roblox game. You have
+[00:03:36] to make sure that this part is done
+[00:03:39] right. Now, the next thing I want to say
+[00:03:40] is that players ad players do not count
+[00:03:43] towards your ranking at all. And also,
+[00:03:46] you have to have a hundred engaged
+[00:03:48] Roblox players to reach kids. I mean,
+[00:03:51] the day of the recording is 250, but
+[00:03:53] it's going to be 100 in November. And
+[00:03:56] one thing I also want to talk about
+[00:04:00] >> on the front page. Having a gameplay
+[00:04:01] video at the front page as a 39%
+[00:04:04] increase of play time. Now I want to get
+[00:04:06] to the main part that is super
+[00:04:07] important, kind of the main reason why
+[00:04:08] I'm making this video. Everybody is able
+[00:04:11] to build Roblox games right now. So how
+[00:04:14] do you beat them? Well, as you can
+[00:04:15] clearly see the text says your idea is
+[00:04:18] the edge. If everyone has access to
+[00:04:20] Claude, right? You have to beat them in
+[00:04:22] a different way. You cannot beat them
+[00:04:24] with technology anymore. So Roblox said
+[00:04:26] about half of Roblox top 1,000 creators
+[00:04:29] build with AI tools in studio. If you
+[00:04:32] are stubborn and don't want to use AI
+[00:04:34] tools making Roblox games, you're going
+[00:04:36] to be behind. Everybody is making games,
+[00:04:39] multiple games a week because of how
+[00:04:41] easy it is. Now if you're pumping out
+[00:04:42] multiple games a week, they're not going
+[00:04:44] to be of the highest quality of course,
+[00:04:46] whether or not use AI. They just look
+[00:04:47] terrible because they were used with AI
+[00:04:49] and they weren't fixed. I mean, games
+[00:04:51] you can make a really good game with AI
+[00:04:54] and make it high quality. It's just more
+[00:04:55] time will spent into it. But the thing
+[00:04:57] is, since everyone is able to code on a
+[00:04:59] phone, on a laptop, on whatever, even
+[00:05:02] though like you don't make games on
+[00:05:05] mobile. But since everyone is coding
+[00:05:07] with AI, with Claude or whatever, the
+[00:05:09] thing that's going to put you on that
+[00:05:11] front page is your idea. The idea is
+[00:05:14] everything. You see, ideas come from
+[00:05:16] what's working right now. You look at
+[00:05:18] the trends, take what players already
+[00:05:20] want and then change one thing. Research
+[00:05:23] calls this most advanced yet acceptable.
+[00:05:26] People like designs when they're new but
+[00:05:28] still familiar. Like a straight copy is
+[00:05:31] absolutely just going to get lost in the
+[00:05:33] sea of games, but if you create
+[00:05:34] something super new, people are not
+[00:05:37] going to get it, they're not going to
+[00:05:38] vibe with it and it's not going to hit.
+[00:05:40] You have to have a proven twist with a
+[00:05:42] game. It could be like Mario Kart but
+[00:05:44] with like different types of powers.
+[00:05:46] Here's a real example. My friend created
+[00:05:49] a game called Steal a Pirate Ship. As
+[00:05:51] you can see, the Steal a Something is a
+[00:05:53] viral format and what he did is he
+[00:05:55] looked at a game like Steal an Egg and
+[00:05:57] then he just changed the format and
+[00:05:58] twisted it into pirate ships. So now you
+[00:06:01] have Steal a Pirate Ship and it's It's
+[00:06:03] good game. I mean, just look at it. It
+[00:06:04] was made pretty well. I recommend you
+[00:06:05] guys check it out. Link in the
+[00:06:06] description. But, all you really need
+[00:06:08] are two things. Obviously, I put Reblox
+[00:06:11] on there. It doesn't have to be Reblox.
+[00:06:12] It could be like the Roblox website as
+[00:06:14] well. But, my website organizes Roblox
+[00:06:16] game ideas in the best way and the most
+[00:06:18] visually appealing ways possible. You
+[00:06:20] just get Cloud, you connect it to Roblox
+[00:06:22] Studio, and you call it a day. People
+[00:06:24] think you need this and that and all
+[00:06:25] these software. Cloud can do so much.
+[00:06:27] Now, some of the top devs say ideas are
+[00:06:29] cheap and execution is everything. And
+[00:06:32] that's kind of right. But, a bad idea
+[00:06:35] that you build quickly is still a bad
+[00:06:37] idea. And a good game idea with like a
+[00:06:39] terrible first minute still dies. That's
+[00:06:42] That's what I'm going to talk about now.
+[00:06:43] Next, I want to talk about engineering
+[00:06:45] the first minute of your game. This is
+[00:06:47] so important. The question is how do you
+[00:06:49] do this? So, the rule like I said
+[00:06:50] earlier, I ran a test and on most of the
+[00:06:52] games, you'll have you playing within
+[00:06:54] the first like 3 to 5 seconds. So, the
+[00:06:55] rule is that the players must be playing
+[00:06:57] within 5 seconds or less. Just right
+[00:06:59] away. There is no time for nothing.
+[00:07:01] Right now, watching a cut scene, not
+[00:07:03] reading a menu, not reading
+[00:07:04] instructions. That's too boring. So,
+[00:07:07] Google in 2016 said that 53%of people
+[00:07:11] leave a mobile site that takes over 3
+[00:07:14] seconds to load. 3 seconds, bro. That's
+[00:07:18] such a little time. But, no one's got
+[00:07:20] time at at the same time. Oh my god, I'm
+[00:07:22] rhyming. And Roblox literally grades
+[00:07:25] your first 60 seconds. Because the
+[00:07:27] people who leave in those first 60
+[00:07:29] seconds is going to hurt your Roblox
+[00:07:31] game. So, the first minute 5 seconds
+[00:07:34] they're playing. And around 10 seconds,
+[00:07:36] they're getting their first reward. And
+[00:07:38] then at 40 seconds, they're at their
+[00:07:39] first upgrade. And the goal should
+[00:07:41] always be on the screen. And the next
+[00:07:44] thing is delivering the promise in 30
+[00:07:46] seconds. Whatever your title was, your
+[00:07:48] title and your icon of your Roblox game
+[00:07:50] or the idea, they better be doing it by
+[00:07:52] 30 seconds. And also, you have to do a
+[00:07:54] lot of show, don't tell. Use tips or
+[00:07:57] help that show the player how to do it.
+[00:08:00] Like for example, tutorials that like
+[00:08:02] line up and tell you what to click
+[00:08:03] rather than making you read something
+[00:08:06] and then making the player do it. No
+[00:08:07] one's trying to do that. Also, give them
+[00:08:09] a head start. So, there was a study on a
+[00:08:11] car wash loyalty card. One card needed
+[00:08:14] eight stamps, 19%of people finished it,
+[00:08:16] and the other one needed 10 stamps, but
+[00:08:18] two were already filled up, and 34%of
+[00:08:20] people finished them. It was the same
+[00:08:22] amount of work, but almost like double
+[00:08:24] the people. Start players with progress
+[00:08:27] on the bar, or start players with just a
+[00:08:29] little bit of progress, a little bit of
+[00:08:31] boost. Give them that push that they
+[00:08:32] need. I don't see a lot of people
+[00:08:34] talking about this. Another study I want
+[00:08:35] to talk about is this one study where
+[00:08:37] coffee buyers bought about 20%faster as
+[00:08:40] they got closer to a free coffee. People
+[00:08:43] speed up when the goal is close. So,
+[00:08:45] always show players how close the next
+[00:08:47] upgrade is. Now, the next thing I want
+[00:08:49] to talk about is juicing every action.
+[00:08:52] Add a little bit of spice to everything
+[00:08:54] in the game. A sound every time you do
+[00:08:56] something, when animation happens, like
+[00:08:58] pieces flying off, plus one floating
+[00:09:01] numbers on every hit, a tiny camera
+[00:09:03] shake with an action. Just something so
+[00:09:05] it makes the game so visually appealing.
+[00:09:08] Also, you don't have to guess where
+[00:09:09] players leave. I mean, you can go to
+[00:09:11] creator analytics and funnel events and
+[00:09:14] fix one step at a time to see what
+[00:09:16] people are are doing wrong. So, I need
+[00:09:18] you to do this. Open your own game on a
+[00:09:20] phone as a brand new player with a
+[00:09:22] stopwatch, and if you're not having fun
+[00:09:24] within the first 5 seconds, not getting
+[00:09:26] a reward within the first like 15, 20,
+[00:09:28] not upgrading in the the first 30, 40
+[00:09:30] seconds, you're going to have to go back
+[00:09:31] to Roblox Studio and restart the whole
+[00:09:34] thing, right? You fix that first 60
+[00:09:36] seconds. Now, the next thing I want to
+[00:09:37] talk about is building for phones first.
+[00:09:39] Roblox's own report says that 80%of its
+[00:09:42] daily players were on mobile in 2024,
+[00:09:45] and mobile was 46%of the Robux spent.
+[00:09:49] Most of the people are judging your
+[00:09:51] first minute are on a phone. If you
+[00:09:53] build on PC and you test on PC, you're
+[00:09:55] you're testing for a minority. Here's
+[00:09:57] what Roblox says to do. Every action has
+[00:09:59] to work with touch, not just a keyboard.
+[00:10:02] You have to size your UI with scale, not
+[00:10:04] pixel, so it fits every single screen.
+[00:10:06] Keep buttons clear of the phone's notch
+[00:10:08] and Roblox's own buttons, move less
+[00:10:11] important buttons into like a menu, use
+[00:10:14] big giant readable fonts. A lot of these
+[00:10:16] Roblox games have really tiny fonts for
+[00:10:18] whatever reason, and test with Studio's
+[00:10:21] device emulator then on an actual phone
+[00:10:24] in your hands. And then here are my
+[00:10:26] personal rules on top of that. One main
+[00:10:29] big button at the bottom right, about
+[00:10:31] four total buttons on screen, and also
+[00:10:34] like debris in your game fades fast, so
+[00:10:36] you know, people who are on cheaper
+[00:10:38] phones don't lag. Now, you don't have to
+[00:10:41] follow this to a T, but having a million
+[00:10:43] buttons on your screen in a Roblox game
+[00:10:45] isn't the most visually appealing or the
+[00:10:47] most fun thing to look at. All right,
+[00:10:49] next thing I want to talk about is
+[00:10:50] building fast with Claude. Now,
+[00:10:52] obviously there are other like
+[00:10:53] alternatives to Claude, but I think
+[00:10:55] Claude is the best and the easiest and
+[00:10:56] fastest way to make a Roblox game. There
+[00:10:59] are other fast ways, but whatever. You
+[00:11:00] can't just say make me a game, okay?
+[00:11:02] When you give Claude a prompt, you have
+[00:11:04] to give it a full plan of like one
+[00:11:06] gameplay loop, the first minute, the
+[00:11:08] upgrade ladder, and the goal of your
+[00:11:10] game. Now, I have a game prompt feature
+[00:11:12] on my website Reblox you can copy
+[00:11:13] straight to Claude to save you time, but
+[00:11:16] each game that blows up runs on one
+[00:11:18] loop, okay? You do one thing, you get an
+[00:11:20] instant reward, you upgrade, and then
+[00:11:23] you do the same thing, but bigger, and
+[00:11:26] you chase a goal the entire time. And if
+[00:11:28] tapping the main thing isn't fun on its
+[00:11:31] own, like the main loop, then your game
+[00:11:33] isn't going to be fun at all and not get
+[00:11:35] players. So, the main loop actually has
+[00:11:37] to be pretty fun for people and visually
+[00:11:40] engaging. So, if you're building that
+[00:11:42] like version one of your game, I
+[00:11:43] wouldn't add all these unless your game
+[00:11:45] absolutely requires it, right? Unless
+[00:11:47] you have a PvP game, of course you're
+[00:11:49] going to need PvP. If you're going to If
+[00:11:51] you If your game is pet related, of
+[00:11:52] course you're going to add pets. But
+[00:11:54] certain things I just don't recommend
+[00:11:55] building in the first very first version
+[00:11:58] of your game. Like I'm talking the very
+[00:12:00] first, right? Not like a week in, two
+[00:12:03] weeks in, like right? First version like
+[00:12:05] rebirths, offline income, actually add
+[00:12:07] rebirths, but offline income, second
+[00:12:10] world, codes, like these are unnecessary
+[00:12:13] things that you do not need. Or like cut
+[00:12:15] scenes. Like a lot of people have been
+[00:12:16] adding cut scenes to their games and
+[00:12:18] they look good, but players are just
+[00:12:21] asking for a skip button. And
+[00:12:23] unfortunately, that's about it. So, I
+[00:12:25] would recommend you build this in order
+[00:12:27] the main action of your game on a test
+[00:12:30] dummy. So, if your game is about
+[00:12:31] sliding, make sure you test the sliding
+[00:12:34] first. Add a tools in a shop, of course,
+[00:12:36] to buy a saving. Make sure people can
+[00:12:38] save and the goal UI and sound is also
+[00:12:41] important in the game pass. And also
+[00:12:43] protect your players, save their
+[00:12:44] progress, never wipe a profile if
+[00:12:47] loading fails, and let the server check
+[00:12:49] every payout so nobody cheats. And then
+[00:12:52] after launch, every day fix what's
+[00:12:54] broken and every week update one new
+[00:12:56] thing. And then also aim to fix one stat
+[00:13:00] at a time, which is either the bounce
+[00:13:02] rate, the play time, or the return
+[00:13:03] players. Try to aim each update at one
+[00:13:05] of these stats. Next, I want to talk
+[00:13:08] about getting players. Ads, you're going
+[00:13:10] to need more than you think, okay?
+[00:13:11] Roblox says that most campaigns need
+[00:13:13] several days to show results. In the
+[00:13:15] first 24 hours, it's just learning. Uh a
+[00:13:18] proven dev playbook says at least $16 a
+[00:13:22] day for a week before Roblox starts
+[00:13:24] recommending its game for you. One dev
+[00:13:26] reported over $650 over 2 months. Uh a
+[00:13:30] little like 20 bucks and becoming number
+[00:13:32] one, that's not possible. Unless your
+[00:13:34] game is actually the best game to ever
+[00:13:36] come out, it's not going to happen
+[00:13:37] because everyone believes that their
+[00:13:38] game is the best one to come out and
+[00:13:40] they're thousands of Roblox games coming
+[00:13:42] out all the time and they're all
+[00:13:43] competing for the same thing. Now, one
+[00:13:46] method of gaining players I think has
+[00:13:47] massive returns that you don't have to
+[00:13:49] spend that much money on is TikTok.
+[00:13:51] TikTok, uh I've checked many TikToks and
+[00:13:54] build showcases or things that show off
+[00:13:56] your game get about 73 times more plays
+[00:14:00] than followers on the account or like
+[00:14:03] get 73 times more views than the amount
+[00:14:05] of followers on that account. So, these
+[00:14:06] types of videos do amazing. Like Dress
+[00:14:09] to Impress, you know, obviously had a
+[00:14:11] massive trend on Roblox where everyone
+[00:14:13] was spamming posts 28 in real life. And
+[00:14:16] YouTube is also good as well because
+[00:14:18] YouTube it's better for a dev logs and
+[00:14:21] building an audience over time instead
+[00:14:23] of like going for players, getting
+[00:14:25] players fast for one game. YouTube is
+[00:14:27] more of like a community with the way
+[00:14:29] things work over there. Tik Tok is your
+[00:14:30] best shot at blowing up. I mean, that
+[00:14:32] one game with like the water where you
+[00:14:34] jump and then the monster chasing you. I
+[00:14:36] mean, that blew up on Tik Tok and it's
+[00:14:38] doing extremely well right now. Hustle
+[00:14:39] Valley did pretty good even though it
+[00:14:42] was I I heard it was made with cloud
+[00:14:43] fully, did pretty good on Tik Tok as
+[00:14:45] well. Now, let's talk about money that
+[00:14:47] doesn't ruin the game. So, I would start
+[00:14:49] with one or two passes, like double
+[00:14:52] coins for around 99 bucks and a cosmetic
+[00:14:55] for around 50 Robux. And passes are only
+[00:14:57] bought once and never sell skipping the
+[00:15:00] goal. Don't sell big cash packs that
+[00:15:02] break your economy and don't put money
+[00:15:05] ahead of like having fun with the game.
+[00:15:07] Also, we have dev products. Now, these
+[00:15:08] are products that are bought again and
+[00:15:10] again. These could be small upgrades buy
+[00:15:12] with Robux, limited items. But make sure
+[00:15:15] at the end of the day you promote fun
+[00:15:17] first because the era of really trash
+[00:15:19] Roblox slot games are evolving right
+[00:15:21] now. Fun is being more and more of an
+[00:15:24] important goal, especially for most
+[00:15:26] Roblox players because the platform has
+[00:15:28] been littered with really buns games for
+[00:15:31] a minute. So, that's it. You know what
+[00:15:33] games actually make, how to pick an idea
+[00:15:34] that can grow, how to build it fast, how
+[00:15:36] to get players on there. You can check
+[00:15:38] out Reblocks, see what's blowing up,
+[00:15:40] pick a game that's working. Link in the
+[00:15:41] description down below. Uh you run it
+[00:15:43] through the first minute checklist in
+[00:15:44] this video. And also, Steal a Pirate
+[00:15:46] Ship is linked in the description down
+[00:15:48] below if you guys want to check out my
+[00:15:49] buddy's game. And yeah, you guys enjoyed
+[00:15:51] this video, let me know.

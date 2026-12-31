@@ -1,0 +1,327 @@
+{
+  "checked_at": "2026-12-31T09:44:39+02:00",
+  "source": "https://devforum.roblox.com/c/updates/announcements/36.json",
+  "topics": [
+    {
+      "id": 19285,
+      "title": "About the Announcements category",
+      "created_at": "2021-01-01T08:00:00.000Z",
+      "last_posted_at": "2021-01-01T08:00:00.000Z",
+      "posts_count": 1,
+      "slug": "about-the-announcements-category"
+    },
+    {
+      "id": 5038569,
+      "title": "Weekly Recap: December 14 – 18, 2026",
+      "created_at": "2026-12-18T22:48:23.739Z",
+      "last_posted_at": "2026-12-30T01:24:10.536Z",
+      "posts_count": 37,
+      "slug": "weekly-recap-december-14-%E2%80%93-18-2026"
+    },
+    {
+      "id": 5038555,
+      "title": "[Early Access Program] Headless Roblox Studio MCP",
+      "created_at": "2026-12-18T22:34:16.659Z",
+      "last_posted_at": "2026-12-30T20:04:18.440Z",
+      "posts_count": 102,
+      "slug": "early-access-program-headless-roblox-studio-mcp"
+    },
+    {
+      "id": 5035788,
+      "title": "[Beta] Game Server APIs for Team Test and Team Create",
+      "created_at": "2026-12-17T01:05:20.340Z",
+      "last_posted_at": "2026-12-29T22:49:57.865Z",
+      "posts_count": 22,
+      "slug": "beta-game-server-apis-for-team-test-and-team-create"
+    },
+    {
+      "id": 5035761,
+      "title": "New Open Cloud APIs for Automating Your Game Workflows",
+      "created_at": "2026-12-17T00:36:43.120Z",
+      "last_posted_at": "2026-12-28T05:28:44.279Z",
+      "posts_count": 24,
+      "slug": "new-open-cloud-apis-for-automating-your-game-workflows"
+    },
+    {
+      "id": 5035727,
+      "title": "Run More Than One Team Test for a Place",
+      "created_at": "2026-12-16T23:59:34.393Z",
+      "last_posted_at": "2026-12-25T04:36:40.291Z",
+      "posts_count": 12,
+      "slug": "run-more-than-one-team-test-for-a-place"
+    },
+    {
+      "id": 5035700,
+      "title": "[Beta] New Ad Goal for Longer Play Sessions: Playtest With Real Players",
+      "created_at": "2026-12-16T23:35:11.981Z",
+      "last_posted_at": "2026-12-31T02:12:04.159Z",
+      "posts_count": 17,
+      "slug": "beta-new-ad-goal-for-longer-play-sessions-playtest-with-real-players"
+    },
+    {
+      "id": 5035671,
+      "title": "Studio Updates: Better Studio Performance and New MCP Capabilities",
+      "created_at": "2026-12-16T23:07:40.738Z",
+      "last_posted_at": "2026-12-26T00:50:24.411Z",
+      "posts_count": 36,
+      "slug": "studio-updates-better-studio-performance-and-new-mcp-capabilities"
+    },
+    {
+      "id": 5035650,
+      "title": "Flag Editor Now Available in Studio",
+      "created_at": "2026-12-16T22:48:11.739Z",
+      "last_posted_at": "2026-12-18T03:42:43.702Z",
+      "posts_count": 28,
+      "slug": "flag-editor-now-available-in-studio"
+    },
+    {
+      "id": 5035614,
+      "title": "Server Authority: Improvements and What's Next",
+      "created_at": "2026-12-16T22:25:06.390Z",
+      "last_posted_at": "2026-12-28T07:50:16.961Z",
+      "posts_count": 43,
+      "slug": "server-authority-improvements-and-whats-next"
+    },
+    {
+      "id": 5035493,
+      "title": "Serialize Datatypes & Tables With SerializeValue",
+      "created_at": "2026-12-16T21:01:31.230Z",
+      "last_posted_at": "2026-12-21T17:08:53.337Z",
+      "posts_count": 28,
+      "slug": "serialize-datatypes-tables-with-serializevalue"
+    },
+    {
+      "id": 5035446,
+      "title": "[Early Access] Improved Navigation: Better Pathfinding for NPCs of Every Size",
+      "created_at": "2026-12-16T20:15:48.611Z",
+      "last_posted_at": "2026-12-28T15:51:50.490Z",
+      "posts_count": 36,
+      "slug": "early-access-improved-navigation-better-pathfinding-for-npcs-of-every-size"
+    },
+    {
+      "id": 5035325,
+      "title": "[Full Release] Luau Asset Creation APIs for Plugins, MCP, Open-Cloud",
+      "created_at": "2026-12-16T18:35:53.895Z",
+      "last_posted_at": "2026-12-21T06:29:27.931Z",
+      "posts_count": 18,
+      "slug": "full-release-luau-asset-creation-apis-for-plugins-mcp-open-cloud"
+    },
+    {
+      "id": 5034023,
+      "title": "Inventory Privacy Update for Marketplaceservice Bundle Ownership Checks",
+      "created_at": "2026-12-15T20:00:07.186Z",
+      "last_posted_at": "2026-12-16T18:19:21.390Z",
+      "posts_count": 5,
+      "slug": "inventory-privacy-update-for-marketplaceservice-bundle-ownership-checks"
+    },
+    {
+      "id": 5033807,
+      "title": "Experiments: Break Down Results by Player Segments",
+      "created_at": "2026-12-15T18:00:10.772Z",
+      "last_posted_at": "2026-12-16T17:56:38.185Z",
+      "posts_count": 10,
+      "slug": "experiments-break-down-results-by-player-segments"
+    },
+    {
+      "id": 5033771,
+      "title": "[Studio Beta] Export Large Scenes to OBJ With the Revamped Exporter",
+      "created_at": "2026-12-15T17:31:28.147Z",
+      "last_posted_at": "2026-12-24T03:11:17.347Z",
+      "posts_count": 20,
+      "slug": "studio-beta-export-large-scenes-to-obj-with-the-revamped-exporter"
+    },
+    {
+      "id": 5033731,
+      "title": "Game Notifications: Scheduled Sends and New Analytics",
+      "created_at": "2026-12-15T17:00:32.181Z",
+      "last_posted_at": "2026-12-18T03:05:12.198Z",
+      "posts_count": 23,
+      "slug": "game-notifications-scheduled-sends-and-new-analytics"
+    },
+    {
+      "id": 5032249,
+      "title": "Pre-Roll Ads: A New Way to Earn on Roblox",
+      "created_at": "2026-12-14T18:00:05.766Z",
+      "last_posted_at": "2026-12-31T01:01:33.251Z",
+      "posts_count": 805,
+      "slug": "pre-roll-ads-a-new-way-to-earn-on-roblox"
+    },
+    {
+      "id": 5027988,
+      "title": "Weekly Recap: December 7 - December 11, 2026",
+      "created_at": "2026-12-11T23:00:15.907Z",
+      "last_posted_at": "2026-12-26T06:46:08.317Z",
+      "posts_count": 17,
+      "slug": "weekly-recap-december-7-december-11-2026"
+    },
+    {
+      "id": 5027794,
+      "title": "Sunsetting ProductId in GetProductInfoAsync()",
+      "created_at": "2026-12-11T22:30:09.114Z",
+      "last_posted_at": "2026-12-14T23:30:22.989Z",
+      "posts_count": 9,
+      "slug": "sunsetting-productid-in-getproductinfoasync"
+    },
+    {
+      "id": 5027755,
+      "title": "New Visual Audio Debugging Tools in Studio",
+      "created_at": "2026-12-11T21:52:51.935Z",
+      "last_posted_at": "2026-12-15T23:56:26.659Z",
+      "posts_count": 19,
+      "slug": "new-visual-audio-debugging-tools-in-studio"
+    },
+    {
+      "id": 5027583,
+      "title": "[Early Access] Build Richer, More Believable Materials: Coat, Occlusion, and New Surface Controls",
+      "created_at": "2026-12-11T19:25:18.970Z",
+      "last_posted_at": "2026-12-30T03:34:30.793Z",
+      "posts_count": 116,
+      "slug": "early-access-build-richer-more-believable-materials-coat-occlusion-and-new-surface-controls"
+    },
+    {
+      "id": 5027517,
+      "title": "Introducing Roblox Archives (.rbx)",
+      "created_at": "2026-12-11T18:19:37.730Z",
+      "last_posted_at": "2026-12-19T03:28:22.801Z",
+      "posts_count": 37,
+      "slug": "introducing-roblox-archives-rbx"
+    },
+    {
+      "id": 5026502,
+      "title": "[Studio Beta] Grab, Throw, and Use Objects with the Character Controller Library",
+      "created_at": "2026-12-10T22:01:54.949Z",
+      "last_posted_at": "2026-12-27T15:40:52.233Z",
+      "posts_count": 36,
+      "slug": "studio-beta-grab-throw-and-use-objects-with-the-character-controller-library"
+    },
+    {
+      "id": 5026467,
+      "title": "Introducing Cloud Play: Smoother, More Stable Gameplay on Lower-End Devices",
+      "created_at": "2026-12-10T21:30:24.166Z",
+      "last_posted_at": "2026-12-17T05:25:09.628Z",
+      "posts_count": 43,
+      "slug": "introducing-cloud-play-smoother-more-stable-gameplay-on-lower-end-devices"
+    },
+    {
+      "id": 5026424,
+      "title": "[Full Release] Badges Updates: Awarded Dates, Rarity Stats, Badges Insights, and More",
+      "created_at": "2026-12-10T21:01:07.175Z",
+      "last_posted_at": "2026-12-14T04:08:34.953Z",
+      "posts_count": 38,
+      "slug": "full-release-badges-updates-awarded-dates-rarity-stats-badges-insights-and-more"
+    },
+    {
+      "id": 5025268,
+      "title": "Open Cloud Memory Stores: Hash Map Is Now Available",
+      "created_at": "2026-12-09T23:43:00.658Z",
+      "last_posted_at": "2026-12-16T17:53:31.409Z",
+      "posts_count": 2,
+      "slug": "open-cloud-memory-stores-hash-map-is-now-available"
+    },
+    {
+      "id": 5025106,
+      "title": "Atmosphere Fog Can Now Start Away From the Camera",
+      "created_at": "2026-12-09T21:34:16.228Z",
+      "last_posted_at": "2026-12-14T22:07:07.499Z",
+      "posts_count": 27,
+      "slug": "atmosphere-fog-can-now-start-away-from-the-camera"
+    },
+    {
+      "id": 5025081,
+      "title": "[Beta] Let Players Join Friends in Reserved Servers",
+      "created_at": "2026-12-09T21:08:55.725Z",
+      "last_posted_at": "2026-12-25T15:09:05.789Z",
+      "posts_count": 13,
+      "slug": "beta-let-players-join-friends-in-reserved-servers"
+    },
+    {
+      "id": 5025072,
+      "title": "[Studio Beta] UIBlur",
+      "created_at": "2026-12-09T21:02:26.931Z",
+      "last_posted_at": "2026-12-30T11:05:27.485Z",
+      "posts_count": 134,
+      "slug": "studio-beta-uiblur"
+    }
+  ],
+  "followups": [
+    {
+      "source": "https://devforum.roblox.com/t/5038555/102.json",
+      "posts": [
+        {
+          "created_at": "2026-12-30T17:42:45.923Z",
+          "username": "NadorgaSO",
+          "post_number": 105,
+          "staff": false,
+          "moderator": false,
+          "admin": false,
+          "user_title": "Programmer",
+          "cooked": "<p>Could this also mean that agents can work in parallel using the same mcp (codex and claude)?</p>"
+        },
+        {
+          "created_at": "2026-12-30T17:44:57.058Z",
+          "username": "NadorgaSO",
+          "post_number": 106,
+          "staff": false,
+          "moderator": false,
+          "admin": false,
+          "user_title": "Programmer",
+          "cooked": "<p>i believe this already existed: <a href=\"https://github.com/Intelfy-Co/rbx-headless\" class=\"inline-onebox\" rel=\"noopener nofollow ugc\">GitHub - Intelfy-Co/rbx-headless: Run Roblox Luau tests without opening Studio. Parallel workers, simulated clients, DataStore fault injection and a local MCP server, built in Rust. · GitHub</a></p>"
+        },
+        {
+          "created_at": "2026-12-30T20:04:18.440Z",
+          "username": "DevOdysseus",
+          "post_number": 107,
+          "staff": true,
+          "moderator": true,
+          "admin": false,
+          "user_title": "Roblox Staff",
+          "cooked": "<p>We’re adding people to the program daily! Make sure you’re checking your <a href=\"https://www.roblox.com/my/account#!/info\">account settings</a> under Early Access Programs to see if you already have access. If you don’t, <a href=\"https://survey.roblox.com/jfe/form/SV_aVsrJzD62cNRcSa\">apply again</a> and make sure you and your friends are using your full user names (no extra characters, no display names) and you should be picked up in the next wave.</p>"
+        }
+      ]
+    },
+    {
+      "source": "https://devforum.roblox.com/t/5035700/17.json",
+      "posts": [
+        {
+          "created_at": "2026-12-31T02:12:04.159Z",
+          "username": "Alex645ca",
+          "post_number": 26,
+          "staff": false,
+          "moderator": false,
+          "admin": false,
+          "user_title": null,
+          "cooked": "<p>Gonna give this a try, though I will note the “add credit” prompts were adding up as if I already had ten on me until I actually converted some Robux into the remainder, at which point I then had to go buy another ten. Hopefully just a display issue (ie, I never had those already) and I didn’t just get ten of these things eaten.</p>"
+        }
+      ]
+    },
+    {
+      "source": "https://devforum.roblox.com/t/5032249/805.json",
+      "posts": [
+
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "source": "https://create.roblox.com/docs/updates/2026-12-14.md",
+      "result": [
+        "title: \"Week of December 14, 2026\"\n",
+        "last_updated: 2026-12-18T21:25:36Z\n",
+        "# Week of December 14, 2026\n"
+      ]
+    },
+    {
+      "source": "https://create.roblox.com/docs/updates/2026-12-21.md",
+      "result": {
+        "error": "404 Not Found"
+      }
+    },
+    {
+      "source": "https://create.roblox.com/docs/updates/2026-12-28.md",
+      "result": {
+        "error": "404 Not Found"
+      }
+    }
+  ],
+  "finished_at": "2026-12-31T09:44:43+02:00"
+}

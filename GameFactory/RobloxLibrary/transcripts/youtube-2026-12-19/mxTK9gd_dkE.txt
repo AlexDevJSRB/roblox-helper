@@ -1,0 +1,267 @@
+[00:00:00] Guys, Roblox as we know it is about to
+[00:00:02] change forever and the changes have
+[00:00:04] already started like literally
+[00:00:05] yesterday. So in the last few days,
+[00:00:07] we've had ads before games, Roblox's own
+[00:00:10] 2027 predictions, and games not even
+[00:00:13] being on Roblox themselves. So
+[00:00:14] everyone's covering this from the
+[00:00:15] player's side, but no one's really
+[00:00:16] explaining what it means if you are a
+[00:00:18] developer yourself. So here are the four
+[00:00:21] biggest changes coming in 2027, what
+[00:00:23] people are saying, and what you should
+[00:00:25] do about each one.
+[00:00:26] And so let's get into it. Let's go,
+[00:00:29] guys. So first of all, the most annoying
+[00:00:31] one, when I found out about this, I was
+[00:00:32] pissed just like everybody else. As of
+[00:00:34] December 15th, and I mean yesterday, cuz
+[00:00:37] I'm recording this video on the 16th by
+[00:00:38] the way, Roblox has ads. So look, boom,
+[00:00:41] this is what happens. So before you join
+[00:00:43] a game, players see an ad and it's
+[00:00:45] skippable after 5 seconds, like it's a
+[00:00:47] YouTube video. And right now, it's not
+[00:00:48] out for every single person, but it is
+[00:00:50] it is a test on like a small percentage
+[00:00:52] of mobile players on free games only.
+[00:00:56] And that is terrible. Who in the world
+[00:00:58] wants ads on Roblox games? And the thing
+[00:01:00] is you don't even get nothing. Like they
+[00:01:02] genuinely just put an ad in your face
+[00:01:03] when there never was an ad. And then on
+[00:01:06] top of that, they want to literally play
+[00:01:08] you and not even give you anything for
+[00:01:10] watching the ads. But if you want to
+[00:01:11] skip the ads, there are two groups that
+[00:01:13] do skip these ads. First off are Roblox
+[00:01:15] Plus players, the people who pay monthly
+[00:01:18] for Roblox, and paid access games. So
+[00:01:20] the games that are on Roblox that you
+[00:01:22] pay for, like when I paid 20 Robux for
+[00:01:24] Bloxburg, or when I paid money for
+[00:01:26] Vehicle Simulator, you guys would never
+[00:01:27] know about that. But this is a good
+[00:01:29] thing for developers. Like if your game
+[00:01:31] is free, you get paid 70% of the ad
+[00:01:33] money in Robux, which is pretty good.
+[00:01:36] But the only issue here is that you
+[00:01:38] cannot turn it off. And obviously
+[00:01:40] players are mad as hell and rightfully
+[00:01:43] so because now Roblox is starting to
+[00:01:44] feel like a cheap mobile game. Like you
+[00:01:46] know the mobile games you be playing and
+[00:01:48] they just got mad ads on them? Like
+[00:01:50] that's what Roblox feels like that now.
+[00:01:52] And the devs are mad too. And like
+[00:01:54] people, some devs like would spend
+[00:01:56] forever making sure their games launch
+[00:01:57] as fast as possible, but now their
+[00:01:59] players have to through an entire ad. A
+[00:02:01] lot of people obviously hate this and
+[00:02:02] they feel like you should be able to opt
+[00:02:04] in and out of this, but unfortunately
+[00:02:06] you cannot. So, why is Roblox doing
+[00:02:08] this?
+[00:02:08] Well, Roblox Plus is like $5 a month and
+[00:02:12] if you are getting ads on free Roblox,
+[00:02:14] then it's going to incentivize you to go
+[00:02:17] pay for ads or to pay for uh what is it
+[00:02:19] called? For Roblox Plus, cuz like if
+[00:02:21] you're getting ads, it's like $5 a month
+[00:02:23] to get no ads. You know what I'm saying?
+[00:02:24] And also, it's bigger than ads actually.
+[00:02:27] Roblox wallet, if you're in the US and
+[00:02:28] you're 18 plus, you get paid with real
+[00:02:30] money every single business day. And the
+[00:02:33] Roblox card comes in 2027. I mean, you
+[00:02:36] can use this card anywhere you want. On
+[00:02:38] the other side as well, Roblox is
+[00:02:40] starting to take a fee on brand deals,
+[00:02:42] which was pushed from January to March
+[00:02:44] 2027. KreekCraft himself even said that
+[00:02:46] it's like YouTube taking a cut of your
+[00:02:48] sponsorships. You don't take a cut off
+[00:02:50] of a YouTuber sponsorships. It happened
+[00:02:52] off platform. It doesn't make sense. So,
+[00:02:54] what do you really do? If your game is
+[00:02:56] free, then you're getting paid by
+[00:02:57] players who never buy anything. So,
+[00:02:59] people who just join your game and leave
+[00:03:01] and never pay, you don't have to worry
+[00:03:02] about them just not spending money. But
+[00:03:04] if you are also thinking about your game
+[00:03:06] being paid access, well, paid games skip
+[00:03:08] ads, so you're not going to get any paid
+[00:03:10] ad revenue from players. So, that's a
+[00:03:12] choice you guys can make as developers
+[00:03:13] now. And real quick though, if you want
+[00:03:15] to be on the front page, check out
+[00:03:17] Reblocks. It'll make the game for you,
+[00:03:18] it'll make the icons for you, and it
+[00:03:19] will tell you what's blowing up before
+[00:03:21] everyone else knows it. Check it out.
+[00:03:23] The link is in the description. All
+[00:03:24] right, so the second change, now this
+[00:03:25] one's kind of wild, and Roblox just said
+[00:03:27] what it thinks will blow up next year.
+[00:03:30] So, number one, and this is this one's
+[00:03:31] going to sound kind of crazy, but it's
+[00:03:33] family game night. So, more games built
+[00:03:36] for families and groups of friends to
+[00:03:38] play together, which is absolutely
+[00:03:40] crazy. Now the next one is music, like
+[00:03:42] more live concerts inside of Roblox.
+[00:03:45] Like, that's not crazy? That's what
+[00:03:46] people want. Next thing are soccer
+[00:03:48] games. More people want to play soccer,
+[00:03:50] obviously. It's like, I would arguably
+[00:03:52] say it's the most popular and most
+[00:03:53] famous sport of all time. And the last
+[00:03:55] one is makeup, emo, and animations.
+[00:03:58] And this is the fastest growing like
+[00:03:59] stuff, like avatar stuff going on right
+[00:04:01] now. And um this is really good because
+[00:04:04] honestly like people are still stuck in
+[00:04:05] the past. They're still making egg
+[00:04:06] games, bro. Think about it. They're
+[00:04:07] still doing the egg gimmick in 2026.
+[00:04:09] Like it's almost 2027. Imagine you
+[00:04:11] making a stealing egg game in 2027,
+[00:04:13] Broski. And Roblox just told you people
+[00:04:15] are trying to play more family night
+[00:04:16] type Roblox games. They want more music,
+[00:04:18] more like soccer games, more animations
+[00:04:20] and whatnot. Roblox literally gave you
+[00:04:22] guys the key. And we've seen this
+[00:04:23] before. Remember the Wii, right?
+[00:04:25] Nintendo was not able to beat
+[00:04:26] PlayStation or Xbox on graphics or
+[00:04:29] serious games, but instead they went
+[00:04:31] after people who didn't play games. So
+[00:04:33] parents, grandparents, whole families
+[00:04:35] making family games, family bowling in
+[00:04:37] the living room, like Wii Sports. Like
+[00:04:39] come on guys. And they sold over 100
+[00:04:42] million consoles, guys. This is
+[00:04:44] literally the console of all time. And
+[00:04:46] Roblox is trying to do that. So I'm
+[00:04:47] going to tell you guys, build the Wii
+[00:04:49] Sports of Roblox. Build something for a
+[00:04:51] kid or make it so like you make a game
+[00:04:54] that an entire family can just hop in on
+[00:04:56] and have their own fun, just like a
+[00:04:58] modern day Wii. Now, the next thing I
+[00:04:59] want to talk about are games leaving the
+[00:05:01] Roblox app. Guys, this is crazy. So I
+[00:05:03] already see Roblox announced Roblox
+[00:05:05] everywhere, which is pretty much your
+[00:05:07] game can be its own app on someone's
+[00:05:09] like desktop. And it's a beta and it's
+[00:05:11] rolling out slowly, which is absolutely
+[00:05:12] crazy.
+[00:05:14] Like imagine someone just opens up your
+[00:05:15] game on like mobile, like it's just like
+[00:05:17] an icon on their home screen instead of
+[00:05:18] having to open up Roblox. Like that's
+[00:05:20] crazy. And this one already started
+[00:05:21] actually. Since December 1st, you can
+[00:05:23] actually play Roblox games in Chrome,
+[00:05:25] like no download needed, no nothing. You
+[00:05:27] just click a link and you're in the
+[00:05:29] game. And you know, it's in beta and
+[00:05:30] it's rolling out slowly right now. Also
+[00:05:33] guys, offline play is planned for mid
+[00:05:35] 2027. So Roblox is really putting the
+[00:05:38] pedal to the pedal. Like they're really
+[00:05:39] trying to get some changes. Now, not
+[00:05:41] everyone loves these changes. Some
+[00:05:43] people say Roblox is turning into an app
+[00:05:45] store. Some devs are worried that like
+[00:05:47] outside big studios start to get
+[00:05:49] favored. But it's huge for small devs
+[00:05:52] right now because your only shot is on
+[00:05:53] the home page, search and charts. But
+[00:05:56] then somebody is able to find your game
+[00:05:58] on like TikTok or YouTube or whatever,
+[00:06:00] and they're able to just click a link
+[00:06:02] and play your game. Like they don't even
+[00:06:03] have to go to Roblox. So right now, I
+[00:06:05] would say the takeaway from all of this
+[00:06:06] is build an audience outside of Roblox,
+[00:06:08] right? I'm talking TikTok, Discord,
+[00:06:10] YouTube. And then if you have people
+[00:06:12] waiting for you in your games, you're
+[00:06:13] going to beat everybody else. Now, the
+[00:06:15] final change I want to talk about, guys,
+[00:06:16] is kind of sad, but I couldn't wait for
+[00:06:18] this one. I was so excited. This one
+[00:06:19] does not keep me up at night, but this
+[00:06:21] is what I've seen from, you know, always
+[00:06:23] looking at the Roblox data, looking at
+[00:06:24] Roblox pages every single day.
+[00:06:26] And I think 2027 is the year copying
+[00:06:29] stops working because think about it,
+[00:06:31] yeah? Over 80% of the top 100 games used
+[00:06:34] AI in October, right? AI made games grow
+[00:06:37] over 50%. And making a game has never
+[00:06:39] been easier. Like in my last video, I
+[00:06:41] literally remade Stealing Egg in about
+[00:06:43] an hour with AI in 2000 There are people
+[00:06:46] out there who are asking me to review
+[00:06:47] their games and it's literally a copy of
+[00:06:49] Stealing Egg. And then I was like, bro,
+[00:06:50] what is going on? So then I personally
+[00:06:52] went hunting and I found around 30
+[00:06:54] copies with like at least 10 of them,
+[00:06:55] their description is like pasted almost
+[00:06:57] word for word and it's just absolutely
+[00:06:59] ridiculous. And those games died because
+[00:07:01] the original is still like having mad
+[00:07:03] people playing their game. I'm talking
+[00:07:04] like 370,000 people playing, but the
+[00:07:06] copies have like no players, right? So
+[00:07:09] all I'm saying is that I think Roblox is
+[00:07:12] changing in a way where copying a game
+[00:07:14] is not cool anymore and you're just
+[00:07:16] going to be fighting over scraps. And
+[00:07:18] the games that haven't been taken out
+[00:07:19] are like Bloxburg or Rivals or 99 Nights
+[00:07:22] in the Forest. These games have
+[00:07:23] something that make people stay. So
+[00:07:25] copying whatever popular game is out
+[00:07:26] right now is no longer the method and I
+[00:07:29] really, really suggest you guys stop
+[00:07:31] doing this because it was fine for about
+[00:07:32] a year. I mean, literally all of 2026
+[00:07:35] you were just able to copy Roblox games
+[00:07:37] and make slop games, but that era is
+[00:07:38] done. You actually have to put more
+[00:07:39] effort into like making a game and
+[00:07:42] understand you literally have to go and
+[00:07:44] learn and understand why Roblox games
+[00:07:45] are blowing up and see why the biggest
+[00:07:47] games that are on the front page right
+[00:07:48] now, like Bloxburg, like Rivals, like 99
+[00:07:51] Nights in the Forest, like Murder
+[00:07:53] Mystery 2. You have to figure out why
+[00:07:54] they're still at the top. What is it
+[00:07:56] that they do that's different? And the
+[00:07:57] thing that they do that's different is
+[00:07:58] that each of these games are uniquely
+[00:08:00] different in their own ways and they're
+[00:08:01] not a copy of Stealing Egg. If you copy
+[00:08:03] Stealing Egg, you're not going to be on
+[00:08:03] the top charts. Stop it. Loss. So those
+[00:08:06] are the four biggest changes coming in
+[00:08:07] 2027. Ads are here and free games start
+[00:08:11] to get paid. Roblox told us what players
+[00:08:13] want. And if you want to see what's
+[00:08:14] rising before everyone else and make a
+[00:08:16] game and make icons that are addicting,
+[00:08:18] check out Blox. Link in the description
+[00:08:20] down below. I also have a Discord that,
+[00:08:22] you know, has a lot of people want to
+[00:08:23] make Roblox games. Subscribe to stay
+[00:08:25] ahead of the curve. Y'all, bye.

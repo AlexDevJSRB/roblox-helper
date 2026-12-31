@@ -1,0 +1,174 @@
+[00:00:00] Okay, so this Roblox game had 300 players.
+[00:00:04] Four days later, it had over 7,000, and then 21,000.
+[00:00:08] And this game? Zero players. Zero CCU.
+[00:00:12] For months. Same Roblox, same algorithm.
+[00:00:15] So what the hell happened?
+[00:00:16] I went through everything Roblox said about its algorithm at R&D C this year.
+[00:00:20] Plus the real dashboards of devs who actually made it to 20,000 players.
+[00:00:25] And I pulled out every number that matters.
+[00:00:27] And honestly, one thing decides almost all of it.
+[00:00:30] And it's not your thumbnail.
+[00:00:31] So we're gonna go step by step.
+[00:00:33] What Roblox actually looks at?
+[00:00:35] The two walls where games get stuck, the myths everyone keeps repeating.
+[00:00:38] The exact numbers you need to hit, and when to give up on an idea.
+[00:00:42] And stay until the end, because Roblox just changed who's even allowed to see your game.
+[00:00:47] Step one, what Roblox actually looks at.
+[00:00:50] Since June, Roblox judges every new game on its first 28 days.
+[00:00:54] And it splits them into three parts.
+[00:00:56] Day one, days two to seven, and days eight to 28.
+[00:00:59] It checks over 20 signals.
+[00:01:01] Like whether people come back, how long they play, whether they play with friends, and whether they spend.
+[00:01:06] Now notice what's missing from that list.
+[00:01:08] Clicks.
+[00:01:09] A dev called MoziTube77 made a new thumbnail and got 44% more clicks.
+[00:01:15] Sounds amazing, right?
+[00:01:16] But if those people join and leave in 30 seconds,
+[00:01:19] every extra click starts working against you.
+[00:01:21] Because now, Roblox has even more proof that people don't like your game.
+[00:01:25] So here's the whole thing in one line.
+[00:01:27] Roblox doesn't push games people click on.
+[00:01:30] It pushes games people stay in.
+[00:01:32] Step two, the two walls.
+[00:01:34] Wall number one is zero.
+[00:01:36] Roblox doesn't show a brand new game to everybody.
+[00:01:38] To get shown to younger players, so everyone under 16,
+[00:01:42] you first need highly engaged players.
+[00:01:44] It used to be 500 of them, then 250,
+[00:01:47] and Roblox says it's dropping to 100.
+[00:01:50] Until you hit that, a huge part of Roblox literally can't see your game,
+[00:01:54] unless you pay 50,000 Robux for a fast review.
+[00:01:57] And that fee is refundable.
+[00:01:59] So if you're at zero, the algorithm isn't hating you, bro.
+[00:02:02] It just hasn't met you yet.
+[00:02:04] That's why pretty much every dev who made it runs a few ads at the start.
+[00:02:07] Like 16 bucks a day for a week, so around $120.
+[00:02:11] Not to grow, just to get real players in.
+[00:02:14] So Roblox finally gets some data.
+[00:02:16] Wall number two is around 30 players.
+[00:02:18] Once you're past the first wall,
+[00:02:20] Roblox shows your game to a small test group,
+[00:02:22] like a couple thousand people.
+[00:02:24] If they stay, it tests you at around 100 players at once.
+[00:02:27] And if your game can't hold that, you drop right back to about 30.
+[00:02:30] That's where a ton of decent games live forever.
+[00:02:33] So what decides if they stay?
+[00:02:35] The first 60 seconds.
+[00:02:37] Roblox tracks how many people leave in under a minute,
+[00:02:40] and how many leave between one and three minutes.
+[00:02:42] A dev called Typical, who took a game from zero to 20,000 players
+[00:02:46] in about two weeks, says keep both of those under 10%.
+[00:02:50] Tizzy, who runs games with tens of thousands of players,
+[00:02:53] had his at 20% and said that's too high.
+[00:02:56] So open your game like a brand new player.
+[00:02:58] Is it fun in the first 10 seconds?
+[00:03:00] Because if there's a 30 second cutscene,
+[00:03:02] that's exactly why they leave.
+[00:03:04] So how do you actually fix your first minute fast?
+[00:03:07] That's exactly why today's video is sponsored by Forge GUI.
+[00:03:11] You type what you want, and it makes it for your game.
+[00:03:13] A clean start menu, a tutorial pop up, icons, and even 3D props.
+[00:03:18] Sound effects and music.
+[00:03:20] And you can drop the 3D props right into studio.
+[00:03:22] So instead of waiting a week for an artist,
+[00:03:25] you can build three different starts for your game tonight.
+[00:03:27] And keep the one people actually stay in.
+[00:03:29] And once players stay, you can make a whole batch of thumbnails
+[00:03:32] and test which one gets the clicks.
+[00:03:34] The link's in the description, so go try it out.
+[00:03:36] Alright, back to it.
+[00:03:37] Step 3.
+[00:03:38] The Myths.
+[00:03:39] Myth 1.
+[00:03:40] Old games take all the players.
+[00:03:42] Nope.
+[00:03:43] Roblox says about a quarter of its top 100 games came out in the last 90 days.
+[00:03:48] And one dev who counts every game above 10,000 players each month
+[00:03:52] found that in June, about 1 in 4 of them were new.
+[00:03:55] Now it's half.
+[00:03:56] Half, bro!
+[00:03:57] Myth 2.
+[00:03:58] The top games eat everything.
+[00:04:00] 3 years ago, the top 10 games took about 30%
+[00:04:03] of all the time people spent on Roblox.
+[00:04:05] Now it's about 20.
+[00:04:07] So more of the pie is actually going to games like yours.
+[00:04:10] Myth 3.
+[00:04:11] Ads.
+[00:04:12] Here's what ads look like on a game people don't like.
+[00:04:14] $60, 2 million impressions, 6,000 clicks, 1,000 plays, and then nothing.
+[00:04:20] Ads only bring people to the door.
+[00:04:22] On a small game, they give you a steady 30 to 50 players,
+[00:04:25] which is great data, but they can't make anyone stay.
+[00:04:28] And funny enough, over 70% of the top 100 games still buy ads.
+[00:04:33] So ads aren't the secret, they're just the fuel.
+[00:04:36] Myth 4.
+[00:04:37] Copy the trend.
+[00:04:38] Drag doll games went from 8 to 79 in about 5 weeks.
+[00:04:42] Same idea, way too late.
+[00:04:44] And remember keyboard escape?
+[00:04:45] A copy called Monkey Escape blew up.
+[00:04:47] And now it's sitting at around 6,000 players,
+[00:04:49] while the original is still around 200,000.
+[00:04:52] Copies die fast.
+[00:04:54] Myth 5.
+[00:04:55] Monetize hard first.
+[00:04:56] The same devs who hit 20,000 players say Roblox spent is the least important signal of all.
+[00:05:02] Fix whether people stay and the money comes after.
+[00:05:04] Step 4.
+[00:05:05] The exact numbers you need to hit.
+[00:05:07] Day 1 retention.
+[00:05:08] So how many people come back the next day?
+[00:05:10] You want 12 to 15%, and the best devs aim for 15 to 20.
+[00:05:15] Day 7.
+[00:05:16] 2 to 3% is good.
+[00:05:17] Average session.
+[00:05:18] Over 10 minutes.
+[00:05:19] And closer to 20 once the recommendations kick in.
+[00:05:22] And don't build a 5 hour grind just for the stats.
+[00:05:25] Because Roblox only counts up to 60 minutes per player anyway.
+[00:05:28] New players should understand your core loop in 2 to 5 minutes
+[00:05:31] and reach the next goal every 10 to 15 minutes.
+[00:05:34] For your tutorial, Roblox itself said that if only 40% finish it, your onboarding sucks.
+[00:05:40] And Tizzy called his 77% pretty good.
+[00:05:43] And for money, 2 to 3% of players buying something is healthy.
+[00:05:47] Real example.
+[00:05:48] MoziTube's 77's game Steel a Superstar sat at 12% day 1 and 2% day 7, right at the edge.
+[00:05:55] And it peaked at 3,000 players.
+[00:05:57] So hit those numbers and you're in the small group of games that actually gets players.
+[00:06:02] Step 5.
+[00:06:03] When to switch your idea.
+[00:06:04] Your first 7 to 14 days decide almost everything.
+[00:06:07] Because that's when Roblox is testing you.
+[00:06:09] So if you're 2 weeks in, people bounce fast.
+[00:06:12] And your day 1 is stuck at 3 or 4%.
+[00:06:14] Devs who've been there say getting to 15 is possible but really, really hard.
+[00:06:19] That's usually the sign to change the idea, not the thumbnail.
+[00:06:22] And the studios that win treat it like a numbers game.
+[00:06:25] Turning Tables, a studio that spoke at R&D C, has published 70 to 80 games with over a billion visits.
+[00:06:32] And they watch a new one almost every month.
+[00:06:34] Even a hit can die too.
+[00:06:36] Tizzy had a farming game that peaked at 2,000 players.
+[00:06:39] And then bigger games with better stats came in and took all of them.
+[00:06:42] So don't marry one game bro.
+[00:06:44] Ship it, test it, and keep what works.
+[00:06:47] So here's how you use all of this tonight in 3 steps.
+[00:06:50] First, open the creator dashboard, go to your games analytics, and find your bounce rate.
+[00:06:55] Day 1, Day 7, and session time.
+[00:06:57] Second, look at the benchmarks, where Roblox compares you with similar games and see where you're in the bottom half.
+[00:07:03] Third, fix it in this exact order.
+[00:07:05] The first 60 seconds, then day 1, then day 7, and only then the money and the thumbnail.
+[00:07:11] Because a better thumbnail on a game people leave just gets more people to leave faster.
+[00:07:15] And one last thing, the change that matters most right now.
+[00:07:19] That highly engaged player bar is dropping to 100, so getting seen is easier than ever.
+[00:07:24] But Roblox's new build app let over 500,000 people make games in just 4 test countries.
+[00:07:30] They published over 70,000 games.
+[00:07:32] And Roblox says most of those people had never even opened studio.
+[00:07:36] So getting seen is getting easier, but getting players to stay is getting harder.
+[00:07:41] And here's the good news.
+[00:07:42] In the US, 37% of age-checked daily players are adults now.
+[00:07:46] And they spend over 50% more than younger players.
+[00:07:50] So if you build something older players actually stay in, you're building for the people who pay.
+[00:07:55] Now tell me in the comments, what's your game's day 1 retention right now?
+[00:07:58] I'm curious.
+[00:07:59] And if this helped, subscribe, because the next one goes even deeper.

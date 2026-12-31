@@ -1,0 +1,5 @@
+[00:00:00] Making a game using only your comments they ate.
+[00:00:03] This comment make that if you jump you get bigger.
+[00:00:06] So I added a new script inside started character scripts and I gave it a name.
+[00:00:10] I pasted it in the code and now when you jump you get bigger.
+[00:00:14] What stupid feature should I add next?

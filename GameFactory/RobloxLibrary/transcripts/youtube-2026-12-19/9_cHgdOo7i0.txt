@@ -1,0 +1,102 @@
+[00:00:00] What's the difference between these two games? One is a monkey doing pull-ups and one has a bunch of random stuff on it.
+[00:00:05] You see, you probably expect me to say that one is good and the other is bad.
+[00:00:08] But no, neither of these icons are an accident.
+[00:00:10] Both of these icons were designed to make you click before a single line of code was even implemented into Roblox Studio.
+[00:00:18] And that's the part no one talks about, okay?
+[00:00:20] So here's the secret. And the secret is most devs build the game and then make the icon.
+[00:00:24] After months of designing, testing, playtesting, shipping, etc.
+[00:00:28] What you have to do is make the icon in the title first.
+[00:00:31] If you can't make an icon that people want to click, the game doesn't even matter.
+[00:00:34] And this principle applies to everything.
+[00:00:36] You know how people say don't judge a book by its cover?
+[00:00:38] There's a reason why that saying is popular, because people judge the books by their covers.
+[00:00:41] We all do it. We do it on YouTube.
+[00:00:42] If you see the YouTube homepage, you can find videos that are look so intriguing and everything is just really dictated by the thumbnail.
+[00:00:48] Same thing happens on Netflix. An anime or a new show might look so good based on the thumbnail.
+[00:00:52] So you're going to click find out what it's about, okay?
+[00:00:54] The thing is, with Roblox, you're not building a game.
+[00:00:56] You're building something on the front page that is competing for attention and competing for clicks with other people.
+[00:01:01] And then after they click, then you're meant to give them an experience as well.
+[00:01:04] That rivals that click.
+[00:01:05] So this is how Roblox Discovery works for real, right?
+[00:01:08] And you have impressions, which goes to CTR, and then it feeds the algorithm with what gets clicked.
+[00:01:13] Your game doesn't get a chance to be good if nobody clicks it.
+[00:01:16] That's why CTR is so big.
+[00:01:17] That's why, honestly, I would stress the importance of the thumbnail over the game half the time.
+[00:01:21] I can guarantee you that a mediocre game with a good thumbnail eats a game with a bad thumbnail that has great gameplay at first.
+[00:01:28] Obviously, depending on how good that gameplay is, there are exceptions.
+[00:01:31] But most of the time, you're better off making a really good thumbnail with a mid-game you're going to do really well.
+[00:01:35] So for example, we're going to look at this thumbnail that I showed at the beginning of the video.
+[00:01:38] We can see it goes from day one to day 99.
+[00:01:40] This is a clear before and after transformation.
+[00:01:42] Something that is really popular on YouTube and they're implementing it here onto Roblox.
+[00:01:46] The new wave right now is people getting YouTube thumbnails and turning into Roblox game titles
+[00:01:51] or game thumbnails.
+[00:01:52] It's the new wave. No one's really talking about it.
+[00:01:54] I'm pretty sure I could be the first one to notice it or say it out loud.
+[00:01:57] Everyone else has just been working on it, but I'm trying to get you guys up to speed.
+[00:02:00] Everybody else.
+[00:02:01] So why does this thumbnail work?
+[00:02:02] This thumbnail works because it sells you the outcome, not the gameplay.
+[00:02:05] People look at this, they don't think about the gameplay necessarily.
+[00:02:08] They see what they get to become, right?
+[00:02:10] So the entire gameplay loop is communicated within the front page.
+[00:02:14] You see the plus one, you can see the numbers going up.
+[00:02:16] You can see how many days and this is just showing the players that,
+[00:02:20] hey, this is your loop you're going to get in.
+[00:02:22] On day one, you're going to be this, but after 99 days, you're going to be something else.
+[00:02:25] You're going to be stronger, you're going to be better, you're going to be cooler, yada, yada, yada.
+[00:02:28] Right?
+[00:02:28] And this is the same psychology as like the YouTube titles and things when they say,
+[00:02:32] oh, I did X for 30 days and yada, yada, yada.
+[00:02:35] It's about the same thing.
+[00:02:36] It's about the audience because the audience wants, they have a clear power fantasy.
+[00:02:40] Like they want to be powerful, they want to see reward,
+[00:02:42] they want their grind to mean something, right?
+[00:02:44] And although the icon doesn't look too good, it doesn't look like it belongs on the Roblox website.
+[00:02:49] If you were to ask me, I'm not dissing the game.
+[00:02:51] It's a good, it works, but it's very targeted, very strategic.
+[00:02:54] Now let's look at the second title or the second icon, right?
+[00:02:57] Die of Death.
+[00:02:57] Now this icon has a completely different strategy than the last one.
+[00:03:01] And it's to be more intriguing compared to the last one because the last one was very
+[00:03:05] straightforward, very clear level on day one.
+[00:03:06] You're going to look like this monkey day 99.
+[00:03:08] You're going to look like a buff monkey after doing whatever you got to do.
+[00:03:11] But Die of Death, it's a lot more curiosity based.
+[00:03:13] I'm not going to lie.
+[00:03:14] The reason why I even use this, this game in my thumbnail or in the beginning of the video
+[00:03:18] is because when I was scrolling on Roblox, I was so captivated by this like thumbnail.
+[00:03:22] I had to click on it and find out what the game was about, right?
+[00:03:25] And that's what this icon does so well.
+[00:03:27] It gives you a strong curiosity gap.
+[00:03:29] There's a strong art direction and it stands out on the front page, right?
+[00:03:33] And the title helps to die of death.
+[00:03:35] That doesn't even make sense, but it's so crazy and memorable and iconic.
+[00:03:39] And this one, I would say targets more older, an older audience for real.
+[00:03:44] But regardless, both of these icons ask, I mean, both of these icons answer the same question,
+[00:03:49] which is why should I click this game over the other ones on the screen?
+[00:03:52] So here's the method and how you can make a good thumbnail.
+[00:03:55] So first of all, you have to know your audience to the T.
+[00:03:57] Okay, you have to know how the age of your audience, what games they like,
+[00:04:00] what games they play, you have to know that to a T.
+[00:04:02] So pick your audience.
+[00:04:03] Then after that, make your titles and your icons before you even build the game.
+[00:04:07] Make about three to five of them.
+[00:04:08] Okay. And then you test them.
+[00:04:09] How do you test them?
+[00:04:10] Reblocs is a website for Roblox devs.
+[00:04:12] There's a tool called front page test.
+[00:04:14] You can drop your icon on here and come by compare it to all the other icons on Roblox's website,
+[00:04:20] right?
+[00:04:20] And whichever one stands out the most, you can find out by using the icon.
+[00:04:23] So like greater, you just put your icon on there and it will grade your icon based on
+[00:04:27] different criteria and based on that criteria, the website will give you a score using AI.
+[00:04:31] So if you want to check out the website, it's in the description down below.
+[00:04:33] There is also a discord with like a dev community that I made.
+[00:04:37] If you want to check it out, you guys can talk in there have fun.
+[00:04:39] But once you make your icon and it looks so good and your title is so good,
+[00:04:43] then that's when you launch the game after making it.
+[00:04:45] Of course. Anyways, you guys enjoyed this video.
+[00:04:47] Let me know.
+[00:04:47] Like a follow for less.

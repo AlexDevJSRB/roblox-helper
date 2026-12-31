@@ -1,0 +1,425 @@
+{
+  "checked_at": "2026-12-29T09:51:47+02:00",
+  "source": "https://devforum.roblox.com/c/updates/announcements/36.json",
+  "topics": [
+    {
+      "id": 19285,
+      "title": "About the Announcements category",
+      "created_at": "2021-01-01T08:00:00.000Z",
+      "last_posted_at": "2021-01-01T08:00:00.000Z",
+      "posts_count": 1,
+      "slug": "about-the-announcements-category"
+    },
+    {
+      "id": 5038569,
+      "title": "Weekly Recap: December 14 – 18, 2026",
+      "created_at": "2026-12-18T22:48:23.739Z",
+      "last_posted_at": "2026-12-29T07:49:01.562Z",
+      "posts_count": 36,
+      "slug": "weekly-recap-december-14-%E2%80%93-18-2026"
+    },
+    {
+      "id": 5038555,
+      "title": "[Early Access Program] Headless Roblox Studio MCP",
+      "created_at": "2026-12-18T22:34:16.659Z",
+      "last_posted_at": "2026-12-28T20:08:26.350Z",
+      "posts_count": 99,
+      "slug": "early-access-program-headless-roblox-studio-mcp"
+    },
+    {
+      "id": 5035788,
+      "title": "[Beta] Game Server APIs for Team Test and Team Create",
+      "created_at": "2026-12-17T01:05:20.340Z",
+      "last_posted_at": "2026-12-22T22:44:10.937Z",
+      "posts_count": 21,
+      "slug": "beta-game-server-apis-for-team-test-and-team-create"
+    },
+    {
+      "id": 5035761,
+      "title": "New Open Cloud APIs for Automating Your Game Workflows",
+      "created_at": "2026-12-17T00:36:43.120Z",
+      "last_posted_at": "2026-12-28T05:28:44.279Z",
+      "posts_count": 24,
+      "slug": "new-open-cloud-apis-for-automating-your-game-workflows"
+    },
+    {
+      "id": 5035727,
+      "title": "Run More Than One Team Test for a Place",
+      "created_at": "2026-12-16T23:59:34.393Z",
+      "last_posted_at": "2026-12-25T04:36:40.291Z",
+      "posts_count": 12,
+      "slug": "run-more-than-one-team-test-for-a-place"
+    },
+    {
+      "id": 5035700,
+      "title": "[Beta] New Ad Goal for Longer Play Sessions: Playtest With Real Players",
+      "created_at": "2026-12-16T23:35:11.981Z",
+      "last_posted_at": "2026-12-29T07:19:28.492Z",
+      "posts_count": 16,
+      "slug": "beta-new-ad-goal-for-longer-play-sessions-playtest-with-real-players"
+    },
+    {
+      "id": 5035671,
+      "title": "Studio Updates: Better Studio Performance and New MCP Capabilities",
+      "created_at": "2026-12-16T23:07:40.738Z",
+      "last_posted_at": "2026-12-26T00:50:24.411Z",
+      "posts_count": 36,
+      "slug": "studio-updates-better-studio-performance-and-new-mcp-capabilities"
+    },
+    {
+      "id": 5035650,
+      "title": "Flag Editor Now Available in Studio",
+      "created_at": "2026-12-16T22:48:11.739Z",
+      "last_posted_at": "2026-12-18T03:42:43.702Z",
+      "posts_count": 28,
+      "slug": "flag-editor-now-available-in-studio"
+    },
+    {
+      "id": 5035614,
+      "title": "Server Authority: Improvements and What's Next",
+      "created_at": "2026-12-16T22:25:06.390Z",
+      "last_posted_at": "2026-12-28T07:50:16.961Z",
+      "posts_count": 43,
+      "slug": "server-authority-improvements-and-whats-next"
+    },
+    {
+      "id": 5035493,
+      "title": "Serialize Datatypes & Tables With SerializeValue",
+      "created_at": "2026-12-16T21:01:31.230Z",
+      "last_posted_at": "2026-12-21T17:08:53.337Z",
+      "posts_count": 28,
+      "slug": "serialize-datatypes-tables-with-serializevalue"
+    },
+    {
+      "id": 5035446,
+      "title": "[Early Access] Improved Navigation: Better Pathfinding for NPCs of Every Size",
+      "created_at": "2026-12-16T20:15:48.611Z",
+      "last_posted_at": "2026-12-28T15:51:50.490Z",
+      "posts_count": 36,
+      "slug": "early-access-improved-navigation-better-pathfinding-for-npcs-of-every-size"
+    },
+    {
+      "id": 5035325,
+      "title": "[Full Release] Luau Asset Creation APIs for Plugins, MCP, Open-Cloud",
+      "created_at": "2026-12-16T18:35:53.895Z",
+      "last_posted_at": "2026-12-21T06:29:27.931Z",
+      "posts_count": 19,
+      "slug": "full-release-luau-asset-creation-apis-for-plugins-mcp-open-cloud"
+    },
+    {
+      "id": 5034023,
+      "title": "Inventory Privacy Update for Marketplaceservice Bundle Ownership Checks",
+      "created_at": "2026-12-15T20:00:07.186Z",
+      "last_posted_at": "2026-12-16T18:19:21.390Z",
+      "posts_count": 5,
+      "slug": "inventory-privacy-update-for-marketplaceservice-bundle-ownership-checks"
+    },
+    {
+      "id": 5033807,
+      "title": "Experiments: Break Down Results by Player Segments",
+      "created_at": "2026-12-15T18:00:10.772Z",
+      "last_posted_at": "2026-12-16T17:56:38.185Z",
+      "posts_count": 10,
+      "slug": "experiments-break-down-results-by-player-segments"
+    },
+    {
+      "id": 5033771,
+      "title": "[Studio Beta] Export Large Scenes to OBJ With the Revamped Exporter",
+      "created_at": "2026-12-15T17:31:28.147Z",
+      "last_posted_at": "2026-12-24T03:11:17.347Z",
+      "posts_count": 20,
+      "slug": "studio-beta-export-large-scenes-to-obj-with-the-revamped-exporter"
+    },
+    {
+      "id": 5033731,
+      "title": "Game Notifications: Scheduled Sends and New Analytics",
+      "created_at": "2026-12-15T17:00:32.181Z",
+      "last_posted_at": "2026-12-18T03:05:12.198Z",
+      "posts_count": 23,
+      "slug": "game-notifications-scheduled-sends-and-new-analytics"
+    },
+    {
+      "id": 5032249,
+      "title": "Pre-Roll Ads: A New Way to Earn on Roblox",
+      "created_at": "2026-12-14T18:00:05.766Z",
+      "last_posted_at": "2026-12-24T08:52:38.000Z",
+      "posts_count": 803,
+      "slug": "pre-roll-ads-a-new-way-to-earn-on-roblox"
+    },
+    {
+      "id": 5027988,
+      "title": "Weekly Recap: December 7 - December 11, 2026",
+      "created_at": "2026-12-11T23:00:15.907Z",
+      "last_posted_at": "2026-12-26T06:46:08.317Z",
+      "posts_count": 17,
+      "slug": "weekly-recap-december-7-december-11-2026"
+    },
+    {
+      "id": 5027794,
+      "title": "Sunsetting ProductId in GetProductInfoAsync()",
+      "created_at": "2026-12-11T22:30:09.114Z",
+      "last_posted_at": "2026-12-14T23:30:22.989Z",
+      "posts_count": 9,
+      "slug": "sunsetting-productid-in-getproductinfoasync"
+    },
+    {
+      "id": 5027755,
+      "title": "New Visual Audio Debugging Tools in Studio",
+      "created_at": "2026-12-11T21:52:51.935Z",
+      "last_posted_at": "2026-12-15T23:56:26.659Z",
+      "posts_count": 19,
+      "slug": "new-visual-audio-debugging-tools-in-studio"
+    },
+    {
+      "id": 5027583,
+      "title": "[Early Access] Build Richer, More Believable Materials: Coat, Occlusion, and New Surface Controls",
+      "created_at": "2026-12-11T19:25:18.970Z",
+      "last_posted_at": "2026-12-26T01:28:10.478Z",
+      "posts_count": 115,
+      "slug": "early-access-build-richer-more-believable-materials-coat-occlusion-and-new-surface-controls"
+    },
+    {
+      "id": 5027517,
+      "title": "Introducing Roblox Archives (.rbx)",
+      "created_at": "2026-12-11T18:19:37.730Z",
+      "last_posted_at": "2026-12-19T03:28:22.801Z",
+      "posts_count": 37,
+      "slug": "introducing-roblox-archives-rbx"
+    },
+    {
+      "id": 5026502,
+      "title": "[Studio Beta] Grab, Throw, and Use Objects with the Character Controller Library",
+      "created_at": "2026-12-10T22:01:54.949Z",
+      "last_posted_at": "2026-12-27T15:40:52.233Z",
+      "posts_count": 36,
+      "slug": "studio-beta-grab-throw-and-use-objects-with-the-character-controller-library"
+    },
+    {
+      "id": 5026467,
+      "title": "Introducing Cloud Play: Smoother, More Stable Gameplay on Lower-End Devices",
+      "created_at": "2026-12-10T21:30:24.166Z",
+      "last_posted_at": "2026-12-17T05:25:09.628Z",
+      "posts_count": 43,
+      "slug": "introducing-cloud-play-smoother-more-stable-gameplay-on-lower-end-devices"
+    },
+    {
+      "id": 5026424,
+      "title": "[Full Release] Badges Updates: Awarded Dates, Rarity Stats, Badges Insights, and More",
+      "created_at": "2026-12-10T21:01:07.175Z",
+      "last_posted_at": "2026-12-14T04:08:34.953Z",
+      "posts_count": 38,
+      "slug": "full-release-badges-updates-awarded-dates-rarity-stats-badges-insights-and-more"
+    },
+    {
+      "id": 5025268,
+      "title": "Open Cloud Memory Stores: Hash Map Is Now Available",
+      "created_at": "2026-12-09T23:43:00.658Z",
+      "last_posted_at": "2026-12-16T17:53:31.409Z",
+      "posts_count": 2,
+      "slug": "open-cloud-memory-stores-hash-map-is-now-available"
+    },
+    {
+      "id": 5025106,
+      "title": "Atmosphere Fog Can Now Start Away From the Camera",
+      "created_at": "2026-12-09T21:34:16.228Z",
+      "last_posted_at": "2026-12-14T22:07:07.499Z",
+      "posts_count": 27,
+      "slug": "atmosphere-fog-can-now-start-away-from-the-camera"
+    },
+    {
+      "id": 5025081,
+      "title": "[Beta] Let Players Join Friends in Reserved Servers",
+      "created_at": "2026-12-09T21:08:55.725Z",
+      "last_posted_at": "2026-12-25T15:09:05.789Z",
+      "posts_count": 13,
+      "slug": "beta-let-players-join-friends-in-reserved-servers"
+    },
+    {
+      "id": 5025072,
+      "title": "[Studio Beta] UIBlur",
+      "created_at": "2026-12-09T21:02:26.931Z",
+      "last_posted_at": "2026-12-29T00:47:32.460Z",
+      "posts_count": 133,
+      "slug": "studio-beta-uiblur"
+    }
+  ],
+  "followups": [
+    {
+      "source": "https://devforum.roblox.com/t/5038569/36.json",
+      "posts": [
+        {
+          "created_at": "2026-12-28T02:35:32.638Z",
+          "username": "10xcity",
+          "post_number": 35,
+          "staff": false,
+          "moderator": false,
+          "admin": false,
+          "user_title": null,
+          "cooked": "<p>Makes sense especially since this is the only time in the year with many holidays. Not to mention Roblox had an event around this time so I assume they will have some more updates in like a week or something like that but they have been pretty active lately to be fair</p>"
+        },
+        {
+          "created_at": "2026-12-28T22:45:29.336Z",
+          "username": "lolpleplays",
+          "post_number": 36,
+          "staff": false,
+          "moderator": false,
+          "admin": false,
+          "user_title": null,
+          "cooked": "<p>lowkey imagine if roblox remade the entirety of the roblox launcher and/or roblox studio in rust <img src=\"https://doy2mn9upadnk.cloudfront.net/images/emoji/twitter/eyes.png?v=15\" title=\":eyes:\" class=\"emoji\" alt=\":eyes:\" loading=\"lazy\" width=\"20\" height=\"20\"><img src=\"https://doy2mn9upadnk.cloudfront.net/images/emoji/twitter/eyes.png?v=15\" title=\":eyes:\" class=\"emoji\" alt=\":eyes:\" loading=\"lazy\" width=\"20\" height=\"20\"></p>"
+        },
+        {
+          "created_at": "2026-12-29T07:49:01.562Z",
+          "username": "Android7User",
+          "post_number": 37,
+          "staff": false,
+          "moderator": false,
+          "admin": false,
+          "user_title": "Programmer",
+          "cooked": "<p>lets be honest it would be even more of a vibecoded broken mess than it is right now</p>\n<p>this is the only reason im strongly against rust rewrites cause nobodys gonna have humans writing code anymore ok sure no more non-memory safe code that causes RCE’s but again bugs bugs bugs glitches are still going to happen</p>"
+        }
+      ]
+    },
+    {
+      "source": "https://devforum.roblox.com/t/5038555/99.json",
+      "posts": [
+        {
+          "created_at": "2026-12-28T10:18:04.887Z",
+          "username": "DaintyDust05191",
+          "post_number": 101,
+          "staff": false,
+          "moderator": false,
+          "admin": false,
+          "user_title": "Game Designer",
+          "cooked": "<p>you mentioned that linux is not supported “yet”, does that mean studio for linux is in the works?</p>"
+        },
+        {
+          "created_at": "2026-12-28T12:40:37.549Z",
+          "username": "Asprekt",
+          "post_number": 102,
+          "staff": false,
+          "moderator": false,
+          "admin": false,
+          "user_title": "Builder",
+          "cooked": "<p>I build maps with an agent over MCP, and headless Studio would let me keep working in my own window. These limitations keep me from using it so far:</p>\n<ol>\n<li>The account moves to a separate channel. I can’t join public games or use Team Create with teammates outside the program while it is on. A per-install or per-launch option would solve this for me.</li>\n<li>Screenshots that look different from desktop Studio. For map work the picture is the test, so it is great to read that you are looking into it.</li>\n<li>StudioTestService. Multiplayer tests are where headless would save the most windows.</li>\n</ol>"
+        },
+        {
+          "created_at": "2026-12-28T20:08:26.350Z",
+          "username": "GDbowser",
+          "post_number": 103,
+          "staff": false,
+          "moderator": false,
+          "admin": false,
+          "user_title": null,
+          "cooked": "<p>When are you going to add more people into the program, sorry? Me and some of my other friends are still waiting, though we know it is still holidays for some people.</p>"
+        }
+      ]
+    },
+    {
+      "source": "https://devforum.roblox.com/t/5035761/24.json",
+      "posts": [
+        {
+          "created_at": "2026-12-28T05:28:44.279Z",
+          "username": "Polymorphic",
+          "post_number": 26,
+          "staff": false,
+          "moderator": false,
+          "admin": false,
+          "user_title": "Programmer",
+          "cooked": "<p>I’m working on a creation tool with a simple premise: when someone opens a place with my tool, I want to take a given place ID (or universe ID) and find out if that user can edit it before giving them special panels to do administrative actions.</p>\n<p>Right now I’m using <code>canCloudEdit</code> from <code>/legacy-develop/v1/universes/{universeId}/permissions</code>. This works for me (but limits me to team-create experiences which is also a downside in general), but it needs <code>legacy-universe:manage</code> which also lets my app activate/deactivate people’s games and change their localization. This is far more than I want and causes “high risk” to appear in the OAuth consent screen (rightfully so) despite my only usage being for checking if they can edit a given universe / place.</p>\n<p>The newer scopes like <code>universe:read</code> don’t fit either, since the user has to pick which experiences to share on the consent screen. I’d have to send people back there every time they start working on another game they haven’t already authorized. I want them to sign in once and then be able to check whatever place they have open.</p>\n<p>I don’t actually need my app to be able to do anything to their experiences on their behalf. I just need to know if they themselves have permission to edit them.</p>\n<p>The closest thing I found is <code>GET</code> <code>https://groups.roblox.com/v2/{entityType}/{entityId}/permissions/resolved</code>. It returns your permissions on a universe and recently got API key support, but third party OAuth apps can’t use it. In the OpenAPI spec its scope (<code>group.permission:read</code>) is marked <code>\"firstPartyOAuthOnly\": true</code>, and the endpoint only lists cookie and API key auth.</p>\n<p>Could <code>group.permission:read</code> be enabled for third party OAuth apps, or more broadly could we get a read-only <code>canEdit</code> endpoint / permissions check that takes a place or universe ID without requiring the user to individually authorize each experience on the consent screen? Even just returning a boolean for the authenticated user would be sufficient for my use case.</p>\n<p>Whatever it ends up being, it needs to work for group members whose role only has Edit on that one experience, as well as collaborators explicitly granted Edit access to user-owned experiences. Checking ownership or group-wide permissions alone wouldn’t be sufficient.</p>\n<p>Thanks in advance!</p>"
+        }
+      ]
+    },
+    {
+      "source": "https://devforum.roblox.com/t/5035700/16.json",
+      "posts": [
+        {
+          "created_at": "2026-12-29T07:19:28.492Z",
+          "username": "Nogora22",
+          "post_number": 25,
+          "staff": false,
+          "moderator": false,
+          "admin": false,
+          "user_title": "",
+          "cooked": "<p>Is my campaign bugged? I am trying “Longer Play Session” only, yet despite paying a lot more on Ad Credits, I am getting worse Average Session Time overall than my previous campaign which was for All Players</p>\n<p>Both campaigns within my group “Nogo VERSUS” (ID: 203047157)</p>\n<p><div class=\"lightbox-wrapper\"><a class=\"lightbox\" href=\"//devforum-uploads.s3.dualstack.us-east-2.amazonaws.com/uploads/original/5X/0/8/c/6/08c658122f2b968582d57b3f1c38731f0b9ada87.png\" data-download-href=\"/uploads/short-url/1fCLJqzWloEgbuzIOmgIoacLeCj.png?dl=1\" title=\"image\" rel=\"noopener nofollow ugc\"><img src=\"//devforum-uploads.s3.dualstack.us-east-2.amazonaws.com/uploads/original/5X/0/8/c/6/08c658122f2b968582d57b3f1c38731f0b9ada87.png\" alt=\"image\" data-base62-sha1=\"1fCLJqzWloEgbuzIOmgIoacLeCj\" width=\"690\" height=\"48\" data-dominant-color=\"17171A\"><div class=\"meta\"><svg class=\"fa d-icon d-icon-far-image svg-icon\" aria-hidden=\"true\"><use href=\"#far-image\"></use></svg><span class=\"filename\">image</span><span class=\"informations\">1437×102 3.54 KB</span><svg class=\"fa d-icon d-icon-discourse-expand svg-icon\" aria-hidden=\"true\"><use href=\"#discourse-expand\"></use></svg></div></a></div></p>"
+        }
+      ]
+    },
+    {
+      "source": "https://devforum.roblox.com/t/5035614/43.json",
+      "posts": [
+        {
+          "created_at": "2026-12-28T07:50:16.961Z",
+          "username": "Caleb_Mo2012",
+          "post_number": 45,
+          "staff": false,
+          "moderator": false,
+          "admin": false,
+          "user_title": "Builder",
+          "cooked": "<p>I cannot wait for this to update!</p>"
+        }
+      ]
+    },
+    {
+      "source": "https://devforum.roblox.com/t/5035446/36.json",
+      "posts": [
+        {
+          "created_at": "2026-12-28T15:51:50.490Z",
+          "username": "gdvdcdtrdsz",
+          "post_number": 37,
+          "staff": false,
+          "moderator": false,
+          "admin": false,
+          "user_title": null,
+          "cooked": "<p>It is awesome <img src=\"https://doy2mn9upadnk.cloudfront.net/images/emoji/twitter/face_holding_back_tears.png?v=15\" title=\":face_holding_back_tears:\" class=\"emoji\" alt=\":face_holding_back_tears:\" loading=\"lazy\" width=\"20\" height=\"20\">, finally my npc won’t be stuck in strange situations</p>"
+        }
+      ]
+    },
+    {
+      "source": "https://devforum.roblox.com/t/5025072/133.json",
+      "posts": [
+        {
+          "created_at": "2026-12-28T09:49:50.057Z",
+          "username": "rivvvur",
+          "post_number": 141,
+          "staff": false,
+          "moderator": false,
+          "admin": false,
+          "user_title": "UI Designer",
+          "cooked": "<p>For now, I know, not worth it. But you can stack UIBlurs on top of another.</p>"
+        },
+        {
+          "created_at": "2026-12-29T00:47:32.460Z",
+          "username": "FunJetGuy",
+          "post_number": 142,
+          "staff": false,
+          "moderator": false,
+          "admin": false,
+          "user_title": null,
+          "cooked": "<p>Speaking of MacOS here is my attempt.</p>\n<p>From my understanding, Liquid Glass isn’t just blur it dynamically reacts to the background so I used glass material refraction to give it a unique effect.</p>\n<p><div class=\"lightbox-wrapper\"><a class=\"lightbox\" href=\"//devforum-uploads.s3.dualstack.us-east-2.amazonaws.com/uploads/original/5X/e/f/b/e/efbebb716f6cc7691225a87401646b3e1fc49e52.jpeg\" data-download-href=\"/uploads/short-url/ycSKX1vtaRCbR8xirWqcNfHx6ls.jpeg?dl=1\" title=\"Screenshot 2026-12-29 014628\" rel=\"noopener nofollow ugc\"><img src=\"//devforum-uploads.s3.dualstack.us-east-2.amazonaws.com/uploads/optimized/5X/e/f/b/e/efbebb716f6cc7691225a87401646b3e1fc49e52_2_690x355.jpeg\" alt=\"Screenshot 2026-12-29 014628\" data-base62-sha1=\"ycSKX1vtaRCbR8xirWqcNfHx6ls\" width=\"690\" height=\"355\" srcset=\"//devforum-uploads.s3.dualstack.us-east-2.amazonaws.com/uploads/optimized/5X/e/f/b/e/efbebb716f6cc7691225a87401646b3e1fc49e52_2_690x355.jpeg, //devforum-uploads.s3.dualstack.us-east-2.amazonaws.com/uploads/optimized/5X/e/f/b/e/efbebb716f6cc7691225a87401646b3e1fc49e52_2_1035x532.jpeg 1.5x, //devforum-uploads.s3.dualstack.us-east-2.amazonaws.com/uploads/original/5X/e/f/b/e/efbebb716f6cc7691225a87401646b3e1fc49e52.jpeg 2x\" data-dominant-color=\"261D1A\"><div class=\"meta\"><svg class=\"fa d-icon d-icon-far-image svg-icon\" aria-hidden=\"true\"><use href=\"#far-image\"></use></svg><span class=\"filename\">Screenshot 2026-12-29 014628</span><span class=\"informations\">1162×599 679 KB</span><svg class=\"fa d-icon d-icon-discourse-expand svg-icon\" aria-hidden=\"true\"><use href=\"#discourse-expand\"></use></svg></div></a></div></p>\n<p><div class=\"lightbox-wrapper\"><a class=\"lightbox\" href=\"//devforum-uploads.s3.dualstack.us-east-2.amazonaws.com/uploads/original/5X/d/4/d/3/d4d32b3bd7f6943683a6d879afa2a5d74aed147f.jpeg\" data-download-href=\"/uploads/short-url/umJEmmiOFrhE32pMD8RBvxFAcjB.jpeg?dl=1\" title=\"Screenshot 2026-12-29 014052\" rel=\"noopener nofollow ugc\"><img src=\"//devforum-uploads.s3.dualstack.us-east-2.amazonaws.com/uploads/optimized/5X/d/4/d/3/d4d32b3bd7f6943683a6d879afa2a5d74aed147f_2_611x500.jpeg\" alt=\"Screenshot 2026-12-29 014052\" data-base62-sha1=\"umJEmmiOFrhE32pMD8RBvxFAcjB\" width=\"611\" height=\"500\" srcset=\"//devforum-uploads.s3.dualstack.us-east-2.amazonaws.com/uploads/optimized/5X/d/4/d/3/d4d32b3bd7f6943683a6d879afa2a5d74aed147f_2_611x500.jpeg, //devforum-uploads.s3.dualstack.us-east-2.amazonaws.com/uploads/optimized/5X/d/4/d/3/d4d32b3bd7f6943683a6d879afa2a5d74aed147f_2_916x750.jpeg 1.5x, //devforum-uploads.s3.dualstack.us-east-2.amazonaws.com/uploads/original/5X/d/4/d/3/d4d32b3bd7f6943683a6d879afa2a5d74aed147f.jpeg 2x\" data-dominant-color=\"413530\"><div class=\"meta\"><svg class=\"fa d-icon d-icon-far-image svg-icon\" aria-hidden=\"true\"><use href=\"#far-image\"></use></svg><span class=\"filename\">Screenshot 2026-12-29 014052</span><span class=\"informations\">1001×818 630 KB</span><svg class=\"fa d-icon d-icon-discourse-expand svg-icon\" aria-hidden=\"true\"><use href=\"#discourse-expand\"></use></svg></div></a></div></p>"
+        }
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "source": "https://create.roblox.com/docs/updates/2026-12-14.md",
+      "result": [
+        "title: \"Week of December 14, 2026\"\n",
+        "last_updated: 2026-12-18T21:25:36Z\n",
+        "# Week of December 14, 2026\n"
+      ]
+    },
+    {
+      "source": "https://create.roblox.com/docs/updates/2026-12-21.md",
+      "result": {
+        "error": "404 Not Found"
+      }
+    },
+    {
+      "source": "https://create.roblox.com/docs/updates/2026-12-28.md",
+      "result": {
+        "error": "404 Not Found"
+      }
+    }
+  ]
+}

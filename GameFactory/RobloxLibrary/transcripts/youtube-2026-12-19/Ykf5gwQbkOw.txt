@@ -1,0 +1,917 @@
+[00:00:00] All right, before this video starts, I
+[00:00:01] want to give a huge thank you to Flow,
+[00:00:04] which is the person I'm interviewing in
+[00:00:05] this video. He is a great person and
+[00:00:08] very successful Roblox developer. And
+[00:00:10] this is probably my most informative
+[00:00:12] video I've ever made. I can't believe I
+[00:00:14] literally can't believe I'm giving you
+[00:00:16] guys this information for free right
+[00:00:17] now. It's There's so much information,
+[00:00:20] good information that you guys can use
+[00:00:22] for your Roblox games. So make sure you
+[00:00:24] stay for the entire video because I
+[00:00:26] genuinely think, and I really do mean
+[00:00:28] this, there are a lot of good
+[00:00:29] information that you can take from this
+[00:00:31] video.
+[00:00:32] And yes, I know this video is [ __ ] 30
+[00:00:34] minutes long and your [ __ ] attention
+[00:00:36] span is [ __ ] But genuinely, if you
+[00:00:38] want to succeed in Roblox and you can't
+[00:00:40] watch a 30-minute video, you are [ __ ]
+[00:00:43] fried, okay? You are fried. So I'm just
+[00:00:46] saying, guys, I'm just saying it's good
+[00:00:48] information and I think you guys will
+[00:00:50] really enjoy this video. So yeah. I also
+[00:00:52] want to give a huge shout out to our
+[00:00:54] sponsor for this video, which is
+[00:00:55] Forgegy.
+[00:00:57] Forgegy is a tool a lot of developers
+[00:00:59] use for Roblox. It is a AI trained
+[00:01:02] specifically for Roblox development. You
+[00:01:04] can do 3D modeling, you can do sound
+[00:01:06] effects, thumbnails, basically anything
+[00:01:09] you want on Roblox. And recently, I've
+[00:01:11] been using Forgegy to make sound effects
+[00:01:13] for my Roblox game, and they actually
+[00:01:15] turned out really, really, really good
+[00:01:17] cuz you wouldn't expect an AI to make
+[00:01:19] good sound effects, but Forgegy can do
+[00:01:21] it all. So make sure you go check it
+[00:01:23] out. Link in the description. All right,
+[00:01:25] Flow, for the people that don't know
+[00:01:27] you, um what do you do?
+[00:01:28] >> So I make games on Roblox, you know.
+[00:01:32] I've been in it for about 8 months, 7
+[00:01:34] months.
+[00:01:35] >> Yep.
+[00:01:35] >> And I've had a couple of successful
+[00:01:38] games. The two most recent of my games
+[00:01:40] both uh surpassed 10k CCU.
+[00:01:43] >> Yeah, do you uh
+[00:01:44] Do you want to tell people the games?
+[00:01:46] >> Yeah, so my first game was um a cleaning
+[00:01:49] style game
+[00:01:51] called Cut All the Grass.
+[00:01:52] >> Yeah.
+[00:01:53] >> And so it was um like it was a
+[00:01:56] monotonous type of game, and that one
+[00:01:58] peaked at around 15,000
+[00:02:00] but it died quickly because
+[00:02:01] >> Mhm.
+[00:02:02] >> you know, one thing about those types of
+[00:02:04] games is they're not very replayable.
+[00:02:06] And I think that taught me a very
+[00:02:07] valuable lesson that like your game, if
+[00:02:10] you want to make it last, you need
+[00:02:11] replayability and you need variability
+[00:02:13] in gameplay.
+[00:02:14] >> Mhm. Mhm.
+[00:02:15] >> Right? And so my second game, it was a
+[00:02:18] ragdoll game and it hit 12k CCU and I
+[00:02:22] think it got around 11 million visits.
+[00:02:24] Unfortunately, well, it was taken down a
+[00:02:27] couple days ago during
+[00:02:29] >> Mhm.
+[00:02:29] >> the ragdoll purge, but I'm talks with
+[00:02:31] support and we're going to get it back
+[00:02:32] up and running soon. My first game I
+[00:02:35] released in June. I hadn't made or
+[00:02:37] worked on other games before the AI era.
+[00:02:40] In fact, I learned scripting um in I
+[00:02:44] think October of 2025. So I learned a
+[00:02:47] little bit of scripting. Then my friend,
+[00:02:49] he hits me up and he's like, yo, I saw
+[00:02:51] this game code like got coded fully with
+[00:02:54] Opus 4.6.
+[00:02:55] Like that's how that's how late that
+[00:02:57] was. It was in like April or something.
+[00:02:59] And he was like, you want to make a
+[00:03:00] game? And so I tapped into that and then
+[00:03:03] so I guess I started like actually
+[00:03:05] making games and actually being locked
+[00:03:06] in in the the AI era. And I think it's
+[00:03:09] very important. It's a very good tool.
+[00:03:10] You need to know how to utilize it
+[00:03:11] correctly.
+[00:03:12] >> Mhm. And a lot of people out there
+[00:03:15] struggle with, you know, finding a good
+[00:03:17] game idea. Is there a strategy or
+[00:03:19] something you look for when it comes to
+[00:03:21] finding a good game idea?
+[00:03:23] >> So personally, I'm going to be honest,
+[00:03:26] like I think of probably 150 to 100 game
+[00:03:29] ideas every single day. Just by living
+[00:03:32] out my daily life, I'll just see
+[00:03:33] something and think about like, oh wait,
+[00:03:36] this could be a game.
+[00:03:37] Most of those ones are horrible. They're
+[00:03:40] abysmal, but every now and then you
+[00:03:42] think of a game idea that could actually
+[00:03:43] work. And I think what I look for in a
+[00:03:45] game idea that could actually work is
+[00:03:47] number one, if I am explaining it to
+[00:03:50] someone, would they be able to
+[00:03:51] understand it in like two sentences?
+[00:03:53] Right? For example, cut all the grass.
+[00:03:55] >> Right.
+[00:03:55] >> Bang. Cut all the grass, right? Ragdoll
+[00:03:58] destruction, you just destroy stuff and
+[00:04:01] you can shoot ragdolls.
+[00:04:02] So it's very easy to understand for both
+[00:04:04] of those games, right?
+[00:04:05] >> Yeah.
+[00:04:06] >> Like if you look at a bunch of other
+[00:04:08] other games, right, like Steel and Egg
+[00:04:09] for example, it's very quick you
+[00:04:11] understand the exact like the core loop
+[00:04:12] of it instantly just from the game name.
+[00:04:15] And I think that idea and that concept
+[00:04:17] that you have in your head if you're
+[00:04:18] able to understand, like, pretty much
+[00:04:20] how the gameplay would kind of be like,
+[00:04:23] or a certain concept for how the
+[00:04:24] gameplay would be like as soon as you
+[00:04:26] have that concept in your head, I think
+[00:04:27] that's probably going to be a banger
+[00:04:29] idea.
+[00:04:29] >> Yeah, yeah, 100%. I always tell people
+[00:04:32] like yes, your game idea might be good,
+[00:04:35] right? Like but you know, you got to be
+[00:04:37] able to be able to understand what the
+[00:04:39] game is about just off the, you know,
+[00:04:41] thumbnail and title alone. That's really
+[00:04:42] important when it comes to making a
+[00:04:44] game, especially on Roblox as well with
+[00:04:46] a lot of kids. Like if you're
+[00:04:48] comfortable telling people, you know how
+[00:04:50] old you are, you know, you just want to
+[00:04:52] throw it out there if you want.
+[00:04:54] >> Yeah. So I'm 17 years old.
+[00:04:56] >> Yeah.
+[00:04:57] >> I started like I was 16, but yeah.
+[00:05:00] >> That's insane by the way. That's that's
+[00:05:02] actually insane. You're 17 years old
+[00:05:05] making all these successful games.
+[00:05:07] And yeah, you're you're definitely, you
+[00:05:09] know, profitable, right? And um
+[00:05:12] >> Oh.
+[00:05:12] >> Yeah, yeah, like 100%. 10k CCU is a lot.
+[00:05:16] It's a lot, okay? But yeah, so if you
+[00:05:20] don't mind sharing like, you know, just
+[00:05:23] like a range of how much you made, we
+[00:05:24] can do like um higher or lower if you
+[00:05:28] want, if you don't want to show like um
+[00:05:31] or tell the complete amount.
+[00:05:33] >> From these past like two months where my
+[00:05:36] games Cut All the Grass was doing well
+[00:05:38] and then Ragdoll Destruction were doing
+[00:05:39] well,
+[00:05:39] >> Mhm.
+[00:05:39] >> I've generated roughly around 50,000
+[00:05:45] USD.
+[00:05:46] >> That is insane. $50,000
+[00:05:50] at 17 years old. And you're still going
+[00:05:52] to school and everything. You're still
+[00:05:54] in like high school and stuff, right?
+[00:05:56] >> Yeah.
+[00:05:57] >> Yeah, that's insane, dude. $50,000,
+[00:06:01] bro. What the hell? Oh yeah, how is um
+[00:06:03] social life at school? Like do people
+[00:06:05] know you make games or like how how how
+[00:06:08] does that work?
+[00:06:08] >> Honestly, I don't really tell too many
+[00:06:10] people I make games just cuz like
+[00:06:11] >> Yeah.
+[00:06:13] >> number one, I don't know, it's just kind
+[00:06:15] of what I do and it's something that I
+[00:06:17] enjoy, right? Like it's not how you
+[00:06:19] would go around school telling everyone
+[00:06:20] you play Roblox, right? Or like you you
+[00:06:22] dabble in Minecraft, right?
+[00:06:23] >> Right.
+[00:06:23] >> But if someone like asks about it or
+[00:06:25] brings it up, I'll like tell them and
+[00:06:26] then, you know, like they ask like if
+[00:06:28] I'm good at it, I'll say like I've been
+[00:06:30] successful in the past, right? And so I
+[00:06:33] don't like try to really talk about it
+[00:06:35] too much. Like I don't try to bring it
+[00:06:36] up. You know what I'm saying?
+[00:06:37] >> Yeah.
+[00:06:38] >> But I'll say one thing, um my I I
+[00:06:42] definitely had to make some social
+[00:06:45] sacrifices for development
+[00:06:47] >> Yeah.
+[00:06:47] >> unfortunately, cuz it is a very time
+[00:06:50] consuming process. So like there's like
+[00:06:53] some parties I couldn't go to, you know,
+[00:06:54] etcetera, right? Like
+[00:06:57] >> Mhm.
+[00:06:57] >> but overall, I think yeah, all those
+[00:07:00] choices were worth it.
+[00:07:01] >> Yeah, I mean like I think a lot of
+[00:07:03] people go through that in high school,
+[00:07:05] especially like um if you're trying to
+[00:07:08] actually lock in and start something,
+[00:07:09] right? You have to sacrifice a lot of
+[00:07:11] things that you can't do. I mean, it
+[00:07:13] it's working out, right? It's working
+[00:07:15] out. Clearly it's working out for you,
+[00:07:16] so that's good. With Roblox development
+[00:07:19] right now, right? It's really, really,
+[00:07:21] really saturated, right?
+[00:07:24] So if somebody were to start Roblox
+[00:07:26] development right now, and you're a solo
+[00:07:28] dev, right?
+[00:07:30] >> Yeah, I'm a solo dev, yeah.
+[00:07:31] >> Yeah, so how if I were to start Roblox
+[00:07:34] development right now, what are some
+[00:07:37] tips you would give me to just start
+[00:07:38] out? You know, even with like AI, which
+[00:07:41] AI to use, stuff like that.
+[00:07:44] >> Okay, this is perfect. So number one,
+[00:07:46] use Claude, just AI to use. Number two,
+[00:07:49] >> Right.
+[00:07:50] >> like a lot of these guys um will be
+[00:07:53] claiming things, but they're just like
+[00:07:55] especially on TikTok, there's a lot of
+[00:07:57] guys talking about like their obsidian
+[00:07:59] vault, this and that. Like obsidian
+[00:08:00] vault is good, but it's not something
+[00:08:02] you need. I I want to make that clear.
+[00:08:04] Like you don't need certain things,
+[00:08:05] right, to get started in game
+[00:08:07] development,
+[00:08:08] Personally, I would recommend Claude as
+[00:08:10] the best thing, but I think anyone can
+[00:08:13] make a game with Claude, right? You
+[00:08:15] know, even I think I saw XQC, a clip of
+[00:08:18] him
+[00:08:19] vibes coding a Roblox game with Claude.
+[00:08:20] >> Oh, hype.
+[00:08:21] >> Yeah.
+[00:08:21] But the difference between the people
+[00:08:24] that like have seen some success are or
+[00:08:29] sorry, is how you execute that, right?
+[00:08:31] And so some lessons that I've learned
+[00:08:33] from my six months of development
+[00:08:35] are number one, you want to create a
+[00:08:39] game with a clear goal in mind, right?
+[00:08:41] Now, what does that mean? For example,
+[00:08:44] my first game, it was a game about
+[00:08:45] running on a keyboard and you get money
+[00:08:47] from it and you can buy upgrades to run
+[00:08:49] on a keyboard more. But like what's the
+[00:08:51] point, you know? Like you should always
+[00:08:52] ask yourself, if you're working on a
+[00:08:53] game, like what's the point? Why why
+[00:08:56] should someone play this? Like you need
+[00:08:58] to ask yourself this because it's very
+[00:08:59] important. If you ignore that question,
+[00:09:01] it's going to just lead you down a a
+[00:09:03] rabbit hole, you know? You could create
+[00:09:05] a great game, but you could just forget
+[00:09:07] that one key detail and everything will
+[00:09:09] fall apart. Number two, I think your
+[00:09:13] game's progression, this follows into
+[00:09:15] the goal, right? Your game's progression
+[00:09:16] must be simple to understand.
+[00:09:18] >> Right.
+[00:09:19] >> And number three,
+[00:09:21] this one's very important in my opinion
+[00:09:23] for your game's longevity is, again,
+[00:09:26] I've said this before, I said that a
+[00:09:27] couple questions ago, but your game
+[00:09:30] needs to have variation in gameplay or
+[00:09:32] else players won't return.
+[00:09:34] >> Mhm.
+[00:09:34] >> If the game feels the same every time I
+[00:09:36] play, why would I come back a month
+[00:09:38] later? D30 and D7 are something that has
+[00:09:41] been valued very, very high in this
+[00:09:42] algorithm right now.
+[00:09:44] And so you need to think about why would
+[00:09:46] the player come back and want to play
+[00:09:47] this game? What about this makes the
+[00:09:50] player's experience more fun or a little
+[00:09:51] bit different, right? For example, like
+[00:09:53] steal a brain rot, right? You log on to
+[00:09:56] steal a brain rot and you know, you're
+[00:09:58] wondering, okay, maybe this guy might
+[00:09:59] have a cool brain rot. Like what if
+[00:10:01] someone joins and they have a a really
+[00:10:02] cool brain rot and I could steal it? Or
+[00:10:05] you're waiting for a brain rot to spawn
+[00:10:07] out of the actual thing. So there's a
+[00:10:08] lot of FOMO going on there and I think
+[00:10:10] that's something that could help the
+[00:10:11] player come back the next day, which
+[00:10:14] adds a little bit of like a boost to
+[00:10:15] gameplay, but also the PVP aspect of
+[00:10:17] Steal a Brain adds variation in
+[00:10:19] gameplay, right?
+[00:10:20] >> Yeah.
+[00:10:20] >> A lot of people try to they get a little
+[00:10:24] bit kind of um with their tutorials,
+[00:10:27] they feel like as if they have to show
+[00:10:28] every single mechanic in the game at
+[00:10:30] once.
+[00:10:30] >> Right.
+[00:10:31] >> But that's not the case, right? Just
+[00:10:33] show the show off the core loop in the
+[00:10:35] tutorial and you can slowly feed wire in
+[00:10:38] features because if a player a player
+[00:10:39] can feel overwhelmed if you show them
+[00:10:41] all the features, as well as they can
+[00:10:43] also um feel as though they've unlocked
+[00:10:47] the whole game within the first 2
+[00:10:48] minutes. And that's uh that was another
+[00:10:50] problem I I struggled with early on.
+[00:10:52] >> Mhm.
+[00:10:52] >> I'd say polish your core loop. Your core
+[00:10:55] loop should be extremely, extremely fun
+[00:10:58] and extremely, extremely satisfying.
+[00:10:59] Focus on that before you focus on any
+[00:11:01] other parts of the game. A lot of people
+[00:11:02] get uh sidetracked with feature creep,
+[00:11:05] like, oh, let me add freaking
+[00:11:06] enchantments. Let me add um, you know,
+[00:11:08] like skeletons. Let me add dungeons,
+[00:11:11] right? Focus on the core loop and the
+[00:11:13] actual fun part of the game before you
+[00:11:15] even think about adding anything else.
+[00:11:16] The core part of your game should be
+[00:11:18] extremely fun.
+[00:11:19] >> Mhm.
+[00:11:19] >> I think that's something that's very
+[00:11:21] important.
+[00:11:21] >> So with this, right, do you think um
+[00:11:24] passion projects are dead? Um like
+[00:11:27] especially with like having a good core
+[00:11:29] loop, right? Obviously, you want to copy
+[00:11:31] a uh system that already works, right?
+[00:11:33] So do you think passion projects are
+[00:11:35] dead in Roblox?
+[00:11:37] >> No, I don't think passion projects are
+[00:11:38] dead in Roblox. I think you can have a
+[00:11:41] passion project and it can do well. I'd
+[00:11:43] say I consider Illegal Soccer to be a
+[00:11:45] passion project.
+[00:11:46] >> Mhm.
+[00:11:46] >> It's a very, very well-made game. Was
+[00:11:48] about a year in development. Most games
+[00:11:50] are take about a month to develop that
+[00:11:52] are on like the front page, right?
+[00:11:53] >> Yeah.
+[00:11:53] >> And Illegal Soccer is, you know, most
+[00:11:56] passion projects, the reason people
+[00:11:58] don't recommend them, especially for a
+[00:12:00] first game, is because they take an
+[00:12:02] immense amount of time to create.
+[00:12:04] And oftentimes players or sorry,
+[00:12:08] creators, they will make the game more
+[00:12:11] so for themselves and start I think one
+[00:12:14] thing is the feature creep. They just
+[00:12:16] start thinking of more things to add and
+[00:12:17] more things to add instead of actually
+[00:12:19] trying to make the core game fun. And so
+[00:12:21] a lot of passion projects quote-unquote
+[00:12:23] will not do well, right? You don't want
+[00:12:26] to be the developer that spent four
+[00:12:27] years making a game and then it flopped.
+[00:12:29] You want to be the developer that made
+[00:12:31] like if you're starting out, you want to
+[00:12:32] be the developer that made 12 different
+[00:12:34] games and maybe one succeeded. And even
+[00:12:37] if 12 different games all flopped, maybe
+[00:12:40] you're smarty, right? [laughter]
+[00:12:42] At least
+[00:12:44] >> Dude.
+[00:12:44] >> at least you learn something from that
+[00:12:46] cuz every as long as you're learn at
+[00:12:48] least one lesson from a flop, it's not a
+[00:12:50] flop.
+[00:12:51] >> Right.
+[00:12:51] >> Cuz you can take that and put it into
+[00:12:53] your next game and consider that.
+[00:12:55] >> And yeah, I really like that actually
+[00:12:57] cuz when I first started Roblox
+[00:12:59] development, right? My first game
+[00:13:00] incremental piece was actually pretty
+[00:13:03] profitable. But you know, I think if I
+[00:13:06] knew what I knew now and I went back,
+[00:13:09] the game would definitely be 10 times
+[00:13:12] better. Like I I've been talking to my
+[00:13:14] partner about this. We were saying like,
+[00:13:16] bro, our stats were insane. Like our
+[00:13:18] average spend per person was like 800
+[00:13:20] Robux, which is really, really high at
+[00:13:23] the time. Like and this was like before
+[00:13:26] the AI wave. This was like um kind of
+[00:13:29] before like, you know, everyone started
+[00:13:31] getting into Roblox development and
+[00:13:33] stuff like that. Yeah. People need to
+[00:13:35] understand, yes, your games will flop,
+[00:13:37] right? Your first games will flop. Um
+[00:13:39] but you you will learn more just by
+[00:13:41] making more games. Your cloud will learn
+[00:13:44] more by making more games, you know?
+[00:13:47] Same thing with Obsidian Vault. You will
+[00:13:48] have more in your vault if you just make
+[00:13:50] more games. You will have more assets
+[00:13:52] that you can reuse for other games as
+[00:13:54] well, right? How how's your thinking
+[00:13:56] process when it comes to publishing a
+[00:13:58] game? Like what do you do after you
+[00:13:59] publish a game? How do you know like oh
+[00:14:02] this game will um do well or how do you
+[00:14:05] know like this game will um potentially
+[00:14:08] blow up, right? What are some signs you
+[00:14:10] you see when a when you publish a game?
+[00:14:12] >> Well, I'd say if I think a game's
+[00:14:15] probably potentially going to blow up is
+[00:14:17] like 70th percentile to 90th percentile
+[00:14:20] stats on ads is usually a good sign.
+[00:14:23] Like your main stats, like retention,
+[00:14:25] playtime, those those type of stats
+[00:14:27] right there, the monetization stats,
+[00:14:29] they actually don't really contribute
+[00:14:31] that much to your game in the algorithm
+[00:14:32] in the beginning.
+[00:14:33] Later on, it will, but in the beginning,
+[00:14:35] they don't matter that much. So I would
+[00:14:38] really value your playtime, your
+[00:14:40] retention, and your playthrough rate as
+[00:14:42] well as your first play bounce rate.
+[00:14:43] Those are probably the most important
+[00:14:45] stats in the beginning of your game. And
+[00:14:48] then day seven retention and day 30
+[00:14:50] retention later on. But I would say when
+[00:14:52] I first publish a game, when I first
+[00:14:53] release a game, instantly I'm looking at
+[00:14:56] my funnels.
+[00:14:57] I'm seeing the conversion rates. I'm
+[00:14:59] seeing where players are dropping off.
+[00:15:00] I'm seeing what's going on there. I'm
+[00:15:02] seeing the I'm looking at the average
+[00:15:03] session time as soon as I can. I'm
+[00:15:05] seeing exactly what I can do to make
+[00:15:08] this longer and fix this.
+[00:15:10] I think my Ragdoll Destruction game,
+[00:15:11] actually, I released it um and I was
+[00:15:15] seeing the average session time was
+[00:15:16] about like it was very low. It was about
+[00:15:19] >> Yeah.
+[00:15:20] >> 4 minutes or so or it was very bad. And
+[00:15:23] I was looking at it and I was trying to
+[00:15:25] understand why it was so bad. And then I
+[00:15:28] had some friends give me some feedback
+[00:15:30] on the game and that helped a lot.
+[00:15:31] And then I also played some of my
+[00:15:33] competitors.
+[00:15:34] >> Right.
+[00:15:34] >> For about 2 hours of just getting
+[00:15:36] feedback and looking at my competitors,
+[00:15:38] I had about 40 different a list of 40
+[00:15:40] different changes I had to make.
+[00:15:42] >> Mhm.
+[00:15:42] >> So I made every single change and the
+[00:15:45] game 5 days later hit 10k CCU, right? I
+[00:15:48] think a lot of people when they release
+[00:15:50] their first game, they think, okay, I'm
+[00:15:51] done. But you're not done. This is the
+[00:15:54] most important time. You release your
+[00:15:55] game and you need to see what's going on
+[00:15:57] cuz this is the most transformative time
+[00:15:59] for your game, in my opinion. Like the
+[00:16:01] beginning part.
+[00:16:02] >> Yeah.
+[00:16:02] >> You didn't know Rivals started out as a
+[00:16:05] a zombie shooter, right? And they made a
+[00:16:08] bunch of changes and then, you know, now
+[00:16:10] it's Rivals. 200k CCU, 20 billion
+[00:16:12] visits, making $200 million a year. So
+[00:16:16] just because your game comes out and has
+[00:16:18] bad stats, it doesn't mean it has to
+[00:16:20] stay that way.
+[00:16:21] >> And like especially for me, this is
+[00:16:23] honestly um a personal problem I have is
+[00:16:28] that, you know, when I release my games,
+[00:16:30] the average session time is really low,
+[00:16:33] right? So, would you recommend um
+[00:16:35] testing the game with other people
+[00:16:37] instead of yourself? Cuz I know, you
+[00:16:39] know, when I test my games, I think, oh,
+[00:16:41] this is good, but in reality, it's not
+[00:16:43] good, right? Cuz when you're playing
+[00:16:45] your own game, you have a different
+[00:16:47] mindset to um a player that hasn't
+[00:16:50] played your game before, that doesn't
+[00:16:51] understand your game, right? So, would
+[00:16:54] you recommend players to um, you know,
+[00:16:57] find testers and stuff like that before
+[00:16:59] they launch their game?
+[00:17:00] >> I would always recommend having other
+[00:17:03] people play your game.
+[00:17:03] >> Mhm.
+[00:17:05] >> Um give feedback on what you think what
+[00:17:07] they think is right or wrong. You don't
+[00:17:08] have to listen to every piece of
+[00:17:10] feedback they give you because some of
+[00:17:11] it can just be bad, right? Like some of
+[00:17:13] them aren't really developers or some of
+[00:17:14] them aren't very good at what they do.
+[00:17:16] But you can see by watching them play
+[00:17:20] test what they do in your game and you
+[00:17:21] can see the intent
+[00:17:23] of where they move and let's say you
+[00:17:26] have something on the screen on the on
+[00:17:28] the right. Like maybe you have um a way
+[00:17:30] for them to unlock new things, right?
+[00:17:32] >> Mhm.
+[00:17:33] >> And maybe it's small so they don't see
+[00:17:34] it and they don't notice it and they
+[00:17:35] feel like as if they got soft locked in
+[00:17:36] the game instantly. That's one massive
+[00:17:39] change for your game that's going to
+[00:17:41] save you a lot of probably a decent
+[00:17:42] amount of money and a decent amount of
+[00:17:43] time.
+[00:17:44] Also, I would like to comment on one
+[00:17:46] thing.
+[00:17:47] >> Yeah.
+[00:17:47] >> Just because your session time is bad
+[00:17:50] doesn't mean that that's like a a bad
+[00:17:53] thing for your game because of the way
+[00:17:54] Roblox counts average play time, which
+[00:17:56] is just like how many times you play the
+[00:18:00] game in the day. So, a session is just I
+[00:18:02] join the game, I play for like 10
+[00:18:05] minutes, then I leave. That's 10 minutes
+[00:18:06] session time. But let's say my session
+[00:18:08] time's like 5 minutes, but the player
+[00:18:10] joins back five times a day. Now, that's
+[00:18:13] probably in the 90th percentile of games
+[00:18:15] for players joining back five times a
+[00:18:16] day.
+[00:18:17] >> Right.
+[00:18:18] >> But I digress because that's how average
+[00:18:20] play time is counted. So, can have a 5
+[00:18:22] minute session time, but you can have a
+[00:18:23] 25 like minute uh average play time. You
+[00:18:27] know what I mean?
+[00:18:27] >> Yeah. And I talked to you yesterday,
+[00:18:30] which is um people don't know this, but
+[00:18:33] you said you spectate your players and
+[00:18:36] see what they do around the game, right?
+[00:18:39] Is that a way to see like how players
+[00:18:42] act inside your game? Like when they
+[00:18:43] leave, what they do and stuff? Is do you
+[00:18:45] study players when you uh launch your
+[00:18:48] game?
+[00:18:48] >> Yeah, I'll study players for a bit, for
+[00:18:50] sure. I think it's very good to see if
+[00:18:53] players are kind of um, you know, a lot
+[00:18:55] of people like to call ads players bots.
+[00:18:57] And you know, in respective purposes,
+[00:18:59] they kind of act like it, but they're
+[00:19:01] really just kind of just, you know, like
+[00:19:03] kids, right?
+[00:19:04] And so you want to be able to have your
+[00:19:05] players know what to do like and you
+[00:19:08] know, sometimes players will like be
+[00:19:10] stuck and then they'll just leave
+[00:19:11] instantly, right?
+[00:19:12] So, I think watching your players is
+[00:19:15] very valuable because you can see the
+[00:19:17] types of things on where they go wrong.
+[00:19:19] And I think it also helps with funnels.
+[00:19:21] Funnels are even more important because
+[00:19:23] it gives you a much it gives you a game
+[00:19:25] wide view of every single user that has
+[00:19:28] ever entered your game, depending on how
+[00:19:30] you set it up, but
+[00:19:30] >> Right.
+[00:19:31] >> every single user that has ever entered
+[00:19:32] your game and you can see what goes
+[00:19:35] wrong for a majority of users and why,
+[00:19:37] or you figure out the why. And I think
+[00:19:39] honestly, that's a very fun part of game
+[00:19:40] development, figuring out the why this
+[00:19:42] happens. It hurts in the moment, but
+[00:19:44] once you get that solution, it's like
+[00:19:45] it's very, very satisfying.
+[00:19:47] >> This like these two games that you made
+[00:19:50] was not your first two games and they
+[00:19:52] didn't just [ __ ] blow up. You have
+[00:19:53] made multiple games in the past and do
+[00:19:56] you want to like talk through that
+[00:19:58] experience like like why this game
+[00:20:00] didn't work, you know?
+[00:20:01] >> I would love to talk about that
+[00:20:02] actually, because I think that's a very
+[00:20:04] important part of game development
+[00:20:05] >> Yeah.
+[00:20:06] >> is failing. My first game, I spent the
+[00:20:08] most amount of time on it I spent on any
+[00:20:10] other game.
+[00:20:11] I spent about like 2 months just working
+[00:20:13] on it, right? Literally just dedicating
+[00:20:15] it. That's what I would do. I would
+[00:20:17] dedicate like after school, that's just
+[00:20:19] what I would work on. And it flopped. It
+[00:20:22] had 4 minutes play time. were tight one
+[00:20:25] was like 0.2. It was horrible. My stats
+[00:20:28] were abysmal, right? And I was I was
+[00:20:31] like distraught, you know? It hurt.
+[00:20:33] >> Mhm.
+[00:20:33] >> And obviously it does cuz I felt as
+[00:20:35] though my effort was all for nothing.
+[00:20:37] Then uh a few days pass and you look at
+[00:20:39] it from a more objective lens and you
+[00:20:41] think, okay, but why did this flop? Why
+[00:20:43] is this game doing good, but why is my
+[00:20:44] game not doing good?
+[00:20:46] >> Yeah.
+[00:20:46] >> Right? And so I think I already
+[00:20:47] explained these kind of lessons that I
+[00:20:49] learned, a lot of them.
+[00:20:51] >> Mhm.
+[00:20:51] >> But number one, my first game, it was I
+[00:20:54] lacked a clear goal, right?
+[00:20:55] >> Mhm.
+[00:20:56] >> And I think that's that was a very key
+[00:20:59] aspect to why my game failed, as well as
+[00:21:01] the fact that it just wasn't very fun.
+[00:21:03] >> Mhm.
+[00:21:04] >> Like if you're making a game, my
+[00:21:06] philosophy is that if you're making a
+[00:21:07] game, you should also at least enjoy
+[00:21:09] playing it. If you don't enjoy playing
+[00:21:11] it, how can you expect anyone else to
+[00:21:12] enjoy playing your game? Again, so a lot
+[00:21:14] of the things on my first I had three
+[00:21:17] failed games. I had a incremental, then
+[00:21:19] I had a round based game,
+[00:21:21] >> Mhm.
+[00:21:21] >> and then I had a tycoon.
+[00:21:23] >> Yeah.
+[00:21:23] >> Now, what I'll tell you is that I think
+[00:21:26] the question a lot of new developers ask
+[00:21:28] this. I think the question, do you think
+[00:21:30] this has potential? Means absolutely
+[00:21:32] nothing.
+[00:21:33] >> Right. Mhm.
+[00:21:33] >> I had Leif, the creator of Slime RNG,
+[00:21:36] right? He was he play tested my game. He
+[00:21:39] was he said this game is great. He said,
+[00:21:41] I think this game's going to blow up. He
+[00:21:42] said, honestly, everything about this
+[00:21:43] game is good. The only critique he had
+[00:21:45] was just that I had an ability and it
+[00:21:47] was called gambler and he told me to
+[00:21:49] change the name of it, right? And that
+[00:21:51] game flopped. 4 minutes average play
+[00:21:53] time, right?
+[00:21:53] >> Yeah.
+[00:21:54] >> So I think you should take like you
+[00:21:57] should really look at the criticism of
+[00:21:59] your game. People that say good things
+[00:22:01] about your game are good, but you should
+[00:22:02] really hyper focus on those criticisms
+[00:22:04] and see if they're validated or not and
+[00:22:07] see if you feel that. Especially if you
+[00:22:09] get multiple of those.
+[00:22:10] >> Yeah.
+[00:22:11] >> I think it's very good to focus on that,
+[00:22:12] right? You can like, for example, if a
+[00:22:14] big dev plays your game and they're
+[00:22:15] like, yo, I find this fun. And then you
+[00:22:17] know, you get a lot of critiques about
+[00:22:18] something, but you think in your head,
+[00:22:20] oh, this guy played it, so, you know, it
+[00:22:22] doesn't even matter. Like these guys
+[00:22:24] don't even know what they're talking
+[00:22:25] >> Yeah.
+[00:22:26] >> You should still listen to them, right?
+[00:22:27] >> Mhm.
+[00:22:28] >> And I think again, you should really
+[00:22:30] polish your core loop, make sure
+[00:22:31] everything's fun, and you should make
+[00:22:33] sure everything's optimized. Your game
+[00:22:34] should always be optimized. Yeah.
+[00:22:36] >> Uh-huh.
+[00:22:36] >> That was a problem I had with my second
+[00:22:38] game.
+[00:22:38] >> Yeah, and when having failed games, what
+[00:22:42] motivates you to make more games? Is it
+[00:22:45] fear of missing out, you know, like
+[00:22:47] FOMO? Or like, you know, just you just
+[00:22:50] enjoy Roblox development? Or is it just
+[00:22:53] like, oh, my next game can blow up. It
+[00:22:55] can make this amount of money, so I got
+[00:22:57] to keep making games. Like what makes
+[00:22:59] you have this passion for Roblox
+[00:23:01] development?
+[00:23:02] >> I'll say that the money is not the main
+[00:23:04] motivator.
+[00:23:05] >> Yeah.
+[00:23:05] >> It's the reason I am dedicating so much
+[00:23:07] time to this because it gives me a valid
+[00:23:09] reason to.
+[00:23:10] >> Mhm.
+[00:23:11] >> But I put this much time in because I
+[00:23:13] enjoy it. And I think when my first game
+[00:23:16] flopped, it was more so the sunk cost
+[00:23:19] fallacy because I had made a lot of
+[00:23:21] sacrifices to work on that game.
+[00:23:23] And I was like, if I stop now, this will
+[00:23:25] all be for nothing. And a lot of times,
+[00:23:27] I mean, it's called a fallacy for a
+[00:23:28] reason because a lot of times, you know,
+[00:23:30] it doesn't do you well. But in my head,
+[00:23:33] I was like, I can't stop now. I have to
+[00:23:34] keep making stuff or else I feel as
+[00:23:37] though my effort will be wasted, my time
+[00:23:38] was wasted. And it was all for nothing,
+[00:23:40] right? And so then I go onto my second
+[00:23:42] game and it flops as well. And then I'm
+[00:23:44] like, okay, I have a better mindset
+[00:23:47] about it because now I kind of see like
+[00:23:49] I'm learning, I'm picking up on things,
+[00:23:50] you know? Like that game was better than
+[00:23:52] my last one. And I think even if your
+[00:23:54] games flop, even if you have multiple
+[00:23:56] games that flop, as long as your games
+[00:23:58] are always improving upon each other, I
+[00:24:00] don't think I don't think it matters. As
+[00:24:02] long as you're always getting better,
+[00:24:03] you're going to get players, right? And
+[00:24:05] I think one thing that is really, really
+[00:24:07] nice that I really enjoy about being a
+[00:24:09] developer
+[00:24:10] >> Yeah.
+[00:24:10] >> and being decently successful at it is
+[00:24:13] getting players that play your game and
+[00:24:14] they actually enjoy it. Like this is how
+[00:24:16] they choose to spend their afternoon.
+[00:24:17] >> Yeah. Mhm.
+[00:24:18] >> You know, playing something that I
+[00:24:19] created. I think that's a very
+[00:24:21] heartwarming feeling and
+[00:24:23] >> Yeah.
+[00:24:24] >> it's one of the main reasons that I like
+[00:24:26] to create games.
+[00:24:27] >> Mhm. And I think that's
+[00:24:28] >> main problems people have is right now
+[00:24:30] they see like, you know, Roblox is
+[00:24:32] paying developers billions of dollars
+[00:24:34] every year. So they're trying to get
+[00:24:36] into it for the money, right? But they
+[00:24:38] don't they don't actually enjoy, you
+[00:24:40] know, Roblox development and honestly
+[00:24:42] think, you know, if you don't enjoy what
+[00:24:44] you're doing, you're not really going to
+[00:24:46] succeed in it. Just because like, yeah,
+[00:24:48] it makes money and stuff, it's a good
+[00:24:50] motivator. Money is is a very good
+[00:24:53] motivator, but it's just, you know,
+[00:24:55] passion as well is really good. You
+[00:24:57] know, I grew up on Roblox, so um
+[00:24:59] creating games that people want to play
+[00:25:02] makes me, you know, feel good about
+[00:25:04] myself cuz I used to be a kid playing
+[00:25:07] other people's games, right? But now I
+[00:25:09] can create games that other people will
+[00:25:11] play and actually enjoy. So I think
+[00:25:14] that's a really important detail when it
+[00:25:17] comes to Roblox development is to enjoy
+[00:25:20] it and make money from it, right?
+[00:25:22] >> I think um one thing that you touched on
+[00:25:24] was about the earnings is that I'd like
+[00:25:27] to say it's heavily, heavily skewed
+[00:25:28] towards the top.
+[00:25:29] >> Mhm.
+[00:25:30] >> You see um I think it was like top
+[00:25:32] $1,000 top 1,000 developers are making
+[00:25:35] 380 grand a year. Not even a top um 500
+[00:25:39] developer. Like top 500 threshold, like
+[00:25:42] a number 500 developer isn't making 380k
+[00:25:45] a year.
+[00:25:46] >> Yeah.
+[00:25:47] >> Right? So it's skewed very, very heavily
+[00:25:49] towards the top.
+[00:25:50] >> Mhm.
+[00:25:50] >> And I think a lot of people get into
+[00:25:52] this not thinking that and thinking just
+[00:25:54] making games just for the money. And you
+[00:25:56] know, sure, you could you could be
+[00:25:57] successful making a game just only in it
+[00:25:59] for the money, right? There's some
+[00:26:01] people that have, but I'll say if you
+[00:26:03] actually enjoy it, your chances are
+[00:26:05] much, much higher, you know?
+[00:26:06] >> Mhm. And I feel like a lot of people aim
+[00:26:09] for like the top of the top when they
+[00:26:11] first start out on Roblox. Like, you
+[00:26:13] know, obviously you see a lot of people
+[00:26:14] copying the top games like stealing
+[00:26:16] eggs, stealing brain rot, um throw food
+[00:26:19] for animal. And you know, they're
+[00:26:21] targeting literally the top game on
+[00:26:23] Roblox. They're trying to, you know,
+[00:26:25] have [ __ ] 200k CCU, right? Do you
+[00:26:29] think that's a good goal to have you
+[00:26:31] first start out? Or should you start off
+[00:26:34] fresh and, you know, climb the ladder?
+[00:26:36] >> It depends on what you want to do and
+[00:26:38] what you want to create, right?
+[00:26:40] You can create a slop game, right? A
+[00:26:42] game that's inspired by stealing and you
+[00:26:44] add a little twist to it.
+[00:26:45] >> Mhm. Yeah.
+[00:26:46] >> I think that's fine. I think that's a
+[00:26:47] fine goal. I don't think there's
+[00:26:48] anything really wrong with it. You know,
+[00:26:50] some people, a lot of people in the
+[00:26:51] Roblox community, especially like older
+[00:26:52] users, really hate it because they don't
+[00:26:54] like those types of games. They don't
+[00:26:55] enjoy playing it, but
+[00:26:57] >> Yeah.
+[00:26:57] >> I really don't think there's anything
+[00:26:58] wrong with having a goal like that.
+[00:27:00] Obviously, if you want to aim to polish
+[00:27:03] your games, for sure. And I think a lot
+[00:27:05] of people will A lot of people like
+[00:27:08] older audiences and probably more
+[00:27:10] developers would probably like your
+[00:27:12] games a bit more, but I don't think it
+[00:27:14] necessarily matters as much. You've seen
+[00:27:15] I've seen many
+[00:27:18] very unpolished games reach the front
+[00:27:20] page.
+[00:27:21] >> Okay. Um, yeah, that's basically all I
+[00:27:23] had. Last thing though, what do you
+[00:27:26] where do you see Roblox development in 5
+[00:27:28] years? Like, do you think it's going to
+[00:27:30] be completely just, you know, RNG games
+[00:27:34] with gambling systems that, you know,
+[00:27:37] make money?
+[00:27:38] Or like how do you how do you think of
+[00:27:40] Roblox in 5 years?
+[00:27:41] >> That's a very, very hard question
+[00:27:43] because [laughter]
+[00:27:44] I think Roblox is going to scale heavily
+[00:27:48] with AI and the usage like of AI and how
+[00:27:52] it becomes. I think Roblox in 5 years
+[00:27:54] will probably shift. I think it's really
+[00:27:57] just kind of like a wait and see game
+[00:27:59] here.
+[00:28:00] >> Yeah.
+[00:28:00] >> You know, there's um Roblox as a
+[00:28:02] platform from 2020 to now has changed so
+[00:28:04] much already. And from 2015 to 2020, it
+[00:28:06] was massive, right?
+[00:28:08] >> Yeah.
+[00:28:08] >> So I can only imagine like the changes
+[00:28:10] there. And also the I feel as though
+[00:28:12] probably the quality of games is going
+[00:28:14] to increase. Many most slop games, a lot
+[00:28:16] of them are actually somewhat high
+[00:28:18] quality, especially compared to the
+[00:28:20] >> Yeah.
+[00:28:20] >> simulator games, which I would consider
+[00:28:22] 2020 slop.
+[00:28:23] >> And a lot of people like to, you know,
+[00:28:24] throw out the term AI slop, AI slop,
+[00:28:26] but, you know, the top games are top
+[00:28:28] games for a reason, right? They're
+[00:28:30] they're well made. You you
+[00:28:32] they studied how to make a good
+[00:28:34] onboarding, right? They understand how
+[00:28:36] to make players stay. And I think that's
+[00:28:38] really important. Um just because it
+[00:28:40] looks bad to you, right? Doesn't mean
+[00:28:42] it's a bad game because you play games
+[00:28:45] that you like and there's kids on Roblox
+[00:28:47] as well that might like these games and
+[00:28:49] majority of Roblox is mostly kids. So
+[00:28:52] when you say AI slop, you know, it
+[00:28:54] doesn't really make any sense because
+[00:28:57] there are players out there that enjoy
+[00:28:59] these type of games out there, right?
+[00:29:00] And uh yeah, anything else you want to
+[00:29:02] say to people out there? Um Roblox
+[00:29:05] developers, any like message you want to
+[00:29:08] send out?
+[00:29:08] >> I think one thing if you want to take
+[00:29:11] away from this this video is that every
+[00:29:13] single like failure is just another
+[00:29:15] lesson and it's just another reason to
+[00:29:16] keep going.
+[00:29:17] >> Mhm. All right. Thank you. Thank you,
+[00:29:20] Flo. Appreciate it.
+[00:29:23] >> Yeah, no problem.

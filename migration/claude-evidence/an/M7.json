@@ -1,0 +1,890 @@
+{
+ "date": "2026-12-07",
+ "keywords": {
+  "filipino horror": {
+   "roblox": {
+    "found": 40,
+    "strong": 0,
+    "young_strong": 0,
+    "verdict": "пусто",
+    "direct": [],
+    "other": [
+     {
+      "name": "Horror Stories [The Hob]",
+      "universe": 10774954920,
+      "place": 122110802796804,
+      "playing": 44808,
+      "votes": 167091,
+      "like": 97,
+      "age_d": 31,
+      "visits": 26648682,
+      "url": "https://www.roblox.com/games/122110802796804",
+      "fake": false
+     },
+     {
+      "name": "🌎 In This World",
+      "universe": 10774725421,
+      "place": 98272441761103,
+      "playing": 13861,
+      "votes": 100957,
+      "like": 86,
+      "age_d": 33,
+      "visits": 30423860,
+      "url": "https://www.roblox.com/games/98272441761103",
+      "fake": false
+     },
+     {
+      "name": "Fake Sick!",
+      "universe": 10773741519,
+      "place": 116365602177114,
+      "playing": 7787,
+      "votes": 14555,
+      "like": 89,
+      "age_d": 38,
+      "visits": 31149062,
+      "url": "https://www.roblox.com/games/116365602177114",
+      "fake": false
+     }
+    ],
+    "top": []
+   },
+   "steam": {
+    "found": 17,
+    "strong": 0,
+    "strong_recent": 0,
+    "upcoming": 9,
+    "verdict": "пусто",
+    "top": [
+     {
+      "name": "Sabado",
+      "reviews": 266,
+      "positive": 88,
+      "release": "Nov 2, 2026",
+      "released": true,
+      "recent": true,
+      "url": "https://store.steampowered.com/app/4986750/"
+     },
+     {
+      "name": "Good Knight - One-Button Bullet-Hell",
+      "reviews": 59,
+      "positive": 94,
+      "release": "Sep 17, 2021",
+      "released": true,
+      "recent": false,
+      "url": "https://store.steampowered.com/app/1281400/"
+     },
+     {
+      "name": "Taguan",
+      "reviews": 46,
+      "positive": 97,
+      "release": "Dec 24, 2025",
+      "released": true,
+      "recent": true,
+      "url": "https://store.steampowered.com/app/4186430/"
+     },
+     {
+      "name": "ESKINITA",
+      "reviews": 32,
+      "positive": 87,
+      "release": "Jun 28, 2026",
+      "released": true,
+      "recent": true,
+      "url": "https://store.steampowered.com/app/4840880/"
+     },
+     {
+      "name": "Sabado Demo",
+      "reviews": 23,
+      "positive": 86,
+      "release": "Oct 20, 2026",
+      "released": true,
+      "recent": true,
+      "url": "https://store.steampowered.com/app/5157790/"
+     },
+     {
+      "name": "The Dreaded Hut",
+      "reviews": 19,
+      "positive": 94,
+      "release": "Jan 30, 2026",
+      "released": true,
+      "recent": true,
+      "url": "https://store.steampowered.com/app/4044950/"
+     },
+     {
+      "name": "Lola Maria",
+      "reviews": 15,
+      "positive": 73,
+      "release": "Oct 11, 2025",
+      "released": true,
+      "recent": true,
+      "url": "https://store.steampowered.com/app/4042190/"
+     },
+     {
+      "name": "BAKA TAO",
+      "reviews": 0,
+      "positive": null,
+      "release": "2027",
+      "released": false,
+      "recent": false,
+      "url": "https://store.steampowered.com/app/5123340/"
+     }
+    ]
+   },
+   "crazygames": {
+    "found": 59,
+    "matching": 0,
+    "strong": 0,
+    "verdict": "пусто",
+    "top": [
+     {
+      "name": "Horror Tale",
+      "rating": 9.1,
+      "votes": 219673,
+      "mobile": true,
+      "url": "https://www.crazygames.com/game/horror-tale-kidnapper",
+      "match": false
+     },
+     {
+      "name": "Horror Tale 2: Samantha",
+      "rating": 9,
+      "votes": 76107,
+      "mobile": true,
+      "url": "https://www.crazygames.com/game/horror-tale-2-samantha",
+      "match": false
+     },
+     {
+      "name": "Horror Tale 3: The Witch",
+      "rating": 9.1,
+      "votes": 61171,
+      "mobile": true,
+      "url": "https://www.crazygames.com/game/horror-tale-3-the-witch",
+      "match": false
+     },
+     {
+      "name": "Death Attraction: Horror Game",
+      "rating": 9,
+      "votes": 44080,
+      "mobile": false,
+      "url": "https://www.crazygames.com/game/death-attraction-horror-game",
+      "match": false
+     },
+     {
+      "name": "Kuzbass Horror",
+      "rating": 9,
+      "votes": 41871,
+      "mobile": false,
+      "url": "https://www.crazygames.com/game/kuzbass-horror",
+      "match": false
+     },
+     {
+      "name": "Scary Horror Escape Room",
+      "rating": 8.3,
+      "votes": 23939,
+      "mobile": true,
+      "url": "https://www.crazygames.com/game/scary-horror-escape-room-games",
+      "match": false
+     },
+     {
+      "name": "Resident Zombies: Horror Shooter",
+      "rating": 9.5,
+      "votes": 19581,
+      "mobile": false,
+      "url": "https://www.crazygames.com/game/resident-zombies---horror-shooter",
+      "match": false
+     },
+     {
+      "name": "Horror Clown - Scary Ghost",
+      "rating": 8.7,
+      "votes": 10692,
+      "mobile": true,
+      "url": "https://www.crazygames.com/game/horror-clown--scary-ghost",
+      "match": false
+     }
+    ]
+   },
+   "playgama": {
+    "found": 0,
+    "verdict": "пусто",
+    "top": []
+   }
+  },
+  "aswang": {
+   "roblox": {
+    "found": 40,
+    "strong": 0,
+    "young_strong": 0,
+    "verdict": "пусто",
+    "direct": [
+     {
+      "name": "Escape Aswang Obby",
+      "universe": 4717925799,
+      "place": 13578808776,
+      "playing": 49,
+      "votes": 5211,
+      "like": 43,
+      "age_d": 1289,
+      "visits": 17419390,
+      "url": "https://www.roblox.com/games/13578808776",
+      "fake": false
+     }
+    ],
+    "other": [
+     {
+      "name": "[🧱 PLASTER] Fatal Baboons",
+      "universe": 10733617110,
+      "place": 93660722909304,
+      "playing": 14347,
+      "votes": 55254,
+      "like": 86,
+      "age_d": 112,
+      "visits": 94401681,
+      "url": "https://www.roblox.com/games/93660722909304",
+      "fake": false
+     },
+     {
+      "name": "[UPD] Lethal Ape Experience",
+      "universe": 8178086002,
+      "place": 117713779364528,
+      "playing": 12898,
+      "votes": 157954,
+      "like": 93,
+      "age_d": 509,
+      "visits": 227085957,
+      "url": "https://www.roblox.com/games/117713779364528",
+      "fake": false
+     },
+     {
+      "name": "[SCP-096] MM2 of The Monsters",
+      "universe": 10764208570,
+      "place": 100860415498291,
+      "playing": 12327,
+      "votes": 41206,
+      "like": 87,
+      "age_d": 101,
+      "visits": 75754039,
+      "url": "https://www.roblox.com/games/100860415498291",
+      "fake": false
+     },
+     {
+      "name": "🚨BARRY'S PRISON RUN! (OBBY)",
+      "universe": 3310460039,
+      "place": 8712817601,
+      "playing": 9541,
+      "votes": 683282,
+      "like": 61,
+      "age_d": 1769,
+      "visits": 4837202237,
+      "url": "https://www.roblox.com/games/8712817601",
+      "fake": false
+     },
+     {
+      "name": "DONT SPLASH",
+      "universe": 10771421858,
+      "place": 119958473240233,
+      "playing": 8508,
+      "votes": 209350,
+      "like": 85,
+      "age_d": 51,
+      "visits": 404598986,
+      "url": "https://www.roblox.com/games/119958473240233",
+      "fake": false
+     },
+     {
+      "name": "Fatal Apes",
+      "universe": 5283219861,
+      "place": 15318113891,
+      "playing": 6499,
+      "votes": 108714,
+      "like": 88,
+      "age_d": 1123,
+      "visits": 451968449,
+      "url": "https://www.roblox.com/games/15318113891",
+      "fake": false
+     },
+     {
+      "name": "Escape Running Head",
+      "universe": 2274830359,
+      "place": 6205205961,
+      "playing": 5071,
+      "votes": 424184,
+      "like": 75,
+      "age_d": 2160,
+      "visits": 3091535088,
+      "url": "https://www.roblox.com/games/6205205961",
+      "fake": false
+     }
+    ],
+    "top": [
+     {
+      "name": "Escape Aswang Obby",
+      "universe": 4717925799,
+      "place": 13578808776,
+      "playing": 49,
+      "votes": 5211,
+      "like": 43,
+      "age_d": 1289,
+      "visits": 17419390,
+      "url": "https://www.roblox.com/games/13578808776",
+      "fake": false
+     }
+    ]
+   },
+   "steam": {
+    "found": 8,
+    "strong": 0,
+    "strong_recent": 0,
+    "upcoming": 3,
+    "verdict": "пусто",
+    "top": [
+     {
+      "name": "Rayadillo",
+      "reviews": 28,
+      "positive": 85,
+      "release": "Feb 27, 2026",
+      "released": true,
+      "recent": true,
+      "url": "https://store.steampowered.com/app/2923970/"
+     },
+     {
+      "name": "ASWANG HUNTER",
+      "reviews": 0,
+      "positive": null,
+      "release": "To be announced",
+      "released": false,
+      "recent": false,
+      "url": "https://store.steampowered.com/app/4692760/"
+     },
+     {
+      "name": "Aswang Detective: The Case of New York Soundtrack",
+      "reviews": 0,
+      "positive": null,
+      "release": "Nov 9, 2022",
+      "released": true,
+      "recent": false,
+      "url": "https://store.steampowered.com/app/2197300/"
+     },
+     {
+      "name": "Aswang Detective: The Case of New York",
+      "reviews": 0,
+      "positive": null,
+      "release": "Nov 9, 2022",
+      "released": true,
+      "recent": false,
+      "url": "https://store.steampowered.com/app/2197170/"
+     },
+     {
+      "name": "Tales of the Aswang VR",
+      "reviews": 0,
+      "positive": null,
+      "release": "Coming soon",
+      "released": false,
+      "recent": false,
+      "url": "https://store.steampowered.com/app/969180/"
+     },
+     {
+      "name": "Aswang Detective: The Case of New York Demo",
+      "reviews": 0,
+      "positive": null,
+      "release": "Oct 26, 2022",
+      "released": true,
+      "recent": false,
+      "url": "https://store.steampowered.com/app/2197170/"
+     },
+     {
+      "name": "ASWANG HUNTER Demo",
+      "reviews": 0,
+      "positive": null,
+      "release": "Oct 20, 2026",
+      "released": true,
+      "recent": true,
+      "url": "https://store.steampowered.com/app/4791190/"
+     },
+     {
+      "name": "Ulimek",
+      "reviews": 0,
+      "positive": null,
+      "release": "To be announced",
+      "released": false,
+      "recent": false,
+      "url": "https://store.steampowered.com/app/2723960/"
+     }
+    ]
+   },
+   "crazygames": {
+    "found": 0,
+    "matching": 0,
+    "strong": 0,
+    "verdict": "пусто",
+    "top": []
+   },
+   "playgama": {
+    "found": 0,
+    "verdict": "пусто",
+    "top": []
+   }
+  },
+  "horror island": {
+   "roblox": {
+    "found": 40,
+    "strong": 0,
+    "young_strong": 0,
+    "verdict": "пусто",
+    "direct": [],
+    "other": [
+     {
+      "name": "99 Nights in the Forest 🔦",
+      "universe": 7326934954,
+      "place": 79546208627805,
+      "playing": 124876,
+      "votes": 6224629,
+      "like": 91,
+      "age_d": 643,
+      "visits": 30862647542,
+      "url": "https://www.roblox.com/games/79546208627805",
+      "fake": false
+     },
+     {
+      "name": "Horror Stories [The Hob]",
+      "universe": 10774954920,
+      "place": 122110802796804,
+      "playing": 44605,
+      "votes": 167118,
+      "like": 97,
+      "age_d": 31,
+      "visits": 26660131,
+      "url": "https://www.roblox.com/games/122110802796804",
+      "fake": false
+     },
+     {
+      "name": "Stay the Night",
+      "universe": 10771533429,
+      "place": 93349291960708,
+      "playing": 20931,
+      "votes": 72904,
+      "like": 96,
+      "age_d": 51,
+      "visits": 31884104,
+      "url": "https://www.roblox.com/games/93349291960708",
+      "fake": false
+     },
+     {
+      "name": "[🧱 PLASTER] Fatal Baboons",
+      "universe": 10733617110,
+      "place": 93660722909304,
+      "playing": 14347,
+      "votes": 55254,
+      "like": 86,
+      "age_d": 112,
+      "visits": 94403636,
+      "url": "https://www.roblox.com/games/93660722909304",
+      "fake": false
+     },
+     {
+      "name": "🌎 In This World",
+      "universe": 10774725421,
+      "place": 98272441761103,
+      "playing": 13883,
+      "votes": 100964,
+      "like": 86,
+      "age_d": 33,
+      "visits": 30426686,
+      "url": "https://www.roblox.com/games/98272441761103",
+      "fake": false
+     },
+     {
+      "name": "[UPD] Lethal Ape Experience",
+      "universe": 8178086002,
+      "place": 117713779364528,
+      "playing": 12898,
+      "votes": 157953,
+      "like": 93,
+      "age_d": 509,
+      "visits": 227087128,
+      "url": "https://www.roblox.com/games/117713779364528",
+      "fake": false
+     },
+     {
+      "name": "[SCP-096] MM2 of The Monsters",
+      "universe": 10764208570,
+      "place": 100860415498291,
+      "playing": 12336,
+      "votes": 41206,
+      "like": 87,
+      "age_d": 101,
+      "visits": 75755812,
+      "url": "https://www.roblox.com/games/100860415498291",
+      "fake": false
+     },
+     {
+      "name": "Animal Hospital (Anomaly) 🧪",
+      "universe": 10148749921,
+      "place": 78515283254292,
+      "playing": 11377,
+      "votes": 1472345,
+      "like": 93,
+      "age_d": 211,
+      "visits": 2562238564,
+      "url": "https://www.roblox.com/games/78515283254292",
+      "fake": false
+     },
+     {
+      "name": "Fake Sick!",
+      "universe": 10773741519,
+      "place": 116365602177114,
+      "playing": 7795,
+      "votes": 14556,
+      "like": 89,
+      "age_d": 38,
+      "visits": 31151172,
+      "url": "https://www.roblox.com/games/116365602177114",
+      "fake": false
+     },
+     {
+      "name": "Fatal Apes",
+      "universe": 5283219861,
+      "place": 15318113891,
+      "playing": 6472,
+      "votes": 108714,
+      "like": 88,
+      "age_d": 1123,
+      "visits": 451969535,
+      "url": "https://www.roblox.com/games/15318113891",
+      "fake": false
+     }
+    ],
+    "top": []
+   },
+   "steam": {
+    "found": 568,
+    "strong": 14,
+    "strong_recent": 6,
+    "upcoming": 5,
+    "verdict": "забито (+старые хиты)",
+    "top": [
+     {
+      "name": "Sons Of The Forest",
+      "reviews": 120006,
+      "positive": 88,
+      "release": "Feb 22, 2024",
+      "released": true,
+      "recent": false,
+      "url": "https://store.steampowered.com/app/1326470/"
+     },
+     {
+      "name": "Inscryption",
+      "reviews": 77445,
+      "positive": 96,
+      "release": "Oct 19, 2021",
+      "released": true,
+      "recent": false,
+      "url": "https://store.steampowered.com/app/1092790/"
+     },
+     {
+      "name": "Kingdom Two Crowns",
+      "reviews": 10768,
+      "positive": 89,
+      "release": "Dec 11, 2018",
+      "released": true,
+      "recent": false,
+      "url": "https://store.steampowered.com/app/701160/"
+     },
+     {
+      "name": "Dead Island Definitive Edition",
+      "reviews": 9662,
+      "positive": 81,
+      "release": "May 31, 2016",
+      "released": true,
+      "recent": false,
+      "url": "https://store.steampowered.com/app/383150/"
+     },
+     {
+      "name": "Resident Evil Revelations 2",
+      "reviews": 6933,
+      "positive": 76,
+      "release": "Feb 24, 2015",
+      "released": true,
+      "recent": false,
+      "url": "https://store.steampowered.com/app/287290/"
+     },
+     {
+      "name": "Mina the Hollower",
+      "reviews": 6665,
+      "positive": 89,
+      "release": "May 28, 2026",
+      "released": true,
+      "recent": true,
+      "url": "https://store.steampowered.com/app/1875580/"
+     },
+     {
+      "name": "REANIMAL",
+      "reviews": 6471,
+      "positive": 83,
+      "release": "Feb 13, 2026",
+      "released": true,
+      "recent": true,
+      "url": "https://store.steampowered.com/app/2129530/"
+     },
+     {
+      "name": "Sker Ritual",
+      "reviews": 4020,
+      "positive": 84,
+      "release": "Apr 18, 2024",
+      "released": true,
+      "recent": false,
+      "url": "https://store.steampowered.com/app/1492070/"
+     }
+    ]
+   },
+   "crazygames": {
+    "found": 90,
+    "matching": 0,
+    "strong": 0,
+    "verdict": "пусто",
+    "top": [
+     {
+      "name": "Horror Tale",
+      "rating": 9.1,
+      "votes": 219673,
+      "mobile": true,
+      "url": "https://www.crazygames.com/game/horror-tale-kidnapper",
+      "match": false
+     },
+     {
+      "name": "Horror Tale 2: Samantha",
+      "rating": 9,
+      "votes": 76107,
+      "mobile": true,
+      "url": "https://www.crazygames.com/game/horror-tale-2-samantha",
+      "match": false
+     },
+     {
+      "name": "Horror Tale 3: The Witch",
+      "rating": 9.1,
+      "votes": 61171,
+      "mobile": true,
+      "url": "https://www.crazygames.com/game/horror-tale-3-the-witch",
+      "match": false
+     },
+     {
+      "name": "Death Attraction: Horror Game",
+      "rating": 9,
+      "votes": 44080,
+      "mobile": false,
+      "url": "https://www.crazygames.com/game/death-attraction-horror-game",
+      "match": false
+     },
+     {
+      "name": "Kuzbass Horror",
+      "rating": 9,
+      "votes": 41871,
+      "mobile": false,
+      "url": "https://www.crazygames.com/game/kuzbass-horror",
+      "match": false
+     },
+     {
+      "name": "Scary Horror Escape Room",
+      "rating": 8.3,
+      "votes": 23939,
+      "mobile": true,
+      "url": "https://www.crazygames.com/game/scary-horror-escape-room-games",
+      "match": false
+     },
+     {
+      "name": "Resident Zombies: Horror Shooter",
+      "rating": 9.5,
+      "votes": 19581,
+      "mobile": false,
+      "url": "https://www.crazygames.com/game/resident-zombies---horror-shooter",
+      "match": false
+     },
+     {
+      "name": "Horror Clown - Scary Ghost",
+      "rating": 8.7,
+      "votes": 10692,
+      "mobile": true,
+      "url": "https://www.crazygames.com/game/horror-clown--scary-ghost",
+      "match": false
+     }
+    ]
+   },
+   "playgama": {
+    "found": 0,
+    "verdict": "пусто",
+    "top": []
+   }
+  },
+  "folklore horror": {
+   "roblox": {
+    "found": 0,
+    "strong": 0,
+    "young_strong": 0,
+    "verdict": "нет данных",
+    "direct": [],
+    "other": [],
+    "top": []
+   },
+   "steam": {
+    "found": 372,
+    "strong": 2,
+    "strong_recent": 1,
+    "upcoming": 9,
+    "verdict": "лидер (+старые хиты)",
+    "top": [
+     {
+      "name": "Maid of Sker",
+      "reviews": 1793,
+      "positive": 80,
+      "release": "Jul 28, 2020",
+      "released": true,
+      "recent": false,
+      "url": "https://store.steampowered.com/app/826940/"
+     },
+     {
+      "name": "Crisol: Theater of Idols",
+      "reviews": 1598,
+      "positive": 79,
+      "release": "Feb 10, 2026",
+      "released": true,
+      "recent": true,
+      "url": "https://store.steampowered.com/app/1790930/"
+     },
+     {
+      "name": "Pamali: Indonesian Folklore Horror",
+      "reviews": 557,
+      "positive": 82,
+      "release": "Dec 27, 2018",
+      "released": true,
+      "recent": false,
+      "url": "https://store.steampowered.com/app/854570/"
+     },
+     {
+      "name": "Pomberito",
+      "reviews": 433,
+      "positive": 93,
+      "release": "Jun 24, 2024",
+      "released": true,
+      "recent": false,
+      "url": "https://store.steampowered.com/app/2761100/"
+     },
+     {
+      "name": "Hariti",
+      "reviews": 404,
+      "positive": 88,
+      "release": "Aug 11, 2026",
+      "released": true,
+      "recent": true,
+      "url": "https://store.steampowered.com/app/4018740/"
+     },
+     {
+      "name": "Hungry Horrors",
+      "reviews": 260,
+      "positive": 98,
+      "release": "Oct 13, 2026",
+      "released": true,
+      "recent": true,
+      "url": "https://store.steampowered.com/app/3048840/"
+     },
+     {
+      "name": "KAL Demo",
+      "reviews": 49,
+      "positive": 95,
+      "release": "Oct 24, 2025",
+      "released": true,
+      "recent": true,
+      "url": "https://store.steampowered.com/app/4078020/"
+     },
+     {
+      "name": "Pamali: Indonesian Folklore Horror - The Tied Corpse",
+      "reviews": 39,
+      "positive": 69,
+      "release": "Dec 27, 2018",
+      "released": true,
+      "recent": false,
+      "url": "https://store.steampowered.com/app/990930/"
+     }
+    ]
+   },
+   "crazygames": {
+    "found": 59,
+    "matching": 0,
+    "strong": 0,
+    "verdict": "пусто",
+    "top": [
+     {
+      "name": "Horror Tale",
+      "rating": 9.1,
+      "votes": 219673,
+      "mobile": true,
+      "url": "https://www.crazygames.com/game/horror-tale-kidnapper",
+      "match": false
+     },
+     {
+      "name": "Horror Tale 2: Samantha",
+      "rating": 9,
+      "votes": 76107,
+      "mobile": true,
+      "url": "https://www.crazygames.com/game/horror-tale-2-samantha",
+      "match": false
+     },
+     {
+      "name": "Horror Tale 3: The Witch",
+      "rating": 9.1,
+      "votes": 61171,
+      "mobile": true,
+      "url": "https://www.crazygames.com/game/horror-tale-3-the-witch",
+      "match": false
+     },
+     {
+      "name": "Death Attraction: Horror Game",
+      "rating": 9,
+      "votes": 44080,
+      "mobile": false,
+      "url": "https://www.crazygames.com/game/death-attraction-horror-game",
+      "match": false
+     },
+     {
+      "name": "Kuzbass Horror",
+      "rating": 9,
+      "votes": 41871,
+      "mobile": false,
+      "url": "https://www.crazygames.com/game/kuzbass-horror",
+      "match": false
+     },
+     {
+      "name": "Scary Horror Escape Room",
+      "rating": 8.3,
+      "votes": 23939,
+      "mobile": true,
+      "url": "https://www.crazygames.com/game/scary-horror-escape-room-games",
+      "match": false
+     },
+     {
+      "name": "Resident Zombies: Horror Shooter",
+      "rating": 9.5,
+      "votes": 19581,
+      "mobile": false,
+      "url": "https://www.crazygames.com/game/resident-zombies---horror-shooter",
+      "match": false
+     },
+     {
+      "name": "Horror Clown - Scary Ghost",
+      "rating": 8.7,
+      "votes": 10692,
+      "mobile": true,
+      "url": "https://www.crazygames.com/game/horror-clown--scary-ghost",
+      "match": false
+     }
+    ]
+   },
+   "playgama": {
+    "found": 0,
+    "verdict": "пусто",
+    "top": []
+   }
+  }
+ },
+ "diagnosis": {
+  "code": "слабое исполнение",
+  "gap": 0,
+  "text": "⚠️ игры слабые или их никто не видел, вывод об идее делать рано: Escape Aswang Obby 49 онлайн, 43%, 17.4M визитов, 1289 д"
+ }
+}

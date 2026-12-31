@@ -1,0 +1,281 @@
+[00:00:00] This is CreeCraft, the biggest YouTuber
+[00:00:03] on the Roblox with over 17 million
+[00:00:05] subscribers. And he isn't too happy with
+[00:00:08] me. But to explain this situation, we
+[00:00:11] have to travel back in time.
+[00:00:16] About a month ago, a new Roblox game got
+[00:00:18] released which had one very interesting
+[00:00:21] feature. This is doom scrolling.
+[00:00:23] >> Doom scroll system.
+[00:00:25] >> Doom scroll system.
+[00:00:26] >> A feature that instantly took Twitter by
+[00:00:29] storm. This triggered an idea in my
+[00:00:31] head. As a businessman, I thought, "Why
+[00:00:34] not make my own doom scrolling system
+[00:00:37] and sell it to everyone?" Then better,
+[00:00:39] "Why not make a whole game out of it?"
+[00:00:42] To get this game done on time, I had to
+[00:00:45] combine a lot of friendly forces
+[00:00:47] together. So, my brother built a map,
+[00:00:50] provided the animals, and made all the
+[00:00:53] egg models. Meanwhile, I added my base
+[00:00:56] code into the game. With that done, we
+[00:00:58] are now officially ready to get this
+[00:01:00] project started.
+[00:01:01] My first task was [music] to get the
+[00:01:03] basic main system working. I already
+[00:01:05] scripted a system that spawns eggs on
+[00:01:08] the map. Once you pick up the egg, you
+[00:01:10] hold it in your hand, but you couldn't
+[00:01:12] do anything with it. To fix that, I
+[00:01:15] added a new invisible block inside the
+[00:01:17] player's plot to hold the eggs. Now,
+[00:01:20] when a player walks into their plot, the
+[00:01:22] egg they are holding is automatically
+[00:01:25] placed inside it.
+[00:01:26] >> [music]
+[00:01:26] >> It currently looks very ugly, but we
+[00:01:29] will make it prettier later on. Now,
+[00:01:31] players could take an egg and place it
+[00:01:33] on their plot, but they couldn't
+[00:01:35] actually hatch it. So, I updated some
+[00:01:37] code, and now the egg gets hatched and
+[00:01:39] you get an animal out of it.
+[00:01:46] To make it look better, I forced players
+[00:01:49] to physically walk onto their plot and
+[00:01:51] place the egg inside the plot. But this
+[00:01:54] is when I discovered a massive problem.
+[00:01:56] You see, when an animal is hatched, I
+[00:01:59] wanted it to walk around the plot.
+[00:02:01] However, every time the animal [music]
+[00:02:02] turned the corner, it started floating
+[00:02:05] higher and higher into the air. Luckily,
+[00:02:07] I quickly fixed this.
+[00:02:12] We now have the main gameplay working,
+[00:02:14] which means [music] we can start on our
+[00:02:16] next task, which is making the UI.
+[00:02:18] First, I added the new shop and index
+[00:02:21] buttons on the left side of the screen.
+[00:02:23] I updated the money displays to match
+[00:02:25] the same art style, and after that, on
+[00:02:27] the right side, I added different style
+[00:02:29] [music] buttons for eggs and pets. I
+[00:02:32] also went back and added some plus
+[00:02:34] buttons next to the money displays,
+[00:02:36] which players will also use to open the
+[00:02:39] Roblox shop. Once the hood was done, I
+[00:02:41] updated our custom proximity prompts,
+[00:02:44] then I started working on our first
+[00:02:46] menu. The egg menu is what I will need
+[00:02:48] to continue scripting this game, so it
+[00:02:50] was the first one I finished. Next, I
+[00:02:53] made a pet menu, which is just a
+[00:02:55] restyled egg menu. So, I got that done
+[00:02:57] right after, since done it took about 5
+[00:03:00] minutes. [music]
+[00:03:02] We had a basic game working and some of
+[00:03:05] the menus done, but this is when I
+[00:03:07] realized I still have the biggest
+[00:03:09] problem right in front of me. I didn't
+[00:03:11] have the doom scrolling system working
+[00:03:12] at all. So, I dropped everything I was
+[00:03:15] doing and started working on it. But,
+[00:03:17] after doing some research, I realized
+[00:03:19] how hard this task actually was going to
+[00:03:21] be. First, I found out that every Roblox
+[00:03:24] account is limited to uploading only
+[00:03:26] three videos a month, and on top of
+[00:03:29] that, it costed 2,000 Robux for each
+[00:03:32] video upload. But, the popular game
+[00:03:35] Still an Egg has hundreds or thousands
+[00:03:38] of videos. How is that even possible?
+[00:03:40] This is when I realized they were
+[00:03:42] probably using some weird tricks to
+[00:03:44] force a TikTok feed into Roblox, and I
+[00:03:47] was in deep, deep trouble. But, then I
+[00:03:50] got an idea. What if I used sprite
+[00:03:52] sheets to make this work? You're
+[00:03:54] probably wondering what is a sprite
+[00:03:56] sheet? Well, it is basically a single
+[00:03:59] image made up of a lot of tiny images,
+[00:04:02] which when played very fast creates the
+[00:04:04] illusion of a video. It's just like a
+[00:04:06] paper flipbook, but digitalized. It
+[00:04:09] looks something like this. Now, we can
+[00:04:11] easily turn GIFs into sprite sheets. So,
+[00:04:14] as long as I get a sprite sheet images
+[00:04:16] of funny GIFs, I can make it work on
+[00:04:18] Roblox. And I did just that. But, sprite
+[00:04:21] sheets do have some drawbacks. For
+[00:04:24] example, they're extremely low quality
+[00:04:26] and they are extremely short. But, I
+[00:04:29] gave it a shot anyway. I uploaded about
+[00:04:32] 20 different GIFs, but it just wasn't
+[00:04:34] looking good. It didn't look nearly as
+[00:04:37] smooth as the system that Steel on Egg
+[00:04:39] has. This is when my partner found a new
+[00:04:42] partner, which actually found a way to
+[00:04:44] do doomscrolling with a real videos in a
+[00:04:47] way that did not break Roblox rules.
+[00:04:50] But, later in the video, Roblox will
+[00:04:52] change terms of service just to stop us.
+[00:04:55] While he worked on the doomscrolling, my
+[00:04:57] job was to finish the rest of the game.
+[00:04:59] So, here's the quick speedrun on it. I
+[00:05:02] started by taking pictures of all the
+[00:05:04] eggs we have in the game. I edited them
+[00:05:06] in Photoshop and assigned images to
+[00:05:09] configurations. Now, when player steals
+[00:05:11] an egg, they will see a picture on the
+[00:05:13] screen of the egg they just stole. Next,
+[00:05:16] I wanted to make the egg hatching feel a
+[00:05:18] lot more alive. So, I remember that a
+[00:05:21] while back I made this real cool
+[00:05:23] hatching animation for lucky blocks. So,
+[00:05:25] I just remade that to work with our
+[00:05:27] eggs. And it worked perfectly.
+[00:05:31] Next, we had to add a new speed currency
+[00:05:34] and make treadmills work. I added a new
+[00:05:36] script and set up the stats. Now,
+[00:05:38] [music] when you stand on the treadmill,
+[00:05:40] you get speed boosts. But, it wasn't
+[00:05:42] finished. I added running animations and
+[00:05:44] locked the player's character in place
+[00:05:46] so they don't follow. Lastly, I added a
+[00:05:48] new sign next to treadmill so you can
+[00:05:51] purchase better ones. Treadmills are now
+[00:05:53] fully working and they look beautiful.
+[00:05:56] Next, we have trail shop. We started by
+[00:05:59] designing the shop menu and making the
+[00:06:01] templates that get filled with items. I
+[00:06:03] already had a trail shop scripted from a
+[00:06:05] different game
+[00:06:07] so we just took that code and made it
+[00:06:09] work here. Not long after we had
+[00:06:11] something like this. It wasn't perfect
+[00:06:13] but it was working. Next, I made the
+[00:06:15] pets menu work. The idea is that you can
+[00:06:18] easily equip and unequip pets from this
+[00:06:21] screen. So, I coded it to automatically
+[00:06:23] create a button for every pet that is
+[00:06:25] currently on your plot. Now, players can
+[00:06:27] unequip a pet from the plot and put it
+[00:06:29] back in their inventory. I later figured
+[00:06:31] out that this is quite useless unless
+[00:06:34] you add equip best feature so we quickly
+[00:06:37] added that as well.
+[00:06:40] We have already done so much work. We
+[00:06:42] added treadmills, trails, egg hatching
+[00:06:45] and animations and made the pets menu
+[00:06:47] work but we had another big problem. We
+[00:06:49] needed to make index work but we
+[00:06:51] couldn't do that without pictures of all
+[00:06:54] animals. So, I picked out 48 animals
+[00:06:58] from Colossus animal pack that you can
+[00:07:00] actually buy right now on our website
+[00:07:02] which is linked in the description.
+[00:07:04] [music] I took a screenshot of every
+[00:07:06] single animal and made a clipped image
+[00:07:08] of it using Photoshop.
+[00:07:10] Then, I uploaded all 48 images to Roblox
+[00:07:14] and set them up in the scripts. The end
+[00:07:16] result was beautiful. Now, every animal
+[00:07:19] has its own icon. To get index working,
+[00:07:21] we restyled the old menu to match our
+[00:07:23] new theme and then we just adapted some
+[00:07:26] code to track our new animals. This
+[00:07:28] didn't take more than an hour to do.
+[00:07:30] Now, when you unlock a new animal, you
+[00:07:32] officially discover it inside your
+[00:07:34] index. But even with all of those
+[00:07:36] features done, we still had a problem.
+[00:07:38] The game was feeling very dull and
+[00:07:40] emotionless. Then, I remembered that our
+[00:07:43] animal pack actually comes included with
+[00:07:46] two unique animations for each animal
+[00:07:49] model. We uploaded all the animations to
+[00:07:51] Roblox and linked the animation IDs to
+[00:07:54] each animal in the code. I kid you not,
+[00:07:56] this simple step made our game feel like
+[00:07:58] it was worth a million bucks.
+[00:08:03] We only had one thing left before this
+[00:08:05] game was ready to be sent to my partner,
+[00:08:08] and that was Roblox. As always, I
+[00:08:10] started by updating the store menu, and
+[00:08:13] then I made an animal pack.
+[00:08:24] Now, when players purchase this animal
+[00:08:26] pack, they get one of these four rare
+[00:08:28] animals.
+[00:08:30] >> [singing]
+[00:08:31] >> I also added products that give players
+[00:08:33] instant cash and instant speed.
+[00:08:38] I wanted to add some final polishes, so
+[00:08:40] I added this cool sleeping effect for
+[00:08:43] the boss animals. Lastly, I added plot
+[00:08:46] upgrades so players can increase how
+[00:08:48] many animals fit [music] on their plot
+[00:08:50] at once.
+[00:08:54] I finished all of this a day ahead of
+[00:08:56] schedule, so I gave my partner game
+[00:08:58] access and he took over from there. What
+[00:09:01] I didn't realize at the time was how
+[00:09:03] massive Game Still an Egg was actually
+[00:09:05] getting. When I started working on this
+[00:09:07] project, their game hadn't even crossed
+[00:09:10] 100,000 players, but now it was sitting
+[00:09:13] well above half a million players
+[00:09:15] constantly. I thought, "Well, great for
+[00:09:17] us. The bigger this game gets, the more
+[00:09:19] demand for our template there will be."
+[00:09:21] And I was definitely not wrong. Then the
+[00:09:24] weekend came around and Still an Egg
+[00:09:26] hosted a massive live event where they
+[00:09:29] broke 2 million active players at once.
+[00:09:32] I told my partner, "We need to release
+[00:09:35] our template as soon as possible." and
+[00:09:37] he managed to get a real video
+[00:09:40] doomscrolling feature completely done on
+[00:09:42] time. So, we set a [music] release date.
+[00:09:49] About 30 minutes before the actual
+[00:09:51] release, I announced it in my Discord
+[00:09:53] server and then I just continued [music]
+[00:09:55] hanging out with my family as I usually
+[00:09:58] would. When the release time came,
+[00:09:59] tickets slowly started pouring in and
+[00:10:02] our first [music] initial sale started.
+[00:10:04] I didn't think much of it and since no
+[00:10:06] one reported any bugs within the first
+[00:10:08] hour, I went to bed.
+[00:10:13] When I woke up, the first thing I did
+[00:10:15] was check my messages. [music]
+[00:10:17] I saw one minor bug report from my team
+[00:10:19] which I quickly fixed. The launch was a
+[00:10:21] success, but then my brother told me to
+[00:10:24] check the Twitter. Our post had a half a
+[00:10:26] million views overnight. You might be
+[00:10:29] wondering why? Because TheCraft, the
+[00:10:31] biggest Roblox YouTuber on the planet,
+[00:10:34] had something to say about doomscrolling
+[00:10:36] using our post. Quickly, that half a
+[00:10:39] million views turned into a million and
+[00:10:41] currently over 2 million views. I took a
+[00:10:44] step back and looked at the facts. We
+[00:10:46] weren't the first people to make this
+[00:10:48] system. Dozens of copies of this exact
+[00:10:51] [music] feature were already floating
+[00:10:53] around on Twitter, but because we were
+[00:10:55] the biggest name to do it so openly and
+[00:10:58] because we did it so well, the internet
+[00:11:00] decided that we were the villains. But
+[00:11:02] here is the craziest part of this entire
+[00:11:04] story. We didn't do anything wrong. We
+[00:11:06] didn't break a single rule. We found a
+[00:11:08] clever way to make this system work
+[00:11:10] while strictly obeying the exact terms
+[00:11:13] of service that Roblox themselves wrote.
+[00:11:16] As I'm writing this script, a
+[00:11:18] multi-billion dollar company literally
+[00:11:21] changed their official terms of services
+[00:11:23] because of a feature that we made. Thank
+[00:11:27] you so much for watching. If you like
+[00:11:28] this video, please consider subscribing.

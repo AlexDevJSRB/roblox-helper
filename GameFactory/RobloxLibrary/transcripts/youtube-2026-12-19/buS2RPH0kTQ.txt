@@ -1,0 +1,190 @@
+[00:00:00] How to make your first viral Roblox
+[00:00:03] game.
+[00:00:04] So, let's get straight into it.
+[00:00:05] So, the truth is making a game is 90%
+[00:00:08] skill
+[00:00:09] and 10% luck. This is my hot take, but I
+[00:00:12] think it's really true at the end of the
+[00:00:14] day.
+[00:00:15] So, moving on,
+[00:00:16] components. So, the game idea is 50%
+[00:00:21] so you need a replayable core loop and
+[00:00:23] interesting core fantasy.
+[00:00:25] Uh execution is the other 40% so a
+[00:00:28] simple tutorial, easy to learn mechanics
+[00:00:31] and progression.
+[00:00:32] And then luck is 10% which is getting
+[00:00:35] the game into the algo and getting good
+[00:00:37] demographics so you actually make money
+[00:00:39] from the game.
+[00:00:41] So, now we got the components moving on
+[00:00:42] to the game idea.
+[00:00:45] To get a game idea, the first option
+[00:00:47] is to go on Creator Exchange
+[00:00:50] and search for specific niches like
+[00:00:52] phones, space, and swimming.
+[00:00:55] So, you want to look at the amount of
+[00:00:57] visits of the top games. As you can see
+[00:00:59] here, it's about 10
+[00:01:01] 21 20 512.
+[00:01:05] And then find a genre that hasn't been
+[00:01:08] done yet in that niche. So, you can see
+[00:01:10] here there's been like a stealing egg
+[00:01:13] genre done
+[00:01:14] uh a simulator genre
+[00:01:17] also maybe like a roleplay here and then
+[00:01:20] a survival game.
+[00:01:22] So, now you got to think about oh what
+[00:01:23] else? So, maybe an incremental phone
+[00:01:26] game. I'm not saying that's going to
+[00:01:27] work, but
+[00:01:29] that's just one way to find game ideas.
+[00:01:33] And then you obviously have to construct
+[00:01:34] a fun replayable core loop so players
+[00:01:36] come back and play for a long time.
+[00:01:39] So, the second option
+[00:01:41] is to look for popular social media
+[00:01:44] trends and copy them into Roblox. These
+[00:01:46] trends could be new or old.
+[00:01:49] So,
+[00:01:51] my game for example, Make a Pancake, it
+[00:01:54] was based off pancake art which was a
+[00:01:56] YouTube trend in 2013 to 2016.
+[00:02:00] And
+[00:02:01] as a trend,
+[00:02:02] it has combined over 5 billion views
+[00:02:05] across all social media platforms.
+[00:02:07] So before I even put into Roblox, I
+[00:02:09] already knew there was an audience for
+[00:02:11] this type of stuff, for this art drawing
+[00:02:13] game. So that's how I made my game.
+[00:02:16] And obviously these aren't like the only
+[00:02:17] ways to think of game ideas. These is my
+[00:02:20] favorite ways, but you know, everybody
+[00:02:22] can do their own thing.
+[00:02:24] So moving on,
+[00:02:25] if you guys enjoyed the video, join my
+[00:02:28] Discord server cuz I will drop so much
+[00:02:31] there and I'll give free assets and I
+[00:02:32] just want to create a community where we
+[00:02:34] devs can like learn from each other and
+[00:02:36] like help each other out.
+[00:02:38] So yeah, moving on two is execution.
+[00:02:42] So the first step is to create an actual
+[00:02:45] fun core loop.
+[00:02:47] The second step,
+[00:02:48] you have to create the mechanics
+[00:02:50] super simple so 5-year-olds can
+[00:02:52] understand it within a minute.
+[00:02:55] This part is super super important. I
+[00:02:58] see when I'm in Discord calls, I see
+[00:03:00] devs making like the craziest, most
+[00:03:02] complex systems and in reality like kids
+[00:03:05] just don't like playing that.
+[00:03:07] Kids [snorts] like simple stuff like
+[00:03:08] stealing an egg where you just grab an
+[00:03:09] egg, you run back. That's all kids like
+[00:03:11] to do. So I think that's super
+[00:03:12] important. Also another big thing,
+[00:03:15] spend one or two weeks maximum on
+[00:03:17] development.
+[00:03:20] Y'all you guys can't be spending like
+[00:03:21] three months working on a game that's
+[00:03:23] going to fail. Like you guys have to
+[00:03:24] make a game, learn from it, move on.
+[00:03:28] Launch the MVP, which is the minimum
+[00:03:30] viable product as fast as possible. So
+[00:03:32] yeah, these two work hand in hand.
+[00:03:34] And five, if the game gets traction,
+[00:03:37] update the game daily to improve stats
+[00:03:40] and monetization.
+[00:03:42] So moving on from that, how do I
+[00:03:44] actually make the core loop? Now this
+[00:03:46] part is sponsored by Forge UI, but this
+[00:03:49] is what I do. So I get Cloud AI and
+[00:03:51] connect it to Forge UI MCP.
+[00:03:55] With the MCP hooked up, Cloud can ask
+[00:03:57] Forge UI to make GUI, 3D models, sounds,
+[00:04:01] and music your game needs, not just the
+[00:04:04] code. As you can see, Claude can't make
+[00:04:07] images, it can't make 3D models that
+[00:04:09] well, and it can't make sounds or music.
+[00:04:12] So, Forge UI comes in and it really just
+[00:04:14] does that for you. So, who does what?
+[00:04:17] Claude is the coder. It's super good at
+[00:04:19] coding, so it writes all the scripts,
+[00:04:21] builds your core loop logic, and saves
+[00:04:24] data plus, you know, wires the buttons
+[00:04:26] and all that. But it can make images for
+[00:04:28] your game passes, models in the game, or
+[00:04:31] sounds at all. It just uses toolbox and
+[00:04:33] it picks like the worst toolbox models,
+[00:04:35] I swear. So, that's where Forge UI comes
+[00:04:37] in. And that's the artist and sound
+[00:04:39] designer.
+[00:04:41] So, it'll make your UI buttons, it'll
+[00:04:43] make the frames, it'll make the panels,
+[00:04:45] it'll make the icons.
+[00:04:46] It'll do animations for 3D models from
+[00:04:49] text,
+[00:04:50] and it will do sound effects plus music
+[00:04:53] in a fashionable amount of time. And
+[00:04:56] it'll make your thumbnails and game
+[00:04:57] icons, and it'll publish straight to
+[00:04:59] Roblox with no need for re-upload.
+[00:05:03] So, [snorts] if you make games but
+[00:05:04] you're not an artist, a 3D modeler, or a
+[00:05:06] sound designer,
+[00:05:07] Forge UI and Claude
+[00:05:09] is the best alternative.
+[00:05:12] Moving on, advertising.
+[00:05:14] So, a lot of you guys have been asking
+[00:05:15] me how to advertise your game.
+[00:05:18] There isn't like a set way to advertise.
+[00:05:20] If the game is good, it's going to blow
+[00:05:22] up. But this is just what I do. So, I do
+[00:05:24] the objective is plays. Never do
+[00:05:26] engagement. That thing is a scam. They
+[00:05:29] They make you pay so much money for like
+[00:05:31] 10,000 impressions, where if you pay 5
+[00:05:33] bucks for plays, you can get 10,000
+[00:05:35] impressions. But if you pay 20 bucks for
+[00:05:37] engagement, I think you'll get around
+[00:05:39] the same. So, plays is like four times
+[00:05:41] better than engagement.
+[00:05:42] So, the budget is $16 a day lifetime
+[00:05:47] and over 10 days. So, that's $160 total
+[00:05:50] to advertise a game.
+[00:05:52] So, one is run the ads and get your
+[00:05:54] first real players.
+[00:05:57] The third day, you should get your
+[00:05:58] benchmark, so you should be able to
+[00:05:59] watch your stats,
+[00:06:01] add players versus homework players.
+[00:06:03] Three is to cut off ads once homebrew
+[00:06:06] players overtake ad players.
+[00:06:08] Now, this is the hardest part and where
+[00:06:10] most games fail. So, don't be
+[00:06:12] discouraged if your game never makes it
+[00:06:15] to homebrews. Just keep working cuz now
+[00:06:17] you're one step closer to make a viral
+[00:06:19] game.
+[00:06:22] So, the key takeaways,
+[00:06:23] idea is 50% make a V playable core loop
+[00:06:27] and have a good core fantasy.
+[00:06:30] Two, keep it simple and you got to ship
+[00:06:32] the game in at least one or two weeks.
+[00:06:35] Three,
+[00:06:36] Cloud Codes and Forge UI makes the
+[00:06:38] assets.
+[00:06:39] And then four, $16 a day
+[00:06:42] over 10 days of ads and then cut when
+[00:06:45] the homebrew players take over.
+[00:06:47] If you guys like the if you guys like
+[00:06:49] the video,
+[00:06:50] please like and subscribe to my channel.
+[00:06:52] We're so close to 1,000 subs, so if you
+[00:06:53] guys can get me there, that would be
+[00:06:55] great.
+[00:06:56] And yeah, have a good have a good day.
+[00:06:58] Peace.

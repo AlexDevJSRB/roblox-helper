@@ -1,0 +1,305 @@
+[00:00:00] Bro, this is actually insane. Today, I'm
+[00:00:03] going to find out if I can make a viral
+[00:00:05] Subway Runner in Roblox using Claude
+[00:00:08] Opus 5.5 and I'm going to be
+[00:00:10] supercharging it with Forge GUI.
+[00:00:13] And for this challenge, I'm making the
+[00:00:14] trains, the city, and the guy chasing
+[00:00:17] you all inside of Roblox.
+[00:00:19] And before we start, make sure you guys
+[00:00:21] hit that like and subscribe button.
+[00:00:24] First things first, I have us in Roblox
+[00:00:26] Studio and to connect Claude, I just
+[00:00:28] click the assistant, then the three
+[00:00:30] dots, then settings, then MCP servers,
+[00:00:32] and I copy this command over.
+[00:00:34] All right guys, now that we're all
+[00:00:36] connected, it is time to make a Subway
+[00:00:38] Runner.
+[00:00:40] [music]
+[00:00:41] Okay, the first prompt is ready, but
+[00:00:43] before I send it, let me show you
+[00:00:45] exactly how I wrote it because this is
+[00:00:47] the part that decides everything.
+[00:00:50] First, I tell it what we're making, an
+[00:00:52] endless city runner called City Dash.
+[00:00:55] Giving it a name right away means it
+[00:00:57] never has to guess. Then I tell it to
+[00:00:59] keep everything original so we get the
+[00:01:01] feel of a Subway Runner and not somebody
+[00:01:04] else's game.
+[00:01:05] Next is the core loop, a lobby with a
+[00:01:07] play button. You run forward forever,
+[00:01:09] you dodge, you grab coins, you get
+[00:01:11] caught, and you go again.
+[00:01:13] Then the movement, three lanes, jump and
+[00:01:14] roll, and I tell it to move the player
+[00:01:16] with C frame so every lane switch feels
+[00:01:19] snappy and exact.
+[00:01:21] Then the Chaucer, a big guy in a green
+[00:01:23] jacket runs right behind you. Bump into
+[00:01:25] something once and he closes in. Do it
+[00:01:27] twice and he catches you.
+[00:01:29] Then the obstacles, park trains, trains
+[00:01:31] coming straight at you, ramps to run up
+[00:01:33] onto the roofs, low barriers to jump,
+[00:01:36] and high bars to roll under. For the
+[00:01:38] map, one city theme in stud style with
+[00:01:40] three rail tracks and overhead wires
+[00:01:42] repeated forever. Mixing themes is the
+[00:01:44] fastest way to make a game look cheap.
+[00:01:47] For the screen, I pointed at my UI pack,
+[00:01:49] so the shop and the inventory look like
+[00:01:52] a real game
+[00:01:53] and not something made in 5 minutes.
+[00:01:55] Also, if you want to hang out with me
+[00:01:57] and a bunch of other devs, join my
+[00:01:58] Discord server. The is down in the
+[00:02:00] description. I'll see you in there.
+[00:02:02] And then my favorite part, Forge GUI
+[00:02:05] generates the train and the chaser, so
+[00:02:07] nothing is some random free model. Last,
+[00:02:10] I tell it what done actually means, a
+[00:02:12] full run, start to finish with zero
+[00:02:14] errors, and it has to test it itself.
+[00:02:17] All right, I'm sending it in.
+[00:02:20] [music]
+[00:02:21] Claude planned it out first, the
+[00:02:22] movement, the chaser, the obstacles, the
+[00:02:25] city, and the lobby one piece at a time.
+[00:02:28] Then it built everything inside Roblox
+[00:02:30] Studio, and it tested a full run by
+[00:02:32] itself. Okay, the first version is done.
+[00:02:35] Let's go check this out.
+[00:02:37] [music]
+[00:02:38] This is what Claude built from one
+[00:02:40] single prompt, a full lobby with a play
+[00:02:43] button, your best score, and the shop
+[00:02:45] and inventory from my UI pack.
+[00:02:48] Hit play, and you're sprinting down a
+[00:02:49] stud city with three train tracks.
+[00:02:52] Every building is a different color, and
+[00:02:54] look, there are overhead wires and
+[00:02:56] street lamps everywhere. Trains are
+[00:02:58] parked in the lanes, so you switch left
+[00:03:00] and right to dodge them.
+[00:03:02] And that switch is instant because
+[00:03:03] Claude moves you with CFrame, not
+[00:03:06] physics.
+[00:03:07] Bump into something twice, and the green
+[00:03:09] guy catches you. Game over screen, your
+[00:03:11] score, your coins, and you go again.
+[00:03:14] Instant restart, no loading, straight
+[00:03:16] back in. Low barriers, you jump. High
+[00:03:19] bars, you roll right under them. And
+[00:03:20] here's my favorite part, ramps that
+[00:03:22] launch you straight up onto the train
+[00:03:24] roofs. Running across the roofs is so
+[00:03:26] satisfying, and the coins up here are
+[00:03:28] basically free. Every row has something
+[00:03:31] in it, so there's no free lane to hide
+[00:03:33] in. The camera sits low and fast behind
+[00:03:35] you, just like a real mobile runner.
+[00:03:38] Hazard stripes on the bars, warning
+[00:03:40] lights on the barriers, it is so clean.
+[00:03:43] And the green guy is a Forge GUI model
+[00:03:47] made just for this game. Coins are lined
+[00:03:49] up to guide you down the safest lane.
+[00:03:51] Then you are back on the train roofs
+[00:03:53] collecting everything, uh benches,
+[00:03:55] cones, trees, awnings, the whole street
+[00:03:58] is packed with details. And the trains
+[00:04:00] themselves are Forge GUI models, too.
+[00:04:03] For one prompt though, this is honestly
+[00:04:05] insane. Watch this run. [music] Jump,
+[00:04:08] roll, switch lanes and grab every coin.
+[00:04:10] The score climbs every second you stay
+[00:04:13] alive. Trains on both sides, so I stay
+[00:04:15] right in the middle.
+[00:04:16] Up the ramp again and back onto the
+[00:04:18] roofs. This is the This is the best run
+[00:04:20] so far. But here's the problem.
+[00:04:23] When the chaser catches up, he stands
+[00:04:25] right in front of the camera. I
+[00:04:27] literally cannot see where I'm going.
+[00:04:29] And that's another run gone.
+[00:04:31] So here's what I noted. The chaser
+[00:04:33] blocks the screen
+[00:04:35] and there's nothing to collect except
+[00:04:37] coins. So for prompt two, I want power
+[00:04:40] ups and I want that chaser to feel way
+[00:04:42] scarier.
+[00:04:44] [music]
+[00:04:44] If you guys are enjoying the content,
+[00:04:46] please consider subscribing. It helps me
+[00:04:49] out so much. Anyway, let's get back to
+[00:04:52] the video.
+[00:04:54] All right, prompt number two. I just
+[00:04:56] played it. I took some notes and now I'm
+[00:04:58] going to yap every single thing into a
+[00:05:00] Claude. First, I want coin lines that
+[00:05:03] guide you and a coin magnet that pulls
+[00:05:05] every coin straight to you.
+[00:05:07] Then a jetpack so you can fly over the
+[00:05:10] trains and grab the coins up in the sky.
+[00:05:13] Then a near miss bonus. So dodging a
+[00:05:15] train at the last second actually gives
+[00:05:17] you points. And the chaser has to feel
+[00:05:20] scarier with a warning and camera shake
+[00:05:22] when he's right behind you.
+[00:05:24] Notice I'm explaining why and not just
+[00:05:26] what. That way it knows what the fix is
+[00:05:28] supposed to feel like sending it.
+[00:05:33] Claude added the magnet, the jetpack,
+[00:05:35] the near miss bonus, and the warning.
+[00:05:37] Then it tested all of them. Okay, let's
+[00:05:39] see if it pulled it off.
+[00:05:41] [music]
+[00:05:42] Version two, and it's a massive upgrade.
+[00:05:44] Near miss, dodge a train at the last
+[00:05:46] second and you get bonus points. Coin
+[00:05:49] magnet, every coin in your lane flies
+[00:05:51] straight into you. Near miss, near miss,
+[00:05:53] near miss. It's so addicting.
+[00:05:55] The chaser got faster too. One mistake
+[00:05:57] and he's on you.
+[00:05:59] But you get right back into it.
+[00:06:01] Squeezing between the trains feels way
+[00:06:03] better now because every close call pays
+[00:06:05] you. Over the roofs, under the bars, and
+[00:06:08] another near miss. The near miss text
+[00:06:10] pops up in the middle of the screen so
+[00:06:13] you always know you nailed it. This is
+[00:06:15] what play testing is all about. Every
+[00:06:17] fix came straight from the first run.
+[00:06:19] Then this happens. He's right behind
+[00:06:21] you. A red warning flashes and the whole
+[00:06:23] camera shakes. It actually makes you
+[00:06:25] panic.
+[00:06:27] And when you escape, the near misses
+[00:06:29] start stacking up. The trains, the city,
+[00:06:32] the coins, it all just works together
+[00:06:34] now. And now look at this. Jetpack, you
+[00:06:37] fly up above the whole city. Look at
+[00:06:39] this view. You can see the entire track
+[00:06:42] from up here and there's a line of coins
+[00:06:44] waiting for you in the sky.
+[00:06:47] Flying past the trains is honestly the
+[00:06:49] best feeling in this game. And when the
+[00:06:51] jetpack runs out, you drop right back
+[00:06:53] into the action. Behind you, the warning
+[00:06:55] keeps flashing so you never feel safe.
+[00:06:58] The magnet even pulls coins from the
+[00:07:00] whole lane up on the roofs, too. Land,
+[00:07:03] grab another magnet and keep the combo
+[00:07:05] going. That's my best run by far. Two
+[00:07:08] power ups at once, magnet and jetpack.
+[00:07:10] This is chaos. Then the warning goes off
+[00:07:13] again and he catches me right there. One
+[00:07:15] more try. Coin magnet, my favorite power
+[00:07:18] up. That warning is so good. Claude
+[00:07:20] nailed the panic. Prompt two fixed
+[00:07:22] everything I asked for, another jetpack.
+[00:07:25] But for the last prompt, I want to go
+[00:07:27] completely all out.
+[00:07:30] I'll ask prompt and this is where we go
+[00:07:32] all out. First, a hoverboard that saves
+[00:07:35] you from one crash. Second, the city
+[00:07:38] turns into night partway through a run
+[00:07:40] and all the neon lights switch on. That
+[00:07:42] way the game changes while you are
+[00:07:44] playing. So the second half of a run
+[00:07:46] feels brand new.
+[00:07:48] And third, a double score power up so
+[00:07:50] every point counts twice. And every one
+[00:07:53] of them gets a big banner on the screen
+[00:07:55] so you always know what just happened.
+[00:07:57] Every one of these is a moment you'd
+[00:07:59] want to clip and that's the whole idea
+[00:08:01] behind a viral game. All right, sending
+[00:08:03] it.
+[00:08:05] [music]
+[00:08:06] Claude added the hoverboard, the night
+[00:08:08] city, and the double score all in one
+[00:08:10] go.
+[00:08:11] This is the final version. Let's get
+[00:08:13] into it.
+[00:08:15] And here it is, the last build. It is
+[00:08:18] still the same city, but trust me, this
+[00:08:20] version gets crazy. First, the
+[00:08:22] hoverboard. Grab it, and it saves you
+[00:08:24] from one crash. The board glows under
+[00:08:26] your feet, so you always know it is
+[00:08:28] active.
+[00:08:29] But then the sky starts changing,
+[00:08:31] and the whole city turns into night.
+[00:08:34] Every window lights up, and neon stripes
+[00:08:36] glow on every building. This looks
+[00:08:38] insane. It doesn't even feel like the
+[00:08:40] same game. The night switches on partway
+[00:08:43] through every run, so the second half
+[00:08:45] always feels brand new. Coin magnet in
+[00:08:48] the neon city. Look at the coins flying.
+[00:08:50] Even the trains look better at night.
+[00:08:52] Another hoverboard, and then he catches
+[00:08:54] me. So it's back to daytime for the next
+[00:08:58] run. Daytime, and the near misses keep
+[00:09:00] coming. Ramps, roofs, near misses, and
+[00:09:03] the night kicks in again.
+[00:09:05] Coin magnet, and it's raining coins.
+[00:09:08] Neon lights, coins, trains. This is my
+[00:09:10] favorite part of the whole game. Then
+[00:09:12] the double score power up. Every point
+[00:09:15] counts twice with a big banner on the
+[00:09:18] screen, [music] and it stacks with the
+[00:09:19] magnet, so the points get crazy fast.
+[00:09:23] Back in, and here comes the night again.
+[00:09:25] He is right behind me, and the screen is
+[00:09:27] flashing red. But watch this run.
+[00:09:29] Hoverboard, and he's right behind me,
+[00:09:31] but I've got the board.
+[00:09:33] Night city. Look at these colors. Pink,
+[00:09:36] blue, yellow. Every building is glowing.
+[00:09:38] Then I crash into a train, but the board
+[00:09:40] saves me. That would have ended the run.
+[00:09:43] The score keeps climbing. This is the
+[00:09:45] best run in the whole video. Every run
+[00:09:47] gets faster, and the city keeps changing
+[00:09:49] around you. Caught right at the end. One
+[00:09:52] last run. Hoverboard, night city, coins
+[00:09:55] everywhere. From three prompts, this
+[00:09:57] turned out absolutely [applause] insane.
+[00:10:00] So can AI make a viral subway runner in
+[00:10:02] Roblox? Honestly, I think it can.
+[00:10:05] It is not perfect. Every train is still
+[00:10:07] red, and the green guy still covers the
+[00:10:09] screen sometimes.
+[00:10:11] But for three prompts, I are giving it a
+[00:10:12] nine out of ten.
+[00:10:14] Here is what actually made this work.
+[00:10:17] First, the master prompt, I gave it a
+[00:10:18] name, a core loop, and a clear list of
+[00:10:20] features so Claude never had to guess.
+[00:10:23] Second, Forge GUI. The train and the
+[00:10:26] chaser were generated just for this
+[00:10:28] game, so nothing looks like a random
+[00:10:30] free model.
+[00:10:31] Third, play testing between every
+[00:10:33] prompt, every fix in prompt two came
+[00:10:36] straight from what I saw in play test
+[00:10:38] one.
+[00:10:39] If I had one more prompt, I would give
+[00:10:40] every train its own color and move the
+[00:10:42] chaser so he never blocks the camera.
+[00:10:45] And if you want to try this yourself,
+[00:10:46] connect Claude to Roblox Studio, write
+[00:10:49] one big detailed prompt, and play test
+[00:10:51] after every single change. And that's
+[00:10:53] it. Three prompts and we've got a full
+[00:10:55] subway runner with trains, ramps, a jet
+[00:10:58] pack, a hoverboard, and a whole neon
+[00:11:00] city. Comment the next game you want me
+[00:11:03] to make with AI and I might pick yours.
+[00:11:06] If you enjoyed the video, hit like and
+[00:11:08] subscribe and I'll see you guys in the
+[00:11:10] next one.

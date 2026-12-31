@@ -1,0 +1,21 @@
+{
+ "id": "com.juragankos.simulator",
+ "t": "Juragan Kosan Kos Simulator 3D",
+ "dev": "Appnary",
+ "dev_id": "Appnary",
+ "real": 405439,
+ "installs": "100,000+",
+ "score": 4.79,
+ "ratings": 4837,
+ "released": "Nov 12, 2026",
+ "age": 46,
+ "updated": "2026-12-27",
+ "genre": "Simulation",
+ "gid": "GAME_SIMULATION",
+ "ads": true,
+ "iap": true,
+ "iap_range": "Rp 9.000 - Rp 179.000 per item",
+ "video": "https://www.youtube.com/embed/zQ4aJ6x1pNQ?vq=large&rel=0&autohide=1&showinfo=0",
+ "summary": "Boarding house simulator 3D: build rooms, serve tenants, run a diner & laundry!",
+ "url": "https://play.google.com/store/apps/details?id=com.juragankos.simulator"
+}

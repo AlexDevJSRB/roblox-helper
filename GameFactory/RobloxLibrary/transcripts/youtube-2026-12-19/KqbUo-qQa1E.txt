@@ -1,0 +1,7 @@
+[00:00:00] Day 8 of making a viral Roblox game.
+[00:00:02] Today we are adding more monetization.
+[00:00:05] So I made a new game pass called Double Wins.
+[00:00:08] I added new purple buttons on the side of each zone.
+[00:00:11] Now when player touches the purple button, he can buy the game pass or if he owns it
+[00:00:16] he gets double wins.
+[00:00:17] Subscribe to find out what happens next.

@@ -1,0 +1,369 @@
+[00:00:02] Hello everyone. Hey, I'm Alex. And in
+[00:00:02] today's video, I'm going to explain
+[00:00:04] exactly how I went from, um, five,
+[00:00:07] no, 70 CCU five days ago to, um, 11 or
+[00:00:10] 12,000 CCU at the moment of today
+[00:00:13] as I record this video. I'm going to
+[00:00:15] go over all the steps, all my
+[00:00:17] previous failures, and exactly how
+[00:00:19] , uh, I did it. Very good. Uh, so
+[00:00:23] first of all, five days ago,
+[00:00:25] I was at 73 CCU with
+[00:00:27] ad spend and wasn't getting
+[00:00:28] any acquisitions or
+[00:00:30] startup referrals until I implemented some
+[00:00:33] funnel updates. And then,
+[00:00:36] suddenly, it shot up to around
+[00:00:38] 1,000, then 3,000, and then, uh,
+[00:00:40] 5,000, 6,000, and now today it's at
+[00:00:43] 12,000. It's in the battle genre,
+[00:00:46] uh, the combat genre, and we're the
+[00:00:49] 15th best game on this platform right
+[00:00:51] now, so far. Um, so
+[00:00:54] , uh, let's hope it stays that way, or, yeah.
+[00:00:58] My last video was three months ago,
+[00:00:59] okay? Uh, this is the last time
+[00:01:01] I made a video, and the reason I
+[00:01:03] stopped making videos is because I wanted to
+[00:01:04] focus on making better games,
+[00:01:06] um, because I wasn't seeing
+[00:01:08] much success myself, and who am I to
+[00:01:09] coach others if I don't watch much CCU?
+[00:01:11] Um, all my games had around
+[00:01:13] 3,000 CCUs combined, which were
+[00:01:15] just going down, and I wasn't, you
+[00:01:16] know, getting results with the
+[00:01:18] algorithm, so I thought, I'd better not
+[00:01:20] train others if I can't
+[00:01:22] get my own game onto the platform.
+[00:01:24] So I spent the last three months
+[00:01:26] trying to get onto the platform, and
+[00:01:28] yes, it finally started to pay off. And I'm
+[00:01:30] going to show you exactly what I
+[00:01:31] did in this video, um, because I had to
+[00:01:33] iterate with the new, um,
+[00:01:34] algorithm updates. And, uh, about
+[00:01:37] two weeks ago, I started to believe
+[00:01:40] that the platform was random. I figured
+[00:01:44] , you know, there wasn't really a way
+[00:01:46] to get the algorithm right. Either you reach
+[00:01:48] an audience that resonates with your game
+[00:01:50] or you don't, and there's no way to control it,
+[00:01:52] even if, you know, you optimize
+[00:01:54] funnels and all that. If your game succeeds
+[00:01:57] , it succeeds. You can upload the exact same game
+[00:01:59] and it will be
+[00:02:01] successful in another universe. That's not the case. And
+[00:02:03] I'm here to tell you that, uh, that
+[00:02:05] 's not true. Either you succeed with your game,
+[00:02:08] you make it the best game, or you don't
+[00:02:09] . It's not by chance. It's entirely
+[00:02:11] based on your statistics. And yes,
+[00:02:13] many different factors too, which I'm going
+[00:02:15] to delve into in this
+[00:02:17] video. Yes, I really
+[00:02:20] thought there was a saturation
+[00:02:21] because of, you know, all the AI ​​and the
+[00:02:23] fact that every person can
+[00:02:26] nowadays just become a
+[00:02:27] game designer and create their
+[00:02:29] own games without hiring anyone. And
+[00:02:32] yes, I thought it was due to that fact.
+[00:02:34] There was simply too much
+[00:02:35] saturation. But I couldn't have been
+[00:02:37] more wrong again. Um,
+[00:02:40] when I was making games, I was rotating
+[00:02:42] between different niches all the time.
+[00:02:44] So, I got into the
+[00:02:46] filler genre, long-lasting games
+[00:02:47] . Uh I did, you know, uh a lot of
+[00:02:50] different things because the algorithm was
+[00:02:52] constantly changing. You know, they introduced
+[00:02:54] 30-day retention, then they
+[00:02:56] focused more on the
+[00:02:58] qualified completion rate instead of
+[00:02:59] average playtime. And I no longer
+[00:03:02] knew what to focus on when it came to
+[00:03:04] game design. All my
+[00:03:06] previous games were
+[00:03:07] plummeting. They weren't getting many
+[00:03:09] CCUs, it was in full decline, there was
+[00:03:11] a lot of saturation, and I was
+[00:03:13] like, "Is this really worth it?" You
+[00:03:15] know, it's not making me much
+[00:03:17] money, so, you know. But oh yes
+[00:03:19] , I was wrong. Roblox is once again
+[00:03:22] releasing algorithm updates
+[00:03:24] every week. I went from simulators to
+[00:03:26] dress-up games and sandbox games
+[00:03:28] . I literally tried everything. You
+[00:03:31] know, I did "build your world", "ding
+[00:03:33] dong ditch for eggs", "avatar runway",
+[00:03:35] uh, which suddenly got hundreds, 400
+[00:03:37] CCUs, and then it just plummeted.
+[00:03:40] Uh, I was just essentially launching games
+[00:03:42] . I was releasing as many
+[00:03:44] games as I could, and I wasn't really
+[00:03:46] putting any thought
+[00:03:47] behind them. I wasn't trying to
+[00:03:49] dominate a specific niche and learn
+[00:03:51] what my audience wants. I
+[00:03:54] was just throwing things at the wall
+[00:03:56] hoping they would essentially
+[00:03:58] stick. I wasn't testing miniatures. I
+[00:04:00] wasn't trying to improve my
+[00:04:01] click-through rate, my completion rate. Nothing was happening
+[00:04:03] inside my mind. A
+[00:04:06] game was either successful or it wasn't. Everything changed
+[00:04:09] when I forced the algorithm to make
+[00:04:12] my game win. Force the
+[00:04:15] statistics to be the best they can be, and
+[00:04:17] then your game will essentially
+[00:04:19] beat the algorithm. And that's what I
+[00:04:21] did. With the
+[00:04:23] algorithm updates, in the last 2 months
+[00:04:25] I decided to choose a niche and master it.
+[00:04:27] And that was the niche for action. So
+[00:04:29] I decided to sit down and analyze this
+[00:04:32] exact niche, the combat niche, and I determined that
+[00:04:34] this is the niche that I am essentially
+[00:04:37] going to dominate now. This is the niche I
+[00:04:39] want to dominate. So, we followed
+[00:04:41] the most popular action games in
+[00:04:43] detail to create our own best
+[00:04:45] version. Well, to be honest, it
+[00:04:47] wasn't the best version. It was a somewhat
+[00:04:49] mediocre version of whatever my
+[00:04:51] crazy mind had imagined. So
+[00:04:54] we created a game called Power Arena. It's
+[00:04:55] kept organic...Oh,
+[00:04:57] my lights went out. I'm sorry. It
+[00:05:04] well for him. It was a failure. Again, you
+[00:05:06] really can't live with 40
+[00:05:07] concurrent users. So, the
+[00:05:09] point is that I learned a lot by
+[00:05:11] trying to master a specific niche.
+[00:05:16] Obviously, this game was not successful.
+[00:05:18] We spent, you know, a whole month in
+[00:05:20] development, creating a bunch of
+[00:05:22] different powers, looking for longevity
+[00:05:24] on the platform rather than a
+[00:05:26] garbage game. Although it's a trash game, to
+[00:05:28] be honest, because the powers...yes. Let's
+[00:05:30] not get into that. It looks and functions
+[00:05:34] almost like a copy of another game. That
+[00:05:36] 's one of the most brutal things. And in
+[00:05:39] Roblox's documentation, when it
+[00:05:40] comes to getting featured on the
+[00:05:42] homepage, it clearly states
+[00:05:44] that if you're only releasing games that
+[00:05:45] are direct copies of others, you're not going to make it into
+[00:05:47] the featured listings.
+[00:05:53] defined my audience or the avatar. By
+[00:05:56] avatar I mean the
+[00:05:58] audience, that is, who am I
+[00:05:59] targeting? It wasn't anything new, just
+[00:06:01] new powers in a combat system
+[00:06:02] that wasn't good enough
+[00:06:04] compared to, you know, this game
+[00:06:06] here. I can't zoom in on the image.
+[00:06:08] Ability Arena. So there were already
+[00:06:10] too many similar games. I
+[00:06:13] just tried to copy the combat niche
+[00:06:15] with whatever, trying...again, to
+[00:06:16] throw things at the wall and hope they
+[00:06:18] stick. There are around 100 million
+[00:06:21] views on this game, and Roblox has
+[00:06:23] between 200 and 300 million players.
+[00:06:26] And it has already reached a huge number of
+[00:06:29] visits and perhaps around 20 to
+[00:06:31] 40% of Roblox players play
+[00:06:33] combat games. So that's already
+[00:06:36] a huge gap in the market that this
+[00:06:38] game has filled. You're not going to release a
+[00:06:40] game that's exactly the same with
+[00:06:43] different powers and expect to surpass
+[00:06:46] a game like this, because they already
+[00:06:48] have most of the
+[00:06:51] market share on Roblox. Competing with them
+[00:06:54] is virtually impossible unless you
+[00:06:58] do much better, which is
+[00:07:02] difficult because their game is really
+[00:07:04] good. But yes,
+[00:07:06] market saturation is real. It's difficult to change
+[00:07:08] focus within the combat niche
+[00:07:10] because there isn't much room to move in
+[00:07:12] . So, remember that I mentioned that I
+[00:07:17] stayed in the action and
+[00:07:20] combat niche. That paid off, because by
+[00:07:23] staying in a single niche, I was able to obtain
+[00:07:26] a lot of resources and launch
+[00:07:29] combat games faster than anyone else. I made
+[00:07:33] a different version of a
+[00:07:37] fighting game. In total I made two
+[00:07:39] fighting games, but the second one was much
+[00:07:42] faster because I decided to stay in the
+[00:07:44] same genre. Thanks to that, I had
+[00:07:47] all the resources ready and was
+[00:07:49] essentially prepared to launch the
+[00:07:51] game and test it immediately. Most
+[00:07:55] of the time was spent on the
+[00:07:57] actual game design, rather than on
+[00:07:58] powers or resource integration
+[00:08:00] . That was quite simple. After almost
+[00:08:04] a month of creating resources, we were able to launch
+[00:08:06] a game with the same powers, only
+[00:08:08] with a different brand. The difference is
+[00:08:11] that we are aiming for a different avatar. What I
+[00:08:14] mean by a different avatar
+[00:08:16] is a different audience segment
+[00:08:19] within the action genre. When
+[00:08:22] we think about action genres,
+[00:08:25] we can filter through many
+[00:08:28] different games, and they all target a
+[00:08:31] different type of person within that
+[00:08:33] genre. I'll go into more detail about that, but
+[00:08:37] let's see how we did it. To find
+[00:08:41] these audiences, we categorized each
+[00:08:44] player by their avatar. I'm serious
+[00:08:48] . We entered the games, observed
+[00:08:50] their avatars, and analyzed who they
+[00:08:52] were really targeting. For
+[00:08:54] example, if we look at Anime Battle Arena,
+[00:08:56] a game with 70,000
+[00:08:58] simultaneous users, they have many users
+[00:09:00] who spend a lot. I estimate they are
+[00:09:03] boys between 11 and 14 years old. Yes,
+[00:09:07] they are obviously, in a way, the
+[00:09:09] oldest users on Roblox.
+[00:09:12] Older than these here, and you can
+[00:09:14] see that they definitely target a
+[00:09:16] different audience, a
+[00:09:18] different avatar, but both are of the same
+[00:09:20] genre. Both are from the same niche
+[00:09:22] . It's just the avatar, the game's brand
+[00:09:25] . So, the thumbnail, the title,
+[00:09:27] everything appeals to a different
+[00:09:29] audience group. So we took that same
+[00:09:31] game, our Power Arena, and
+[00:09:32] simply adapted it to a
+[00:09:34] different audience this time. Oh, my
+[00:09:35] lights went out again. I'm sorry.
+[00:09:38] So, we checked their
+[00:09:40] server lists. Um, we checked their avatars,
+[00:09:43] their profiles, we checked what
+[00:09:45] interests they had, what avatar is
+[00:09:47] this? Because when we try to make
+[00:09:50] these releases, we try to make
+[00:09:52] Roblox understand our
+[00:09:54] audience instantly as well. With something called
+[00:09:56] media buying, when you run
+[00:09:58] ads on Facebook, you have something
+[00:10:01] called an avatar, a sales avatar. And
+[00:10:04] your goal is to find that avatar
+[00:10:06] through your ads instantly. And you
+[00:10:08] know, when ads are
+[00:10:10] optimized, they try to be optimized
+[00:10:12] specifically for audiences. And
+[00:10:15] we try to make it easier for Roblox to
+[00:10:16] find that audience for
+[00:10:18] us, instead of letting it be a
+[00:10:19] random choice by the algorithm.
+[00:10:22] When we simply upload our
+[00:10:23] games, we don't know who we're
+[00:10:24] targeting, but when we try to
+[00:10:26] specifically target an
+[00:10:27] audience through their hobbies,
+[00:10:29] their interests, who they are. So,
+[00:10:31] that targeted
+[00:10:33] audience launch becomes much more
+[00:10:35] controlled rather than random, and
+[00:10:37] gives you a higher chance of hitting the mark
+[00:10:39] with the algorithm, because Roblox knows
+[00:10:41] who to show its ads to
+[00:10:43] thanks to your amazing game and the
+[00:10:44] audience you chose. All we did
+[00:10:47] was rebrand
+[00:10:48] Power Arena, and we have the same
+[00:10:50] powers, the same main cycle, but
+[00:10:52] with a different progression for a
+[00:10:54] different audience. And the game
+[00:10:55] became a hit. We're
+[00:10:58] positioning ourselves in the
+[00:11:00] action genre, and I think we're doing very
+[00:11:02] well. We have surpassed Ability Arena in
+[00:11:04] the current CCU, which, to be
+[00:11:06] honest, we never expected. So
+[00:11:08] I'm pretty proud of myself.
+[00:11:10] But look, what God gives you, He
+[00:11:12] can also take away. So I'm not going to
+[00:11:14] celebrate too soon, as it's
+[00:11:15] too early to determine whether this will be
+[00:11:17] a long-term game or not. So,
+[00:11:20] the initial Ability Arena game that
+[00:11:22] we copied, we couldn't even get
+[00:11:24] 5% of their CCU until we did something
+[00:11:26] new in the market and created something for
+[00:11:28] a completely different audience.
+[00:11:31] And suddenly we have, uh, 12,000
+[00:11:33] concurrent users in 5 days. So
+[00:11:37] understanding your actual market is
+[00:11:39] extremely important. Talk to your
+[00:11:41] people on Discord. Talk to everyone. Hey,
+[00:11:43] try to find out what they like. For
+[00:11:45] example, if you have a game like
+[00:11:47] Deepwoken, you keep the game a little
+[00:11:49] more advanced since you're targeting an
+[00:11:51] older demographic. In our
+[00:11:54] case, we're targeting a
+[00:11:56] slightly older demographic with, uh, yeah, I'm not going to
+[00:11:57] go into details, but there are certain
+[00:11:59] things you should look for in your
+[00:12:01] audiences. And tailor it
+[00:12:03] specifically to that audience
+[00:12:05] instead of trying to cover 100
+[00:12:07] different audiences and shooting in the
+[00:12:10] dark, because you want your shots at the
+[00:12:12] algorithm to be as controlled as
+[00:12:14] possible. Uh, not only that, but we
+[00:12:16] also completely changed the
+[00:12:18] progression based on the
+[00:12:19] audiences we were targeting. Uh,
+[00:12:21] again, as I said, if the avatars of the
+[00:12:24] people who join are children, uh, like
+[00:12:26] these here. You can see that the
+[00:12:28] avatars, uh, the audience is quite
+[00:12:30] poor, you know, harder to
+[00:12:32] convert. We make things
+[00:12:34] easier to achieve, making the
+[00:12:35] game accessible to the real audience we
+[00:12:36] wanted. We do it for
+[00:12:38] low-end devices. Hey, just
+[00:12:40] because a game has a different progression system
+[00:12:42] , doesn't mean it will
+[00:12:44] automatically be converted to your game
+[00:12:46] . Uh, we did informed
+[00:12:48] funnel reviews, uh, which I learned from
+[00:12:50] Tizzy's videos. Hey, thanks Tizzy,
+[00:12:52] for your advice about funnels. I didn't
+[00:12:54] even know this was possible.
+[00:12:56] But yes, all of this, uh, led us to
+[00:12:58] one of the best games, uh, on the
+[00:13:00] charts right now. Well, let's hope it
+[00:13:03] continues like this, and yes. This is
+[00:13:05] literally what I did. Just
+[00:13:07] find your audience. Hey, tailor it
+[00:13:09] to that specific audience. Stay
+[00:13:12] in a niche so you can release
+[00:13:14] games and test different
+[00:13:15] audiences from there, because it's
+[00:13:17] exactly the same with
+[00:13:19] media buying on Meta. If you were into
+[00:13:21] media buying, my lights went out,
+[00:13:22] you'd understand exactly what I
+[00:13:24] 'm talking about, because this is what
+[00:13:25] those who climb to seven figures or
+[00:13:27] more on the platform do. They test
+[00:13:29] different avatars for different
+[00:13:31] products, and this is basically you
+[00:13:33] doing the same thing. Yes. Thank you very much.

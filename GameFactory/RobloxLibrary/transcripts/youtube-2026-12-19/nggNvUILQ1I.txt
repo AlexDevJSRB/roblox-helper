@@ -1,0 +1,658 @@
+[00:00:00] I made another $25,000 month Roblox game
+[00:00:05] with 13.1
+[00:00:07] KCCU. If you guys think I'm lying, I
+[00:00:09] mean, bro, check this out. Refresh.
+[00:00:13] Sorry, 13,244.
+[00:00:16] This game just came I mean, watch my
+[00:00:18] last video, dude. [laughter] This game
+[00:00:21] was at 1 KCCU this time last week. Okay,
+[00:00:24] we're just hitting back-to-back W's.
+[00:00:26] Now, listen, this is not to LARP, this
+[00:00:29] is not to ego, whatever. I want to share
+[00:00:32] with you guys no gatekeeping, no fluff,
+[00:00:34] all the lessons we've learned with this
+[00:00:36] recent game we just launched literally
+[00:00:38] starting running we started running ads
+[00:00:42] 2 weeks ago, I want to say. Game's only
+[00:00:43] been out for 2 weeks.
+[00:00:45] Dude, look at the stats. Guys, this
+[00:00:47] shit's going this shit's going 100 KCCU.
+[00:00:50] Like, I almost guarantee it, dude. Look
+[00:00:52] at the average play time. It's [ __ ]
+[00:00:54] dude.
+[00:00:55] >> [laughter]
+[00:00:55] >> It's [ __ ]
+[00:00:57] 42 minutes, bro. Oh my god, dude.
+[00:01:00] Oh, it's like top 100th percentile.
+[00:01:03] I'm so turnt up about this. K, D1
+[00:01:06] Look at D1 for search traffic, dude. 31%
+[00:01:09] home wrecks 20%. Okay, hold up, hold up.
+[00:01:12] This D7 this is not even accurate, dude.
+[00:01:13] Watch this, watch this.
+[00:01:15] Look at this [ __ ] If I go retention
+[00:01:16] again, again, not to ego, I'm just like
+[00:01:18] genuinely stoked on this game and I'm
+[00:01:20] excited even more so to share you the
+[00:01:22] lessons with you guys. So, like, look at
+[00:01:23] this, dude. Look at this. If I go
+[00:01:26] let's do yeah, yeah, yeah. Let's do last
+[00:01:28] 28 days. Let me show you my home wreck.
+[00:01:32] retention cohort
+[00:01:34] Dude, this is more so what our D7 looks
+[00:01:36] like. 2.93 2.01 3.45 I mean, I mean,
+[00:01:41] dude. It was 3.45 with 9% D1. Like,
+[00:01:45] dude. [laughter]
+[00:01:46] Dude.
+[00:01:48] >> [gasps]
+[00:01:48] >> This D7 is about to be like 4%, bro. I'm
+[00:01:51] I'm not even trying to glaze myself or
+[00:01:54] my team, but like I'm stoked on the
+[00:01:56] stoked on this game and I want to share
+[00:01:58] with you guys the lessons cuz yes, dude,
+[00:02:01] it's under monetized. We're working on
+[00:02:03] monetization, but the hardest part in my
+[00:02:05] opinion is to get a game that has a
+[00:02:07] sticky loop and great retention and
+[00:02:09] that's what we've done here. And before
+[00:02:11] we get into like game design choices and
+[00:02:14] all the things that we've done for this
+[00:02:16] game,
+[00:02:17] um I do want to talk about a few things.
+[00:02:19] Of course, you know, this is how much
+[00:02:21] revenue it's making. I mean, I'll show
+[00:02:22] you guys just transparently. It's way
+[00:02:24] under monetized.
+[00:02:26] We do need to monetize this [ __ ] better.
+[00:02:28] We just made a huge mono update like
+[00:02:30] literally 2 days ago. So, this is how
+[00:02:32] much rev right now, 25k month USD. I
+[00:02:35] mean, this game is still
+[00:02:37] it's on track to blow the [ __ ] up, dude.
+[00:02:39] Like it really is. I'm so stoked on
+[00:02:40] this. So, let's get straight into it,
+[00:02:42] guys. Why is this game blowing up and
+[00:02:45] what can we learn from it? So,
+[00:02:47] first things first, I want to make this
+[00:02:48] crystal clear. This game idea in itself
+[00:02:50] is a great game idea, which did not come
+[00:02:53] from my brain. Okay? I want to give all
+[00:02:55] credit to the absolute cracked team that
+[00:02:59] has worked on this game. Specifically,
+[00:03:01] Gage, okay? When he came to me, this
+[00:03:04] game was already 2 weeks into
+[00:03:05] development. Most of it was already
+[00:03:07] done.
+[00:03:08] And of course, my boy Duflac, who has
+[00:03:11] done all the VFX and helped us with
+[00:03:12] monetization as well. So, shout out to
+[00:03:14] these guys. Keep your eye on them. Um
+[00:03:17] goated team. Goated team. Small team.
+[00:03:20] Shout out to also Gage's brother, Mr.
+[00:03:21] Physiac, for the models.
+[00:03:23] Uh just a great team. So, I want to
+[00:03:25] explain to you really why I think this
+[00:03:27] game is popping off. I think number one,
+[00:03:29] we made a lot of really good game design
+[00:03:31] choices.
+[00:03:32] And number two, most importantly, is
+[00:03:36] this game has a really, really good
+[00:03:38] foundation, which came all from Gage and
+[00:03:40] all credit to him. So,
+[00:03:42] when me and Gage first started chatting,
+[00:03:43] we all know this is this is a big genre,
+[00:03:46] right? The build to survive genre. Like
+[00:03:47] dude, if I just go on Creator Exchange,
+[00:03:50] I want to share all this out with you
+[00:03:51] guys. Like the why I truly think this
+[00:03:53] game is blowing up. If I just type in
+[00:03:55] build two, okay? This is like one of the
+[00:03:57] most evergreen genres on Roblox. Like
+[00:03:59] dude,
+[00:04:01] look at these games.
+[00:04:03] Look at all these games that are like
+[00:04:04] literally clones of each other and these
+[00:04:06] have steady had like 5K CCU. There was
+[00:04:08] this game that blew up, right?
+[00:04:10] Build to Survive Tsunami.
+[00:04:13] All these things.
+[00:04:14] So, I think the real genius behind this
+[00:04:17] game, okay? It's It's really two things,
+[00:04:20] honestly. It's itself and it's the
+[00:04:22] execution, okay? But the idea itself,
+[00:04:25] all credit goes to Gage. Because he saw
+[00:04:28] a gap in the market, right? All these
+[00:04:29] build two games, these are all PvE,
+[00:04:32] right? Build to Survive Tsunami, Build
+[00:04:33] to Survive the Monster. I'm sure you
+[00:04:35] guys have played these games. If you
+[00:04:36] haven't, go play them.
+[00:04:38] In comes this game Build to Defend Loot,
+[00:04:40] right? And makes it PvP.
+[00:04:43] There's been a few PvP games, but I
+[00:04:45] don't think they've been executed the
+[00:04:46] best in terms of the choices of
+[00:04:48] mechanics that they chose and in terms
+[00:04:51] of just like depth that the game offers.
+[00:04:53] So,
+[00:04:54] I think ultimately, I think the market
+[00:04:57] is starved for a successor to Steal a
+[00:05:00] Brain Rot. Now, I'm not saying this is
+[00:05:01] the next Steal a Brain Rot. It really
+[00:05:03] could be, it could not be, who knows,
+[00:05:04] dude? I'm praying that it is.
+[00:05:07] But I think this market is starved for a
+[00:05:09] game that has to do with stealing, has
+[00:05:11] to do with building. I mean, the Build
+[00:05:13] to Survive genre, it's huge, right? So,
+[00:05:15] market is a starving crowd, huge
+[00:05:17] evergreen demand for this Build to Blank
+[00:05:19] genre. Okay? And we all know that Steal
+[00:05:21] a Brain Rot also blew up from the
+[00:05:23] stealing mechanics. So, I think those
+[00:05:25] are the two biggest forces that created
+[00:05:28] the strongest foundation for this game.
+[00:05:30] Huge demand for just building games in
+[00:05:32] general and proven mechanic with
+[00:05:34] stealing, right? From Steal a Brain Rot.
+[00:05:36] So, I want to again shout out to Gage.
+[00:05:39] He released this game a while ago, Build
+[00:05:41] and Steal Brain Rots. If you guys play
+[00:05:42] this game, you'll see how it led to
+[00:05:46] version two with Build a Base and Steal,
+[00:05:49] okay? So, this was Gage's first stab at
+[00:05:52] the loop, you know, he learned all the
+[00:05:53] lessons, dude.
+[00:05:55] Some big lessons being around the game
+[00:05:57] design, which we're going to get into,
+[00:05:59] um how he handled anti-cheat,
+[00:06:01] monetization, a lot of things. And if
+[00:06:04] you're curious my role in this project,
+[00:06:05] I'm going to get into all of the design
+[00:06:07] choices I made as long as the ones that
+[00:06:08] Gage made, that we made together, and
+[00:06:10] how this all is coming together, cuz
+[00:06:13] dude, I don't know if you guys can tell
+[00:06:14] I'm I'm stoked on this game, man. I'm
+[00:06:16] just excited, bro. Like this is one of
+[00:06:18] my first games that's really, really
+[00:06:19] blowing up. So, I think the first thing
+[00:06:21] is the core loop is really, really
+[00:06:23] engaging, okay? The game is just
+[00:06:24] straight-up fun, dude. Any anytime we
+[00:06:26] were playtesting with people in the
+[00:06:27] Zesty Town server, people were like,
+[00:06:28] "This is a fun game." All right. What is
+[00:06:31] the core loop? Roll for pets,
+[00:06:34] defend your pets, okay? But there's so
+[00:06:36] much depth that comes from this specific
+[00:06:40] mechanic, and I want to explain what I
+[00:06:42] mean by this, cuz I think this is a huge
+[00:06:44] thing in game design is you want to have
+[00:06:46] mechanics that are very simple, very
+[00:06:48] intuitive, easy to understand, but
+[00:06:50] there's a lot of depth that comes from
+[00:06:52] them. So, you want more depth than
+[00:06:54] complexity, okay? Another reason is PvP
+[00:06:58] makes it so no any session ever truly
+[00:07:02] feels the same.
+[00:07:03] This is why PvP is a low-key goated.
+[00:07:05] This is why Rivals is the number one
+[00:07:07] earning game, in my opinion.
+[00:07:10] When you have other players that create
+[00:07:13] unique scenarios for you in a PvP
+[00:07:15] environment, that keeps every time I log
+[00:07:18] into this game,
+[00:07:19] I get something new, right? That's
+[00:07:22] something that PvP offers that PvE
+[00:07:24] can't. If you're building to survive
+[00:07:26] against a tsunami, dude, it's the same
+[00:07:27] thing every single time, right? You
+[00:07:29] learn the strategy within the first 5
+[00:07:32] minutes, it becomes what's called a
+[00:07:33] solved strategy, okay? What truly makes
+[00:07:37] a game engaging, in my opinion, is when
+[00:07:40] the strategy is never truly solvable,
+[00:07:42] Even if you have everything unlocked in
+[00:07:44] this game, people can still steal your
+[00:07:47] [ __ ] And that's a very sticky loop is I
+[00:07:50] roll for rare pets, someone comes and
+[00:07:52] steals it, I go back to
+[00:07:55] rebuild my base, make it even better,
+[00:07:57] add new traps, try a new layout, someone
+[00:07:59] steals it again, and it's just this
+[00:08:00] constant tight feedback loop of people
+[00:08:02] stealing my [ __ ] and then me going to
+[00:08:05] edit the base. Now,
+[00:08:06] building mechanics, I mean, dude,
+[00:08:07] Minecraft, like literally the
+[00:08:09] best-selling game of all time, if I'm
+[00:08:10] not mistaken, right? Kids intuitively
+[00:08:12] know how to use this build mechanic.
+[00:08:14] Okay? The loop of build, someone tries
+[00:08:16] to steal, rebuild, tons of depth here.
+[00:08:19] There's two,
+[00:08:21] I guess you could say,
+[00:08:23] um
+[00:08:24] what's the word I'm looking for, man?
+[00:08:25] There's There's two core reasons why
+[00:08:27] this game has a lot of depth in my
+[00:08:28] opinion. Okay? It's PvP is number one,
+[00:08:31] and number two is the building mechanic.
+[00:08:34] And mix those together,
+[00:08:35] bro, I mean,
+[00:08:37] shit's cooking, okay?
+[00:08:39] Like I just said, that very simple
+[00:08:40] readable mechanics like building,
+[00:08:42] building allows a ton of depth. Guys,
+[00:08:44] look into like depth versus complexity.
+[00:08:46] This is something that some of the devs
+[00:08:48] have taught me a lot about in the
+[00:08:50] server. Uh shout-out to Blaze, shout-out
+[00:08:52] to Kenzie, like super helpful guys that
+[00:08:54] have helped explain this to me, okay?
+[00:08:56] I've already yapped about this, PvP
+[00:08:58] allows for a ton of replayability.
+[00:09:00] We have co-op built in. So, and private
+[00:09:02] servers are also free. So, this is huge,
+[00:09:04] right? Cuz not everyone wants to engage
+[00:09:06] in the PvP environment. Sometimes it can
+[00:09:08] be difficult to build your base when
+[00:09:09] everyone's trying to steal your [ __ ]
+[00:09:11] So, we made private servers free. You
+[00:09:12] can go build your base in private. You
+[00:09:14] can invite your friends. Your friends
+[00:09:16] can actually help you build your base.
+[00:09:18] This is huge, okay? This is really what
+[00:09:20] I think makes Roblox games blow up is if
+[00:09:23] the game is just so fun and good, dude,
+[00:09:25] kids are going to go to school, they're
+[00:09:26] going to tell their friends, right? At
+[00:09:28] at the sleepover, hey, let's all play
+[00:09:29] this game together, right? And it
+[00:09:31] becomes this organic word-of-mouth
+[00:09:32] flywheel effect, dude. Okay?
+[00:09:35] These are some really good choices I
+[00:09:36] think that we made that are allowing
+[00:09:39] for, I mean, just cracked play time,
+[00:09:41] dude. 42 minutes. Granted, yesterday was
+[00:09:43] a Sunday. I will give you guys that. It
+[00:09:44] was a weekend. But, I mean, dude, we've
+[00:09:47] been updating this this game daily. I
+[00:09:49] think
+[00:09:50] all of our hard work is finally starting
+[00:09:52] to pay off. Okay, so, sticky game
+[00:09:53] overall. What do I mean by sticky? This
+[00:09:56] game retains like a [ __ ] dude.
+[00:09:58] And I'm going to tell you why I think it
+[00:10:00] does, okay?
+[00:10:02] First things first, you know, the
+[00:10:03] collection fantasy. Steel brain rot,
+[00:10:05] right? Coroika garden, right?
+[00:10:08] Collecting things. It's proven. Kids
+[00:10:10] love collecting things, filling out
+[00:10:12] index, okay? They get emotionally
+[00:10:13] attached to their pets.
+[00:10:15] When they roll a rare pet,
+[00:10:18] they get [ __ ] stoked, dude. I don't
+[00:10:19] know how else to explain it, okay?
+[00:10:20] There's also something called the sunk
+[00:10:22] cost fallacy. What is the sunk cost
+[00:10:25] fallacy? Okay.
+[00:10:27] Okay. Sunk cost fallacy describes our
+[00:10:29] tendency to follow through on an
+[00:10:31] endeavor if we've already invested time,
+[00:10:33] effort, or money into it, whether or not
+[00:10:34] the current cost outweighs the benefits.
+[00:10:36] All right? This, if I could sum up why I
+[00:10:39] think this game is so sticky, I think
+[00:10:41] it's this. And it comes from
+[00:10:44] pet collection, okay? Some of these pets
+[00:10:47] are paid via Robux, which I'm going to
+[00:10:48] get into the monetization strategy. One
+[00:10:50] of the things we did for mono, I think,
+[00:10:53] is really really, um, high IQ. Again,
+[00:10:55] not tooting my own horn, but I just want
+[00:10:57] to share this [ __ ] with you guys cuz you
+[00:10:58] can implement it yourself. Pet
+[00:11:00] collection and then building a base. So,
+[00:11:02] think about you're a new player, right?
+[00:11:04] Average play time,
+[00:11:06] 40 minutes, right? Average session time,
+[00:11:07] I think, around is 15 to 20. Imagine you
+[00:11:09] spend 20 minutes of building a base,
+[00:11:11] dude, right? There's a lot of time that
+[00:11:13] goes into that. Like, why does Minecraft
+[00:11:15] retain so well?
+[00:11:17] Well, you build your own world, it
+[00:11:18] becomes your own thing, you're attached
+[00:11:20] to it, it's like part of your identity
+[00:11:21] now as a player, right? Also, we have
+[00:11:24] rare blocks you can flex on people. So,
+[00:11:26] sunk cost fallacy, right? Kids spend so
+[00:11:28] much time building a base, dude, they're
+[00:11:30] of course they're more likely to come
+[00:11:31] back tomorrow. They've already put so
+[00:11:32] much time in some cases even Robux, real
+[00:11:35] USD, real dollars into their base, okay?
+[00:11:39] And of course you know they want to fill
+[00:11:40] out their index. But I think this is the
+[00:11:43] biggest part, okay? In [snorts] terms of
+[00:11:45] retention, if you were to ask me. If you
+[00:11:47] have different thoughts, I mean let me
+[00:11:48] know below. So, I mean look at this D1,
+[00:11:50] dude.
+[00:11:51] It's still starting to pick up for home
+[00:11:52] wrecks, but like search traffic, more
+[00:11:54] high intent traffic, friends 27%, search
+[00:11:57] 31%. I mean
+[00:11:58] this is why I think this game is blowing
+[00:12:00] up. And I think we're just seeing the
+[00:12:01] beginning of it, to be completely
+[00:12:03] honest, cuz our D7 hasn't even updated,
+[00:12:05] dude. Our D7 is more around this, I
+[00:12:08] would say 4% range, once the data
+[00:12:10] actually populates, okay?
+[00:12:12] So,
+[00:12:14] again guys, in my last video I talked
+[00:12:15] about this a lot. My last video was more
+[00:12:17] motivational than it was tactful. I want
+[00:12:19] to make this more tactful. There were so
+[00:12:20] many subtle design choices in my opinion
+[00:12:23] that improved D1 a ton, okay? First
+[00:12:25] things first,
+[00:12:27] like we tried probably nine different
+[00:12:30] tutorials, all right? Shout out to Gage.
+[00:12:32] I mean the dude's a grinder, dude. I've
+[00:12:34] never met a dev that works as hard as
+[00:12:35] him. Like I'm dead ass. We launched
+[00:12:37] probably a new tutorial every day for
+[00:12:39] the first week and just trying to get it
+[00:12:41] right. It still needs improvement. We're
+[00:12:44] still going to update it today, okay?
+[00:12:47] The issue with the tutorial we noticed
+[00:12:49] is like
+[00:12:51] I think our first version of the
+[00:12:52] tutorial we just told them immediately
+[00:12:53] to roll for a pet and roll for a block
+[00:12:55] and we're trying to teach them two main
+[00:12:57] mechanics at once. What I realized
+[00:12:59] looking at the build to survive genre is
+[00:13:02] most of these had a very similar
+[00:13:04] tutorial.
+[00:13:06] They always led with the most engaging
+[00:13:08] mechanic first. So, I want you to think
+[00:13:10] about in your game, what's the most
+[00:13:11] engaging mechanic, all right? I've seen
+[00:13:13] this there was a farm game that I was
+[00:13:14] working on recently. I noticed that, you
+[00:13:16] know, planting, you you look at Grow
+[00:13:18] Garden, you look at Ring Farm. That's
+[00:13:19] the most engaging mechanic. Plant seed,
+[00:13:22] get crop, right? For us it was building,
+[00:13:24] most engaging mechanic. This helped with
+[00:13:26] bounce rate and just like that first 30
+[00:13:29] seconds getting them doing something
+[00:13:30] immediately. Also, something I noticed
+[00:13:32] while studying Build to Defend Loot is
+[00:13:35] if you play that game on an alt and look
+[00:13:37] at the tutorial, the promise of the
+[00:13:40] title is delivered in the first 30
+[00:13:42] seconds
+[00:13:43] of gameplay. And I think that's a very,
+[00:13:45] very important. I think a lot of people
+[00:13:46] miss that. So, our game's called Build a
+[00:13:48] Base and Steal. Okay, build a base,
+[00:13:51] dude. First 10 seconds, we want them
+[00:13:53] building immediately. So, they know
+[00:13:54] they're in the right place, okay?
+[00:13:57] Now,
+[00:13:59] another thing we noticed while doing
+[00:14:01] onboarding is most kids didn't know it's
+[00:14:04] a PvP game right away, right? Build a
+[00:14:06] Base and Steal. Steal could mean so many
+[00:14:08] different things, could signal PvE,
+[00:14:10] could signal a lot of different things.
+[00:14:11] So, we changed the first step. I know I
+[00:14:14] was just talking about how, you know, we
+[00:14:16] have them engaged with building, but the
+[00:14:17] actual first step in our tutorial is to
+[00:14:19] lock your base, okay? Immediately, just
+[00:14:21] psychologically, that that
+[00:14:23] tells the player, "Hey, there's a
+[00:14:25] threat. There's a reason you have to
+[00:14:26] lock your base." Again, I've talked
+[00:14:27] about this in previous videos. Kids
+[00:14:28] understand the concept of locking a
+[00:14:29] base. Mechanics proven. It's in so many
+[00:14:31] games like Steal a Brain Rot, right?
+[00:14:34] First step, lock your base, okay? It
+[00:14:36] sets kind of this tone like there is
+[00:14:38] someone that's coming to wreck your
+[00:14:40] base, okay? This is a PvP game. And we
+[00:14:42] signaled that through just little
+[00:14:45] actions without describing through a
+[00:14:46] text-based tutorial. Text-based
+[00:14:48] tutorials are awful, my opinion. There's
+[00:14:49] so much research showing that text-based
+[00:14:51] tutorials, kids don't read it, okay?
+[00:14:53] Immediately, they understand I'm locking
+[00:14:55] my base cuz something's going to happen.
+[00:14:57] Opens that curiosity loop, right?
+[00:14:59] Someone's going to come steal my stuff,
+[00:15:01] okay?
+[00:15:02] And we end the tutorial on buy a bat,
+[00:15:04] okay? Lock base, go build stuff. This is
+[00:15:06] how you earn money from pets and then
+[00:15:08] buy a bat, okay? Something we're also
+[00:15:10] going to do for the gear is we're going
+[00:15:12] to give them even more gear to start off
+[00:15:13] with.
+[00:15:14] All right.
+[00:15:16] So, so many iterations of the tutorial,
+[00:15:18] dude. Launching a new one daily, looking
+[00:15:20] at funnel stats. I mean, just grinding
+[00:15:21] this game, dude. Some days 12-hour days.
+[00:15:23] I'm not even going to lie. If you talk
+[00:15:25] to Gage, he can attest. The first
+[00:15:27] version of the roller didn't tease
+[00:15:28] what's to come. So, if you guys actually
+[00:15:29] play this game, you'll know what I'm
+[00:15:31] talking about.
+[00:15:32] >> [snorts]
+[00:15:32] >> The way we had the RNG originally
+[00:15:35] designed was for like an an AFK game.
+[00:15:38] And I I want to dispel some common myths
+[00:15:40] because
+[00:15:41] a lot of people will look at a mechanic
+[00:15:43] and how it's used in a specific genre
+[00:15:46] and think, "Let me just copy that." And
+[00:15:48] that's what we did initially. We saw
+[00:15:49] slime RNG. We saw there was auto roll.
+[00:15:51] We're like, "Okay, yeah. Obviously,
+[00:15:53] we're going to have auto roll. That's
+[00:15:54] how it works." But, as we started to
+[00:15:56] learn more about our player base, we're
+[00:15:57] like, "Dude, this is this is not an AFK
+[00:15:59] game, right? Your base isn't locked.
+[00:16:01] People are going to come steal your
+[00:16:02] stuff.
+[00:16:03] You can't just have an auto roller. The
+[00:16:05] auto roller messed up our economy
+[00:16:07] because kids were unlocking pets and
+[00:16:10] blocks too fast. If you don't know what
+[00:16:11] I'm talking about, you just got to play
+[00:16:12] the game.
+[00:16:14] Kids were unlocking pets and blocks too
+[00:16:16] fast, dude. In the beginning, when we
+[00:16:18] first launched this, some kids were
+[00:16:19] getting end-game content within 3 hours
+[00:16:20] of grinding, okay? So, a few things we
+[00:16:23] did.
+[00:16:24] We removed auto rolling, okay?
+[00:16:27] There's also an incremental upgrade
+[00:16:28] board, which I talked about in previous
+[00:16:30] videos, if you go watch those. One of
+[00:16:32] the upgrades was increased roll speed,
+[00:16:34] okay?
+[00:16:35] Completely removed that. Completely
+[00:16:37] removed auto roll. And the way the
+[00:16:40] roller
+[00:16:41] actually functioned was if you had low
+[00:16:44] luck, the roller would only show
+[00:16:46] previews
+[00:16:48] of animal silhouettes that were either
+[00:16:51] common or uncommon. And this wasn't
+[00:16:53] creating enough curiosity for the
+[00:16:55] player, in my opinion. So, what we did
+[00:16:57] is we had it purposely set up so the
+[00:17:00] first time you click a roll, you will
+[00:17:03] see it flash by super cool-looking pets,
+[00:17:06] like a dragon, a freaking dinosaur. So,
+[00:17:09] you're being teased of what is possible
+[00:17:11] to unlock. The progression path is being
+[00:17:13] teased. Cuz initially, when we first
+[00:17:16] launched this mechanic, it was literally
+[00:17:18] just
+[00:17:19] rolling by commons and uncommons, okay?
+[00:17:22] So,
+[00:17:23] look at our PCR before, bro.
+[00:17:25] 0.3%. This is blended across our entire
+[00:17:28] audience. Our PCR is actually 2% right
+[00:17:30] now for USA audience, but this is
+[00:17:32] blended across. We have some Russian
+[00:17:33] players, etc. etc., right? But from 0.3%
+[00:17:39] to 0.75, more than doubled our PCR by
+[00:17:43] changing how the rolling works,
+[00:17:46] leveraging buying psychology for mono,
+[00:17:48] okay? This is how you should think about
+[00:17:50] your monetization. It's all about the
+[00:17:52] timing and placement in the
+[00:17:53] psychological levers that you're pulling
+[00:17:56] at the exact right time, okay? So,
+[00:17:58] before, again, auto roll, all pets were
+[00:18:00] free, there was no teasing of what's to
+[00:18:02] come. After remove auto roll, pets now
+[00:18:05] cost cash, in-game currency. Can't
+[00:18:08] afford it, spend Robux, dude. I don't
+[00:18:10] know what to tell you. We saw this
+[00:18:11] mechanic in another game and decided to
+[00:18:14] copy it. Not one for one, like we did
+[00:18:16] change quite a bit about it. So, maybe
+[00:18:19] this is decided to be inspired by it.
+[00:18:23] Okay? But this literally came from me
+[00:18:25] just scrolling my homepage, just playing
+[00:18:27] games, dude, and I saw how they set up
+[00:18:29] their rolling mechanic. I went to Gage,
+[00:18:31] I was like, "Bro, we should set up like
+[00:18:32] this." Dude, PCR exploded, okay?
+[00:18:36] Now, to wrap this up cuz this is a lot
+[00:18:38] of yap. Sorry, I'm just really stoked on
+[00:18:40] this game. A lot of more design choices.
+[00:18:42] When Gage first brought this game to me,
+[00:18:44] it's a really big map. There was water,
+[00:18:46] there was boats, you had to take boats
+[00:18:47] to go steal people's stuff. It was just
+[00:18:50] not, you know,
+[00:18:51] fast enough gameplay. So, we decided a
+[00:18:53] smaller map, okay? We removed increased
+[00:18:56] roll speed. That was a design choice
+[00:18:59] because we realized this was absolutely
+[00:19:00] destroying our economy, dude. So,
+[00:19:03] completely removed that.
+[00:19:05] Also, the upgrade board,
+[00:19:08] and if you play the game, you'll know
+[00:19:09] what I'm talking about, now costs Robux
+[00:19:11] when you can't afford it. So, in our
+[00:19:12] game you can spend in-game cash to
+[00:19:16] basically
+[00:19:18] increase your luck, right? Your chances
+[00:19:19] of rolling a rare block or a rare pet
+[00:19:22] or a rare pet, right? And previously,
+[00:19:25] like if you couldn't afford it, you just
+[00:19:26] got to save up in-game cash. Now if you
+[00:19:28] can't afford it, it shows the option to
+[00:19:30] just straight up buy it for Robux. So,
+[00:19:31] this is a great Robux cash sink right
+[00:19:34] here. Dufilax's idea, again, keep an eye
+[00:19:36] on that guy. He is up next, bro. Go to
+[00:19:39] team. Go to team. Center Island, okay,
+[00:19:41] this was again a design choice for level
+[00:19:43] design. I love level design, dude. I
+[00:19:44] think a lot of designers don't utilize
+[00:19:47] level design enough to create
+[00:19:49] interesting gameplay.
+[00:19:50] If you play our game, you'll see our
+[00:19:52] center island allows for things that
+[00:19:54] spice up gameplay. So, like eventually
+[00:19:55] what we're going to do is right now it's
+[00:19:58] like trees you can climb with vines and
+[00:20:00] it it it adds to that like when you're
+[00:20:02] stealing a pet, you can juke people,
+[00:20:03] climb up vines and all that [ __ ] But
+[00:20:05] eventually like we'll change the biomes
+[00:20:07] every 15 minutes or so. So, we'll have
+[00:20:10] bouncy mushrooms. Like we have an event
+[00:20:12] where an admin tower spawns and it's an
+[00:20:14] obby in the center of the map and you
+[00:20:15] have to climb to the top of the tower to
+[00:20:16] get even rarer pets, right? And just
+[00:20:19] using level design to spice up juking.
+[00:20:20] This is something that
+[00:20:22] couldn't do, okay? But we have this
+[00:20:24] center island that just gives so much
+[00:20:27] opportunity to create new forms of
+[00:20:31] gameplay and how you juke and actually
+[00:20:33] how you actually steal the pets. So,
+[00:20:35] again, to wrap this up like we had to
+[00:20:36] nerf the economy several times. It took
+[00:20:38] a lot of grinding.
+[00:20:39] Dude, this is only the beginning. I'm so
+[00:20:41] stoked on this game. And one more thing
+[00:20:44] I do want to do before we sign off here.
+[00:20:47] This is probably my longest video yet
+[00:20:48] cuz I mean, bro, I'm stoked on it. How
+[00:20:50] could I not share this with you guys?
+[00:20:52] So, look at this.
+[00:20:54] If I go to wins here, guy hits his first
+[00:20:56] 58 CCU,
+[00:20:58] okay?
+[00:20:59] 842,
+[00:21:00] 1K. I mean, dude, Tizzy Town is goated.
+[00:21:04] First three players,
+[00:21:06] 87. This guy's stats cracked. 2K.
+[00:21:10] 184
+[00:21:12] all green stats, this guy
+[00:21:14] 1.35K,
+[00:21:16] dude.
+[00:21:17] I'm just so excited for you guys, man.
+[00:21:20] Here's me, right? The game was at 9K
+[00:21:22] yesterday. 1.6K
+[00:21:25] 321, 417, 5K 100, 3K
+[00:21:30] green stats, 38K
+[00:21:32] 43, 130, 78
+[00:21:35] Dude, I could go through all day. 277,
+[00:21:37] 1K
+[00:21:39] 18K, 198
+[00:21:41] 4,000, 38. This is a free server, by the
+[00:21:44] way.
+[00:21:45] So, join up. Join up. Pin comment. 200
+[00:21:50] I mean, 7.8K, Vinnie 3K
+[00:21:53] 672
+[00:21:55] 12K, 300. I could go all day. This is
+[00:21:57] This is Saturday for me. I had two games
+[00:21:59] at over 5K CCU.
+[00:22:02] I got to get I got to hop in there, too,
+[00:22:03] right? It's wins for all of us.
+[00:22:05] I mean, 200, 2K, 1K, 1K. Devs of all
+[00:22:10] different skill levels, experiences just
+[00:22:11] crushing in here, man.
+[00:22:13] And all boats rise when the tide rises,
+[00:22:16] man.
+[00:22:17] Tizzy Town. Guys, I love you. Shout out
+[00:22:20] to all you. I wish I could go through
+[00:22:21] here and spend 10 minutes and and go
+[00:22:23] through each one, but just want to give
+[00:22:25] you guys a shout out cuz everyone's
+[00:22:27] crushing. Super proud of everyone. And
+[00:22:29] yeah. That's it, guys. Hope you got
+[00:22:31] value from this video. Peace and love.

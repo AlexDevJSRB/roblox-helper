@@ -1,0 +1,418 @@
+[00:00:00] Roblox is actually easy, and by the end
+[00:00:02] of the video, you will see why. You made
+[00:00:04] a game and nobody came, and that sucks.
+[00:00:07] You spent months on this game, and it's
+[00:00:09] not hard. You're just fixing the wrong
+[00:00:12] thing. Most devs think that getting
+[00:00:14] players is luck, money, or a rigged
+[00:00:16] algorithm, and that belief is the reason
+[00:00:19] why they're not making it. It's the
+[00:00:20] reason why you're not making it. And why
+[00:00:21] listen to me? I built a site that tells
+[00:00:24] you why your game has no players, and
+[00:00:26] I've had over 1,300 devs in the past 2
+[00:00:29] months check their game with my website,
+[00:00:31] and I've seen trends way before they get
+[00:00:34] picked up in the Roblox algorithm. So
+[00:00:36] here's the plan. First, the myths that
+[00:00:38] make it feel hard, then how home really
+[00:00:40] picks games, then the one thing to fix
+[00:00:42] first, then how to check it worked. And
+[00:00:45] if you have a small game and almost no
+[00:00:47] players, then this video is for you. So
+[00:00:49] chapter one, we're going to go over why
+[00:00:51] it feels hard.
+[00:00:52] So the first myth is to run ads and the
+[00:00:55] algorithm will boost you. You see a lot
+[00:00:57] of devs spend their Robux on ads and
+[00:00:59] wait for home to kick in. But Roblox
+[00:01:01] said it themselves that ads don't change
+[00:01:03] your recommended for you ranking. And it
+[00:01:05] goes further. Players from ads, friends,
+[00:01:08] search, or curation aren't counted
+[00:01:10] towards ranking at all. So the second
+[00:01:13] myth is to beg for likes. Likes aren't
+[00:01:15] on Roblox's official list of top
+[00:01:17] signals. Play through, bounce, play
+[00:01:19] days, and playtime are the signals to
+[00:01:22] actually look out for, not likes. And
+[00:01:24] myth three, clickbait gets you more
+[00:01:26] players. Roblox built qualified play
+[00:01:28] through rate to get rid of clickbait on
+[00:01:30] the platform, so people who click on
+[00:01:32] your game and leave immediately actually
+[00:01:34] hurts you more than it helps. And this
+[00:01:36] is the fourth myth that makes a lot of
+[00:01:38] people quit, and that's that small games
+[00:01:40] cannot compete. Roblox measures signals
+[00:01:43] as averages per players, not totals. So
+[00:01:45] even a small number of players on your
+[00:01:47] game can send a signal to Roblox, and
+[00:01:50] you won't have any major issues
+[00:01:51] competing against the bigger games as
+[00:01:53] long as your game is good. And actually,
+[00:01:55] here's proof from small games. You can
+[00:01:57] see these games like Roblox is
+[00:01:58] Unbreakable, Defender Plushi, draw a
+[00:02:00] flag going over 200% increase this week
+[00:02:05] because they're able to keep their
+[00:02:06] players. So, if it's not ads, if it's
+[00:02:08] not clickbait, if it's not begging for
+[00:02:10] likes, how is your Roblox game going to
+[00:02:12] get picked up by the algorithm? All
+[00:02:14] right, so here's why this matters so
+[00:02:15] much. According to Roblox, the homepage
+[00:02:18] drives over 90% of traffic to the
+[00:02:21] platform. So, if the homepage does not
+[00:02:24] show your Roblox game, almost nobody
+[00:02:26] will find it. So, let's start with how
+[00:02:28] the homepage actually decides what to
+[00:02:31] show. Roblox shows your game to some
+[00:02:33] players, then it watches what those
+[00:02:34] players do, and if those players have a
+[00:02:36] good time, Roblox shows your game to
+[00:02:38] more people, and that's the whole loop.
+[00:02:40] And everything else in this video is
+[00:02:42] about winning it. You see, home works
+[00:02:43] like a chain. Someone sees your game,
+[00:02:45] they click, and then they stay past the
+[00:02:47] first minute, and they come back the
+[00:02:48] other days. It's really simple, and a
+[00:02:50] chain is only as strong as its weakest
+[00:02:53] link. Almost every small game, the weak
+[00:02:56] link is always the same thing, and it's
+[00:02:57] the first minutes of your game. The
+[00:02:59] first minutes of your game has to be so
+[00:03:02] good. And guys, I just want to say as I
+[00:03:04] continue this video, the only way you're
+[00:03:06] going to win is if your game is good,
+[00:03:08] and it's a lot easier said than done.
+[00:03:09] So, I'm definitely going to explain to
+[00:03:11] you how a game can be good in this video
+[00:03:13] and future videos as well, just so I can
+[00:03:14] educate everyone. I can't necessarily
+[00:03:16] personally look at your game. Um, you
+[00:03:18] can check out Game Doctor on my website,
+[00:03:20] and you can check that for sure. But one
+[00:03:21] thing I want to talk about before that
+[00:03:23] is what Roblox watches. Roblox lists the
+[00:03:25] top signals it uses for recommendation,
+[00:03:27] and there are four big ones. There's
+[00:03:29] play through rate, which is when people
+[00:03:31] actually see your game, click and play
+[00:03:33] it. First play bounce rate is when new
+[00:03:35] players leave really quickly. Play days
+[00:03:37] per user is whether they come back on
+[00:03:39] other days, and playtime per user is how
+[00:03:41] long they stay. Here's the thing that
+[00:03:43] should make every small dev happy. The
+[00:03:45] data is calculated as averages per user,
+[00:03:48] not total value, which means that a game
+[00:03:50] that's bigger won't just destroy your
+[00:03:52] game simply because they have more
+[00:03:54] players. If your 50 players in your game
+[00:03:56] love your game more than someone else's
+[00:03:58] 50,000, that counts for the Roblox
+[00:04:01] algorithm, and you're definitely going
+[00:04:02] shoot to the top. So Roblox says it's
+[00:04:04] recommendation system uses explore and
+[00:04:06] expand phases. So in the explore phase,
+[00:04:09] your game gets tested on a like really
+[00:04:10] small group of players and if those
+[00:04:12] players really like your game, it moves
+[00:04:14] into expand and more people will see
+[00:04:15] your game. So the first players that
+[00:04:17] Roblox sends your game, like the first
+[00:04:19] players they send your game to, they're
+[00:04:20] just like a little test to see if your
+[00:04:22] game is worthy of just getting pushed to
+[00:04:25] the algorithm. And you have to make sure
+[00:04:27] like 100% that those people pass that
+[00:04:29] test. And this is one thing I want you
+[00:04:30] guys to remember, like even a small
+[00:04:32] number of people playing your game can
+[00:04:34] send a signal to Roblox. So you have to
+[00:04:36] prioritize the enjoyment and the
+[00:04:37] happiness of those people who are
+[00:04:40] playing your game no matter what. Like
+[00:04:42] you don't need a huge player count. You
+[00:04:43] just need to have the people playing
+[00:04:45] your game have a good time. In order to
+[00:04:47] do that, one way I like to do it is just
+[00:04:48] imagine you give your little brother or
+[00:04:50] your little like just your little
+[00:04:51] sibling your game to see if they'll
+[00:04:53] enjoy and have fun and then try to give
+[00:04:55] it to your mom. If they don't have fun
+[00:04:56] playing your game, other people won't
+[00:04:58] have fun playing your game for the most
+[00:04:59] part. Like you have to make your game so
+[00:05:01] simple, as simple as possible and as
+[00:05:03] enjoyable as possible for everyone,
+[00:05:05] right? Like how Tetris is or Mario Kart
+[00:05:07] or Minecraft. Now one thing that people
+[00:05:10] usually miss is that playtime is capped.
+[00:05:12] You see Roblox caps playtime to 60
+[00:05:14] minutes per user per game, so per day.
+[00:05:17] So if someone's sitting in your game for
+[00:05:19] more than 60 minutes AFK, it's not going
+[00:05:21] to help you, so don't even bother doing
+[00:05:23] that. And the whole point of the
+[00:05:25] algorithm is so people playing your game
+[00:05:26] have a good time, not just standing
+[00:05:28] around doing nothing. And one thing that
+[00:05:30] you guys need to know about, earlier
+[00:05:31] this year in June 2026, Roblox changed
+[00:05:34] its recommended for you algorithm from
+[00:05:36] looking at 7 days to looking at 28 days.
+[00:05:39] So now it tracks players on day one,
+[00:05:41] days two to seven, days eight to 28,
+[00:05:44] pretty much for the whole month and that
+[00:05:45] covers things like playtime, how many
+[00:05:47] days people play, how often they come
+[00:05:49] back. So the next thing I want to talk
+[00:05:51] about and arguably one of the most
+[00:05:52] important topics in the Roblox algorithm
+[00:05:54] space is winning the first minutes. And
+[00:05:56] this is pretty much why I made this
+[00:05:58] video in the first place. So Roblox
+[00:05:59] measures first play bounce rate in two
+[00:06:01] windows. So the first window are players
+[00:06:03] who leave in under 60 seconds and this
+[00:06:06] is going to hurt you if they leave real
+[00:06:08] fast. And the second window are players
+[00:06:10] who leave between 61 and 180 seconds. So
+[00:06:14] one minutes, two and three. Roblox said
+[00:06:16] this themselves that new players
+[00:06:18] typically decide within minutes whether
+[00:06:20] or not they like your game. Not hours,
+[00:06:22] not days. So if your content or your
+[00:06:25] game it has like a lot of content like
+[00:06:27] 10 20 minutes within like the actual
+[00:06:29] game, it's over for you, sir. Everything
+[00:06:31] amazing has to be right at the
+[00:06:32] beginning. I do not care what you think.
+[00:06:34] That's just how it is and you can't
+[00:06:36] decide what you want the algorithm to
+[00:06:38] be. You have to play the game or just
+[00:06:40] quit. And this connects to a number
+[00:06:41] you'll see in like your analytics page
+[00:06:43] called playthrough rate. So Roblox
+[00:06:45] defines this pretty much as the rate
+[00:06:47] which people play your game after seeing
+[00:06:49] it in the recommended for you. So in
+[00:06:51] simple terms, did they see your game and
+[00:06:53] then did they go in and actually play
+[00:06:54] that game? And then Roblox will go ahead
+[00:06:56] and check to see that if those players
+[00:06:58] who joined your game leave within the
+[00:06:59] first few minutes. And the reason why
+[00:07:01] Roblox made it this way is to kill
+[00:07:03] clickbait. If your game promises one
+[00:07:05] thing in the icon in the title and
+[00:07:07] people join and get a completely
+[00:07:09] different experience, that is just going
+[00:07:10] to kill your game. It's going to hurt
+[00:07:12] you and you just wasted your time vibe
+[00:07:13] coding an entire game for a month. You
+[00:07:15] have to deliver on the promise of the
+[00:07:17] icon in the title. As a matter of fact,
+[00:07:19] not even deliver, but exceed
+[00:07:21] expectations. So not only does your icon
+[00:07:24] have to be flashy, but when people join
+[00:07:25] your game, the game has to be just as
+[00:07:27] flashy as the icon. So think of it as
+[00:07:29] two jobs. Your thumbnail and title have
+[00:07:31] to get the click, but then your game
+[00:07:33] itself in the first minute have to keep
+[00:07:35] the player. So this is how you fix your
+[00:07:37] first minute. So step one is very
+[00:07:40] important and I've stressed this a lot,
+[00:07:42] but you have to get to the fun quickly.
+[00:07:43] A lot of games and I've done this test
+[00:07:45] myself. I've joined a lot of the top
+[00:07:47] Roblox games and you get to having fun
+[00:07:49] within the first five seconds. Not the
+[00:07:51] first minute, not the first 30 seconds,
+[00:07:53] but within the first five seconds you're
+[00:07:55] already doing something. How do you
+[00:07:57] actually do that? So join your own game
+[00:07:59] as like a new brand new player, brand
+[00:08:01] new account and time how long it takes
+[00:08:03] to do something fun. So cut any long
+[00:08:05] intros and I 've seen new Roblox games,
+[00:08:08] not the top ones, but the ones that want
+[00:08:10] to blow up. They've been putting long
+[00:08:11] animated intros at the beginning. Cut
+[00:08:13] that out. I'm going to be for real.
+[00:08:14] Nobody wants to see that. Walls of text,
+[00:08:17] nobody wants to read their kids playing
+[00:08:19] your game. Let's be for real. They don't
+[00:08:20] even read at school. Why would they read
+[00:08:21] playing your game? And everything that's
+[00:08:23] fun, move it to the front. Now the
+[00:08:25] second step is to make sure players know
+[00:08:27] what to do and why they're doing it.
+[00:08:29] Players have to understand both. If
+[00:08:30] someone's confused as to what to do and
+[00:08:32] what that thing that they're doing gets
+[00:08:34] them, it's over for you. You have to
+[00:08:35] make it as simple as possible that they
+[00:08:37] spawn in, they know what they're doing
+[00:08:38] and why they're doing it. For example,
+[00:08:40] if they're walking to fill up a meter to
+[00:08:42] walk even faster. That's so simple. So
+[00:08:44] when someone joins your game, a new
+[00:08:46] player should be able to answer these
+[00:08:47] two questions, which is first of all,
+[00:08:49] what do I do? And the second thing, why
+[00:08:51] should I? And step three is one that a
+[00:08:54] lot of people skip actually. Roblox says
+[00:08:57] a custom thumbnail is required, is
+[00:09:00] absolutely needed for your game to get
+[00:09:02] impressions from the homepage. If you're
+[00:09:04] still using the default thumbnail, your
+[00:09:06] your game isn't going to be shown on the
+[00:09:08] homepage. So it's over. And you can use
+[00:09:10] my website. I have an AI icon generator
+[00:09:12] if you want to check it out. Works
+[00:09:13] pretty nice. Um there I mean there are
+[00:09:14] other ones as well out there if you want
+[00:09:15] to try them. All right, you can also
+[00:09:17] test thumbnails. Don't stop on just one
+[00:09:19] and think it's okay. Uh Roblox will
+[00:09:21] allow you to upload up to five
+[00:09:23] thumbnails and then Roblox shows them to
+[00:09:25] different people and finds out which one
+[00:09:27] works. This is not a new system. YouTube
+[00:09:29] does this as well where you can do AB
+[00:09:31] testing on thumbnails and titles and
+[00:09:34] Roblox will just test your thumbnails to
+[00:09:36] see which ones work for the players. But
+[00:09:38] the thing is you have to learn patience.
+[00:09:40] You know, I'm not really a patient
+[00:09:41] person personally. I need everything
+[00:09:43] now. But unfortunately, we are going to
+[00:09:45] have to learn patience and every time
+[00:09:47] you change your thumbnail or have a
+[00:09:49] variation, give it a second. You have to
+[00:09:51] wait seven days because if you keep
+[00:09:53] swapping every day thinking your game is
+[00:09:54] going to blow up the next day, that's
+[00:09:56] not how it works. And this has worked
+[00:09:58] before. In 2024, Roblox reported that
+[00:10:00] games using thumbnail personalization
+[00:10:02] saw play through rates go up by eight
+[00:10:04] and a half percent on average. Some
+[00:10:06] people even saw it go up 50% and that's
+[00:10:08] just letting Roblox pick the right
+[00:10:10] thumbnail for each player. This is
+[00:10:11] pretty huge. Take it as you will. Now,
+[00:10:13] step five I want to talk about is kind
+[00:10:16] of newer and a lot of devs they probably
+[00:10:18] know about it by now, but people don't
+[00:10:19] talk about it. It's uploading gameplay
+[00:10:21] videos on the homepage. Gameplay videos
+[00:10:23] saw up to a 39% more playtime from the
+[00:10:27] recommended for you. Now, the video
+[00:10:28] itself doesn't change your ranking, but
+[00:10:30] it helps you get the right players to
+[00:10:32] click and so the people who click will
+[00:10:34] stay. I love this feature cuz I get to
+[00:10:36] see what a game looks like before I
+[00:10:38] join. So, if I join and leave, I don't
+[00:10:40] hurt their game and their stats and then
+[00:10:42] the people who really want to join will
+[00:10:43] join the game and play for a long time.
+[00:10:45] It works amazing. So, let's do a real
+[00:10:47] fast recap for the first five steps,
+[00:10:50] which is have put all the fun at the
+[00:10:52] beginning of the game, show players what
+[00:10:54] to do and why, have a custom thumbnail,
+[00:10:56] and then test up to five thumbnails and
+[00:10:58] let each one be live for seven days, and
+[00:11:00] also upload a gameplay video. Now,
+[00:11:03] chapter five are small games that blew
+[00:11:05] up. So, let's look at proof at that
+[00:11:07] small games can break out. You've
+[00:11:08] probably heard of Grow Garden. Even my
+[00:11:10] grandma has. When the game first came
+[00:11:11] out, it had about 500 players online and
+[00:11:14] then the developers started pushing
+[00:11:15] updates every week. According to
+[00:11:17] GamesBeat, it went from around 500
+[00:11:19] players at once to 100,000 players in
+[00:11:22] about two weeks and that and within a
+[00:11:24] month it was at a million players, which
+[00:11:26] is crazy. And the thing that makes it
+[00:11:28] even crazier is that the game was built
+[00:11:29] by a 16-year-old in just a few days. It
+[00:11:31] just it wasn't made by a giant studio
+[00:11:33] with a huge budget. It was just a simple
+[00:11:35] game. But what we know is that this game
+[00:11:36] started small from a single person and
+[00:11:38] they consistently updated it. And that's
+[00:11:40] the lesson I want to teach you guys. You
+[00:11:41] don't have to start big with a giant
+[00:11:43] ambitious project. As a matter of fact,
+[00:11:44] that's worse for you. You're better off
+[00:11:46] making a simple game and making it more
+[00:11:48] complex as it goes on. Here's another
+[00:11:50] game I want to talk about, Fish. It was
+[00:11:52] one solo developer with four months of
+[00:11:54] work and the growth was mostly organic,
+[00:11:56] meaning that they didn't spend a lot of
+[00:11:58] money on a lot of ads cuz it probably
+[00:11:59] wasn't a lot of money. Having updates
+[00:12:02] and just good quality gameplay helped it
+[00:12:04] get pushed to the front page. So, if you
+[00:12:06] have a small game, this is where all
+[00:12:08] your time should go. Have fun first at
+[00:12:10] the beginning of the game within the
+[00:12:11] first five seconds of the first 5
+[00:12:13] minutes because that's what's really
+[00:12:14] important. And make sure your thumbnail
+[00:12:16] is so good because without it, people
+[00:12:18] aren't going to click and you're not
+[00:12:20] really going to get pushed. And then as
+[00:12:21] your game grows, you start to test more
+[00:12:23] and more thumbnails and that actually
+[00:12:26] makes a big difference to how your game
+[00:12:27] performs. And I also want to be clear
+[00:12:29] that there is no magic number and there
+[00:12:30] is no shortcut to this. Anyone who gives
+[00:12:32] you an exact number is mostly guessing,
+[00:12:34] mostly just throwing something up in the
+[00:12:36] air or making an educated guess. But at
+[00:12:38] the end of the day, as long as you have
+[00:12:40] a good game and it doesn't even matter
+[00:12:41] if it's AI because AI is meant to help
+[00:12:43] you, not make your entire game. So if
+[00:12:45] you guys are letting AI just do the
+[00:12:46] whole thing, your game is going to be
+[00:12:47] trash. Your game is going to be so bad.
+[00:12:50] There are so many bad AI Claude
+[00:12:51] generated games out there. People don't
+[00:12:53] understand the fundamentals of game
+[00:12:54] design, gameplay, attention. These are
+[00:12:57] things that giant studios or experienced
+[00:13:00] Roblox devs understand the best. So this
+[00:13:02] is your homework. If you don't know what
+[00:13:03] is making your game dead, you want to
+[00:13:05] revive your game, run your game through
+[00:13:06] my game doctor if you'd like and you can
+[00:13:08] see what's wrong and try to work on it.
+[00:13:10] This is not easy. Roblox is getting
+[00:13:13] harder and harder especially with more
+[00:13:14] devs joining the scene and it's
+[00:13:16] understandable. So if you guys enjoyed
+[00:13:17] this video, I wish you luck. Keep going.
+[00:13:19] There is no magic number. There's no
+[00:13:20] magic answer. All you have to do is just
+[00:13:23] do research. You have AI. Do research on
+[00:13:25] how to make your game as good as
+[00:13:26] possible. See what's working and make
+[00:13:29] sure you make a quality game even if
+[00:13:30] you're using AI because you can still
+[00:13:32] make a quality game using Claude. So
+[00:13:34] good luck and sayonara guys.

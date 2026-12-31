@@ -1,0 +1,187 @@
+[00:00:00] Every time someone sees your game on Roblox, Roblox is talking back to you.
+[00:00:04] It's telling you what's working and what isn't.
+[00:00:06] But most devs have no idea how to read it.
+[00:00:09] They check their visits, see a green arrow, and feel good for about 5 seconds.
+[00:00:14] Meanwhile, Roblox actually wrote down which numbers it cares about the most,
+[00:00:18] right inside its own docks.
+[00:00:20] One dev's game sat at 73 players until he fixed the first minute of his game.
+[00:00:25] Five days later, it had 12,000 players at once.
+[00:00:28] So, let's open the dashboard and I'll translate it for you in plain words.
+[00:00:32] And stay to the end, because there's one mistake that quietly pushes your game down,
+[00:00:37] and most devs make it first.
+[00:00:39] When most devs open Creator Hub, they look at the big numbers.
+[00:00:42] Visits, favorites, players online, and how much Roblox came in today.
+[00:00:46] Roblox makes these look really nice, with little green arrows everywhere.
+[00:00:50] And honestly, it feels good, so I get why people stare at them.
+[00:00:54] But visits don't tell you if anyone actually liked your game.
+[00:00:57] A thousand visits where everyone leaves in 10 seconds is a thousand people saying no.
+[00:01:03] So first, let's see how Roblox actually picks which games to show.
+[00:01:06] On the homepage, there's a sort called Recommended for You,
+[00:01:10] and it works in two steps.
+[00:01:11] First, Roblox grabs a pile of games each player might like,
+[00:01:15] based on how people play them.
+[00:01:16] Then, it ranks that pile and decides what each player actually sees.
+[00:01:21] And here's the part almost nobody knows.
+[00:01:23] In that ranking step, Roblox only counts players who found your game
+[00:01:27] through Recommended for You.
+[00:01:28] Your friends, your ads, and your YouTube viewers don't count there at all.
+[00:01:32] They can help your game get noticed, because even a few players can get it a test,
+[00:01:37] but they can't carry it.
+[00:01:38] After an update, Roblox tests your game on a new group of players,
+[00:01:42] and it calls this Explore.
+[00:01:44] If that group sticks around, it shows your game to an even bigger group,
+[00:01:47] and that's Expand.
+[00:01:49] So what is Roblox looking at during that test?
+[00:01:52] It literally wrote it down.
+[00:01:54] There's a page in the docs about Recommended for You,
+[00:01:57] with a whole table of signals.
+[00:01:58] Four of them are marked as most important.
+[00:02:01] Playdays, which is how many different days people come back.
+[00:02:04] Playtime, which is how long they stay, counted up to 60 minutes a day.
+[00:02:08] And then, the two that decide everything early on.
+[00:02:11] Playthrough Rate, which is how many people actually play your game
+[00:02:14] after seeing it on home.
+[00:02:16] And First Play Bounce Rate, which is how many people leave
+[00:02:19] after a really short first visit.
+[00:02:21] Roblox checks that one in two windows,
+[00:02:23] under one minute and between one and three minutes.
+[00:02:26] Playdays and Playtime take weeks to show up.
+[00:02:29] But these two move the moment someone sees your game.
+[00:02:32] That's why they're the two numbers to fix first.
+[00:02:34] You'll find them in Analytics, under Acquisition,
+[00:02:37] in the Home Recommendations tab.
+[00:02:39] And Roblox says that when impressions drop,
+[00:02:41] it usually follows these exact signals getting worse.
+[00:02:44] Playthrough Rate is the one you have the most control over.
+[00:02:47] Someone opens Roblox, and your game shows up right next to Bloxfruits.
+[00:02:51] If they're a huge Bloxfruits fan, they're clicking that.
+[00:02:54] And there's nothing you can do.
+[00:02:56] But you do control how your game looks
+[00:02:58] next to every other game around it.
+[00:03:00] You control the icon, the thumbnail, the title,
+[00:03:03] and whether people get it in one second.
+[00:03:05] And without a custom thumbnail,
+[00:03:07] Roblox won't recommend your game on home at all.
+[00:03:09] Now, here's a free tool most devs never touch.
+[00:03:12] And it's called Thumbnail Personalization.
+[00:03:15] You open your homepage thumbnails,
+[00:03:16] click Edit Active Thumbnails,
+[00:03:18] and turn on two to five of them.
+[00:03:20] Roblox shows each one to a random group of players,
+[00:03:23] then gives more impressions to which everyone actually gets played.
+[00:03:26] In Roblox's own testing,
+[00:03:28] games got about 8.5% better playthrough rate,
+[00:03:31] and some got 50% better.
+[00:03:34] Three quick tips from the docs.
+[00:03:35] Keep a few thumbnails active instead of picking one winner,
+[00:03:38] because what players like keeps changing.
+[00:03:41] Test new ones with every big update,
+[00:03:43] and then leave them alone until the next one.
+[00:03:45] And never put anything important at the bottom,
+[00:03:47] because the player count covers it.
+[00:03:49] Bounce rate is the painful one,
+[00:03:51] because it shows you the exact moment people give up.
+[00:03:54] Roblox's docs have an example funnel from a planting game.
+[00:03:57] 28,000 players made it to the farm,
+[00:04:00] but only 6,000 planted a seed.
+[00:04:03] That's 70% of players gone on step two,
+[00:04:05] before the fun even started.
+[00:04:07] If people leave in the first minute,
+[00:04:09] you don't have a game problem.
+[00:04:10] You have a first minute problem.
+[00:04:12] Quick, think about your own game right now.
+[00:04:14] What's the first thing a new player sees when they spawn?
+[00:04:17] Roblox has a whole page on this,
+[00:04:19] and it comes down to three things.
+[00:04:21] First, teach the essentials,
+[00:04:23] so players know the controls, what to do,
+[00:04:25] and why they should do it.
+[00:04:27] Second, get to the fun quickly,
+[00:04:28] because Roblox says new players decide
+[00:04:30] if they like a game within minutes.
+[00:04:32] Let them level up fast at the start,
+[00:04:34] and give them a few free items to actually use.
+[00:04:37] Third, leave them wanting more,
+[00:04:39] with goals they can see,
+[00:04:40] and a little moment of joy at the end.
+[00:04:42] And you can even test two versions of your tutorial
+[00:04:45] with Roblox's experiments tool,
+[00:04:47] to see which one keeps more players.
+[00:04:49] That's exactly what the 73 player dev fixed.
+[00:04:52] A few small updates to how new players start the game,
+[00:04:55] and his numbers finally went over the line.
+[00:04:57] So how do you know if your numbers are actually good?
+[00:05:00] Roblox shows you.
+[00:05:01] Behind your line on each signal chart,
+[00:05:03] there's a gray band of games similar to yours.
+[00:05:06] If you're above the band, you're doing well,
+[00:05:08] and if you're below it, that's what to fix first.
+[00:05:10] And the band doesn't change the algorithm at all.
+[00:05:13] It's only there so you can compare.
+[00:05:15] Now, here's the part people get wrong about clicks.
+[00:05:17] On Roblox, clickbait actually backfires.
+[00:05:20] Roblox says games that lead with giveaways,
+[00:05:22] like free Robux, play now, get less exposure.
+[00:05:26] And if your thumbnail shows dinosaurs,
+[00:05:28] but the game is a basic obby, Roblox stops recommending it.
+[00:05:31] Because even if more people click, they bounce.
+[00:05:34] And bounce rate is the other number that matters.
+[00:05:36] If Roblox thinks your game has a problem like this,
+[00:05:39] your creator dashboard shows a reduced exposure banner.
+[00:05:42] It updates every day.
+[00:05:44] And Roblox checks your game again after every update,
+[00:05:47] so you can actually fix it.
+[00:05:48] But what if your numbers drop and you didn't change anything?
+[00:05:51] Roblox lists four reasons.
+[00:05:53] One, something you did, like an update that changed the gameplay.
+[00:05:57] Two, something Roblox did,
+[00:05:58] because the algorithm itself keeps changing.
+[00:06:01] Three, how many people are on Roblox at all?
+[00:06:03] Because traffic peaks on Saturday and drops on weekdays.
+[00:06:06] And holidays move it too.
+[00:06:08] And four, other games got better at keeping players.
+[00:06:11] So your share shrinks even when your numbers stay the same.
+[00:06:14] So before you panic on a Monday,
+[00:06:16] check if it's just the week doing its thing.
+[00:06:18] And when your game does grow,
+[00:06:20] don't expect it to stay at the peak forever.
+[00:06:22] Roblox says you settle into a new baseline,
+[00:06:24] because not every new player turns into a superfan on day one.
+[00:06:28] Next, stop studying your average games.
+[00:06:31] If you dig through your normal updates to find what went wrong,
+[00:06:34] you're studying a losing pattern.
+[00:06:36] Study your outliers instead.
+[00:06:37] The one update or the one game that did way better than the rest.
+[00:06:41] Look at what changed right before that spike and do more of it.
+[00:06:45] And if you've never had an outlier, that's fine,
+[00:06:47] because you can study someone else's.
+[00:06:49] The charts page has an up-and-coming sort,
+[00:06:51] full of games that just started blowing up.
+[00:06:54] That's a free list of what's working right now.
+[00:06:56] But here's the catch,
+[00:06:57] and it's the mistake I promised at the start.
+[00:07:00] If you copy an outlier from inside Roblox,
+[00:07:02] you're just making a clone.
+[00:07:04] And Roblox says,
+[00:07:05] Games that closely copy existing games
+[00:07:07] are no longer prioritized for recommendations.
+[00:07:09] So the smart move is to borrow from outside Roblox.
+[00:07:13] Take something that's already working on TikTok,
+[00:07:15] YouTube, or in another game,
+[00:07:17] and turn it into a Roblox game.
+[00:07:18] Steal a brain rot did exactly that,
+[00:07:21] with a meme everyone on TikTok already knew.
+[00:07:24] Roblox even tells you to put your own spin on trends,
+[00:07:27] so your game stands out from everyone else following them.
+[00:07:30] So here's the whole thing.
+[00:07:31] Roblox is already telling you how to grow,
+[00:07:33] and the two numbers to fix first
+[00:07:35] are play-through rate and bounce rate.
+[00:07:37] Make your game clearly win next to the games around it,
+[00:07:40] so people actually press play.
+[00:07:42] Then, fix the first minute,
+[00:07:44] so they don't leave before the fun starts.
+[00:07:46] Check both after every update
+[00:07:48] and let your best results tell you what to do next.
+[00:07:50] Drop your play-through rate in the comments,
+[00:07:52] and let's see who's above the band.

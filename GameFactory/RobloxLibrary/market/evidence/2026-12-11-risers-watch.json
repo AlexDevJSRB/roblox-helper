@@ -1,0 +1,267 @@
+{
+  "timestamp": "2026-12-11T08:46:58+00:00",
+  "selection": [],
+  "games": {
+    "10778875696": {
+      "meta": {
+        "id": 10778875696,
+        "rootPlaceId": 134478737307892,
+        "name": "ROB RUSH",
+        "description": "🚨 Welcome to ROB RUSH\n\nYou start with a trailer in Looty Sands and an empty bag. Across the water, the map is full of jewelry cases, locked safes, and stores worth a second look. Pick a target, plan your getaway, and see how much you can bring home.\n\n🏃 How to Play\n\n💰 Make a score. Rob stores and grab what you can carry. Leave room in your bag for the good stuff.\n🚗 Make your getaway. Pick your ride, learn the side streets, and lose the police before they catch you with the loot.\n🤝 Bring a crew. Hit a store solo or have a friend ready with the getaway car.\n🏠 Build up your home. Sell your haul, clean your cash, and put it toward better gear, a new ride, or a mansion back in Looty Sands.\n\nMultiple vehicles, guns and several plot upgrades. (More to come)\n\n🧪 ROB RUSH is in beta. Found a bug or have an idea? Join our Discord community and tell us about it.\n\n📋 Play fair. Respect other players, follow the rules, and keep cheats and exploits out of the game.",
+        "sourceName": null,
+        "sourceDescription": null,
+        "creator": {
+          "id": 371134111,
+          "name": "Polsia Studio",
+          "type": "Group",
+          "isRNVAccount": false,
+          "hasVerifiedBadge": false
+        },
+        "price": null,
+        "allowedGearGenres": [
+          "All"
+        ],
+        "allowedGearCategories": [],
+        "isGenreEnforced": false,
+        "copyingAllowed": false,
+        "playing": 3056,
+        "visits": 2759316,
+        "maxPlayers": 30,
+        "created": "2026-11-24T18:45:13.995Z",
+        "updated": "2026-12-10T11:07:26.345Z",
+        "studioAccessToApisAllowed": false,
+        "createVipServersAllowed": false,
+        "universeAvatarType": "MorphToR15",
+        "genre": "All",
+        "genre_l1": "Action",
+        "genre_l2": "Open World Action",
+        "untranslated_genre_l1": "action",
+        "isAllGenre": true,
+        "isFavoritedByUser": false,
+        "favoritedCount": 117384,
+        "canonicalUrlPath": "/games/134478737307892/ROB-RUSH",
+        "isContentRestricted": false,
+        "isOfficiallyLicensed": false,
+        "isCommunityLicensed": false
+      },
+      "votes": {
+        "id": 10778875696,
+        "upVotes": 3959,
+        "downVotes": 1215
+      },
+      "history_retrieval": {
+        "at": "2026-12-11T08:47:00+00:00",
+        "error": null
+      }
+    },
+    "10776415800": {
+      "meta": {
+        "id": 10776415800,
+        "rootPlaceId": 107048881548426,
+        "name": "100% MURDERER",
+        "description": "A classic murder game... but you can use tokens to boost your murderer chance to 100%!!!\n\n-Innocents: survive and search for tokens!\n-Murderer: hunt down every player before the round ends!\n-Sheriff: find the murderer and stop them!",
+        "sourceName": null,
+        "sourceDescription": null,
+        "creator": {
+          "id": 146566258,
+          "name": "100% Murderer",
+          "type": "Group",
+          "isRNVAccount": false,
+          "hasVerifiedBadge": false
+        },
+        "price": null,
+        "allowedGearGenres": [
+          "All"
+        ],
+        "allowedGearCategories": [],
+        "isGenreEnforced": false,
+        "copyingAllowed": false,
+        "playing": 11830,
+        "visits": 7891335,
+        "maxPlayers": 12,
+        "created": "2026-11-13T19:57:31.826Z",
+        "updated": "2026-12-07T23:12:58.458Z",
+        "studioAccessToApisAllowed": false,
+        "createVipServersAllowed": false,
+        "universeAvatarType": "MorphToR15",
+        "genre": "All",
+        "genre_l1": "Survival",
+        "genre_l2": "1 vs All",
+        "untranslated_genre_l1": "survival",
+        "isAllGenre": true,
+        "isFavoritedByUser": false,
+        "favoritedCount": 474914,
+        "canonicalUrlPath": "/games/107048881548426/100-MURDERER",
+        "isContentRestricted": false,
+        "isOfficiallyLicensed": false,
+        "isCommunityLicensed": false
+      },
+      "votes": {
+        "id": 10776415800,
+        "upVotes": 19844,
+        "downVotes": 589
+      },
+      "history_retrieval": {
+        "at": "2026-12-11T08:47:02+00:00",
+        "error": null
+      }
+    },
+    "10777351303": {
+      "meta": {
+        "id": 10777351303,
+        "rootPlaceId": 121981314916974,
+        "name": "Realistic Train Crashing [NEW]",
+        "description": "🚂 Welcome to Realistic Train Crashing! 🚂\n\n💥 Crash trains with realistic physics\n🔩 Watch them bend, break and fall apart\n🚄 Drive steam, diesel and high-speed trains\n🔓 Unlock bigger and faster trains\n👥 Crash with your friends\n\n👍 Like & Favorite for more updates!",
+        "sourceName": null,
+        "sourceDescription": null,
+        "creator": {
+          "id": 1017435729,
+          "name": "Crash Lab",
+          "type": "Group",
+          "isRNVAccount": false,
+          "hasVerifiedBadge": false
+        },
+        "price": null,
+        "allowedGearGenres": [
+          "All"
+        ],
+        "allowedGearCategories": [],
+        "isGenreEnforced": false,
+        "copyingAllowed": false,
+        "playing": 3158,
+        "visits": 2482791,
+        "maxPlayers": 4,
+        "created": "2026-11-17T14:32:26.152Z",
+        "updated": "2026-12-05T23:43:27.261Z",
+        "studioAccessToApisAllowed": false,
+        "createVipServersAllowed": false,
+        "universeAvatarType": "MorphToR15",
+        "genre": "All",
+        "genre_l1": "Simulation",
+        "genre_l2": "Physics Sim",
+        "untranslated_genre_l1": "simulation",
+        "isAllGenre": true,
+        "isFavoritedByUser": false,
+        "favoritedCount": 11444,
+        "canonicalUrlPath": "/games/121981314916974/Realistic-Train-Crashing",
+        "isContentRestricted": false,
+        "isOfficiallyLicensed": false,
+        "isCommunityLicensed": false
+      },
+      "votes": {
+        "id": 10777351303,
+        "upVotes": 1681,
+        "downVotes": 538
+      },
+      "history_retrieval": {
+        "at": "2026-12-11T08:47:03+00:00",
+        "error": null
+      }
+    },
+    "10777472158": {
+      "meta": {
+        "id": 10777472158,
+        "rootPlaceId": 112715416137665,
+        "name": "[UPD 2 🔵] Plant grass on Mars",
+        "description": "Turn the red planet green! 🌱 Pour soil onto Mars, water it and grow grass square by square. Earn money, unlock bigger tools, vehicles and helper robots, and terraform Mars solo or with up to 3 friends.",
+        "sourceName": null,
+        "sourceDescription": null,
+        "creator": {
+          "id": 2966157929,
+          "name": "giant_chungo",
+          "type": "User",
+          "isRNVAccount": false,
+          "hasVerifiedBadge": false
+        },
+        "price": null,
+        "allowedGearGenres": [
+          "All"
+        ],
+        "allowedGearCategories": [],
+        "isGenreEnforced": false,
+        "copyingAllowed": false,
+        "playing": 6468,
+        "visits": 5777066,
+        "maxPlayers": 12,
+        "created": "2026-11-18T05:29:07.003Z",
+        "updated": "2026-12-11T08:32:52.399Z",
+        "studioAccessToApisAllowed": false,
+        "createVipServersAllowed": false,
+        "universeAvatarType": "MorphToR15",
+        "genre": "All",
+        "genre_l1": "Simulation",
+        "genre_l2": "Incremental Simulator",
+        "untranslated_genre_l1": "simulation",
+        "isAllGenre": true,
+        "isFavoritedByUser": false,
+        "favoritedCount": 22500,
+        "canonicalUrlPath": "/games/112715416137665/Plant-grass-on-Mars",
+        "isContentRestricted": false,
+        "isOfficiallyLicensed": false,
+        "isCommunityLicensed": false
+      },
+      "votes": {
+        "id": 10777472158,
+        "upVotes": 2479,
+        "downVotes": 1952
+      },
+      "history_retrieval": {
+        "at": "2026-12-11T08:47:05+00:00",
+        "error": null
+      }
+    },
+    "10778195311": {
+      "meta": {
+        "id": 10778195311,
+        "rootPlaceId": 85462550428477,
+        "name": "+1 Stand Evolution",
+        "description": "Welcome to +1 Stand Evolution!\n\n👊 Summon powerful Stands to fight for you  \n💀 Defeat hordes of enemies with your Stands  \n🪨 Collect ores dropped by enemies  \n🔥 Forge even stronger Stands  \n🌟 Become the ultimate Stand user!\n\nLike the game for updates!",
+        "sourceName": null,
+        "sourceDescription": null,
+        "creator": {
+          "id": 395530721,
+          "name": "boats against the current",
+          "type": "Group",
+          "isRNVAccount": false,
+          "hasVerifiedBadge": false
+        },
+        "price": null,
+        "allowedGearGenres": [
+          "All"
+        ],
+        "allowedGearCategories": [],
+        "isGenreEnforced": false,
+        "copyingAllowed": false,
+        "playing": 4018,
+        "visits": 1477800,
+        "maxPlayers": 12,
+        "created": "2026-11-21T11:04:50.557Z",
+        "updated": "2026-12-09T16:36:14.369Z",
+        "studioAccessToApisAllowed": false,
+        "createVipServersAllowed": false,
+        "universeAvatarType": "MorphToR15",
+        "genre": "All",
+        "genre_l1": "Simulation",
+        "genre_l2": "Incremental Simulator",
+        "untranslated_genre_l1": "simulation",
+        "isAllGenre": true,
+        "isFavoritedByUser": false,
+        "favoritedCount": 6444,
+        "canonicalUrlPath": "/games/85462550428477/1-Stand-Evolution",
+        "isContentRestricted": false,
+        "isOfficiallyLicensed": false,
+        "isCommunityLicensed": false
+      },
+      "votes": {
+        "id": 10778195311,
+        "upVotes": 1408,
+        "downVotes": 352
+      },
+      "history_retrieval": {
+        "at": "2026-12-11T08:47:07+00:00",
+        "error": null
+      }
+    }
+  },
+  "errors": []
+}

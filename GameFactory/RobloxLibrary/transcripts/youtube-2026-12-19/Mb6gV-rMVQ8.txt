@@ -1,0 +1,223 @@
+[00:00:00] This subscriber has a failed Roblox
+[00:00:02] game, and if I can turn it around in 24
+[00:00:04] hours, I get to keep it.
+[00:00:09] We all know that Roblox games can make
+[00:00:11] life-changing money.
+[00:00:12] >> You make millions off Roblox.
+[00:00:15] >> And now I'm 10 million Robux richer.
+[00:00:17] >> Some get millions of players and some
+[00:00:19] sell for millions of dollars. Can you
+[00:00:22] replicate that success in only 24 hours?
+[00:00:27] As soon as I opened the file, I noticed
+[00:00:30] that the subscriber wanted to replicate
+[00:00:32] Grow Garden 2. My first impressions were
+[00:00:34] pretty positive. Okay, well, this is not
+[00:00:36] bad so far.
+[00:00:38] But then, I noticed our first problem.
+[00:00:42] I cannot close this. The settings frame
+[00:00:45] was unfinished and it did not work.
+[00:00:47] First, I centered our frame, scaled it
+[00:00:50] properly, and then I decided to start
+[00:00:52] deleting everything I don't need. There
+[00:00:55] were a lot of textures, which I deleted
+[00:00:57] and I replaced with gradients. I am more
+[00:01:00] used to working with gradients, so it
+[00:01:01] was a lot smarter choice. After I got
+[00:01:03] sliders made, I added a little section
+[00:01:06] where players can submit codes.
+[00:01:08] But, the problem is the game doesn't
+[00:01:10] have support for codes, which means we
+[00:01:13] have to script it. But, first I scripted
+[00:01:15] our slider for background music, which
+[00:01:18] worked on the first try.
+[00:01:19] >> [music]
+[00:01:26] >> Next, I had to get sound effects slider
+[00:01:28] working, but we have a problem. The game
+[00:01:31] doesn't have a sound system, so we have
+[00:01:33] to add one first. After some digging, I
+[00:01:36] noticed the game does have support for
+[00:01:38] it, but no matter what I did, the sounds
+[00:01:40] were always delayed and it annoyed me a
+[00:01:43] lot.
+[00:01:45] >> [music]
+[00:01:48] >> So, I did what any other developer
+[00:01:50] would. I deleted it and I added my own
+[00:01:52] system.
+[00:01:54] >> [music]
+[00:01:57] >> Now, when players hover and click any
+[00:01:59] button element, it will play sound
+[00:02:01] effects. And the slider for sound
+[00:02:03] effects already worked as well.
+[00:02:05] We still have 22 hours remaining, but I
+[00:02:08] already noticed another massive problem.
+[00:02:11] We never actually finished making our
+[00:02:13] code system.
+[00:02:16] So, first I connected all of our pets to
+[00:02:18] the codes frame, and then we started
+[00:02:20] scripting the code system. I would have
+[00:02:22] just taken one from other game, but this
+[00:02:24] was my first time making the code
+[00:02:26] [music] system. I must say, it was
+[00:02:28] fairly simple. And now, when players
+[00:02:30] type in the correct code, they get cash.
+[00:02:33] And if they type incorrect code, they
+[00:02:35] get
+[00:02:35] >> [music]
+[00:02:35] >> this error notification.
+[00:02:38] Then, I noticed another small problem.
+[00:02:40] You see, the error notification also has
+[00:02:43] no sounds. And since we added our new
+[00:02:45] sound system, we should change that. So,
+[00:02:47] I assigned new sound effects for both
+[00:02:50] success and error notifications. And we
+[00:02:52] changed up the font of the notification
+[00:02:55] label to match our settings frame. We
+[00:02:57] also updated the look of the buttons
+[00:02:59] that are on top of the screen.
+[00:03:08] We still have 20 hours remaining, and we
+[00:03:11] already have a whole new settings
+[00:03:13] system, a whole new sound system, code
+[00:03:16] system, and improved notifications. We
+[00:03:19] aren't doing that bad. It is time to get
+[00:03:22] some sleep.
+[00:03:23] >> And now, a word from our sponsor.
+[00:03:25] >> If you have a live game on the Roblox,
+[00:03:27] and want to work with big brands like
+[00:03:29] Walmart or NASCAR, use GIQ. GIQ is data
+[00:03:34] platform for all brands in gaming.
+[00:03:36] [music] For Roblox developers, GIQ
+[00:03:38] offers integration network, which gives
+[00:03:41] you a free personal dashboard with
+[00:03:43] insights on your games, and gets you
+[00:03:45] discovered by the brands such as Walmart
+[00:03:48] or NASCAR.
+[00:03:49] The GIQ integration network is a smart
+[00:03:52] way for Roblox developers to monetize
+[00:03:54] their experiences. It brings the most
+[00:03:56] value to developers with games that have
+[00:03:59] over 500,000 visits. If you're a Roblox
+[00:04:02] developer with a live experience, click
+[00:04:04] my link in the description to sign up to
+[00:04:06] the GIQ integration network. Now, back
+[00:04:09] to the video.
+[00:04:11] I feel very good and energized. [music]
+[00:04:13] We have 10 hours remaining, so let's use
+[00:04:15] the most of it. I opened my studio and
+[00:04:17] started opening other frames to see what
+[00:04:20] is the state of those frames. I know
+[00:04:21] visually they are not bad, but when I
+[00:04:23] checked how they were set up, I honestly
+[00:04:26] wanted to cry. But, this is exactly why
+[00:04:28] I'm here. I decided to start with the
+[00:04:30] gear shop. This is where players buy
+[00:04:32] sprinklers and other gardening items.
+[00:04:35] After studying it for a while, I
+[00:04:36] realized the fastest solution was just
+[00:04:39] to rebuild the frame structure. The
+[00:04:41] problem was that moving things around
+[00:04:43] confused some of the scripts.
+[00:04:45] Imagine you move your TV from the living
+[00:04:47] room to the bedroom. If someone tells
+[00:04:49] you to grab the TV from the living room,
+[00:04:51] you'll never find it.
+[00:04:53] That's basically what happened to my
+[00:04:55] buttons. The scripts were looking in the
+[00:04:57] old location.
+[00:04:59] Once I updated those locations, most
+[00:05:01] things worked again.
+[00:05:04] Except this close button. For some
+[00:05:07] reason, that thing refused to cooperate.
+[00:05:09] I spent way longer on it than I ever
+[00:05:11] wanted, but eventually it started
+[00:05:14] working.
+[00:05:17] Our gear frame had been completely
+[00:05:20] transformed, and it only ate 1 hour,
+[00:05:22] which means we still have 7 hours
+[00:05:24] remaining. But then, I noticed
+[00:05:26] something. We only have 7 hours
+[00:05:29] remaining, and I still have at least six
+[00:05:31] frames to redo, which means that if I
+[00:05:33] spend too much time on even one of those
+[00:05:35] frames, I could fail this challenge. I
+[00:05:38] don't want to disappoint you guys, so I
+[00:05:39] had to lock in. I noticed that the seed
+[00:05:42] shop is set up the same way our old gear
+[00:05:45] shop was set up, which means I could
+[00:05:47] just delete the old frame and replace it
+[00:05:49] with the new frame from the gear shop.
+[00:05:50] All I need to do is adjust the colors
+[00:05:52] and few scripts. This helped us a ton
+[00:05:54] and we only spent it 30 minutes before
+[00:05:56] we got [music] it working.
+[00:05:59] Next, I had to redo crates frame. This
+[00:06:01] was the same story all over again, but
+[00:06:03] this time without a restocking system.
+[00:06:05] So, we deleted buttons and labels we
+[00:06:07] don't need and we moved to the next
+[00:06:09] frame. Crates menu and fence menu work
+[00:06:12] the same way. All of our main shop menus
+[00:06:14] have been transformed and if I can say
+[00:06:16] so, the game is looking a lot better,
+[00:06:19] but we still have a lot of work to do. I
+[00:06:21] remade the loading screen.
+[00:06:30] I remade the pet system.
+[00:06:47] >> [music]
+[00:06:53] >> And all of the frames have been
+[00:06:55] transformed, but then I noticed
+[00:06:56] something I overlooked. When I joined
+[00:06:58] the studio for the first time, I noticed
+[00:07:00] there was a Robux store. Let's take a
+[00:07:02] look at this, but somehow I forgot about
+[00:07:05] it. So, I went back to check it and I
+[00:07:07] noticed only cash products were working.
+[00:07:10] When I bought packs, I got nothing. I
+[00:07:12] was panicking. We only have 2 hours
+[00:07:15] remaining and if I don't get this shop
+[00:07:17] working, I'm going to lose all of my
+[00:07:19] progress.
+[00:07:21] Luckily, the frame he used is a frame I
+[00:07:24] already worked on in the past, which
+[00:07:26] means all the paths are correct. So,
+[00:07:28] remaking it was a 15-minute job.
+[00:07:39] But, we still were missing images for
+[00:07:41] the seeds. So, I deleted the image
+[00:07:43] placeholder and then something clicked.
+[00:07:45] I remembered the seed shop uses viewport
+[00:07:47] frames,
+[00:07:48] >> [music]
+[00:07:48] >> which means that system already exists.
+[00:07:50] I just need to connect it. I replaced
+[00:07:52] the images with viewport frames and I
+[00:07:54] connected the script.
+[00:08:00] And I was so happy when I saw that it
+[00:08:02] actually worked. Now, we just have one
+[00:08:05] more problem left, which is making the
+[00:08:07] packs actually give you the seeds.
+[00:08:09] Warning after warning, I joined the game
+[00:08:11] and I just couldn't get this to work. I
+[00:08:13] had to try one more thing.
+[00:08:27] This was probably the most stressful 24
+[00:08:30] hours in my life. Not because of the
+[00:08:32] time pressure, but because I didn't want
+[00:08:34] to disappoint you guys. I started this
+[00:08:37] channel to inspire you, to connect with
+[00:08:39] you, and now I get to build with you. I
+[00:08:42] get to build for you. This is why I
+[00:08:44] started all of this and I couldn't let
+[00:08:46] myself see you guys be disappointed.
+[00:08:49] With 23 minutes remaining, we remade the
+[00:08:52] whole game. We changed every single
+[00:08:54] menu, every single UI element. We
+[00:08:57] finished the setting system, which was
+[00:08:59] basically non-existing. We added a code
+[00:09:02] system. We added new sound effects to
+[00:09:04] all UI elements and notifications. Some
+[00:09:07] developers wouldn't be able to do this
+[00:09:10] in a whole [music] week, but we managed
+[00:09:12] to get it done in 24 hours. This is when
+[00:09:14] I realized it doesn't matter what I am
+[00:09:17] building. It doesn't matter how fast
+[00:09:19] something needs to be done. As long as
+[00:09:21] there is a real purpose behind it, you
+[00:09:23] will find a way to do it. All that
+[00:09:25] matters is that you start.

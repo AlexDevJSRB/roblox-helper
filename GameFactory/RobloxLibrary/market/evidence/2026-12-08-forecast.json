@@ -1,0 +1,871 @@
+{
+  "timestamp": "2026-12-08T10:54:08+00:00",
+  "selection": [],
+  "games": {
+    "10778659040": {
+      "meta": {
+        "id": 10778659040,
+        "rootPlaceId": 73228667647696,
+        "name": "Think Fast! Word Duel",
+        "description": "🎯 Sit at a table and challenge your opponents in Think Fast!\n\n🔤 Get a random letter and FIVE different categories!\n\n🧠 Think of animals, countries, foods, names, and MORE that start with the given letter!\n\n⌨️ Type your answers as FAST as possible before your opponents!\n\n🏆 Be the FIRST to complete all five categories correctly and claim VICTORY!\n\n👥 Play in 1v1, 3-player, 4-player, or 8-player matches!\n\n🔥 The ultimate test of speed and knowledge! Every second counts!\n\n👍 Like & Join the group!",
+        "sourceName": null,
+        "sourceDescription": null,
+        "creator": {
+          "id": 755410985,
+          "name": "K4 Games 3",
+          "type": "Group",
+          "isRNVAccount": false,
+          "hasVerifiedBadge": false
+        },
+        "price": null,
+        "allowedGearGenres": [
+          "All"
+        ],
+        "allowedGearCategories": [],
+        "isGenreEnforced": false,
+        "copyingAllowed": false,
+        "playing": 3138,
+        "visits": 900582,
+        "maxPlayers": 25,
+        "created": "2026-11-23T12:54:40.012Z",
+        "updated": "2026-12-08T02:44:12.416Z",
+        "studioAccessToApisAllowed": false,
+        "createVipServersAllowed": false,
+        "universeAvatarType": "MorphToR15",
+        "genre": "All",
+        "genre_l1": "Puzzle",
+        "genre_l2": "Word",
+        "untranslated_genre_l1": "puzzle",
+        "isAllGenre": true,
+        "isFavoritedByUser": false,
+        "favoritedCount": 2485,
+        "canonicalUrlPath": "/games/73228667647696/Think-Fast-Word-Duel",
+        "isContentRestricted": false,
+        "isOfficiallyLicensed": false,
+        "isCommunityLicensed": false
+      },
+      "votes": {
+        "id": 10778659040,
+        "upVotes": 909,
+        "downVotes": 194
+      }
+    },
+    "10777975337": {
+      "meta": {
+        "id": 10777975337,
+        "rootPlaceId": 89144409092527,
+        "name": "Cross Country 🚗 [Road Trip]",
+        "description": "Your town is gone. Mom's house is on the other side of the country.\n\nGet in the station wagon with up to three friends and drive west. Stop for gas, food and parts, patch up the car when it breaks down, and deal with the zombies that get in the way.\n\nGood luck. ",
+        "sourceName": null,
+        "sourceDescription": null,
+        "creator": {
+          "id": 5630835,
+          "name": "Albie's Arcade",
+          "type": "Group",
+          "isRNVAccount": false,
+          "hasVerifiedBadge": true
+        },
+        "price": null,
+        "allowedGearGenres": [
+          "All"
+        ],
+        "allowedGearCategories": [],
+        "isGenreEnforced": false,
+        "copyingAllowed": false,
+        "playing": 6620,
+        "visits": 1655591,
+        "maxPlayers": 16,
+        "created": "2026-11-20T08:36:24.416Z",
+        "updated": "2026-12-08T07:54:01.558Z",
+        "studioAccessToApisAllowed": false,
+        "createVipServersAllowed": false,
+        "universeAvatarType": "MorphToR15",
+        "genre": "All",
+        "genre_l1": "Adventure",
+        "genre_l2": "",
+        "untranslated_genre_l1": "adventure",
+        "isAllGenre": true,
+        "isFavoritedByUser": false,
+        "favoritedCount": 6381,
+        "canonicalUrlPath": "/games/89144409092527/Cross-Country",
+        "isContentRestricted": false,
+        "isOfficiallyLicensed": false,
+        "isCommunityLicensed": false
+      },
+      "votes": {
+        "id": 10777975337,
+        "upVotes": 325,
+        "downVotes": 94
+      }
+    },
+    "10777397124": {
+      "meta": {
+        "id": 10777397124,
+        "rootPlaceId": 97355502968762,
+        "name": "[NORTH POLE🎅] Dig the Desert!",
+        "description": "🏜️ Dig up the whole desert, one scoop at a time! ⛏️\n\n🪣 Start with your bare hands, sell your sand at the trader's camp and buy bigger tools: scoops, shovels, vacuums, a vacuum cannon, then real machines to drive, all the way up to the giant Dune-eater! 🚜\n\n💎 What's under the sand? Dig out buried chests, rare relics for your museum and huge lost builds: a Sun Temple ☀️, a pirate ship 🏴‍☠️, a crashed saucer 🛸, a sandworm skeleton 🐛 and more, each with a treasure room inside.\n\n🪲 Wake scarab bots to dig for you, build collectors, a sifter and a glass kiln, and pipe it all to your silo.\n\n🌪️ Clear every layer of the desert, from loose sand to the hard crust, and find out what waits at 100%!\n\n👫 Play with up to 3 friends: every party gets its own saved desert, with 3 save files to play.\n\n⭐ Join the 1999Studios group for +10% cash on every sale!",
+        "sourceName": null,
+        "sourceDescription": null,
+        "creator": {
+          "id": 5986638,
+          "name": "1999Studios",
+          "type": "Group",
+          "isRNVAccount": false,
+          "hasVerifiedBadge": false
+        },
+        "price": null,
+        "allowedGearGenres": [
+          "All"
+        ],
+        "allowedGearCategories": [],
+        "isGenreEnforced": false,
+        "copyingAllowed": false,
+        "playing": 1653,
+        "visits": 585090,
+        "maxPlayers": 20,
+        "created": "2026-11-17T20:03:39.099Z",
+        "updated": "2026-12-08T10:51:27.652Z",
+        "studioAccessToApisAllowed": false,
+        "createVipServersAllowed": false,
+        "universeAvatarType": "MorphToR15",
+        "genre": "All",
+        "genre_l1": "Simulation",
+        "genre_l2": "Incremental Simulator",
+        "untranslated_genre_l1": "simulation",
+        "isAllGenre": true,
+        "isFavoritedByUser": false,
+        "favoritedCount": 41443,
+        "canonicalUrlPath": "/games/97355502968762/Dig-the-Desert",
+        "isContentRestricted": false,
+        "isOfficiallyLicensed": false,
+        "isCommunityLicensed": false
+      },
+      "votes": {
+        "id": 10777397124,
+        "upVotes": 2375,
+        "downVotes": 346
+      }
+    },
+    "10776973448": {
+      "meta": {
+        "id": 10776973448,
+        "rootPlaceId": 80334177393114,
+        "name": "Burn Every Pixel 🔥",
+        "description": "\nWelcome to Burn Every Pixel! \n🎨Also TRY:  Paint All Pixels 🖌️\nGrab a flamethrower and burn through MILLIONS of pixels, alone or with up to 4 friends. Upgrade your flame, beat bosses and uncover the secrets hidden inside every world!\n\n🔥 BURN EVERYTHING — Every pixel you burn turns into coins.\n🌎 3 WORLDS — Burn through The Beginning, the Inferno and the Frozen Core.\n⚡ CRAZY ABILITIES — Call a Laser Satellite, unleash a Pixel Army, freeze time with Chronoshift and more!\n👑 EPIC BOSSES — Team up and take down giant bosses for big rewards.\n🌧️ WEATHER EVENTS — Rain, thunderstorms and Gold Rain change the whole world.\n🤖 DRONES — Build an army of drones that burn pixels for you.\n🎁 HIDDEN SECRETS — Find hidden figures, secret chests and rare flame colours.\n🔁 REBIRTH — Start over stronger with huge coin boosts.\n\nCan you burn every pixel? 🔥",
+        "sourceName": null,
+        "sourceDescription": null,
+        "creator": {
+          "id": 703846173,
+          "name": "StudioMade",
+          "type": "Group",
+          "isRNVAccount": false,
+          "hasVerifiedBadge": false
+        },
+        "price": null,
+        "allowedGearGenres": [
+          "All"
+        ],
+        "allowedGearCategories": [],
+        "isGenreEnforced": false,
+        "copyingAllowed": false,
+        "playing": 6568,
+        "visits": 1040616,
+        "maxPlayers": 12,
+        "created": "2026-11-15T19:40:39.729Z",
+        "updated": "2026-12-08T09:55:58.928Z",
+        "studioAccessToApisAllowed": false,
+        "createVipServersAllowed": false,
+        "universeAvatarType": "MorphToR15",
+        "genre": "All",
+        "genre_l1": "Simulation",
+        "genre_l2": "Idle",
+        "untranslated_genre_l1": "simulation",
+        "isAllGenre": true,
+        "isFavoritedByUser": false,
+        "favoritedCount": 9810,
+        "canonicalUrlPath": "/games/80334177393114/Burn-Every-Pixel",
+        "isContentRestricted": false,
+        "isOfficiallyLicensed": false,
+        "isCommunityLicensed": false
+      },
+      "votes": {
+        "id": 10776973448,
+        "upVotes": 5492,
+        "downVotes": 469
+      }
+    },
+    "10773741560": {
+      "meta": {
+        "id": 10773741560,
+        "rootPlaceId": 72106829458460,
+        "name": "The Survival Games  [WINTER MAP❄️]",
+        "description": "⚔️  CAN YOU SURVIVE THE GAMES?\n\nThe Survival Games tests one's strength, skills and intelligence, with many systems built to push your limits.\n\n🏆  PLAY NOW TO FIND OUT!\n\n▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬\n\n❗  BETA\nExpect bugs. Updates are released consistently, so join the server for more information.\n\n🔥  Good luck, and may the strongest prevail.\n\n▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬\n\nInspired by The Hunger Games by Suzanne Collins.",
+        "sourceName": null,
+        "sourceDescription": null,
+        "creator": {
+          "id": 34444780,
+          "name": "Appleseed Studios",
+          "type": "Group",
+          "isRNVAccount": false,
+          "hasVerifiedBadge": false
+        },
+        "price": null,
+        "allowedGearGenres": [
+          "All"
+        ],
+        "allowedGearCategories": [],
+        "isGenreEnforced": false,
+        "copyingAllowed": false,
+        "playing": 1090,
+        "visits": 5723344,
+        "maxPlayers": 30,
+        "created": "2026-10-30T01:12:59.648Z",
+        "updated": "2026-12-08T10:53:29.019Z",
+        "studioAccessToApisAllowed": false,
+        "createVipServersAllowed": false,
+        "universeAvatarType": "MorphToR6",
+        "genre": "All",
+        "genre_l1": "Survival",
+        "genre_l2": "",
+        "untranslated_genre_l1": "survival",
+        "isAllGenre": true,
+        "isFavoritedByUser": false,
+        "favoritedCount": 34101,
+        "canonicalUrlPath": "/games/72106829458460/The-Survival-Games",
+        "isContentRestricted": false,
+        "isOfficiallyLicensed": false,
+        "isCommunityLicensed": false
+      },
+      "votes": {
+        "id": 10773741560,
+        "upVotes": 4932,
+        "downVotes": 1124
+      }
+    },
+    "10774617307": {
+      "meta": {
+        "id": 10774617307,
+        "rootPlaceId": 126585979330205,
+        "name": "[🚂] Hideout",
+        "description": "❄️ THREE YEARS AGO, THE BIG FREEZE HIT.\nThe winter never ended. Cities went dark under the snow, and a cold sickness turned people into the Frostbitten: they feel freezing forever and hunt anything warm. Your fire. Your lights. You.\n\nThe last survivors hide wherever they can. Now a crackling radio call says help is waiting at the end of the line... and one last train is still running.\n\n🏠 Team up with up to 5 friends, turn your hideout into a cozy home and survive the zombie apocalypse together!\n\n⛽ Loot fuel, food and supplies from stations and towns\n🛋️ Carry furniture aboard and build your cozy hideout\n🎨 Paint carriages, grow crops, cook, fish and craft\n🛏️ Sleep, shower and keep the heaters on through freezing nights\n🪓 Fight the Frostbitten with axes and guns, but your heat and light draw them in\n❄️ Brave blizzards and long, dark nights\n\n🚂 OUT NOW: THE TRAIN\n🔜 Coming soon: Apartment, Bunker, School Bus, Treehouse and RV\n\n🎮 First or third person on phone, PC and console",
+        "sourceName": null,
+        "sourceDescription": null,
+        "creator": {
+          "id": 532274647,
+          "name": "SleepyGiant Games",
+          "type": "Group",
+          "isRNVAccount": false,
+          "hasVerifiedBadge": false
+        },
+        "price": null,
+        "allowedGearGenres": [
+          "All"
+        ],
+        "allowedGearCategories": [],
+        "isGenreEnforced": false,
+        "copyingAllowed": false,
+        "playing": 15609,
+        "visits": 5497955,
+        "maxPlayers": 25,
+        "created": "2026-11-04T06:17:34.495Z",
+        "updated": "2026-12-08T09:54:02.909Z",
+        "studioAccessToApisAllowed": false,
+        "createVipServersAllowed": false,
+        "universeAvatarType": "MorphToR15",
+        "genre": "All",
+        "genre_l1": "Adventure",
+        "genre_l2": "",
+        "untranslated_genre_l1": "adventure",
+        "isAllGenre": true,
+        "isFavoritedByUser": false,
+        "favoritedCount": 42536,
+        "canonicalUrlPath": "/games/126585979330205/Hideout",
+        "isContentRestricted": false,
+        "isOfficiallyLicensed": false,
+        "isCommunityLicensed": false
+      },
+      "votes": {
+        "id": 10774617307,
+        "upVotes": 3204,
+        "downVotes": 499
+      }
+    },
+    "10770749098": {
+      "meta": {
+        "id": 10770749098,
+        "rootPlaceId": 120299741604934,
+        "name": "Grimoires Era [UPDATE 4!]",
+        "description": "✨ Era dos Grimórios 🪄\n\n🌌 Seu Poder. Sua Jornada. Seu Legado.\n\n🔮 Entre em um universo mágico repleto de mistérios, poderes extraordinários e aventuras sem fim. Forje seu próprio caminho e torne-se um mago lendário!\n\n🪄 LIBERE SEU VERDADEIRO POTENCIAL!\n\n⚡ Magia Única - Descubra e domine a Magia Comum, Antiga e Primordial.\n\n⚔️ Batalhas Épicas - Lute contra inimigos perigosos e desafie chefes poderosos.\n\n🌍 Mundo Aberto - Explore regiões únicas, descubra segredos e colete recompensas raras.\n\n🤝 Sistema de Grupo - Junte-se a amigos e fortaleça-se juntos!\n\n👥 30 jogadores por servidor - Explore um mundo cheio de outros aventureiros.\n\n📈 Sua Própria Jornada - Descubra diferentes maneiras de progredir e desenvolver seu personagem.\n\n🔥 O poder não é dado. É conquistado.\n\n⭐ Curta e adicione o jogo aos favoritos para apoiar futuras atualizações!\n\n💬 Junte-se à nossa comunidade para notícias exclusivas, eventos e atualizações!",
+        "sourceName": null,
+        "sourceDescription": null,
+        "creator": {
+          "id": 235974420,
+          "name": "Grimoires Era",
+          "type": "Group",
+          "isRNVAccount": false,
+          "hasVerifiedBadge": true
+        },
+        "price": null,
+        "allowedGearGenres": [
+          "All"
+        ],
+        "allowedGearCategories": [],
+        "isGenreEnforced": false,
+        "copyingAllowed": false,
+        "playing": 2406,
+        "visits": 3734341,
+        "maxPlayers": 30,
+        "created": "2026-10-14T00:43:28.979Z",
+        "updated": "2026-12-07T19:15:37.422Z",
+        "studioAccessToApisAllowed": false,
+        "createVipServersAllowed": false,
+        "universeAvatarType": "MorphToR15",
+        "genre": "All",
+        "genre_l1": "RPG",
+        "genre_l2": "Action RPG",
+        "untranslated_genre_l1": "rpg",
+        "isAllGenre": true,
+        "isFavoritedByUser": false,
+        "favoritedCount": 32955,
+        "canonicalUrlPath": "/games/120299741604934/Grimoires-Era",
+        "isContentRestricted": false,
+        "isOfficiallyLicensed": false,
+        "isCommunityLicensed": false
+      },
+      "votes": {
+        "id": 10770749098,
+        "upVotes": 21462,
+        "downVotes": 1180
+      }
+    },
+    "10777140431": {
+      "meta": {
+        "id": 10777140431,
+        "rootPlaceId": 95086325048610,
+        "name": "[UPD] Realistic Ragdoll Boxing 🥊",
+        "description": "Step into the ring in Realistic Ragdoll Boxing, a boxing game where every punch matters, Stay on your guard, find the perfect opening and strike at the right moment.\n\n🥊 Jabs, hooks, uppercuts and powerful punches  \n💥 Physics-based boxing with realistic ragdoll reactions  \n🏆 Fight opponents and prove you're the best  \n🎮 PC, controller and mobile support\n\nEnter the ring. Throw your best punch. Become the champion.",
+        "sourceName": null,
+        "sourceDescription": null,
+        "creator": {
+          "id": 138056192,
+          "name": "Martial Box",
+          "type": "Group",
+          "isRNVAccount": false,
+          "hasVerifiedBadge": false
+        },
+        "price": null,
+        "allowedGearGenres": [
+          "All"
+        ],
+        "allowedGearCategories": [],
+        "isGenreEnforced": false,
+        "copyingAllowed": false,
+        "playing": 2537,
+        "visits": 1615667,
+        "maxPlayers": 12,
+        "created": "2026-11-16T17:09:57.169Z",
+        "updated": "2026-12-08T10:50:56.464Z",
+        "studioAccessToApisAllowed": false,
+        "createVipServersAllowed": false,
+        "universeAvatarType": "MorphToR15",
+        "genre": "All",
+        "genre_l1": "Action",
+        "genre_l2": "Battlegrounds & Fighting",
+        "untranslated_genre_l1": "action",
+        "isAllGenre": true,
+        "isFavoritedByUser": false,
+        "favoritedCount": 8017,
+        "canonicalUrlPath": "/games/95086325048610/Realistic-Ragdoll-Boxing",
+        "isContentRestricted": false,
+        "isOfficiallyLicensed": false,
+        "isCommunityLicensed": false
+      },
+      "votes": {
+        "id": 10777140431,
+        "upVotes": 10618,
+        "downVotes": 552
+      }
+    },
+    "10775092853": {
+      "meta": {
+        "id": 10775092853,
+        "rootPlaceId": 125688046049749,
+        "name": "PRIMAL: Evolved (BETA 1.01)",
+        "description": "Beta for Primal: Evolved! Expect Bugs, Glitches, and imbalances. Check social link below on game page!",
+        "sourceName": null,
+        "sourceDescription": null,
+        "creator": {
+          "id": 738939315,
+          "name": "Bad Wave Studios",
+          "type": "Group",
+          "isRNVAccount": false,
+          "hasVerifiedBadge": false
+        },
+        "price": null,
+        "allowedGearGenres": [
+          "All"
+        ],
+        "allowedGearCategories": [],
+        "isGenreEnforced": false,
+        "copyingAllowed": false,
+        "playing": 2782,
+        "visits": 3367199,
+        "maxPlayers": 50,
+        "created": "2026-11-07T07:51:01.19Z",
+        "updated": "2026-12-08T00:56:07.256Z",
+        "studioAccessToApisAllowed": false,
+        "createVipServersAllowed": false,
+        "universeAvatarType": "MorphToR15",
+        "genre": "All",
+        "genre_l1": "Survival",
+        "genre_l2": "",
+        "untranslated_genre_l1": "survival",
+        "isAllGenre": true,
+        "isFavoritedByUser": false,
+        "favoritedCount": 25926,
+        "canonicalUrlPath": "/games/125688046049749/PRIMAL-Evolved",
+        "isContentRestricted": false,
+        "isOfficiallyLicensed": false,
+        "isCommunityLicensed": false
+      },
+      "votes": {
+        "id": 10775092853,
+        "upVotes": 7688,
+        "downVotes": 580
+      }
+    },
+    "10772794231": {
+      "meta": {
+        "id": 10772794231,
+        "rootPlaceId": 117419079466193,
+        "name": "Raycity RB",
+        "description": "🏁 Raycity RB – เมืองแห่งความเร็ว 🏁\n\nยินดีต้อนรับสู่ Raycity RB มหานครที่ถนนทุกเส้นคือสนามแข่ง! 🌆\nขับรถคันโปรดตะลุยไปทั่วเมืองใหญ่ ซิ่งผ่านย่านตึกสูง ถนนกว้าง และซอกซอยลับ ไปพร้อมกับเพื่อน ๆ ในโลกออนไลน์\n\n🚗 สะสมรถหลากหลายรุ่น\n🔧 แต่งและจูนรถให้เป็นสไตล์ของคุณเอง\n🏆 ท้าแข่งกับผู้เล่นคนอื่น พิสูจน์ว่าใครคือราชาแห่งถนน\n🗺️ สำรวจเมืองขนาดใหญ่ที่มีมุมลับรอให้ค้นพบ\n\nเหยียบให้มิด แล้วมาสร้างตำนานของคุณที่ Raycity RB! 💨\nกด 👍 และ ⭐ Favorite ไว้ เพื่อไม่พลาดรถใหม่และอัปเดตใหม่\n\n━━━━━━━━━━━━━━\n🏁 Welcome to Raycity RB – a city where every street is a racetrack!\nDrive across a huge city with friends, collect and tune your cars, race other players and become the king of the road. 💨\nLike 👍 and Favorite ⭐ to get every new car and update!",
+        "sourceName": null,
+        "sourceDescription": null,
+        "creator": {
+          "id": 279857322,
+          "name": "SBY Studio",
+          "type": "Group",
+          "isRNVAccount": false,
+          "hasVerifiedBadge": true
+        },
+        "price": null,
+        "allowedGearGenres": [
+          "All"
+        ],
+        "allowedGearCategories": [],
+        "isGenreEnforced": false,
+        "copyingAllowed": false,
+        "playing": 2341,
+        "visits": 4966461,
+        "maxPlayers": 100,
+        "created": "2026-10-24T18:27:26.807Z",
+        "updated": "2026-12-08T10:27:53.246Z",
+        "studioAccessToApisAllowed": false,
+        "createVipServersAllowed": false,
+        "universeAvatarType": "MorphToR15",
+        "genre": "All",
+        "genre_l1": "Sports & Racing",
+        "genre_l2": "Racing",
+        "untranslated_genre_l1": "sports_and_racing",
+        "isAllGenre": true,
+        "isFavoritedByUser": false,
+        "favoritedCount": 19018,
+        "canonicalUrlPath": "/games/117419079466193/Raycity-RB",
+        "isContentRestricted": false,
+        "isOfficiallyLicensed": false,
+        "isCommunityLicensed": false
+      },
+      "votes": {
+        "id": 10772794231,
+        "upVotes": 3293,
+        "downVotes": 112
+      }
+    },
+    "10770473856": {
+      "meta": {
+        "id": 10770473856,
+        "rootPlaceId": 94118575561931,
+        "name": "[CHAPTER 2] BIG BAD WOLF [HORROR]",
+        "description": "🐺 BIG BAD WOLF 🐺\n\nIt's 1989. You're alone in an old farmhouse deep in the woods. Something in overalls is standing in the yard. Watching. Waiting.\n\nSurvive 7 nights. Each night, he gets smarter, faster, and harder to keep out.\n\n🔦 Find batteries for your flashlight before it dies\n🪵 Board up windows and push furniture against the doors\n🤫 Stay quiet. He hunts by sound.\n🛏️ Hide under beds, in closets and wardrobes\n📞 Answer the phone... or don't\n👥 Play solo or with up to 4 friends\n\nIf he catches you, you're out for the night. Spectate your friends and hope they make it to dawn.\n\nWill you survive all 7 nights?\n\n⚠️ Intense jumpscares and loud sounds. No blood or gore.\n\n👍 Like and ⭐ favorite for updates!\n\nShoutout to FoxyAnimations on YouTube for the inspiration!",
+        "sourceName": null,
+        "sourceDescription": null,
+        "creator": {
+          "id": 362009621,
+          "name": "BIGGEST BADDEST WOLF",
+          "type": "Group",
+          "isRNVAccount": false,
+          "hasVerifiedBadge": false
+        },
+        "price": null,
+        "allowedGearGenres": [
+          "All"
+        ],
+        "allowedGearCategories": [],
+        "isGenreEnforced": false,
+        "copyingAllowed": false,
+        "playing": 2716,
+        "visits": 10340812,
+        "maxPlayers": 20,
+        "created": "2026-10-12T03:07:31.488Z",
+        "updated": "2026-12-08T02:44:42.741Z",
+        "studioAccessToApisAllowed": false,
+        "createVipServersAllowed": false,
+        "universeAvatarType": "MorphToR15",
+        "genre": "All",
+        "genre_l1": "Survival",
+        "genre_l2": "",
+        "untranslated_genre_l1": "survival",
+        "isAllGenre": true,
+        "isFavoritedByUser": false,
+        "favoritedCount": 81417,
+        "canonicalUrlPath": "/games/94118575561931/BIG-BAD-WOLF",
+        "isContentRestricted": false,
+        "isOfficiallyLicensed": false,
+        "isCommunityLicensed": false
+      },
+      "votes": {
+        "id": 10770473856,
+        "upVotes": 4829,
+        "downVotes": 1724
+      }
+    },
+    "10776916779": {
+      "meta": {
+        "id": 10776916779,
+        "rootPlaceId": 110352796298780,
+        "name": "Be a Sniper! [JAPAN! 👹]",
+        "description": "Welcome to Be a Sniper!, the sharpest sniper game on Roblox! Take a contract, study the photo, find your target in a busy city and make the one shot count!\n\n🎯 Study the target's photo and pick them out of the crowd through your scope!\n🎬 Every contract is a different scene: watch, wait and choose your moment!\n🔫 Earn cash to unlock powerful new sniper rifles from the arms dealer!\n🎁 Open skin cases for wild animated skins!\n💥 Watch your best shots fly in the cinematic bullet cam!\n📅 Come back every day for daily rewards and keep your streak alive!\n\n📱 Built for Phones, Tablets, Desktop and Console!\n👍 Like and favourite the game to support future updates!",
+        "sourceName": null,
+        "sourceDescription": null,
+        "creator": {
+          "id": 894238612,
+          "name": "i like snipe",
+          "type": "Group",
+          "isRNVAccount": false,
+          "hasVerifiedBadge": false
+        },
+        "price": null,
+        "allowedGearGenres": [
+          "All"
+        ],
+        "allowedGearCategories": [],
+        "isGenreEnforced": false,
+        "copyingAllowed": false,
+        "playing": 7818,
+        "visits": 4443049,
+        "maxPlayers": 20,
+        "created": "2026-11-15T15:34:27.735Z",
+        "updated": "2026-12-08T07:37:46.834Z",
+        "studioAccessToApisAllowed": false,
+        "createVipServersAllowed": false,
+        "universeAvatarType": "MorphToR15",
+        "genre": "All",
+        "genre_l1": "Shooter",
+        "genre_l2": "PvE Shooter",
+        "untranslated_genre_l1": "shooter",
+        "isAllGenre": true,
+        "isFavoritedByUser": false,
+        "favoritedCount": 14085,
+        "canonicalUrlPath": "/games/110352796298780/Be-a-Sniper",
+        "isContentRestricted": false,
+        "isOfficiallyLicensed": false,
+        "isCommunityLicensed": false
+      },
+      "votes": {
+        "id": 10776916779,
+        "upVotes": 4313,
+        "downVotes": 1093
+      }
+    },
+    "10774112978": {
+      "meta": {
+        "id": 10774112978,
+        "rootPlaceId": 107890611652175,
+        "name": "[🗣️TALKS BACK] Raise a Baby 🍼 Family RP",
+        "description": "👶 Raise your own kid from baby to graduation!\n\nAdopt a baby and watch them grow up, from first steps and first words to school, their first car and graduation day. Your kid has their own personality, and how you raise them matters. 💕\n\n🎙️ Talk to your kid: chat or use your real voice, and they answer back!\n🍼 Feed, bathe, cuddle, play and tuck them in at night\n🎂 Birthdays, report cards, milestones and memories\n🏡 Pick a house, drive real cars and explore the town\n💼 Work jobs to earn cash for your family\n👨‍👩‍👧 Invite friends to be your partner or join as a kid\n👑 Tour the luxury mansions in Willow Lane\n\nEvery choice shapes who they become. Read to them and they ace school; spoil them and… good luck! 😅\n\nWill you raise a star? ⭐\n\n🔔 Like and favorite for new updates!",
+        "sourceName": null,
+        "sourceDescription": null,
+        "creator": {
+          "id": 288320116,
+          "name": "lj_dude",
+          "type": "User",
+          "isRNVAccount": false,
+          "hasVerifiedBadge": false
+        },
+        "price": null,
+        "allowedGearGenres": [
+          "All"
+        ],
+        "allowedGearCategories": [],
+        "isGenreEnforced": false,
+        "copyingAllowed": false,
+        "playing": 5809,
+        "visits": 13648700,
+        "maxPlayers": 16,
+        "created": "2026-11-01T03:57:50.703Z",
+        "updated": "2026-12-08T02:49:42.474Z",
+        "studioAccessToApisAllowed": false,
+        "createVipServersAllowed": false,
+        "universeAvatarType": "MorphToR15",
+        "genre": "All",
+        "genre_l1": "Roleplay & Avatar Sim",
+        "genre_l2": "Life",
+        "untranslated_genre_l1": "roleplay_and_avatar_sim",
+        "isAllGenre": true,
+        "isFavoritedByUser": false,
+        "favoritedCount": 280787,
+        "canonicalUrlPath": "/games/107890611652175/Raise-a-Baby-Family-RP",
+        "isContentRestricted": false,
+        "isOfficiallyLicensed": false,
+        "isCommunityLicensed": false
+      },
+      "votes": {
+        "id": 10774112978,
+        "upVotes": 13265,
+        "downVotes": 3044
+      }
+    },
+    "10768476566": {
+      "meta": {
+        "id": 10768476566,
+        "rootPlaceId": 120511086614436,
+        "name": "DRIVE: Highway",
+        "description": "Pick your ride, hit the open road and weave through rush-hour traffic flat out. Every near miss pays, collect cash and unlock your favourite cars!\n\n🕹️ CONTROLS\nWASD – Drive / Brake\nSpace – Handbrake\nShift – Nitro\nC – Switch Camera\nL – Headlights\nM – Radio\nP – Car Menu\nHold F (while stopped) – Get Out\n\nController and mobile supported.\n⭐ Drop a LIKE and FAVORITE to keep up with new cars and updates!\n\nAll cars in DRIVE: Highway are fictional.",
+        "sourceName": null,
+        "sourceDescription": null,
+        "creator": {
+          "id": 704745259,
+          "name": "Cinnamon Cars",
+          "type": "Group",
+          "isRNVAccount": false,
+          "hasVerifiedBadge": true
+        },
+        "price": null,
+        "allowedGearGenres": [
+          "All"
+        ],
+        "allowedGearCategories": [],
+        "isGenreEnforced": false,
+        "copyingAllowed": false,
+        "playing": 1541,
+        "visits": 15623774,
+        "maxPlayers": 20,
+        "created": "2026-09-28T17:27:37.126Z",
+        "updated": "2026-11-28T11:40:27.757Z",
+        "studioAccessToApisAllowed": false,
+        "createVipServersAllowed": false,
+        "universeAvatarType": "MorphToR15",
+        "genre": "All",
+        "genre_l1": "Simulation",
+        "genre_l2": "Vehicle Sim",
+        "untranslated_genre_l1": "simulation",
+        "isAllGenre": true,
+        "isFavoritedByUser": false,
+        "favoritedCount": 421233,
+        "canonicalUrlPath": "/games/120511086614436/DRIVE-Highway",
+        "isContentRestricted": false,
+        "isOfficiallyLicensed": false,
+        "isCommunityLicensed": false
+      },
+      "votes": {
+        "id": 10768476566,
+        "upVotes": 100833,
+        "downVotes": 2338
+      }
+    },
+    "10769793590": {
+      "meta": {
+        "id": 10769793590,
+        "rootPlaceId": 138578132401096,
+        "name": "⚒️ LICENSE PLATE GENERATOR",
+        "description": "🚘 Generate Russian license plates and hunt down the rarest ones!\n\n💎 6 rarities — all the way up to the legendary “A777AA 77”\n⭐ 34 special series like AMP — rarer and pricier in their own regions\n🚀 Level up luck and speed, turn on auto-roll and auto-sell\n🏆 And climb to the top of the leaderboard 🏆\n\nUPDATE3 — code for the new update!\n\n🎁 100 rolls — and your next plate is epic!\n👥 Join the group for a bonus: 10% faster rolls!",
+        "sourceName": null,
+        "sourceDescription": null,
+        "creator": {
+          "id": 384610607,
+          "name": "BURMALDA67",
+          "type": "Group",
+          "isRNVAccount": false,
+          "hasVerifiedBadge": true
+        },
+        "price": null,
+        "allowedGearGenres": [
+          "All"
+        ],
+        "allowedGearCategories": [],
+        "isGenreEnforced": false,
+        "copyingAllowed": false,
+        "playing": 3095,
+        "visits": 14319149,
+        "maxPlayers": 9,
+        "created": "2026-10-07T21:47:07.102Z",
+        "updated": "2026-12-04T22:05:23.602Z",
+        "studioAccessToApisAllowed": false,
+        "createVipServersAllowed": false,
+        "universeAvatarType": "MorphToR15",
+        "genre": "All",
+        "genre_l1": "Simulation",
+        "genre_l2": "Incremental Simulator",
+        "untranslated_genre_l1": "simulation",
+        "isAllGenre": true,
+        "isFavoritedByUser": false,
+        "favoritedCount": 40478,
+        "canonicalUrlPath": "/games/138578132401096/unnamed",
+        "isContentRestricted": false,
+        "isOfficiallyLicensed": false,
+        "isCommunityLicensed": false
+      },
+      "votes": {
+        "id": 10769793590,
+        "upVotes": 54055,
+        "downVotes": 1733
+      }
+    },
+    "10770284142": {
+      "meta": {
+        "id": 10770284142,
+        "rootPlaceId": 71335623205843,
+        "name": "[❄️EVENT] Night Rider 🏍️",
+        "description": "🌙 WELCOME TO NIGHT RIDER\n\nRide down & cut through an endless, busy highway with city, industrial, farm, and suburban views.\n\nHop on your motorcycle and swerve through highway traffic at crazy speeds, pop wheelies & crazy tricks, and watch out for death wobbles.\n\nCODE \"RELEASE\" FOR +$5K\n\n👍 Make sure to LIKE and FAVORITE the game for more updates!\n\n🌆 Super large highway map, stunning views\n🏍️ Purchase bikes at the dealership, and do tricks\n🔧 Customize your motorcycles with our detailed customization system\n🎁 Daily rewards and quests\n👥 Ride out with your friends\n🎮 PC, Controller, Mobile\n\nBuilt with quality over quantity. Updates planned by the people, for the people.\n\n🚧 This game is still in early development + testing, expect bugs.\n⚠️ Do not attempt to recreate or perform these stunts yourself.",
+        "sourceName": null,
+        "sourceDescription": null,
+        "creator": {
+          "id": 43749958,
+          "name": "Night Rider Official",
+          "type": "Group",
+          "isRNVAccount": false,
+          "hasVerifiedBadge": true
+        },
+        "price": null,
+        "allowedGearGenres": [
+          "All"
+        ],
+        "allowedGearCategories": [],
+        "isGenreEnforced": false,
+        "copyingAllowed": false,
+        "playing": 2316,
+        "visits": 45020971,
+        "maxPlayers": 15,
+        "created": "2026-10-11T01:16:49.934Z",
+        "updated": "2026-12-06T16:50:27.366Z",
+        "studioAccessToApisAllowed": false,
+        "createVipServersAllowed": false,
+        "universeAvatarType": "MorphToR15",
+        "genre": "All",
+        "genre_l1": "Simulation",
+        "genre_l2": "Vehicle Sim",
+        "untranslated_genre_l1": "simulation",
+        "isAllGenre": true,
+        "isFavoritedByUser": false,
+        "favoritedCount": 177168,
+        "canonicalUrlPath": "/games/71335623205843/Night-Rider",
+        "isContentRestricted": false,
+        "isOfficiallyLicensed": false,
+        "isCommunityLicensed": false
+      },
+      "votes": {
+        "id": 10770284142,
+        "upVotes": 57797,
+        "downVotes": 3676
+      }
+    },
+    "10774141738": {
+      "meta": {
+        "id": 10774141738,
+        "rootPlaceId": 81321308940826,
+        "name": "Drive a Bed Downhill!",
+        "description": "Welcome to Drive a Bed Downhill🛏️\n\nHop in a bed and send it down the mountain! Weave through forests, farms, canyons and city traffic, take risky shortcuts, hop obstacles, and try not to fly off the edge.\n\nRace with or against your friends downhill to see who drives the bed best!\n\nRide down multiple times to get a faster time.\n\nCONTROLS\n\n💻 PC\nW - Gas\nA / D - Steer\nS - Brake\nSpace - Hop\nE - Boost\nShift - Drift\nF - Reset to Road\nC - Camera\n\n📱 MOBILE\nLeft / Right - Steer\nGas Button - Gas\nBrake Button - Brake\nHop Button - Hop\nBoost Button - Boost\nDouble Tap + Hold Brake - Drift\n\n🎮 CONTROLLER\nLeft Stick - Steer\nRT / R2 - Gas\nLT / L2 - Brake\nA / Cross - Hop\nRB / R1 - Boost\nLB / L1 - Drift\nB / Circle - Reset to Road\n\n👍 Like, favorite and join the group for new beds, worlds and updates!",
+        "sourceName": null,
+        "sourceDescription": null,
+        "creator": {
+          "id": 283525855,
+          "name": "Bedrotting Drivers",
+          "type": "Group",
+          "isRNVAccount": false,
+          "hasVerifiedBadge": true
+        },
+        "price": null,
+        "allowedGearGenres": [
+          "All"
+        ],
+        "allowedGearCategories": [],
+        "isGenreEnforced": false,
+        "copyingAllowed": false,
+        "playing": 2757,
+        "visits": 15094586,
+        "maxPlayers": 20,
+        "created": "2026-11-01T08:27:31.213Z",
+        "updated": "2026-11-30T00:25:35.175Z",
+        "studioAccessToApisAllowed": false,
+        "createVipServersAllowed": false,
+        "universeAvatarType": "MorphToR15",
+        "genre": "All",
+        "genre_l1": "Obby & Platformer",
+        "genre_l2": "",
+        "untranslated_genre_l1": "obby_and_platformer",
+        "isAllGenre": true,
+        "isFavoritedByUser": false,
+        "favoritedCount": 98930,
+        "canonicalUrlPath": "/games/81321308940826/Drive-a-Bed-Downhill",
+        "isContentRestricted": false,
+        "isOfficiallyLicensed": false,
+        "isCommunityLicensed": false
+      },
+      "votes": {
+        "id": 10774141738,
+        "upVotes": 3127,
+        "downVotes": 798
+      }
+    },
+    "10765841403": {
+      "meta": {
+        "id": 10765841403,
+        "rootPlaceId": 119925538689885,
+        "name": "🎄 Steal or Die [RNG MAP!🎁]",
+        "description": "🔦Escape the monster,  steal loot — or BE the monster\n\nYou have minutes to loot the building. Something is hunting you the whole time.\n\n💰 STEAL — 65 items to grab, from phones to gold bars. The rarer the loot, the bigger the payout… and the slower you run.\n🚪 HIDE — closets, vents, barricaded doors. It hears your footsteps. It hears your voice.\n👹 OR BE THE MONSTER — play as the entity and hunt your friends.\n\n[VERSION 2.7]: RNG MAP: THE SHIFTING HALLS! MORE MINIGAMES IN LOBBY AND ETC!\n\nAI Assistance Disclosure: AI tools were utilized to assist with UI development, bug fixes, and optimization, as the game is developed and maintained by a solo developer.\n\n🥽 FULL VR SUPPORT\n📱 FULL PHONE & TABLET SUPPORT\n🖥️ PC\n🎮 CONSOLE\n\nCREDIT: The Locust is an original character by Doctor Nowhere. This is a high-effort fan tribute; the model was made by me out of respect for his work.\n\nBring friends. Don't trust them. \n\n👍 Like and favourite for updates!",
+        "sourceName": null,
+        "sourceDescription": null,
+        "creator": {
+          "id": 533436180,
+          "name": "Vantage Gameworks",
+          "type": "Group",
+          "isRNVAccount": false,
+          "hasVerifiedBadge": true
+        },
+        "price": null,
+        "allowedGearGenres": [
+          "All"
+        ],
+        "allowedGearCategories": [],
+        "isGenreEnforced": false,
+        "copyingAllowed": false,
+        "playing": 1625,
+        "visits": 26397402,
+        "maxPlayers": 15,
+        "created": "2026-09-09T23:05:16.688Z",
+        "updated": "2026-12-08T10:27:11.668Z",
+        "studioAccessToApisAllowed": false,
+        "createVipServersAllowed": false,
+        "universeAvatarType": "MorphToR6",
+        "genre": "All",
+        "genre_l1": "Survival",
+        "genre_l2": "Escape",
+        "untranslated_genre_l1": "survival",
+        "isAllGenre": true,
+        "isFavoritedByUser": false,
+        "favoritedCount": 161866,
+        "canonicalUrlPath": "/games/119925538689885/Steal-or-Die",
+        "isContentRestricted": false,
+        "isOfficiallyLicensed": false,
+        "isCommunityLicensed": false
+      },
+      "votes": {
+        "id": 10765841403,
+        "upVotes": 67266,
+        "downVotes": 5995
+      }
+    }
+  },
+  "errors": []
+}

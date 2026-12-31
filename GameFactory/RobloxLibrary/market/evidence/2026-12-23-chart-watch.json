@@ -1,0 +1,642 @@
+{
+  "timestamp": "2026-12-23T07:44:10+00:00",
+  "selection": [],
+  "games": {
+    "10783202440": {
+      "votes": {
+        "id": 10783202440,
+        "upVotes": 8375,
+        "downVotes": 4550
+      },
+      "history_retrieval": {
+        "at": "2026-12-23T07:44:12+00:00",
+        "error": "HTTP Error 401: Unauthorized"
+      }
+    },
+    "10787551808": {
+      "meta": {
+        "id": 10787551808,
+        "rootPlaceId": 110419815124197,
+        "name": "[✂️] Cut To Fit ",
+        "description": "Fit every block into the frame. Cut the ones that don't fit.\n\nThe little blocks have faces, and they really don't want to meet the scissors. Drag them into the wooden frame until no square is empty. When a block is too big, snip it to size. The blocks you don't need go in the blender when the level is done.\n\n• Endless levels, from small 4x4 frames to big 7x7 ones\n• Hints show your next move when you're stuck\n• Dark mode for late-night puzzling\n• Daily gifts and play-time gifts\n• Plays on phone, tablet, computer and console\n\nHow far can you get?",
+        "sourceName": null,
+        "sourceDescription": null,
+        "creator": {
+          "id": 988613879,
+          "name": "is that boin?",
+          "type": "Group",
+          "isRNVAccount": false,
+          "hasVerifiedBadge": false
+        },
+        "price": null,
+        "allowedGearGenres": [
+          "All"
+        ],
+        "allowedGearCategories": [],
+        "isGenreEnforced": false,
+        "copyingAllowed": false,
+        "playing": 13512,
+        "visits": 5066233,
+        "maxPlayers": 6,
+        "created": "2026-12-14T16:08:39.106Z",
+        "updated": "2026-12-23T01:27:59.224Z",
+        "studioAccessToApisAllowed": false,
+        "createVipServersAllowed": false,
+        "universeAvatarType": "MorphToR15",
+        "genre": "All",
+        "genre_l1": "Puzzle",
+        "genre_l2": "",
+        "untranslated_genre_l1": "puzzle",
+        "isAllGenre": true,
+        "isFavoritedByUser": false,
+        "favoritedCount": 56634,
+        "canonicalUrlPath": "/games/110419815124197/Cut-To-Fit",
+        "isContentRestricted": false,
+        "isOfficiallyLicensed": false,
+        "isCommunityLicensed": false
+      },
+      "votes": {
+        "id": 10787551808,
+        "upVotes": 4016,
+        "downVotes": 2738
+      },
+      "history_retrieval": {
+        "at": "2026-12-23T07:44:14+00:00",
+        "error": "HTTP Error 401: Unauthorized"
+      }
+    },
+    "10781882949": {
+      "meta": {
+        "id": 10781882949,
+        "rootPlaceId": 127962920034579,
+        "name": "THE BLEAK",
+        "description": "☣️ Welcome to the SCP-facility\n\nSurvivors: Shut the gates, keep it contained and don't get caught!\nThe Bleak: Kill them all, leave no one standing. Do whatever it takes.\n\n💻 | All Devices\n👥 | 2-10 players\n🌐 | 18 Languages\n\nInspired by SCP-096, aka The Shy Guy.",
+        "sourceName": null,
+        "sourceDescription": null,
+        "creator": {
+          "id": 190525292,
+          "name": "Sime Interactive",
+          "type": "Group",
+          "isRNVAccount": false,
+          "hasVerifiedBadge": false
+        },
+        "price": null,
+        "allowedGearGenres": [
+          "All"
+        ],
+        "allowedGearCategories": [],
+        "isGenreEnforced": false,
+        "copyingAllowed": false,
+        "playing": 31052,
+        "visits": 9759594,
+        "maxPlayers": 10,
+        "created": "2026-12-06T17:44:58.205Z",
+        "updated": "2026-12-23T03:23:19.59Z",
+        "studioAccessToApisAllowed": false,
+        "createVipServersAllowed": false,
+        "universeAvatarType": "MorphToR15",
+        "genre": "All",
+        "genre_l1": "Survival",
+        "genre_l2": "1 vs All",
+        "untranslated_genre_l1": "survival",
+        "isAllGenre": true,
+        "isFavoritedByUser": false,
+        "favoritedCount": 89694,
+        "canonicalUrlPath": "/games/127962920034579/THE-BLEAK",
+        "isContentRestricted": false,
+        "isOfficiallyLicensed": false,
+        "isCommunityLicensed": false
+      },
+      "votes": {
+        "id": 10781882949,
+        "upVotes": 26857,
+        "downVotes": 2233
+      },
+      "history_retrieval": {
+        "at": "2026-12-23T07:44:15+00:00",
+        "error": "HTTP Error 401: Unauthorized"
+      }
+    },
+    "10780276483": {
+      "meta": {
+        "id": 10780276483,
+        "rootPlaceId": 94916318916766,
+        "name": "Mouse Hide & Seek",
+        "description": "🐭 Hide as a mouse or hunt as the cat in Mouse Hide & Seek!\n\n🐭 PLAY AS A MOUSE\nFind a clever hiding spot and stay out of sight. If the cat spots you, make a run for it!\n\n🐱 PLAY AS THE CAT\nThink like a mouse, search every corner, and catch every last one!\n\n⭐ Enjoyed the chase? Leave a like and add the game to your favorites!",
+        "sourceName": null,
+        "sourceDescription": null,
+        "creator": {
+          "id": 602214825,
+          "name": "KGGames x Cat & Mouse",
+          "type": "Group",
+          "isRNVAccount": false,
+          "hasVerifiedBadge": false
+        },
+        "price": null,
+        "allowedGearGenres": [
+          "All"
+        ],
+        "allowedGearCategories": [],
+        "isGenreEnforced": false,
+        "copyingAllowed": false,
+        "playing": 22253,
+        "visits": 11399645,
+        "maxPlayers": 12,
+        "created": "2026-12-01T21:39:29.484Z",
+        "updated": "2026-12-22T19:30:21.339Z",
+        "studioAccessToApisAllowed": false,
+        "createVipServersAllowed": false,
+        "universeAvatarType": "MorphToR15",
+        "genre": "All",
+        "genre_l1": "Party & Casual",
+        "genre_l2": "Childhood Game",
+        "untranslated_genre_l1": "party_and_casual",
+        "isAllGenre": true,
+        "isFavoritedByUser": false,
+        "favoritedCount": 938744,
+        "canonicalUrlPath": "/games/94916318916766/Mouse-Hide-Seek",
+        "isContentRestricted": false,
+        "isOfficiallyLicensed": false,
+        "isCommunityLicensed": false
+      },
+      "votes": {
+        "id": 10780276483,
+        "upVotes": 3980,
+        "downVotes": 728
+      },
+      "history_retrieval": {
+        "at": "2026-12-23T07:44:17+00:00",
+        "error": "HTTP Error 401: Unauthorized"
+      }
+    },
+    "10778937218": {
+      "meta": {
+        "id": 10778937218,
+        "rootPlaceId": 117141287453995,
+        "name": "Crash Down a Hill ⛰️",
+        "description": "Welcome to Crash Down a Hill!\n\nDrive down massive hills, break your bones, and watch your car get destroyed with realistic crash physics! The more destruction you cause, the more cash you earn.\n\n💥 Crash your car into pieces!\n🦴 Break bones with ragdoll physics!\n💵 Earn cash from every crash!\n🔧 Upgrade your stats for even crazier crashes!\n🏎️ Unlock new and cooler cars!\n🌎 Discover new worlds and massive hills!\n\n👍 Like and favorite the game for more updates!\n🎮 PC, Mobile, Tablet, Xbox, and PlayStation",
+        "sourceName": null,
+        "sourceDescription": null,
+        "creator": {
+          "id": 805342480,
+          "name": "ur so cool bro ur so cool xd",
+          "type": "Group",
+          "isRNVAccount": false,
+          "hasVerifiedBadge": false
+        },
+        "price": null,
+        "allowedGearGenres": [
+          "All"
+        ],
+        "allowedGearCategories": [],
+        "isGenreEnforced": false,
+        "copyingAllowed": false,
+        "playing": 24836,
+        "visits": 11673514,
+        "maxPlayers": 6,
+        "created": "2026-11-25T02:00:07.453Z",
+        "updated": "2026-12-23T07:42:11.629Z",
+        "studioAccessToApisAllowed": false,
+        "createVipServersAllowed": false,
+        "universeAvatarType": "MorphToR15",
+        "genre": "All",
+        "genre_l1": "Simulation",
+        "genre_l2": "Vehicle Sim",
+        "untranslated_genre_l1": "simulation",
+        "isAllGenre": true,
+        "isFavoritedByUser": false,
+        "favoritedCount": 28431,
+        "canonicalUrlPath": "/games/117141287453995/Crash-Down-a-Hill",
+        "isContentRestricted": false,
+        "isOfficiallyLicensed": false,
+        "isCommunityLicensed": false
+      },
+      "votes": {
+        "id": 10778937218,
+        "upVotes": 4692,
+        "downVotes": 1485
+      },
+      "history_retrieval": {
+        "at": "2026-12-23T07:44:19+00:00",
+        "error": "HTTP Error 401: Unauthorized"
+      }
+    },
+    "10780237328": {
+      "meta": {
+        "id": 10780237328,
+        "rootPlaceId": 97517793711454,
+        "name": "[NOW] Reverse Tower Defense",
+        "description": "You've defended the base a thousand times. Now it's your turn to destroy it.\n\nIn Reverse TD, the towers are the enemy. Build your squad, send your units down the path and take down the Main Base before your energy runs out.\n\n⚔️ Collect and upgrade lots of unique units\n🗺️ Conquer maps with rising difficulty\n🌳 Unlock powerful upgrades in the Skill Tree\n🏆 Earn titles and climb the leaderboards\n🤝 Team up with friends and invade together\n🔍 Discover secrets hidden around the lobby\n\n💰 Join the ・Void Squad・ group for +20% Gold from completion rewards!\n\nThe towers have had it easy for too long. 💀",
+        "sourceName": null,
+        "sourceDescription": null,
+        "creator": {
+          "id": 14061029,
+          "name": "・Void Squad・",
+          "type": "Group",
+          "isRNVAccount": false,
+          "hasVerifiedBadge": false
+        },
+        "price": null,
+        "allowedGearGenres": [
+          "All"
+        ],
+        "allowedGearCategories": [],
+        "isGenreEnforced": false,
+        "copyingAllowed": false,
+        "playing": 41809,
+        "visits": 23559356,
+        "maxPlayers": 30,
+        "created": "2026-12-01T17:50:04.892Z",
+        "updated": "2026-12-22T20:44:58.099Z",
+        "studioAccessToApisAllowed": false,
+        "createVipServersAllowed": false,
+        "universeAvatarType": "MorphToR15",
+        "genre": "All",
+        "genre_l1": "Strategy",
+        "genre_l2": "",
+        "untranslated_genre_l1": "strategy",
+        "isAllGenre": true,
+        "isFavoritedByUser": false,
+        "favoritedCount": 61065,
+        "canonicalUrlPath": "/games/97517793711454/Reverse-Tower-Defense",
+        "isContentRestricted": false,
+        "isOfficiallyLicensed": false,
+        "isCommunityLicensed": false
+      },
+      "votes": {
+        "id": 10780237328,
+        "upVotes": 22922,
+        "downVotes": 1900
+      },
+      "history_retrieval": {
+        "at": "2026-12-23T07:44:20+00:00",
+        "error": "HTTP Error 401: Unauthorized"
+      }
+    },
+    "10778675848": {
+      "meta": {
+        "id": 10778675848,
+        "rootPlaceId": 135410206508285,
+        "name": "[👽] The Last Train [Anomaly]",
+        "description": "🚂 Keep your train moving and survive the monsters hunting it! Play with friends, feed the furnace, fight them off and see how far you can get.\n\n👽 THE PORTAL IS OPEN! (Season 1)\n\n🚂 Ride the train\n🔥 Keep the furnace burning\n👀 Get rid of strange passengers\n🌵 Survive the wild west\n🌅 Can your crew make it to the last station?",
+        "sourceName": null,
+        "sourceDescription": null,
+        "creator": {
+          "id": 252627266,
+          "name": "TRAINWRECK COWBOYS",
+          "type": "Group",
+          "isRNVAccount": false,
+          "hasVerifiedBadge": false
+        },
+        "price": null,
+        "allowedGearGenres": [
+          "All"
+        ],
+        "allowedGearCategories": [],
+        "isGenreEnforced": false,
+        "copyingAllowed": false,
+        "playing": 29812,
+        "visits": 13669807,
+        "maxPlayers": 16,
+        "created": "2026-11-23T15:01:53.213Z",
+        "updated": "2026-12-23T07:07:45.448Z",
+        "studioAccessToApisAllowed": false,
+        "createVipServersAllowed": false,
+        "universeAvatarType": "MorphToR15",
+        "genre": "All",
+        "genre_l1": "Survival",
+        "genre_l2": "",
+        "untranslated_genre_l1": "survival",
+        "isAllGenre": true,
+        "isFavoritedByUser": false,
+        "favoritedCount": 312444,
+        "canonicalUrlPath": "/games/135410206508285/The-Last-Train",
+        "isContentRestricted": false,
+        "isOfficiallyLicensed": false,
+        "isCommunityLicensed": false
+      },
+      "votes": {
+        "id": 10778675848,
+        "upVotes": 3399,
+        "downVotes": 1098
+      },
+      "history_retrieval": {
+        "at": "2026-12-23T07:44:22+00:00",
+        "error": "HTTP Error 401: Unauthorized"
+      }
+    },
+    "10772095153": {
+      "meta": {
+        "id": 10772095153,
+        "rootPlaceId": 70630336097087,
+        "name": "Untitled Experience",
+        "description": null,
+        "sourceName": null,
+        "sourceDescription": null,
+        "creator": {
+          "id": 5811305425,
+          "name": "Nikolay_nsk2",
+          "type": "User",
+          "isRNVAccount": false,
+          "hasVerifiedBadge": false
+        },
+        "price": null,
+        "allowedGearGenres": [
+          "All"
+        ],
+        "allowedGearCategories": [],
+        "isGenreEnforced": false,
+        "copyingAllowed": false,
+        "playing": 0,
+        "visits": 0,
+        "maxPlayers": 50,
+        "created": "2026-10-20T15:17:31.235Z",
+        "updated": "2026-11-18T03:36:11.636Z",
+        "studioAccessToApisAllowed": false,
+        "createVipServersAllowed": false,
+        "universeAvatarType": "MorphToR15",
+        "genre": "All",
+        "genre_l1": "",
+        "genre_l2": "",
+        "untranslated_genre_l1": "na",
+        "isAllGenre": true,
+        "isFavoritedByUser": false,
+        "favoritedCount": 0,
+        "canonicalUrlPath": "/games/70630336097087/Untitled-Experience",
+        "isContentRestricted": false,
+        "isOfficiallyLicensed": false,
+        "isCommunityLicensed": false
+      },
+      "votes": {
+        "id": 10772095153,
+        "upVotes": 0,
+        "downVotes": 0
+      },
+      "history_retrieval": {
+        "at": "2026-12-23T07:44:24+00:00",
+        "error": "HTTP Error 401: Unauthorized"
+      }
+    },
+    "10782095153": {
+      "meta": {
+        "id": 10782095153,
+        "rootPlaceId": 88980472967773,
+        "name": "Grow A Concert",
+        "description": "Mom kicked you out for rapping too loud... now prove her wrong! 🎤\n\n🎶 Perform shows on your own stage and earn cash\n🏟️ Grow from a cardboard box to a Galaxy Stage across 12 epic tiers\n🚌 Upgrade your tour bus and fill your crowd with fans\n💃 Unlock emotes and dance on stage with your mic\n🎆 Decorate your plot with palm trees, ferris wheels, fireworks and more\n🔊 Voice chat plays through your stage speakers like a real mic!\n\n👍 Like and ⭐ favorite for updates!\nJoin the Grow A Concert group for free rewards!",
+        "sourceName": null,
+        "sourceDescription": null,
+        "creator": {
+          "id": 242082465,
+          "name": "Grow A Concert",
+          "type": "Group",
+          "isRNVAccount": false,
+          "hasVerifiedBadge": false
+        },
+        "price": null,
+        "allowedGearGenres": [
+          "All"
+        ],
+        "allowedGearCategories": [],
+        "isGenreEnforced": false,
+        "copyingAllowed": false,
+        "playing": 9009,
+        "visits": 3439044,
+        "maxPlayers": 8,
+        "created": "2026-12-07T11:09:22.757Z",
+        "updated": "2026-12-23T07:12:46.401Z",
+        "studioAccessToApisAllowed": false,
+        "createVipServersAllowed": false,
+        "universeAvatarType": "MorphToR15",
+        "genre": "All",
+        "genre_l1": "Simulation",
+        "genre_l2": "Tycoon",
+        "untranslated_genre_l1": "simulation",
+        "isAllGenre": true,
+        "isFavoritedByUser": false,
+        "favoritedCount": 219895,
+        "canonicalUrlPath": "/games/88980472967773/Grow-A-Concert",
+        "isContentRestricted": false,
+        "isOfficiallyLicensed": false,
+        "isCommunityLicensed": false
+      },
+      "votes": {
+        "id": 10782095153,
+        "upVotes": 1385,
+        "downVotes": 189
+      },
+      "history_retrieval": {
+        "at": "2026-12-23T07:44:25+00:00",
+        "error": "HTTP Error 401: Unauthorized"
+      }
+    },
+    "10066492989": {
+      "meta": {
+        "id": 10066492989,
+        "rootPlaceId": 135338626509366,
+        "name": "Eleons [🎉BETA]",
+        "description": "Can you collect them all?\n\n🎁 Catch over 140 unique Eleons!\n✨ Discover ultra rare species!\n🔮 Unravel the mystery of Shadrex and the secrets of Myara!\n👯 Play with your friends the whole way through!\n\nThe mysterious Celestaesia has summoned you to the World of Eleons for one goal: fight off the Nightmare. You must get stronger by catching and training your Eleons to become the catalyst of change for the world. It's never that simple, as the enigmatic and childish Shadrex tries to bring you on his wild goose chase to recover his memories. But, maybe, just maybe, all of these things are connected to one larger mystery...\n\n⚠️ Eleons is in BETA! We are frequently adding new content, new Eleons, and new ways to play.\n﻿📢 Be the first to get new content by pressing 🔔 Notify and by joining our socials!",
+        "sourceName": null,
+        "sourceDescription": null,
+        "creator": {
+          "id": 34937845,
+          "name": "Eleon Co.",
+          "type": "Group",
+          "isRNVAccount": false,
+          "hasVerifiedBadge": false
+        },
+        "price": null,
+        "allowedGearGenres": [
+          "All"
+        ],
+        "allowedGearCategories": [],
+        "isGenreEnforced": false,
+        "copyingAllowed": false,
+        "playing": 21072,
+        "visits": 1592347,
+        "maxPlayers": 15,
+        "created": "2026-04-21T19:46:28.699Z",
+        "updated": "2026-12-23T01:49:09.846Z",
+        "studioAccessToApisAllowed": false,
+        "createVipServersAllowed": false,
+        "universeAvatarType": "MorphToR15",
+        "genre": "All",
+        "genre_l1": "RPG",
+        "genre_l2": "Turn-based RPG",
+        "untranslated_genre_l1": "rpg",
+        "isAllGenre": true,
+        "isFavoritedByUser": false,
+        "favoritedCount": 22075,
+        "canonicalUrlPath": "/games/135338626509366/Eleons",
+        "isContentRestricted": false,
+        "isOfficiallyLicensed": false,
+        "isCommunityLicensed": false
+      },
+      "votes": {
+        "id": 10066492989,
+        "upVotes": 12181,
+        "downVotes": 620
+      },
+      "history_retrieval": {
+        "at": "2026-12-23T07:44:27+00:00",
+        "error": "HTTP Error 401: Unauthorized"
+      }
+    },
+    "10777317895": {
+      "meta": {
+        "id": 10777317895,
+        "rootPlaceId": 80782665641688,
+        "name": "[🎂] Decorate a Cake",
+        "description": "🎂 Welcome to Decorate a Cake!\n\n🖌️ Decorate anything!\n🍪 Fill your collection with your favorite cakes\n🏠 Build and upgrade your bakery\n🧁 Unlock new decorations and upgrades\n🍩 Discover new buildings and show off to friends\n⭐ Become the ultimate cake expert\n\n🎟️ Use code RELEASE for a free $1,000!\n\nStart from scratch and earn your way into being a baking master!",
+        "sourceName": null,
+        "sourceDescription": null,
+        "creator": {
+          "id": 906815913,
+          "name": "BrickSand Cakes",
+          "type": "Group",
+          "isRNVAccount": false,
+          "hasVerifiedBadge": false
+        },
+        "price": null,
+        "allowedGearGenres": [
+          "All"
+        ],
+        "allowedGearCategories": [],
+        "isGenreEnforced": false,
+        "copyingAllowed": false,
+        "playing": 5050,
+        "visits": 5200107,
+        "maxPlayers": 6,
+        "created": "2026-11-17T09:41:32.976Z",
+        "updated": "2026-12-21T20:57:23.244Z",
+        "studioAccessToApisAllowed": false,
+        "createVipServersAllowed": false,
+        "universeAvatarType": "MorphToR15",
+        "genre": "All",
+        "genre_l1": "Simulation",
+        "genre_l2": "Tycoon",
+        "untranslated_genre_l1": "simulation",
+        "isAllGenre": true,
+        "isFavoritedByUser": false,
+        "favoritedCount": 165189,
+        "canonicalUrlPath": "/games/80782665641688/Decorate-a-Cake",
+        "isContentRestricted": false,
+        "isOfficiallyLicensed": false,
+        "isCommunityLicensed": false
+      },
+      "votes": {
+        "id": 10777317895,
+        "upVotes": 1839,
+        "downVotes": 342
+      },
+      "history_retrieval": {
+        "at": "2026-12-23T07:44:29+00:00",
+        "error": "HTTP Error 401: Unauthorized"
+      }
+    },
+    "10771959469": {
+      "meta": {
+        "id": 10771959469,
+        "rootPlaceId": 113191753203169,
+        "name": "CALAMITY [EARLY ACCESS] ",
+        "description": "John Calamity",
+        "sourceName": null,
+        "sourceDescription": null,
+        "creator": {
+          "id": 819859458,
+          "name": "Sushi Deluxe Studios",
+          "type": "Group",
+          "isRNVAccount": false,
+          "hasVerifiedBadge": true
+        },
+        "price": null,
+        "allowedGearGenres": [
+          "All"
+        ],
+        "allowedGearCategories": [],
+        "isGenreEnforced": false,
+        "copyingAllowed": false,
+        "playing": 20538,
+        "visits": 5417237,
+        "maxPlayers": 15,
+        "created": "2026-10-19T18:37:19.488Z",
+        "updated": "2026-12-23T06:52:03.258Z",
+        "studioAccessToApisAllowed": false,
+        "createVipServersAllowed": false,
+        "universeAvatarType": "MorphToR15",
+        "genre": "All",
+        "genre_l1": "RPG",
+        "genre_l2": "Action RPG",
+        "untranslated_genre_l1": "rpg",
+        "isAllGenre": true,
+        "isFavoritedByUser": false,
+        "favoritedCount": 41269,
+        "canonicalUrlPath": "/games/113191753203169/CALAMITY",
+        "isContentRestricted": false,
+        "isOfficiallyLicensed": false,
+        "isCommunityLicensed": false
+      },
+      "votes": {
+        "id": 10771959469,
+        "upVotes": 23200,
+        "downVotes": 2464
+      },
+      "history_retrieval": {
+        "at": "2026-12-23T07:44:30+00:00",
+        "error": "HTTP Error 401: Unauthorized"
+      }
+    },
+    "10774764208": {
+      "meta": {
+        "id": 10774764208,
+        "rootPlaceId": 127888232241302,
+        "name": "Anime Pixel Legends",
+        "description": "⚔️ ANIME PIXEL LEGENDS ⚔️\nSummon anime-inspired pixel heroes, build your dream team and fight through the story, raids and endless waves!\n\n⭐ 90+ heroes, from Rare all the way up to Secret and Divine\n🔥 Awaken them, gear them up and roll crests\n🐉 Team up for raid bosses, up to ABYSS difficulty\n🌍 A global World Boss that every server fights together\n💀 Boss Rush, Elemental Rush, a secret boss and Infinite Mode\n🛡️ Guilds with a guild boss, weekly quests and a guild shop\n🐾 Hatch pets and Beast Eggs, and hunt for shinies\n💰 Trade with friends or sell in the Auction House\n🥊 Challenge other players to live duels\n🎮 Auto or manual battles: fire your ultimates yourself\n💤 Earn rewards even while you're offline\n\n🆕 UPDATE 4 IS LIVE! Full update log below\n\n💬 Codes, updates and bug reports: link in the Social Links below\n👍 Like and ⭐ favorite to support the game. More heroes and updates are on the way!",
+        "sourceName": null,
+        "sourceDescription": null,
+        "creator": {
+          "id": 52278791,
+          "name": "FairsGames",
+          "type": "Group",
+          "isRNVAccount": false,
+          "hasVerifiedBadge": false
+        },
+        "price": null,
+        "allowedGearGenres": [
+          "All"
+        ],
+        "allowedGearCategories": [],
+        "isGenreEnforced": false,
+        "copyingAllowed": false,
+        "playing": 1160500,
+        "visits": 337421276,
+        "maxPlayers": 24,
+        "created": "2026-11-05T05:55:17.95Z",
+        "updated": "2026-12-22T21:42:47.762Z",
+        "studioAccessToApisAllowed": false,
+        "createVipServersAllowed": false,
+        "universeAvatarType": "MorphToR15",
+        "genre": "All",
+        "genre_l1": "RPG",
+        "genre_l2": "Turn-based RPG",
+        "untranslated_genre_l1": "rpg",
+        "isAllGenre": true,
+        "isFavoritedByUser": false,
+        "favoritedCount": 198204,
+        "canonicalUrlPath": "/games/127888232241302/Anime-Pixel-Legends",
+        "isContentRestricted": false,
+        "isOfficiallyLicensed": false,
+        "isCommunityLicensed": false
+      },
+      "votes": {
+        "id": 10774764208,
+        "upVotes": 238781,
+        "downVotes": 18312
+      },
+      "history_retrieval": {
+        "at": "2026-12-23T07:44:32+00:00",
+        "error": "HTTP Error 401: Unauthorized"
+      }
+    }
+  },
+  "errors": []
+}

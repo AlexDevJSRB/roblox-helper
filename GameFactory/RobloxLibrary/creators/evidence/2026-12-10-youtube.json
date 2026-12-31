@@ -1,0 +1,765 @@
+{
+  "checked_at": "2026-12-10T10:43:37+02:00",
+  "channels": [
+    {
+      "name": "Tizzy RBLX",
+      "url": "https://www.youtube.com/channel/UCb0CbfnzYo6mLreJIXDxMtQ/videos",
+      "id": "UCb0CbfnzYo6mLreJIXDxMtQ",
+      "feed": "https://www.youtube.com/feeds/videos.xml?channel_id=UCb0CbfnzYo6mLreJIXDxMtQ",
+      "page_error": null,
+      "feed_error": null,
+      "rows": [
+        {
+          "id": "mNIV-kOU20w",
+          "title": "I Made 4 Viral Roblox Games in a Row (The Harsh Truth)",
+          "published": "2026-11-28T00:09:59+00:00"
+        },
+        {
+          "id": "_JyiKfNNqls",
+          "title": "I Made 3 Viral Roblox Games in a Row (Here's What I Wish I Knew Sooner)",
+          "published": "2026-10-14T18:34:35+00:00"
+        },
+        {
+          "id": "CRCcsYEB_6A",
+          "title": "Roblox Game Design Explained Like You're 5 Yrs Old",
+          "published": "2026-09-23T18:12:07+00:00"
+        },
+        {
+          "id": "E_tVm3bc5Xo",
+          "title": "I made ANOTHER $44,052/mo roblox game (3rd one in a row)",
+          "published": "2026-09-14T17:01:08+00:00"
+        },
+        {
+          "id": "TVdqb9O0RMw",
+          "title": "How I Keep My $131,230/mo Roblox Game Alive (Live Ops Tutorial)",
+          "published": "2026-08-05T17:18:21+00:00"
+        },
+        {
+          "id": "FnsIL4zPCQg",
+          "title": "I Found 5 Things That Guarantee a Viral Roblox Game",
+          "published": "2026-07-28T18:57:02+00:00"
+        },
+        {
+          "id": "LZOohZHsJus",
+          "title": "My Roblox Game Makes $119,300/mo (38K CCU, here's how)",
+          "published": "2026-07-20T19:16:42+00:00"
+        },
+        {
+          "id": "nggNvUILQ1I",
+          "title": "I Made ANOTHER $25,070/mo Roblox Game (13.1k CCU)",
+          "published": "2026-07-13T17:46:57+00:00"
+        },
+        {
+          "id": "EZzztgpSaTU",
+          "title": "My Roblox game makes $28,910/mo, here's what I learned...",
+          "published": "2026-07-06T18:32:00+00:00"
+        },
+        {
+          "id": "4ms4cp2mrtM",
+          "title": "How I Make My Roblox Games Go Viral Everytime",
+          "published": "2026-06-29T21:07:42+00:00"
+        },
+        {
+          "id": "az7em1IoBhA",
+          "title": "How I Make High Quality Roblox Thumbnails with AI",
+          "published": "2026-06-24T15:25:50+00:00"
+        },
+        {
+          "id": "pu2o80prNV8",
+          "title": "BIG UPDATE! New Roblox Algorithm Changes June 2026",
+          "published": "2026-06-20T18:46:31+00:00"
+        },
+        {
+          "id": "zoz3PSMqets",
+          "title": "Roblox Game Monetization Explained Like You're 5",
+          "published": "2026-06-15T18:26:08+00:00"
+        },
+        {
+          "id": "HFcegpPPvpI",
+          "title": "How to Improve Your Roblox Game Stats FAST",
+          "published": "2026-06-10T17:24:10+00:00"
+        },
+        {
+          "id": "dUmh6GAvJ-E",
+          "title": "The #1 Reason Nobody Finds Your Roblox Game (How To Get Players)",
+          "published": "2026-06-06T17:25:52+00:00"
+        }
+      ]
+    },
+    {
+      "name": "RapstrikeDev",
+      "url": "https://www.youtube.com/@RapstrikeDev/videos",
+      "page_error": "YouTube не вернул идентификатор канала"
+    },
+    {
+      "name": "Bacondev12",
+      "url": "https://www.youtube.com/@Bacondev12/videos",
+      "id": "UCDb9oLw17YKFG8zK1QPlAyw",
+      "feed": "https://www.youtube.com/feeds/videos.xml?channel_id=UCDb9oLw17YKFG8zK1QPlAyw",
+      "page_error": null,
+      "feed_error": null,
+      "rows": [
+        {
+          "id": "AyjhdEa0BDA",
+          "title": "How Much Robux My AI Roblox Game Makes…",
+          "published": "2026-11-13T05:40:40+00:00"
+        }
+      ]
+    },
+    {
+      "name": "rasdevblox",
+      "url": "https://www.youtube.com/channel/UC6PYu-QBpxJRr4si5LYgXbA/videos",
+      "id": "UC6PYu-QBpxJRr4si5LYgXbA",
+      "feed": "https://www.youtube.com/feeds/videos.xml?channel_id=UC6PYu-QBpxJRr4si5LYgXbA",
+      "page_error": null,
+      "feed_error": null,
+      "rows": [
+        {
+          "id": "XQAWclOLNpo",
+          "title": "The NEXT Wave of Roblox Games",
+          "published": "2026-12-07T04:37:09+00:00"
+        },
+        {
+          "id": "LAs8uGHoyeY",
+          "title": "I Investigated What Roblox Copies Make.",
+          "published": "2026-12-06T03:31:59+00:00"
+        },
+        {
+          "id": "UTo3cH_F7yE",
+          "title": "The Roblox Front Page Is Lying To You",
+          "published": "2026-12-04T06:27:35+00:00"
+        },
+        {
+          "id": "O1B4EAKv_8c",
+          "title": "The Inevitable End of Roblox Dev Is Here...",
+          "published": "2026-12-02T00:02:17+00:00"
+        },
+        {
+          "id": "M5MGOF3ixts",
+          "title": "The Art of Winning on Roblox",
+          "published": "2026-11-26T22:18:40+00:00"
+        },
+        {
+          "id": "Xq4bSKJXxoE",
+          "title": "No One Wants to Play Your AI Roblox Game",
+          "published": "2026-11-24T04:36:30+00:00"
+        },
+        {
+          "id": "PgkPHi-SyNA",
+          "title": "You pick his game 👇 A or B? #roblox #robloxshorts",
+          "published": "2026-11-22T05:16:46+00:00"
+        },
+        {
+          "id": "390MqebWWJo",
+          "title": "The New Era of the Roblox Algorithm Has Just Begun",
+          "published": "2026-11-17T22:35:03+00:00"
+        },
+        {
+          "id": "0r7Xc0CZmK4",
+          "title": "Roblox Is Easy, Actually",
+          "published": "2026-11-11T05:55:51+00:00"
+        },
+        {
+          "id": "DLWYPHMGfMs",
+          "title": "Give Me 15 Minutes and I'll Make You Disgustingly Good at Roblox",
+          "published": "2026-10-31T21:58:52+00:00"
+        },
+        {
+          "id": "RC19PKdRt1Y",
+          "title": "The New Rules of the Algorithm (2026)",
+          "published": "2026-10-23T18:50:29+00:00"
+        },
+        {
+          "id": "53OBGXktIPY",
+          "title": "How Much Do Slop Games Actually Make?",
+          "published": "2026-10-20T02:27:24+00:00"
+        },
+        {
+          "id": "RKpCkFx59yY",
+          "title": "AI Makes VIRAL Roblox Game in ONE Promot",
+          "published": "2026-10-17T21:54:52+00:00"
+        },
+        {
+          "id": "DtdGtvALhCA",
+          "title": "Every Way a Game Gets Players, Explained in 6 Minutes",
+          "published": "2026-10-17T00:46:16+00:00"
+        },
+        {
+          "id": "e4o-ECkzDoI",
+          "title": "The Most Valuable Roblox Algorithm Video You'll Ever Watch",
+          "published": "2026-10-11T23:47:18+00:00"
+        }
+      ]
+    },
+    {
+      "name": "ItsTaptify",
+      "url": "https://www.youtube.com/channel/UCNb_ad3Qpo1uKZp2ZwfPIrw/videos",
+      "id": "UCNb_ad3Qpo1uKZp2ZwfPIrw",
+      "feed": "https://www.youtube.com/feeds/videos.xml?channel_id=UCNb_ad3Qpo1uKZp2ZwfPIrw",
+      "page_error": null,
+      "feed_error": null,
+      "rows": [
+        {
+          "id": "Ykf5gwQbkOw",
+          "title": "This High School Student Made 20 MILLION Robux with AI (NO BS)",
+          "published": "2026-12-10T03:23:12+00:00"
+        },
+        {
+          "id": "D3o0DBBPL-g",
+          "title": "This Roblox Developer Makes $200 Million a Year (NO BULLSH*T)",
+          "published": "2026-12-07T06:12:42+00:00"
+        },
+        {
+          "id": "dgMlDAYesQw",
+          "title": "How my Roblox Game hit 10%+ CTR [Making Good Thumbnails NO BULLSH*T]",
+          "published": "2026-11-30T00:51:12+00:00"
+        },
+        {
+          "id": "Apjn_rwLpZc",
+          "title": "These Roblox Niches Makes F*CK you money [finding a good game idea NO BULLSH*T]",
+          "published": "2026-11-17T03:39:45+00:00"
+        },
+        {
+          "id": "ePsW6SU6Kb4",
+          "title": "Apply this and your Roblox Game will Feel 100x Better (NO BULLSH*T)",
+          "published": "2026-11-09T22:52:00+00:00"
+        },
+        {
+          "id": "KoGT6LokHBE",
+          "title": "How My 100 Player AI Roblox Game Made 2,000,000 Robux (NO BULLSH*T)",
+          "published": "2026-11-09T04:34:36+00:00"
+        },
+        {
+          "id": "VDwfY6f9tvU",
+          "title": "LIVE: afs grinding",
+          "published": "2026-07-19T15:24:27+00:00"
+        },
+        {
+          "id": "jgc44r-jAQw",
+          "title": "Live: Anime Fighting Simulator JJK Update!",
+          "published": "2026-06-20T23:56:34+00:00"
+        },
+        {
+          "id": "7Tynk7M3KZ4",
+          "title": "Roblox Just F*cked Their Entire Platform...",
+          "published": "2026-06-19T02:17:34+00:00"
+        },
+        {
+          "id": "q94p5znLy2E",
+          "title": "I Pulled SECRET BOROS In Anime Fighting Simulator! Noob To Pro 🔥",
+          "published": "2026-06-14T19:02:02+00:00"
+        },
+        {
+          "id": "X8mgYINT-bc",
+          "title": "LIVE: Anime Warirrors 3 SUMMER EVENT",
+          "published": "2026-06-14T18:28:34+00:00"
+        },
+        {
+          "id": "OA6HF6_q_r4",
+          "title": "LIVE: Anime Fighting Simulator Release",
+          "published": "2026-06-13T22:40:03+00:00"
+        },
+        {
+          "id": "JQ2V2Prqfgk",
+          "title": "ANIME FIGHTING SIMULATOR IS BACK?! Official Trailer Reaction",
+          "published": "2026-06-07T09:26:58+00:00"
+        },
+        {
+          "id": "qYIetMi3yBA",
+          "title": "I QUIT AFSE to Make a Roblox Game.. (Incremental Piece)",
+          "published": "2026-04-20T01:58:10+00:00"
+        },
+        {
+          "id": "4-gyHLhDbwY",
+          "title": "I Obtained 0.1% SOVEREIGN Mob & Duplicator Reigen In Re:Rangers X!",
+          "published": "2026-03-23T05:14:18+00:00"
+        }
+      ]
+    },
+    {
+      "name": "Seibo",
+      "url": "https://www.youtube.com/@SeiboRoblox/videos",
+      "id": "UCRfdZCt8XDXzM4HyeGNle1Q",
+      "feed": "https://www.youtube.com/feeds/videos.xml?channel_id=UCRfdZCt8XDXzM4HyeGNle1Q",
+      "page_error": null,
+      "feed_error": null,
+      "rows": [
+        {
+          "id": "x7RkxPxBnoE",
+          "title": "How I got hacked on Roblox (Don't make my mistake)",
+          "published": "2026-12-02T10:42:22+00:00"
+        },
+        {
+          "id": "CTj5RgSxb9M",
+          "title": "How Much ROBUX I Make as a Small Roblox Developer",
+          "published": "2026-11-15T10:14:24+00:00"
+        },
+        {
+          "id": "Y_Lp4BuRKxo",
+          "title": "How much AD credits I used on my Roblox Game",
+          "published": "2026-11-13T03:47:54+00:00"
+        },
+        {
+          "id": "fDLsgQWZsfM",
+          "title": "FULL Analytics of my Roblox Game (Part 2)",
+          "published": "2026-11-12T03:03:05+00:00"
+        },
+        {
+          "id": "ovOv6uu5Llw",
+          "title": "FULL ANALYTICS of my Roblox Game (PART 1)",
+          "published": "2026-11-10T02:00:03+00:00"
+        },
+        {
+          "id": "cwnxblzQgxg",
+          "title": "My Roblox Game ANALYTICS (Part 3)",
+          "published": "2026-10-10T06:14:47+00:00"
+        },
+        {
+          "id": "FmAD02FS_3k",
+          "title": "how much I spent on ADS (Roblox Analytics)",
+          "published": "2026-10-04T06:47:53+00:00"
+        },
+        {
+          "id": "Fh0Xku6NwOQ",
+          "title": "ROBLOX GAME FULL ANALYTICS (part 2)",
+          "published": "2026-10-02T14:09:40+00:00"
+        },
+        {
+          "id": "NqW98hvXUhc",
+          "title": "My FULL Roblox Game Analytics!!!",
+          "published": "2026-09-26T07:08:31+00:00"
+        },
+        {
+          "id": "ScPd0YXsm0Y",
+          "title": "🔴💵DONATION LIVE | Donating ROBUX To Viewers!!!💵🔴",
+          "published": "2024-03-28T12:13:06+00:00"
+        },
+        {
+          "id": "zalcuGdEgFo",
+          "title": "🔴💵DONATION LIVE | Donating ROBUX To Viewers!!!💵🔴",
+          "published": "2024-03-27T00:38:07+00:00"
+        },
+        {
+          "id": "hKBump1nOrs",
+          "title": "🔴💵DONATION LIVE | Donating ROBUX To Viewers!!!💵🔴",
+          "published": "2024-03-25T22:50:43+00:00"
+        },
+        {
+          "id": "aVp9RGR1mp8",
+          "title": "🔴💵DONATION LIVE | Donating ROBUX To Viewers!!!💵🔴",
+          "published": "2024-03-23T01:49:25+00:00"
+        },
+        {
+          "id": "2BnXPXxuY_k",
+          "title": "🔴💵DONATION LIVE | Donating ROBUX To Viewers!!!💵🔴",
+          "published": "2024-03-19T13:46:38+00:00"
+        },
+        {
+          "id": "BRCX3B-bs5g",
+          "title": "🔴💵DONATION LIVE | Donating ROBUX To Viewers!!!💵🔴",
+          "published": "2024-03-18T13:00:58+00:00"
+        }
+      ]
+    },
+    {
+      "name": "Alex Builds Games",
+      "url": "https://www.youtube.com/@alexbuilds_games/videos",
+      "id": "UCGSQ8A_CqesrMH0M9WDHwdw",
+      "feed": "https://www.youtube.com/feeds/videos.xml?channel_id=UCGSQ8A_CqesrMH0M9WDHwdw",
+      "page_error": null,
+      "feed_error": null,
+      "rows": [
+        {
+          "id": "rmuK_o0gxW0",
+          "title": "How much I make from a 40,000 CCU game",
+          "published": "2026-11-21T15:25:56+00:00"
+        },
+        {
+          "id": "ntjVykMw0As",
+          "title": "my dead roblox game hit 11,000 ccu in 5 days",
+          "published": "2026-10-09T18:37:12+00:00"
+        },
+        {
+          "id": "x_SflcuSi1w",
+          "title": "the roblox monetization tierlist nobody is honest about",
+          "published": "2026-06-16T20:25:30+00:00"
+        },
+        {
+          "id": "TMYUcNSPru0",
+          "title": "your roblox game is making half the robux it should. i fixed mine in a day",
+          "published": "2026-06-04T21:25:37+00:00"
+        },
+        {
+          "id": "6rNer7ybunU",
+          "title": "my roblox game makes me $8k a month and i don't touch it",
+          "published": "2026-05-25T20:47:00+00:00"
+        },
+        {
+          "id": "AEirMlsQY4I",
+          "title": "i got 120,000 visits in a day by changing one thing (not the game)",
+          "published": "2026-05-19T21:44:47+00:00"
+        },
+        {
+          "id": "wb8XBVFI2i4",
+          "title": "how to get your Roblox game recommended by the algorithm (explained simply)",
+          "published": "2026-05-16T22:15:07+00:00"
+        },
+        {
+          "id": "Ty0IVOpNtik",
+          "title": "how to find a winning roblox game idea (before you waste 3 months)",
+          "published": "2026-05-14T22:10:31+00:00"
+        },
+        {
+          "id": "FDUlEekehFM",
+          "title": "Direktesending fra infonted",
+          "published": "2021-11-30T19:15:18+00:00"
+        },
+        {
+          "id": "XoS-sqLu4ug",
+          "title": "Fortnite GamePlay",
+          "published": "2019-10-25T16:57:47+00:00"
+        },
+        {
+          "id": "gOViKbqjppw",
+          "title": "We called animals for Dinnerbone! We found jeb! Little Face Reval :\\",
+          "published": "2019-07-21T20:03:17+00:00"
+        },
+        {
+          "id": "m1x9lR2HWCw",
+          "title": "Minecraft gameplay #1 MiserablePlay",
+          "published": "2019-07-21T19:27:46+00:00"
+        },
+        {
+          "id": "jjYowBGAFiY",
+          "title": "Direktesending fra MiserblePlay",
+          "published": "2019-03-10T12:57:07+00:00"
+        }
+      ]
+    },
+    {
+      "name": "CallMeDogey",
+      "url": "https://www.youtube.com/@callmedogey/videos",
+      "id": "UC0p_PNRDZJEIS-6FB4nsPSA",
+      "feed": "https://www.youtube.com/feeds/videos.xml?channel_id=UC0p_PNRDZJEIS-6FB4nsPSA",
+      "page_error": null,
+      "feed_error": null,
+      "rows": [
+        {
+          "id": "59tHOudTZdw",
+          "title": "How To Advertise Your Roblox Games",
+          "published": "2026-11-21T18:00:05+00:00"
+        },
+        {
+          "id": "C37zsRbmYTQ",
+          "title": "Best AI Tools to Make Roblox 3D Models in 2026",
+          "published": "2026-07-07T13:00:16+00:00"
+        },
+        {
+          "id": "TyzzrLyUIS0",
+          "title": "Can AI Make a VIRAL Roblox Game?",
+          "published": "2026-05-09T13:00:55+00:00"
+        },
+        {
+          "id": "SjjPGduApZU",
+          "title": "How to ACTUALLY Make High CTR Roblox Thumbnails",
+          "published": "2026-04-25T13:00:50+00:00"
+        },
+        {
+          "id": "gYkm5-OG4MQ",
+          "title": "This AI can make INSANE Roblox GUI...",
+          "published": "2026-03-28T13:00:00+00:00"
+        },
+        {
+          "id": "7QfaQe4rsq8",
+          "title": "How to ACTUALLY Advertise Your Roblox Game",
+          "published": "2026-03-06T21:00:06+00:00"
+        },
+        {
+          "id": "IQm6zE2fKUI",
+          "title": "Stop Selling Your Roblox Games...",
+          "published": "2026-02-20T14:00:26+00:00"
+        },
+        {
+          "id": "es88XeIuGcU",
+          "title": "What Is The BEST AI For BUILDING Roblox Games?",
+          "published": "2026-02-06T14:01:09+00:00"
+        },
+        {
+          "id": "cy1MCgG3LPY",
+          "title": "What Is The BEST AI For Making Roblox Games?",
+          "published": "2025-10-24T13:01:20+00:00"
+        },
+        {
+          "id": "YuPOaqz6SE8",
+          "title": "Can I Make A VIRAL Roblox Game With AI?",
+          "published": "2025-07-04T13:01:19+00:00"
+        },
+        {
+          "id": "ZAfE-Row9tU",
+          "title": "I Sold My Roblox Game… BIG Mistake",
+          "published": "2025-05-09T15:00:54+00:00"
+        },
+        {
+          "id": "rHyiN2GV-J0",
+          "title": "I remade Dead Rails in 7 Days but better",
+          "published": "2025-03-22T02:00:45+00:00"
+        },
+        {
+          "id": "Cn_m9tamq4g",
+          "title": "Turning $2,000,000 Robux into REAL MONEY with Roblox Devex",
+          "published": "2025-02-06T01:00:10+00:00"
+        },
+        {
+          "id": "USJC5l_wpuY",
+          "title": "How and Why I made Lebron Clicker",
+          "published": "2025-01-15T15:56:44+00:00"
+        }
+      ]
+    },
+    {
+      "name": "CuliRBLX",
+      "url": "https://www.youtube.com/@CuliRBLX/videos",
+      "id": "UCNwC0v4N-9JyAMXmFk1rRVA",
+      "feed": "https://www.youtube.com/feeds/videos.xml?channel_id=UCNwC0v4N-9JyAMXmFk1rRVA",
+      "page_error": null,
+      "feed_error": null,
+      "rows": [
+        {
+          "id": "A8mKRANjLG8",
+          "title": "How Much a Roblox Game ACTUALLY Costs to Make",
+          "published": "2026-12-09T00:08:29+00:00"
+        },
+        {
+          "id": "7F5vCEgw6xw",
+          "title": "Roblox Ads in 5 Minutes (STOP WASTING ROBUX)",
+          "published": "2026-12-04T22:24:25+00:00"
+        },
+        {
+          "id": "YZxuy0jx_eQ",
+          "title": "How Much a 100 CCU Roblox Game ACTUALLY Makes",
+          "published": "2026-12-01T21:18:53+00:00"
+        },
+        {
+          "id": "vQXdH-TlngM",
+          "title": "Why Players QUIT Your Roblox Game in 2 MINUTES",
+          "published": "2026-11-29T23:25:25+00:00"
+        },
+        {
+          "id": "qrQ61b_GOpU",
+          "title": "Short 08   Why Players Never Come Back to Your Roblox Game",
+          "published": "2026-11-28T02:00:39+00:00"
+        },
+        {
+          "id": "wo-gtWQWPrk",
+          "title": "YOUR Roblox Game LOSES Players in 30 SECONDS (Here's Why)",
+          "published": "2026-11-27T21:53:34+00:00"
+        },
+        {
+          "id": "rIQXWsJHUpw",
+          "title": "Realistic Animations WON'T Save Your Roblox Game",
+          "published": "2026-11-27T20:00:25+00:00"
+        },
+        {
+          "id": "F75pgXzAIXw",
+          "title": "Why Your Roblox Upgrades Feel POINTLESS",
+          "published": "2026-11-27T14:00:02+00:00"
+        },
+        {
+          "id": "nV8YoLdejhE",
+          "title": "Roblox Boss Fight: NO SOUND vs SOUND",
+          "published": "2026-11-27T01:00:29+00:00"
+        },
+        {
+          "id": "dbpr41oW48E",
+          "title": "The NEW PLAYER Test for Your Roblox Game",
+          "published": "2026-11-26T20:00:29+00:00"
+        },
+        {
+          "id": "cD-gbMiTN4Q",
+          "title": "Your Roblox UI Is Too CLUTTERED",
+          "published": "2026-11-26T14:00:27+00:00"
+        },
+        {
+          "id": "fwjuVkwrSgA",
+          "title": "Why Your Roblox Combat Feels BORING",
+          "published": "2026-11-26T00:30:05+00:00"
+        },
+        {
+          "id": "jrqiYCAQ_Gk",
+          "title": "Short 01   Same Roblox Game  One Feels Cheap",
+          "published": "2026-11-25T19:00:38+00:00"
+        },
+        {
+          "id": "serqIIhnzRY",
+          "title": "Revenue Is NOT Profit | Roblox Game Dev",
+          "published": "2026-11-25T14:00:21+00:00"
+        },
+        {
+          "id": "Goqkg4oYp-U",
+          "title": "Your Playtesters Are Lying to You (Roblox Dev Tip)",
+          "published": "2026-11-25T01:00:17+00:00"
+        }
+      ]
+    },
+    {
+      "name": "Kradez",
+      "url": "https://www.youtube.com/@kra_DeZ/videos",
+      "id": "UC2fClybNVvQo_JPaKRXx_lw",
+      "feed": "https://www.youtube.com/feeds/videos.xml?channel_id=UC2fClybNVvQo_JPaKRXx_lw",
+      "page_error": null,
+      "feed_error": null,
+      "rows": [
+        {
+          "id": "AVx9ouOA2VE",
+          "title": "I Used My 2k CCU Ad Strategy on a NEW Roblox Game (+ FREE Method)",
+          "published": "2026-12-06T13:00:08+00:00"
+        },
+        {
+          "id": "_PdadeTx__0",
+          "title": "Why Players Leave Your Roblox Game (And How I Fixed It)",
+          "published": "2026-11-29T15:19:22+00:00"
+        },
+        {
+          "id": "yzoKeCBE-R8",
+          "title": "How Long It Took Me to Earn My First Million Robux (Honest Timeline)",
+          "published": "2026-11-22T13:00:22+00:00"
+        },
+        {
+          "id": "ArTdMOLy89k",
+          "title": "Converting $1,000,000 Robux to REAL LIFE MONEY As A Small Roblox Dev",
+          "published": "2026-11-15T13:00:02+00:00"
+        },
+        {
+          "id": "7RNu2ynPwoo",
+          "title": "How To Reach 100 Highly Engaged Roblox Players FAST (Proven Strategies)",
+          "published": "2026-11-08T13:00:03+00:00"
+        },
+        {
+          "id": "f-AgKj87oho",
+          "title": "How I make HIGH CTR Roblox Thumbnails to Hit 2k+ CCU",
+          "published": "2026-11-02T00:04:12+00:00"
+        },
+        {
+          "id": "sB9W5BXjQpk",
+          "title": "How I Find Roblox Game Ideas That Hit 2k+ CCU (no BS)",
+          "published": "2026-10-23T13:00:07+00:00"
+        },
+        {
+          "id": "lrubtajkaeI",
+          "title": "How Much I Spent on Roblox Ads to Hit 2k+ CCU (Proven Strategy)",
+          "published": "2026-10-20T11:18:35+00:00"
+        },
+        {
+          "id": "dE0njfPNsdY",
+          "title": "How much my 1k+ CCU Horror Roblox game made",
+          "published": "2026-10-11T12:07:23+00:00"
+        },
+        {
+          "id": "ZradA-cygP0",
+          "title": "How much my 2k+ CCU Roblox game makes",
+          "published": "2026-09-25T05:47:21+00:00"
+        },
+        {
+          "id": "cJ-YzHHhQs8",
+          "title": "My game reached 2k+ CCU, here's what I learned",
+          "published": "2026-09-06T13:08:45+00:00"
+        },
+        {
+          "id": "g6z18oHjbYE",
+          "title": "My Roblox game reached 1,6K+ CCU, here's how",
+          "published": "2026-08-31T13:53:08+00:00"
+        },
+        {
+          "id": "oMI-GhUcfFE",
+          "title": "How I turned a dead Roblox Game into $5,216/month",
+          "published": "2026-08-26T14:44:36+00:00"
+        }
+      ]
+    },
+    {
+      "name": "VuukStudios",
+      "url": "https://www.youtube.com/@vuukstudios7635/videos",
+      "id": "UC373RfD8X7e0xg-iWp40z6A",
+      "feed": "https://www.youtube.com/feeds/videos.xml?channel_id=UC373RfD8X7e0xg-iWp40z6A",
+      "page_error": null,
+      "feed_error": null,
+      "rows": [
+        {
+          "id": "GVxRV7ueubM",
+          "title": "Why Your Roblox Game Dies",
+          "published": "2026-12-09T04:17:59+00:00"
+        },
+        {
+          "id": "J742p_DcnLs",
+          "title": "Roblox Ads Explained In 10 Minutes",
+          "published": "2026-12-07T06:05:34+00:00"
+        },
+        {
+          "id": "hCh45B04810",
+          "title": "5 Changes That Make Roblox Games VIRAL",
+          "published": "2026-12-05T02:55:25+00:00"
+        },
+        {
+          "id": "6bOnylegC0A",
+          "title": "6 Things Every VIRAL Roblox Game Has",
+          "published": "2026-12-02T07:41:40+00:00"
+        },
+        {
+          "id": "rIhPUAxg4wQ",
+          "title": "Roblox Games Explained Like You're 8 Years Old",
+          "published": "2026-11-26T07:25:19+00:00"
+        },
+        {
+          "id": "VC5cLjZnDX8",
+          "title": "How I Build Viral Roblox Games",
+          "published": "2026-11-23T19:59:57+00:00"
+        },
+        {
+          "id": "bblz5jAu7Bs",
+          "title": "How I Develop My Biggest Roblox Games",
+          "published": "2026-11-20T05:21:32+00:00"
+        },
+        {
+          "id": "pQNkZq3pOmg",
+          "title": "I Made ANOTHER Viral Roblox Game",
+          "published": "2026-11-18T05:47:54+00:00"
+        },
+        {
+          "id": "VATZ-Clo-T4",
+          "title": "How To ACTUALLY Make Viral Roblox Games",
+          "published": "2026-11-15T00:56:23+00:00"
+        },
+        {
+          "id": "CA_lbimA7sk",
+          "title": "Why Roblox Isn't Recommending Your Game",
+          "published": "2026-11-05T04:40:37+00:00"
+        },
+        {
+          "id": "DTJeR2gJSZo",
+          "title": "How My Roblox Games Generate $79,920 Every Month",
+          "published": "2026-10-21T01:30:17+00:00"
+        },
+        {
+          "id": "0ENzqNB_EUo",
+          "title": "How My Roblox Game Makes $95,110/mo",
+          "published": "2026-10-11T04:20:37+00:00"
+        },
+        {
+          "id": "4vuXAQt0PuQ",
+          "title": "My Roblox Game Makes $54,162/mo, here's how",
+          "published": "2026-10-03T06:03:10+00:00"
+        },
+        {
+          "id": "d5YHwCqwgYM",
+          "title": "How I’d Make a Roblox Game Hit 10K CCU",
+          "published": "2026-09-23T04:55:19+00:00"
+        },
+        {
+          "id": "eS0Vc7h0VW0",
+          "title": "How I Got 5,000 CCU on a Roblox Game",
+          "published": "2026-09-13T03:10:01+00:00"
+        }
+      ]
+    }
+  ]
+}

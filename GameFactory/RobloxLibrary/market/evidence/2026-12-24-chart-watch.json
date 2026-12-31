@@ -1,0 +1,631 @@
+{
+  "timestamp": "2026-12-24T09:27:29+00:00",
+  "selection": [],
+  "games": {
+    "10783202440": {
+      "meta": {
+        "id": 10783202440,
+        "rootPlaceId": 138528152638785,
+        "name": "Make Them Fit! ✂️",
+        "description": "Drag blocks onto the board to complete the puzzle 🧩\n\nSadly some blocks are just too big and need a little cutting ✂️\n\nTags: Block Puzzle, Puzzle",
+        "sourceName": null,
+        "sourceDescription": null,
+        "creator": {
+          "id": 1071189987,
+          "name": "KiziGames",
+          "type": "Group",
+          "isRNVAccount": false,
+          "hasVerifiedBadge": false
+        },
+        "price": null,
+        "allowedGearGenres": [
+          "All"
+        ],
+        "allowedGearCategories": [],
+        "isGenreEnforced": false,
+        "copyingAllowed": false,
+        "playing": 5515,
+        "visits": 7284265,
+        "maxPlayers": 50,
+        "created": "2026-12-09T21:54:17.815Z",
+        "updated": "2026-12-24T09:12:22.384Z",
+        "studioAccessToApisAllowed": false,
+        "createVipServersAllowed": false,
+        "universeAvatarType": "MorphToR15",
+        "genre": "All",
+        "genre_l1": "Puzzle",
+        "genre_l2": "",
+        "untranslated_genre_l1": "puzzle",
+        "isAllGenre": true,
+        "isFavoritedByUser": false,
+        "favoritedCount": 33472,
+        "canonicalUrlPath": "/games/138528152638785/Make-Them-Fit",
+        "isContentRestricted": false,
+        "isOfficiallyLicensed": false,
+        "isCommunityLicensed": false
+      },
+      "votes": {
+        "id": 10783202440,
+        "upVotes": 9354,
+        "downVotes": 5023
+      },
+      "history_retrieval": {
+        "at": "2026-12-24T09:27:30+00:00",
+        "error": "HTTP Error 401: Unauthorized"
+      }
+    },
+    "10787551808": {
+      "meta": {
+        "id": 10787551808,
+        "rootPlaceId": 110419815124197,
+        "name": "[✂️] Cut To Fit ",
+        "description": "Fit every block into the frame. Cut the ones that don't fit.\n\nThe little blocks have faces, and they really don't want to meet the scissors. Drag them into the wooden frame until no square is empty. When a block is too big, snip it to size. The blocks you don't need go in the blender when the level is done.\n\n• Endless levels, from small 4x4 frames to big 7x7 ones\n• Hints show your next move when you're stuck\n• Dark mode for late-night puzzling\n• Daily gifts and play-time gifts\n• Plays on phone, tablet, computer and console\n\nHow far can you get?",
+        "sourceName": null,
+        "sourceDescription": null,
+        "creator": {
+          "id": 988613879,
+          "name": "is that boin?",
+          "type": "Group",
+          "isRNVAccount": false,
+          "hasVerifiedBadge": false
+        },
+        "price": null,
+        "allowedGearGenres": [
+          "All"
+        ],
+        "allowedGearCategories": [],
+        "isGenreEnforced": false,
+        "copyingAllowed": false,
+        "playing": 13023,
+        "visits": 7852001,
+        "maxPlayers": 6,
+        "created": "2026-12-14T16:08:39.106Z",
+        "updated": "2026-12-24T04:53:12.841Z",
+        "studioAccessToApisAllowed": false,
+        "createVipServersAllowed": false,
+        "universeAvatarType": "MorphToR15",
+        "genre": "All",
+        "genre_l1": "Puzzle",
+        "genre_l2": "",
+        "untranslated_genre_l1": "puzzle",
+        "isAllGenre": true,
+        "isFavoritedByUser": false,
+        "favoritedCount": 85837,
+        "canonicalUrlPath": "/games/110419815124197/Cut-To-Fit",
+        "isContentRestricted": false,
+        "isOfficiallyLicensed": false,
+        "isCommunityLicensed": false
+      },
+      "votes": {
+        "id": 10787551808,
+        "upVotes": 5928,
+        "downVotes": 3650
+      },
+      "history_retrieval": {
+        "at": "2026-12-24T09:27:32+00:00",
+        "error": "HTTP Error 401: Unauthorized"
+      }
+    },
+    "10781882949": {
+      "meta": {
+        "id": 10781882949,
+        "rootPlaceId": 127962920034579,
+        "name": "THE BLEAK",
+        "description": "☣️ Welcome to the SCP-facility\n\nSurvivors: Shut the gates, keep it contained and don't get caught!\nThe Bleak: Kill them all, leave no one standing. Do whatever it takes.\n\n💻 | All Devices\n👥 | 2-10 players\n🌐 | 18 Languages\n\nInspired by SCP-096, aka The Shy Guy.",
+        "sourceName": null,
+        "sourceDescription": null,
+        "creator": {
+          "id": 190525292,
+          "name": "Sime Interactive",
+          "type": "Group",
+          "isRNVAccount": false,
+          "hasVerifiedBadge": false
+        },
+        "price": null,
+        "allowedGearGenres": [
+          "All"
+        ],
+        "allowedGearCategories": [],
+        "isGenreEnforced": false,
+        "copyingAllowed": false,
+        "playing": 36006,
+        "visits": 16147006,
+        "maxPlayers": 10,
+        "created": "2026-12-06T17:44:58.205Z",
+        "updated": "2026-12-24T09:13:59.371Z",
+        "studioAccessToApisAllowed": false,
+        "createVipServersAllowed": false,
+        "universeAvatarType": "MorphToR15",
+        "genre": "All",
+        "genre_l1": "Survival",
+        "genre_l2": "1 vs All",
+        "untranslated_genre_l1": "survival",
+        "isAllGenre": true,
+        "isFavoritedByUser": false,
+        "favoritedCount": 125752,
+        "canonicalUrlPath": "/games/127962920034579/THE-BLEAK",
+        "isContentRestricted": false,
+        "isOfficiallyLicensed": false,
+        "isCommunityLicensed": false
+      },
+      "votes": {
+        "id": 10781882949,
+        "upVotes": 40469,
+        "downVotes": 3409
+      },
+      "history_retrieval": {
+        "at": "2026-12-24T09:27:33+00:00",
+        "error": "HTTP Error 401: Unauthorized"
+      }
+    },
+    "10780276483": {
+      "meta": {
+        "id": 10780276483,
+        "rootPlaceId": 94916318916766,
+        "name": "Mouse Hide & Seek",
+        "description": "🐭 Hide as a mouse or hunt as the cat in Mouse Hide & Seek!\n\n🐭 PLAY AS A MOUSE\nFind a clever hiding spot and stay out of sight. If the cat spots you, make a run for it!\n\n🐱 PLAY AS THE CAT\nThink like a mouse, search every corner, and catch every last one!\n\n⭐ Enjoyed the chase? Leave a like and add the game to your favorites!",
+        "sourceName": null,
+        "sourceDescription": null,
+        "creator": {
+          "id": 602214825,
+          "name": "KGGames x Cat & Mouse",
+          "type": "Group",
+          "isRNVAccount": false,
+          "hasVerifiedBadge": false
+        },
+        "price": null,
+        "allowedGearGenres": [
+          "All"
+        ],
+        "allowedGearCategories": [],
+        "isGenreEnforced": false,
+        "copyingAllowed": false,
+        "playing": 27009,
+        "visits": 16022055,
+        "maxPlayers": 12,
+        "created": "2026-12-01T21:39:29.484Z",
+        "updated": "2026-12-23T23:39:20.647Z",
+        "studioAccessToApisAllowed": false,
+        "createVipServersAllowed": false,
+        "universeAvatarType": "MorphToR15",
+        "genre": "All",
+        "genre_l1": "Party & Casual",
+        "genre_l2": "Childhood Game",
+        "untranslated_genre_l1": "party_and_casual",
+        "isAllGenre": true,
+        "isFavoritedByUser": false,
+        "favoritedCount": 1241450,
+        "canonicalUrlPath": "/games/94916318916766/Mouse-Hide-Seek",
+        "isContentRestricted": false,
+        "isOfficiallyLicensed": false,
+        "isCommunityLicensed": false
+      },
+      "votes": {
+        "id": 10780276483,
+        "upVotes": 5811,
+        "downVotes": 990
+      },
+      "history_retrieval": {
+        "at": "2026-12-24T09:27:35+00:00",
+        "error": "HTTP Error 401: Unauthorized"
+      }
+    },
+    "10778937218": {
+      "meta": {
+        "id": 10778937218,
+        "rootPlaceId": 117141287453995,
+        "name": "[❄️] Crash Down a Hill ⛰️",
+        "description": "Welcome to Crash Down a Hill!\n\nDrive down massive hills, break your bones, and watch your car get destroyed with realistic crash physics! The more destruction you cause, the more cash you earn.\n\n💥 Crash your car into pieces!\n🦴 Break bones with ragdoll physics!\n💵 Earn cash from every crash!\n🔧 Upgrade your stats for even crazier crashes!\n🏎️ Unlock new and cooler cars!\n🌎 Discover new worlds and massive hills!\n\n👍 Like and favorite the game for more updates!\n🎮 PC, Mobile, Tablet, Xbox, and PlayStation",
+        "sourceName": null,
+        "sourceDescription": null,
+        "creator": {
+          "id": 805342480,
+          "name": "ur so cool bro ur so cool xd",
+          "type": "Group",
+          "isRNVAccount": false,
+          "hasVerifiedBadge": false
+        },
+        "price": null,
+        "allowedGearGenres": [
+          "All"
+        ],
+        "allowedGearCategories": [],
+        "isGenreEnforced": false,
+        "copyingAllowed": false,
+        "playing": 27397,
+        "visits": 15378443,
+        "maxPlayers": 6,
+        "created": "2026-11-25T02:00:07.453Z",
+        "updated": "2026-12-24T08:27:46.41Z",
+        "studioAccessToApisAllowed": false,
+        "createVipServersAllowed": false,
+        "universeAvatarType": "MorphToR15",
+        "genre": "All",
+        "genre_l1": "Simulation",
+        "genre_l2": "Vehicle Sim",
+        "untranslated_genre_l1": "simulation",
+        "isAllGenre": true,
+        "isFavoritedByUser": false,
+        "favoritedCount": 34415,
+        "canonicalUrlPath": "/games/117141287453995/Crash-Down-a-Hill",
+        "isContentRestricted": false,
+        "isOfficiallyLicensed": false,
+        "isCommunityLicensed": false
+      },
+      "votes": {
+        "id": 10778937218,
+        "upVotes": 6311,
+        "downVotes": 1931
+      },
+      "history_retrieval": {
+        "at": "2026-12-24T09:27:37+00:00",
+        "error": "HTTP Error 401: Unauthorized"
+      }
+    },
+    "10780237328": {
+      "meta": {
+        "id": 10780237328,
+        "rootPlaceId": 97517793711454,
+        "name": "[👻] Reverse Tower Defense",
+        "description": "You've defended the base a thousand times. Now it's your turn to destroy it.\n\nIn Reverse TD, the towers are the enemy. Build your squad, send your units down the path and take down the Main Base before your energy runs out.\n\n⚔️ Collect and upgrade lots of unique units\n🗺️ Conquer maps with rising difficulty\n🌳 Unlock powerful upgrades in the Skill Tree\n🏆 Earn titles and climb the leaderboards\n🤝 Team up with friends and invade together\n🔍 Discover secrets hidden around the lobby\n\n💰 Join the ・Void Squad・ group for +20% Gold from completion rewards!\n\nThe towers have had it easy for too long. 💀",
+        "sourceName": null,
+        "sourceDescription": null,
+        "creator": {
+          "id": 14061029,
+          "name": "・Void Squad・",
+          "type": "Group",
+          "isRNVAccount": false,
+          "hasVerifiedBadge": false
+        },
+        "price": null,
+        "allowedGearGenres": [
+          "All"
+        ],
+        "allowedGearCategories": [],
+        "isGenreEnforced": false,
+        "copyingAllowed": false,
+        "playing": 38228,
+        "visits": 27056297,
+        "maxPlayers": 30,
+        "created": "2026-12-01T17:50:04.892Z",
+        "updated": "2026-12-23T23:17:23.182Z",
+        "studioAccessToApisAllowed": false,
+        "createVipServersAllowed": false,
+        "universeAvatarType": "MorphToR15",
+        "genre": "All",
+        "genre_l1": "Strategy",
+        "genre_l2": "",
+        "untranslated_genre_l1": "strategy",
+        "isAllGenre": true,
+        "isFavoritedByUser": false,
+        "favoritedCount": 65903,
+        "canonicalUrlPath": "/games/97517793711454/Reverse-Tower-Defense",
+        "isContentRestricted": false,
+        "isOfficiallyLicensed": false,
+        "isCommunityLicensed": false
+      },
+      "votes": {
+        "id": 10780237328,
+        "upVotes": 25371,
+        "downVotes": 2075
+      },
+      "history_retrieval": {
+        "at": "2026-12-24T09:27:38+00:00",
+        "error": "HTTP Error 401: Unauthorized"
+      }
+    },
+    "10778675848": {
+      "meta": {
+        "id": 10778675848,
+        "rootPlaceId": 135410206508285,
+        "name": "[👽] The Last Train [Anomaly]",
+        "description": "🚂 Keep your train moving and survive the monsters hunting it! Play with friends, feed the furnace, fight them off and see how far you can get.\n\n👽 THE PORTAL IS OPEN! (Season 1)\n\n🚂 Ride the train\n🔥 Keep the furnace burning\n👀 Get rid of strange passengers\n🌵 Survive the wild west\n🌅 Can your crew make it to the last station?",
+        "sourceName": null,
+        "sourceDescription": null,
+        "creator": {
+          "id": 252627266,
+          "name": "TRAINWRECK COWBOYS",
+          "type": "Group",
+          "isRNVAccount": false,
+          "hasVerifiedBadge": false
+        },
+        "price": null,
+        "allowedGearGenres": [
+          "All"
+        ],
+        "allowedGearCategories": [],
+        "isGenreEnforced": false,
+        "copyingAllowed": false,
+        "playing": 34045,
+        "visits": 16797627,
+        "maxPlayers": 16,
+        "created": "2026-11-23T15:01:53.213Z",
+        "updated": "2026-12-23T07:45:48.725Z",
+        "studioAccessToApisAllowed": false,
+        "createVipServersAllowed": false,
+        "universeAvatarType": "MorphToR15",
+        "genre": "All",
+        "genre_l1": "Survival",
+        "genre_l2": "",
+        "untranslated_genre_l1": "survival",
+        "isAllGenre": true,
+        "isFavoritedByUser": false,
+        "favoritedCount": 382534,
+        "canonicalUrlPath": "/games/135410206508285/The-Last-Train",
+        "isContentRestricted": false,
+        "isOfficiallyLicensed": false,
+        "isCommunityLicensed": false
+      },
+      "votes": {
+        "id": 10778675848,
+        "upVotes": 4097,
+        "downVotes": 1281
+      },
+      "history_retrieval": {
+        "at": "2026-12-24T09:27:40+00:00",
+        "error": "HTTP Error 401: Unauthorized"
+      }
+    },
+    "10786821804": {
+      "meta": {
+        "id": 10786821804,
+        "rootPlaceId": 123731982401408,
+        "name": "🎄Half Ragdoll",
+        "description": "Endlessly Expressive Combat Sandbox.\n\nInspired by Half Sword\n\n⚠️ Good Ping Recommended for the Best Experience\n🎮 Available on Mobile, Computer, and Console (VR Soon)",
+        "sourceName": null,
+        "sourceDescription": null,
+        "creator": {
+          "id": 234855814,
+          "name": "Ragdoll Shenanigans",
+          "type": "Group",
+          "isRNVAccount": false,
+          "hasVerifiedBadge": false
+        },
+        "price": null,
+        "allowedGearGenres": [
+          "All"
+        ],
+        "allowedGearCategories": [],
+        "isGenreEnforced": false,
+        "copyingAllowed": false,
+        "playing": 22535,
+        "visits": 4420048,
+        "maxPlayers": 8,
+        "created": "2026-12-13T14:51:38.259Z",
+        "updated": "2026-12-24T06:40:50.655Z",
+        "studioAccessToApisAllowed": false,
+        "createVipServersAllowed": false,
+        "universeAvatarType": "MorphToR15",
+        "genre": "All",
+        "genre_l1": "Action",
+        "genre_l2": "Battlegrounds & Fighting",
+        "untranslated_genre_l1": "action",
+        "isAllGenre": true,
+        "isFavoritedByUser": false,
+        "favoritedCount": 13484,
+        "canonicalUrlPath": "/games/123731982401408/Half-Ragdoll",
+        "isContentRestricted": false,
+        "isOfficiallyLicensed": false,
+        "isCommunityLicensed": false
+      },
+      "votes": {
+        "id": 10786821804,
+        "upVotes": 2702,
+        "downVotes": 877
+      },
+      "history_retrieval": {
+        "at": "2026-12-24T09:27:42+00:00",
+        "error": "HTTP Error 401: Unauthorized"
+      }
+    },
+    "10786736060": {
+      "meta": {
+        "id": 10786736060,
+        "rootPlaceId": 126076748899817,
+        "name": "Superhero Sim",
+        "description": "Fly over the city, answer emergency calls and save everyone!\n\n🦸 Rip open your shirt and launch into the sky in your hero suit\n🚌 Hold up a bus on a collapsing bridge, lift a sinking ferry, stop a runaway train\n✈️ Catch a falling seaplane by the wing and bring it down safely\n🔥 Carry people off a burning tower\n👊 Punch muggers, throw thieves and stop a store robbery\n🔫 Break up a gang war in the alley: keep moving, they shoot where you were!\n⚡ Beat Surge, the villain who blacks out the city\n💥 Smash straight through skyscrapers at full speed\n💰 Earn cash for every rescue and upgrade punch, eye beams, flight and grip\n🎨 Unlock suits and glowing flight trails\n\nControls: Jump twice to fly · Left click to punch · Hold right click for eye beams · E to grab and lift\n\n👍 Like and favorite for new calls!",
+        "sourceName": null,
+        "sourceDescription": null,
+        "creator": {
+          "id": 978388557,
+          "name": "GG Survive",
+          "type": "Group",
+          "isRNVAccount": false,
+          "hasVerifiedBadge": false
+        },
+        "price": null,
+        "allowedGearGenres": [
+          "All"
+        ],
+        "allowedGearCategories": [],
+        "isGenreEnforced": false,
+        "copyingAllowed": false,
+        "playing": 13746,
+        "visits": 2815022,
+        "maxPlayers": 1,
+        "created": "2026-12-13T10:34:27.285Z",
+        "updated": "2026-12-24T09:26:11.124Z",
+        "studioAccessToApisAllowed": false,
+        "createVipServersAllowed": false,
+        "universeAvatarType": "MorphToR15",
+        "genre": "All",
+        "genre_l1": "Simulation",
+        "genre_l2": "",
+        "untranslated_genre_l1": "simulation",
+        "isAllGenre": true,
+        "isFavoritedByUser": false,
+        "favoritedCount": 110145,
+        "canonicalUrlPath": "/games/126076748899817/Superhero-Sim",
+        "isContentRestricted": false,
+        "isOfficiallyLicensed": false,
+        "isCommunityLicensed": false
+      },
+      "votes": {
+        "id": 10786736060,
+        "upVotes": 5812,
+        "downVotes": 351
+      },
+      "history_retrieval": {
+        "at": "2026-12-24T09:27:43+00:00",
+        "error": "HTTP Error 401: Unauthorized"
+      }
+    },
+    "10774649708": {
+      "meta": {
+        "id": 10774649708,
+        "rootPlaceId": 86473586185495,
+        "name": " Chop a Tree and Grow an Egg [🎄]",
+        "description": "🎄 CHRISTMAS EVENT! A snowy map, a LIMITED 🍫 Chocolate mutation and a Christmas Shop! 🎅\n\n🍫 CHOP Chocolate trees to collect chocolate\n🎁 Spend it in the Christmas Shop: Yule Reindeer, Christmas axe, base skin and more\n😈 LIMITED Midnight Krampus mount: limited stock!\n🎁 GIFT any shop item to a friend in your server\n\n🪓 CHOP fruit trees in 17 zones\n🏃 RUN your fruit home before someone takes it\n🏏 BONK fruit carriers and set bear traps\n💪 TRAIN your Strength to unlock new zones\n🥚 FEED your egg fruits to evolve it (17 eggs!)\n🐣 HATCH pets from Common to Celestial\n🎰 Rare pets get EPIC shows, up to INSANE LUCK!!\n✨ 14 MUTATIONS and GIANT fruits for better pets\n🐉 18 MOUNTS that boost your Strength up to x100\n💰 EARN cash from your pets, even offline\n🤝 TRADE pets, eggs, fruits and cash\n⚙️ Laggy phone? Turn on Low graphics in Settings\n\n🎄 The event ends January 7!\n👍 Like and ⭐ Favorite for more updates!",
+        "sourceName": null,
+        "sourceDescription": null,
+        "creator": {
+          "id": 53272871,
+          "name": "CloudyHouse Studio",
+          "type": "Group",
+          "isRNVAccount": false,
+          "hasVerifiedBadge": false
+        },
+        "price": null,
+        "allowedGearGenres": [
+          "All"
+        ],
+        "allowedGearCategories": [],
+        "isGenreEnforced": true,
+        "copyingAllowed": false,
+        "playing": 347476,
+        "visits": 106967413,
+        "maxPlayers": 8,
+        "created": "2026-11-04T12:34:04.761Z",
+        "updated": "2026-12-24T06:52:15.645Z",
+        "studioAccessToApisAllowed": false,
+        "createVipServersAllowed": false,
+        "universeAvatarType": "MorphToR15",
+        "genre": "All",
+        "genre_l1": "Simulation",
+        "genre_l2": "Tycoon",
+        "untranslated_genre_l1": "simulation",
+        "isAllGenre": true,
+        "isFavoritedByUser": false,
+        "favoritedCount": 863819,
+        "canonicalUrlPath": "/games/86473586185495/Chop-a-Tree-and-Grow-an-Egg",
+        "isContentRestricted": false,
+        "isOfficiallyLicensed": false,
+        "isCommunityLicensed": false
+      },
+      "votes": {
+        "id": 10774649708,
+        "upVotes": 366024,
+        "downVotes": 8772
+      },
+      "history_retrieval": {
+        "at": "2026-12-24T09:27:45+00:00",
+        "error": "HTTP Error 401: Unauthorized"
+      }
+    },
+    "10774761250": {
+      "meta": {
+        "id": 10774761250,
+        "rootPlaceId": 115015965869678,
+        "name": "911 operator simulator",
+        "description": "911 operator allow you to become a operator of emergency response\nAnswer calls, send police, firefighters, ambulance, wherever needed\nManage your units and your budget\n\nMost of voices are AI\nWe are hiring voice actors to replace some AI calls by real ones, join the community server",
+        "sourceName": null,
+        "sourceDescription": null,
+        "creator": {
+          "id": 209948163,
+          "name": "CineStars",
+          "type": "Group",
+          "isRNVAccount": false,
+          "hasVerifiedBadge": true
+        },
+        "price": null,
+        "allowedGearGenres": [
+          "All"
+        ],
+        "allowedGearCategories": [],
+        "isGenreEnforced": false,
+        "copyingAllowed": false,
+        "playing": 12597,
+        "visits": 11395486,
+        "maxPlayers": 6,
+        "created": "2026-11-05T05:11:21.415Z",
+        "updated": "2026-12-24T03:54:30.634Z",
+        "studioAccessToApisAllowed": false,
+        "createVipServersAllowed": false,
+        "universeAvatarType": "MorphToR15",
+        "genre": "All",
+        "genre_l1": "Simulation",
+        "genre_l2": "",
+        "untranslated_genre_l1": "simulation",
+        "isAllGenre": true,
+        "isFavoritedByUser": false,
+        "favoritedCount": 107938,
+        "canonicalUrlPath": "/games/115015965869678/911-operator-simulator",
+        "isContentRestricted": false,
+        "isOfficiallyLicensed": false,
+        "isCommunityLicensed": false
+      },
+      "votes": {
+        "id": 10774761250,
+        "upVotes": 32261,
+        "downVotes": 2383
+      },
+      "history_retrieval": {
+        "at": "2026-12-24T09:27:46+00:00",
+        "error": "HTTP Error 401: Unauthorized"
+      }
+    },
+    "10787462943": {
+      "meta": {
+        "id": 10787462943,
+        "rootPlaceId": 97979319402732,
+        "name": "Realistic Ragdoll City",
+        "description": "Realistic ragdoll physics in a huge open city! Punch, launch and crash your way around while every dummy stumbles, trips and tumbles in a different way!\n\n🎯 Real ragdoll physics: every hit and fall looks different\n🏙️ Explore a big city: bank, City Hall, zoo, nightclub and more\n✋ Grab dummies, drag them and throw them\n🔨 Tons of tools: Katana, Golf Club, Boomerang, Push Gun, Grow Gun, Frost Gun and more\n🚗 Drive sports cars, a monster truck, an ice cream truck and even a flying car\n💰 Take contracts, rob shops and pull off the Bank Heist\n🚓 Cause trouble and escape the police\n🌪️ Start events: Meteor Rain, Black Hole, Car Rain, Giant Dummy, Zombie Outbreak\n🧠 Talk to dummies: make them follow you, dance or hop in your car\n🩹 Play medic: CPR, Bandage, Splint and Defibrillator\n🧪 Use the Lab to slow time, change gravity and fly\n👥 Play solo or with friends in Multiplayer\n\n🎮 Supports PC, Mobile, Tablet and Console!",
+        "sourceName": null,
+        "sourceDescription": null,
+        "creator": {
+          "id": 743451289,
+          "name": "Ragdoll Havoc",
+          "type": "Group",
+          "isRNVAccount": false,
+          "hasVerifiedBadge": false
+        },
+        "price": null,
+        "allowedGearGenres": [
+          "All"
+        ],
+        "allowedGearCategories": [],
+        "isGenreEnforced": false,
+        "copyingAllowed": false,
+        "playing": 6897,
+        "visits": 1415675,
+        "maxPlayers": 1,
+        "created": "2026-12-14T08:01:32.597Z",
+        "updated": "2026-12-22T12:01:03.34Z",
+        "studioAccessToApisAllowed": false,
+        "createVipServersAllowed": false,
+        "universeAvatarType": "MorphToR15",
+        "genre": "All",
+        "genre_l1": "Simulation",
+        "genre_l2": "Physics Sim",
+        "untranslated_genre_l1": "simulation",
+        "isAllGenre": true,
+        "isFavoritedByUser": false,
+        "favoritedCount": 54578,
+        "canonicalUrlPath": "/games/97979319402732/Realistic-Ragdoll-City",
+        "isContentRestricted": false,
+        "isOfficiallyLicensed": false,
+        "isCommunityLicensed": false
+      },
+      "votes": {
+        "id": 10787462943,
+        "upVotes": 794,
+        "downVotes": 322
+      },
+      "history_retrieval": {
+        "at": "2026-12-24T09:27:48+00:00",
+        "error": "HTTP Error 401: Unauthorized"
+      }
+    }
+  },
+  "errors": []
+}

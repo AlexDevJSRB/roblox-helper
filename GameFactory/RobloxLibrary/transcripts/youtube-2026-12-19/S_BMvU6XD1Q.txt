@@ -1,0 +1,248 @@
+[00:00:00] These are the biggest mistakes new
+[00:00:02] developers make.
+[00:00:04] Avoid these mistakes and you're already
+[00:00:06] ahead of 99% of Roblox developers. So
+[00:00:10] let's get straight into the video.
+[00:00:12] So mistake number one is spending months
+[00:00:15] on your first game.
+[00:00:17] So this is why it kills your game.
+[00:00:19] First, you can't know if it's fun until
+[00:00:22] real players try it.
+[00:00:24] So if it flops, that's months of work on
+[00:00:27] a game gone.
+[00:00:28] And most devs burn out before they even
+[00:00:31] launch.
+[00:00:32] So to avoid this, give yourself one to
+[00:00:35] two weeks maximum to build it,
+[00:00:38] then launch a simple MVP, which is a
+[00:00:41] minimal viable product, as fast as
+[00:00:43] possible.
+[00:00:44] And let real players plus data tell you
+[00:00:47] what to fix. So too long to read.
+[00:00:51] Done is better than perfect, so just
+[00:00:53] ship the game.
+[00:00:55] Now mistake number two is making a game
+[00:00:58] nobody is looking for.
+[00:01:00] So
+[00:01:01] why it kills your game? Well, when you
+[00:01:03] build what you think is cool, but
+[00:01:06] there's no audience for it,
+[00:01:08] nobody will click because nobody cares
+[00:01:10] about the idea.
+[00:01:12] So to avoid this is to search niches on
+[00:01:14] Creator Exchange like phone, space, or
+[00:01:17] swimming,
+[00:01:18] or take popular social media trends and
+[00:01:21] bring them into Roblox.
+[00:01:24] Look for genres that haven't been done
+[00:01:26] yet also.
+[00:01:28] So basically, find the audience before
+[00:01:31] you build the game.
+[00:01:34] If you guys are enjoying the video,
+[00:01:35] please join my Discord server. I drop
+[00:01:37] free bot knowledge in there. Link in the
+[00:01:39] bio.
+[00:01:41] Mistake number three is no replayable
+[00:01:45] core loop.
+[00:01:46] Players do everything once then leave.
+[00:01:50] Bad retention means Roblox stops
+[00:01:52] recommending you, so you won't get
+[00:01:54] players.
+[00:01:55] And there's no reason to ever come back
+[00:01:58] tomorrow. So to fix this is to build a
+[00:02:00] loop, which is play, reward, upgrade,
+[00:02:04] repeat, which is very simple, similar to
+[00:02:08] Steal an Egg, which is the biggest game
+[00:02:09] on Roblox right now.
+[00:02:12] Another thing you should do is make
+[00:02:13] every round give players something new,
+[00:02:16] whether that's like a pet, whether it's
+[00:02:18] more coins, just something new to keep
+[00:02:20] players engaged.
+[00:02:22] So they always want just one more round,
+[00:02:24] which is going to help your engagement,
+[00:02:26] your playtime, and your retention. So
+[00:02:28] the TL;DR is if it's not fun for the
+[00:02:31] 10th time,
+[00:02:33] it's not a good game and this is not
+[00:02:34] going to be enjoyable for players.
+[00:02:37] So this part of the video is sponsored
+[00:02:40] by Forge GUI, but a bonus mistake is
+[00:02:43] trying to make everything yourself.
+[00:02:45] Code, GUI, model, sound, music all by
+[00:02:48] yourself is months of work.
+[00:02:51] So the fix is to use Forge GUI
+[00:02:54] to make your game assets for you. So the
+[00:02:56] GUI, the icons, the thumbs, the models,
+[00:02:59] the sound effects, and the music.
+[00:03:01] One, it's fast.
+[00:03:03] You can describe what you want.
+[00:03:06] You can tweak it and it will be
+[00:03:07] perfectly done.
+[00:03:09] Two, everything matches, so safe styles
+[00:03:12] keep your whole game looking the same.
+[00:03:15] Three, Forge GUI can publish it straight
+[00:03:17] to Roblox, so there's no need for
+[00:03:19] downloading or re-uploading at all.
+[00:03:22] And the best part is that it works right
+[00:03:24] us inside of Cloud with the Forge GUI
+[00:03:26] MCP, so you can use Cloud to code your
+[00:03:29] game and use Forge to build the assets
+[00:03:32] and everything else simultaneously at
+[00:03:34] the same time.
+[00:03:36] You can use Forge for free, link in the
+[00:03:38] description.
+[00:03:39] Moving on to mistake number four.
+[00:03:42] Making the game too complicated. This is
+[00:03:46] very important and what I see in a lot
+[00:03:48] of new devs.
+[00:03:49] Confused players leave in the first
+[00:03:52] minute. If I don't know what to do, I'm
+[00:03:54] just instantly going to click the leave
+[00:03:56] button and find a game that I do not
+[00:03:58] know how to understand.
+[00:03:59] I think that's why Steal an Egg is so
+[00:04:01] popular because it's so easy to
+[00:04:02] understand. Too many buttons and menus
+[00:04:05] and systems hit them all at once.
+[00:04:08] So
+[00:04:09] you as a dev understand your game, but
+[00:04:12] new players don't. And that's a really
+[00:04:13] big problem.
+[00:04:14] So to fix this is to make it so simple a
+[00:04:17] 5-year-old can get it in a minute.
+[00:04:20] What you also want to do is add a quick
+[00:04:21] tutorial with arrows showing where to go
+[00:04:24] and then unlock new systems slowly one
+[00:04:26] at a time so players can slowly learn
+[00:04:28] how the game works
+[00:04:30] while you slowly make it more
+[00:04:31] complicated.
+[00:04:32] So the TL;DR is simple games go viral,
+[00:04:36] complicated games get forgotten unless
+[00:04:37] you have a very like well-made
+[00:04:40] complicated game like Deepwoken, but I
+[00:04:42] don't think you're I don't think we're
+[00:04:43] making that, guys. So mistake number
+[00:04:45] five is a bad thumbnail plus icon.
+[00:04:49] This is why it kills your game. If
+[00:04:51] nobody clicks, nobody plays, even if
+[00:04:53] your game is good.
+[00:04:55] A low CTR tells Roblox your game isn't
+[00:04:58] worth showing. So your game dies before
+[00:05:00] anyone else even tries it.
+[00:05:02] So do this instead.
+[00:05:04] Study the top thumbnails in your genre,
+[00:05:07] aim for a 4 to 8 CTR, which is
+[00:05:09] click-through rate,
+[00:05:11] and use bright colors and one clear
+[00:05:13] subject that is easy to read
+[00:05:16] or understand.
+[00:05:17] So the TL;DR for this one
+[00:05:19] is your thumbnail is the first thing
+[00:05:22] players judge, so make sure it's super
+[00:05:25] good and super clear.
+[00:05:27] Moving on to mistake number six,
+[00:05:30] monetizing the wrong way.
+[00:05:33] So paywalls everywhere kills your
+[00:05:36] attention.
+[00:05:37] Players feel forced to pay so they quit.
+[00:05:41] Or it's the opposite and there's nothing
+[00:05:43] to buy at all and your game just won't
+[00:05:45] make any money. So it's important to
+[00:05:47] find the sweet spot. And here's some
+[00:05:49] tips to find that sweet spot is to focus
+[00:05:52] on retention plus playtime first
+[00:05:55] then the revenue.
+[00:05:57] Add game passes early, then dev products
+[00:06:00] to scale,
+[00:06:01] and then
+[00:06:02] a good UI
+[00:06:04] multiplies every Robux you make. So a
+[00:06:05] good UI shop, a good UI button will
+[00:06:09] always help boost your monetization. So
+[00:06:12] the tier list for this one is players
+[00:06:14] who stay are the players who pay, which
+[00:06:16] is so true.
+[00:06:18] I really think I really like that quote.
+[00:06:20] So mistake number seven is not
+[00:06:22] advertising or advertising forever.
+[00:06:25] I was watching this YouTube video on
+[00:06:27] RAM, rambling RAM yo, if y'all know that
+[00:06:29] YouTuber, he spent $600 on ads just for
+[00:06:32] it to simply die.
+[00:06:34] So if you keep paying for ads you don't
+[00:06:36] need,
+[00:06:37] either way you never find out if the
+[00:06:39] game can actually grow on its own.
+[00:06:42] Do this instead. Run ads on plays for
+[00:06:45] about $16 for 10 days
+[00:06:48] until you can compare your ad players
+[00:06:50] versus your homework players. And then
+[00:06:52] once your homework players overtake ad
+[00:06:54] players, then you can cut off the ads.
+[00:06:57] So ads test your game, but your
+[00:06:59] homeworks grow it.
+[00:07:01] Mistake number eight is quitting after
+[00:07:04] your first flop. Now I'm in Discord
+[00:07:06] servers a lot going to channels asking
+[00:07:09] these new devs and 99% of devs are on
+[00:07:13] their first game. So after that first
+[00:07:15] game, 99% of them quit because your
+[00:07:18] first game probably won't blow up.
+[00:07:20] So
+[00:07:21] yeah, most first games flop and that's
+[00:07:23] normal. But if you quit, all those
+[00:07:26] lessons go to waste.
+[00:07:27] The devs who make it are the ones who
+[00:07:29] kept going, like me for example. I
+[00:07:32] failed three times before I had my first
+[00:07:34] hit.
+[00:07:35] So do this instead. Treat every game as
+[00:07:38] practice for the next one. Every game
+[00:07:40] you learn something new, something you
+[00:07:42] can apply to your next game.
+[00:07:44] If a game gets traction, update it
+[00:07:46] daily.
+[00:07:47] This one's super important.
+[00:07:50] If it doesn't take if it doesn't, take
+[00:07:53] the lessons and start the new one.
+[00:07:55] Every flop puts you one step closer to a
+[00:07:58] viral game.
+[00:08:00] So recap.
+[00:08:02] One, ship the game in one or two weeks,
+[00:08:04] not months, not years.
+[00:08:06] Two, find the audience first. Who will
+[00:08:09] play it? Is there an audience on
+[00:08:11] YouTube, TikTok, whatever?
+[00:08:13] Three is to build a repeatable core loop
+[00:08:16] that players can play for hours.
+[00:08:19] Four is to keep it stupidly simple.
+[00:08:21] Every mechanic should be simplified so a
+[00:08:23] five-year-old can understand it easily.
+[00:08:26] Five, make a thumbnail people click. I
+[00:08:29] made a YouTube video on that, so go go
+[00:08:31] into my channel and find that YouTube
+[00:08:33] video and watch that if you need help
+[00:08:34] with number five.
+[00:08:35] Six, retention is always first, then
+[00:08:38] monetization. So once you have a good
+[00:08:40] retention, then you can focus on
+[00:08:42] monetization. But I wouldn't even start
+[00:08:44] on mono until your retention is at least
+[00:08:46] in the 75th percentile.
+[00:08:48] Seven, you run ads to test
+[00:08:51] and then home wrecks will grow your
+[00:08:53] game.
+[00:08:54] Eight is to never quit after a flop.
+[00:08:58] So the next step
+[00:08:59] is to pick one mistake you're making
+[00:09:01] right now and fix it this week.
+[00:09:05] If you guys enjoyed the video, please
+[00:09:06] like and subscribe to my YouTube
+[00:09:08] channel. We're so close to 1,000
+[00:09:10] subscribers, so if we can get there by
+[00:09:12] the end of the month, that will mean so
+[00:09:13] much to me.
+[00:09:15] If you guys like the video,
+[00:09:18] enjoy the video at the end.

@@ -1,0 +1,149 @@
+[00:00] Yo what's up guys, it's Alex here and I got 120,000 visits in a day by changing one thing.
+[00:06] I did not change, I did not touch the game at all and I still managed to rank in 120,000
+[00:11] visits and I'm going to teach you exactly how in this video.
+[00:16] So the problem most developers have is they spend years upon years, not years but months
+[00:24] crafting a single handed game, an original game and they don't explain exactly what
+[00:28] the game is in their thumbnail.
+[00:31] They don't drive a striking thumbnail nor do they drive a striking title.
+[00:35] People can't tell what it is they're looking for and that's lacking them on discovery.
+[00:41] Discovery is a very important factor of your game and it's a very important visual identicator.
+[00:46] If you want to get on the Roblox feed you have to dial in your visuals.
+[00:51] So it's not just about the quality of your game, it's the brand around it and what
+[00:55] I mean by brand is I mean the title, the thumbnails, the description, everything that
+[01:00] makes your game what it is.
+[01:01] For you to understand the importance of thumbnails, MrBeast A2B tests 10 different thumbnails with
+[01:07] a dedicated studio for them.
+[01:09] What do you do when you click a YouTube video?
+[01:11] You look at the thumbnail, that is your first impression when you're getting into
+[01:14] dating, when you're getting into meta ads.
+[01:17] The first impression is always what leads you to the ending conversion.
+[01:20] If we look at meta ads for example, best is what hooks you, the creative itself, the thumbnail,
+[01:26] the visuals.
+[01:27] So you need to dial in your visual for your game.
+[01:30] You are in a constant Roblox algorithm battle, meaning each thing you don't optimize another
+[01:35] game well and if they win the CTR battle you are done.
+[01:39] The CTR battle is the most important when it comes to getting qualified click through
+[01:43] right.
+[01:44] So let's think about it.
+[01:46] What do better thumbnails actually improve?
+[01:48] If we look at this for instance, this is from a game called hide or die and all they did was
+[01:54] change out the color of the locker from red to blue and they actually increased their
+[01:59] qualified play through rate with 11%.
+[02:02] Now if you put those into bigger numbers so you can get a better perspective, this increased
+[02:08] their visits per day by 11%.
+[02:11] So that means 11% more players and if you're doing 11,000 USD annually, that
+[02:17] becomes 1210 USD only from a simple color adjustment.
+[02:23] All of these small factors, they bring a very big play into your game.
+[02:28] So when we move on, we need to learn how to read our thumbnail metrics.
+[02:32] So if we look into our as manager right here, this is a screenshot from my as manager.
+[02:38] As you can see, one of our recent games only has 2.4 click the right.
+[02:43] That means either the concept of the game or the thumbnail is weak.
+[02:47] This one right here has a 5% click the rate.
+[02:49] That means we're getting 2x the amount of players just by increasing this small percentage here.
+[02:55] This one is so important for the first impressions.
+[02:57] Then we got this one right here, slightly worse by 1%, then we got these right here
+[03:01] where the concept and the thumbnail were just very weak.
+[03:04] So the click the rate is one of the metrics that I like watching, looking at the most.
+[03:09] If you have a high click the rate, what the click the rate means is that from
+[03:14] the people that see your ad, this is the percentage of people that actually click it.
+[03:18] So from 285, 2.4% clicked it from 1 million, 5% clicked it.
+[03:24] And you can see the amount of click differences and just the percentage, right?
+[03:29] And you can see the amount of hours just by that percentage.
+[03:32] And the spend is pretty much similar, right?
+[03:35] 184 hours and 2116 hours.
+[03:39] And most of it is coming from this click the rate point,
+[03:42] which is based on the concept and the thumbnail.
+[03:44] Learn how to run your ads based on the click the rate and the concept.
+[03:47] Re-launch ads, when they underperform with a new thumbnail,
+[03:51] retry to check the click the rate.
+[03:53] Is it based on the thumbnail or is it based on the game concept?
+[03:55] And then decide if you want to move on.
+[03:57] You'll have to optimize the first impression when you're launching your game first.
+[04:01] That is the first thing that matters, then you can get into everything else.
+[04:04] Now when you're scaling your game, you want to be A to B testing thumbnails.
+[04:08] Now Roblox actually has a feature rolled out,
+[04:12] where you can just upload thumbnails and it will select based on its algorithm,
+[04:17] which ones perform the best.
+[04:19] This is what you use when you have a higher CCU,
+[04:23] but you can't really use it when you don't have enough players.
+[04:26] So you need at least around 500 to 1,000 players to actually utilize this tool.
+[04:32] Till then, you just manually switch out whatever thumbnail you have,
+[04:35] constantly and check the click the rate on them.
+[04:38] And then whatever one works the best, you put as your front one, right?
+[04:41] So yeah, A to B test your thumbnails, use AI to make them use whatever.
+[04:46] Now you don't only have to change your thumbnails,
+[04:48] you can think of your game as a brand, for example.
+[04:52] Now what is a brand?
+[04:54] The brand is your color palette, your niche, your name,
+[04:58] your building style and your thumbnail style.
+[05:01] It is what makes your game yours.
+[05:03] Like for example, when you see Nike,
+[05:04] you can instantly recognize that it is Nike.
+[05:07] Or when you see Adidas, you can instantly recognize that it is Adidas.
+[05:10] It's your brand.
+[05:11] So you want people to recognize your brand.
+[05:13] So essentially your game.
+[05:16] Dial this in and become instantly recognizable
+[05:19] so that you have a D1 and D7 retention.
+[05:22] That means people recognize your game, they come back to your game
+[05:26] and they always return.
+[05:28] For example, when I was playing Roblox as a child,
+[05:30] I would play games that constantly readjusted
+[05:34] their whole style of the thumbnail, the name and everything
+[05:38] and I couldn't find them.
+[05:39] That means they already lost retention from me.
+[05:42] You know, there's been a lot of times
+[05:44] where I just couldn't find the game that I was looking for
+[05:46] because they'd just be adjusting it too much.
+[05:48] So you need to dial in your niche, dial in your style
+[05:51] and then don't adjust too far from it
+[05:53] but do minor tweaks such as this example right here.
+[05:56] Even the small color adjustments
+[05:58] can increase your percentage by 11, right?
+[06:02] So when we look into some examples of what we have here,
+[06:07] we have this one in which increased around 0.20%
+[06:12] which is massive.
+[06:13] That means around 10% increase on that one as well.
+[06:16] And all they did was they adjusted the items
+[06:19] that were dropped, right?
+[06:21] 10% extra players, that's huge when you're doing scale.
+[06:25] And we have this one, they A2B tested three thumbnails.
+[06:28] They did this one first, this one and this one.
+[06:30] This one was obviously the winner
+[06:32] and it got 20% better improvement, 27 to be exact.
+[06:36] That's huge, literally huge.
+[06:38] You don't have to optimize every single aspect of your game
+[06:42] until you have this dialed in.
+[06:44] If you're adding daily rewards instantly
+[06:46] but your front end is broken
+[06:48] and you're not getting each player into your game
+[06:51] then you're already losing the battle on the algorithm,
+[06:54] right?
+[06:55] Now this one was even crazier.
+[06:57] Like you would think this is a good thumbnail, you know?
+[06:59] You would think that this thumbnail
+[07:01] would have a good qualified plate to write
+[07:04] but no, this one actually has two X the amount.
+[07:07] I don't know if this is two X or three X
+[07:08] but this is huge metrics right here, right?
+[07:12] So test different titles, different descriptions
+[07:15] but most importantly it isn't really on the copy itself
+[07:19] like the title and stuff.
+[07:20] The copy is important but the most important
+[07:24] is the visual identicator for these kids
+[07:26] and these players on Roblox.
+[07:28] Dial in your thumbnails, A to B test them.
+[07:30] It literally only takes you around five or four templates.
+[07:33] No, five or four thumbnails to find your winner
+[07:37] and that gives you so much data.
+[07:39] So yeah, that kind of wraps up the video.
+[07:41] That was all I wanted to say.
+[07:42] It's such a small factor
+[07:43] but it can make such a high difference in your game
+[07:46] and you have to take this into action.
+[07:48] So thank you guys for watching this video.
+[07:51] I hope you guys learned something.
+[07:52] If you guys want some more videos
+[07:53] or anything else you guys wanna learn
+[07:56] just let me know in the comments guys.
+[07:57] I'll be down to review whatever.

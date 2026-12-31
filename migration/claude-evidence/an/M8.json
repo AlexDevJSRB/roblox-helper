@@ -1,0 +1,778 @@
+{
+ "date": "2026-12-07",
+ "keywords": {
+  "bedwars": {
+   "roblox": {
+    "found": 0,
+    "strong": 0,
+    "young_strong": 0,
+    "verdict": "нет данных",
+    "direct": [],
+    "other": [],
+    "top": []
+   },
+   "steam": {
+    "found": 6,
+    "strong": 0,
+    "strong_recent": 0,
+    "upcoming": 4,
+    "verdict": "пусто",
+    "top": [
+     {
+      "name": "小游戏世界(中国版)",
+      "reviews": 50,
+      "positive": 38,
+      "release": "Jul 26, 2018",
+      "released": true,
+      "recent": false,
+      "url": "https://store.steampowered.com/app/868100/"
+     },
+     {
+      "name": "Bed Wars",
+      "reviews": 0,
+      "positive": null,
+      "release": "Coming soon",
+      "released": false,
+      "recent": false,
+      "url": "https://store.steampowered.com/app/5459900/"
+     },
+     {
+      "name": "BedWars MOBA",
+      "reviews": 0,
+      "positive": null,
+      "release": "To be announced",
+      "released": false,
+      "recent": false,
+      "url": "https://store.steampowered.com/app/5552210/"
+     },
+     {
+      "name": "欢乐块队",
+      "reviews": 0,
+      "positive": null,
+      "release": "May 31, 2019",
+      "released": true,
+      "recent": false,
+      "url": "https://store.steampowered.com/app/998300/"
+     },
+     {
+      "name": "Skyward Masters",
+      "reviews": 0,
+      "positive": null,
+      "release": "Coming soon",
+      "released": false,
+      "recent": false,
+      "url": "https://store.steampowered.com/app/3224920/"
+     },
+     {
+      "name": "Lurkers",
+      "reviews": 0,
+      "positive": null,
+      "release": "Coming soon",
+      "released": false,
+      "recent": false,
+      "url": "https://store.steampowered.com/app/2365750/"
+     }
+    ]
+   },
+   "crazygames": {
+    "found": 1,
+    "matching": 0,
+    "strong": 0,
+    "verdict": "пусто",
+    "top": [
+     {
+      "name": "Bed Wars",
+      "rating": 8.9,
+      "votes": 55381,
+      "mobile": true,
+      "url": "https://www.crazygames.com/game/bed-wars",
+      "match": false
+     }
+    ]
+   },
+   "playgama": {
+    "found": 0,
+    "verdict": "пусто",
+    "top": []
+   }
+  },
+  "bed wars": {
+   "roblox": {
+    "found": 40,
+    "strong": 0,
+    "young_strong": 0,
+    "verdict": "пусто",
+    "direct": [],
+    "other": [
+     {
+      "name": "RIVALS",
+      "universe": 6035872082,
+      "place": 17625359962,
+      "playing": 97601,
+      "votes": 11878539,
+      "like": 94,
+      "age_d": 925,
+      "visits": 19676393409,
+      "url": "https://www.roblox.com/games/17625359962",
+      "fake": false
+     },
+     {
+      "name": "[🛡️CLANS] Voxel Wars",
+      "universe": 10773416193,
+      "place": 78884249003161,
+      "playing": 18648,
+      "votes": 67849,
+      "like": 82,
+      "age_d": 40,
+      "visits": 53939109,
+      "url": "https://www.roblox.com/games/78884249003161",
+      "fake": false
+     },
+     {
+      "name": "[❄️ ADVENT] BedWars",
+      "universe": 2619619496,
+      "place": 6872265039,
+      "playing": 14503,
+      "votes": 3041021,
+      "like": 82,
+      "age_d": 2020,
+      "visits": 11892142684,
+      "url": "https://www.roblox.com/games/6872265039",
+      "fake": false
+     },
+     {
+      "name": "Block PVP",
+      "universe": 10777186015,
+      "place": 104293512812895,
+      "playing": 8122,
+      "votes": 12793,
+      "like": 92,
+      "age_d": 21,
+      "visits": 9718570,
+      "url": "https://www.roblox.com/games/104293512812895",
+      "fake": false
+     }
+    ],
+    "top": []
+   },
+   "steam": {
+    "found": 106,
+    "strong": 2,
+    "strong_recent": 0,
+    "upcoming": 7,
+    "verdict": "пусто (+старые хиты)",
+    "top": [
+     {
+      "name": "This War of Mine",
+      "reviews": 23183,
+      "positive": 92,
+      "release": "Nov 14, 2014",
+      "released": true,
+      "recent": false,
+      "url": "https://store.steampowered.com/app/282070/"
+     },
+     {
+      "name": "Songs of Syx",
+      "reviews": 6772,
+      "positive": 94,
+      "release": "Sep 21, 2020",
+      "released": true,
+      "recent": false,
+      "url": "https://store.steampowered.com/app/1162750/"
+     },
+     {
+      "name": "Space Engineers - Decorative Pack",
+      "reviews": 451,
+      "positive": 82,
+      "release": "Apr 8, 2019",
+      "released": true,
+      "recent": false,
+      "url": "https://store.steampowered.com/app/1049790/"
+     },
+     {
+      "name": "Cats War",
+      "reviews": 277,
+      "positive": 88,
+      "release": "Nov 16, 2021",
+      "released": true,
+      "recent": false,
+      "url": "https://store.steampowered.com/app/1801850/"
+     },
+     {
+      "name": "GroundInFlames",
+      "reviews": 261,
+      "positive": 86,
+      "release": "Nov 10, 2026",
+      "released": true,
+      "recent": true,
+      "url": "https://store.steampowered.com/app/5211290/"
+     },
+     {
+      "name": "Witch of Ice Kingdom Ⅱ",
+      "reviews": 82,
+      "positive": 87,
+      "release": "Jan 6, 2017",
+      "released": true,
+      "recent": false,
+      "url": "https://store.steampowered.com/app/568830/"
+     },
+     {
+      "name": "小游戏世界(中国版)",
+      "reviews": 50,
+      "positive": 38,
+      "release": "Jul 26, 2018",
+      "released": true,
+      "recent": false,
+      "url": "https://store.steampowered.com/app/868100/"
+     },
+     {
+      "name": "Bed Wars",
+      "reviews": 0,
+      "positive": null,
+      "release": "Coming soon",
+      "released": false,
+      "recent": false,
+      "url": "https://store.steampowered.com/app/5459900/"
+     }
+    ]
+   },
+   "crazygames": {
+    "found": 1,
+    "matching": 1,
+    "strong": 1,
+    "verdict": "лидер",
+    "top": [
+     {
+      "name": "Bed Wars",
+      "rating": 8.9,
+      "votes": 55381,
+      "mobile": true,
+      "url": "https://www.crazygames.com/game/bed-wars",
+      "match": true
+     }
+    ]
+   },
+   "playgama": {
+    "found": 0,
+    "verdict": "пусто",
+    "top": []
+   }
+  },
+  "protect your bed": {
+   "roblox": {
+    "found": 40,
+    "strong": 0,
+    "young_strong": 0,
+    "verdict": "пусто",
+    "direct": [],
+    "other": [
+     {
+      "name": "Lifeguard Sim🌊",
+      "universe": 10776249452,
+      "place": 87976997054785,
+      "playing": 23366,
+      "votes": 13919,
+      "like": 87,
+      "age_d": 25,
+      "visits": 26174625,
+      "url": "https://www.roblox.com/games/87976997054785",
+      "fake": false
+     },
+     {
+      "name": "Stay the Night",
+      "universe": 10771533429,
+      "place": 93349291960708,
+      "playing": 21134,
+      "votes": 72922,
+      "like": 96,
+      "age_d": 51,
+      "visits": 31890786,
+      "url": "https://www.roblox.com/games/93349291960708",
+      "fake": false
+     },
+     {
+      "name": "[🛡️CLANS] Voxel Wars",
+      "universe": 10773416193,
+      "place": 78884249003161,
+      "playing": 18648,
+      "votes": 67843,
+      "like": 82,
+      "age_d": 40,
+      "visits": 53939493,
+      "url": "https://www.roblox.com/games/78884249003161",
+      "fake": false
+     },
+     {
+      "name": "[❄️ ADVENT] BedWars",
+      "universe": 2619619496,
+      "place": 6872265039,
+      "playing": 14482,
+      "votes": 3041023,
+      "like": 82,
+      "age_d": 2020,
+      "visits": 11892143071,
+      "url": "https://www.roblox.com/games/6872265039",
+      "fake": false
+     },
+     {
+      "name": "🌎 In This World",
+      "universe": 10774725421,
+      "place": 98272441761103,
+      "playing": 14031,
+      "votes": 100981,
+      "like": 86,
+      "age_d": 33,
+      "visits": 30432330,
+      "url": "https://www.roblox.com/games/98272441761103",
+      "fake": false
+     },
+     {
+      "name": "Fake Sick!",
+      "universe": 10773741519,
+      "place": 116365602177114,
+      "playing": 7709,
+      "votes": 14556,
+      "like": 89,
+      "age_d": 38,
+      "visits": 31155074,
+      "url": "https://www.roblox.com/games/116365602177114",
+      "fake": false
+     },
+     {
+      "name": "Decorate a Dorm Room",
+      "universe": 10777290967,
+      "place": 96757543389071,
+      "playing": 5444,
+      "votes": 4011,
+      "like": 79,
+      "age_d": 20,
+      "visits": 3717447,
+      "url": "https://www.roblox.com/games/96757543389071",
+      "fake": false
+     }
+    ],
+    "top": []
+   },
+   "steam": {
+    "found": 13251,
+    "strong": 1,
+    "strong_recent": 0,
+    "upcoming": 15,
+    "verdict": "пусто (+старые хиты)",
+    "top": [
+     {
+      "name": "Five Nights at Freddy's 4",
+      "reviews": 8949,
+      "positive": 93,
+      "release": "Jul 23, 2015",
+      "released": true,
+      "recent": false,
+      "url": "https://store.steampowered.com/app/388090/"
+     },
+     {
+      "name": "Truckful",
+      "reviews": 250,
+      "positive": 72,
+      "release": "Oct 9, 2026",
+      "released": true,
+      "recent": true,
+      "url": "https://store.steampowered.com/app/3090810/"
+     },
+     {
+      "name": "Evil Genius 2: In-Genius Items Pack",
+      "reviews": 159,
+      "positive": 32,
+      "release": "May 12, 2021",
+      "released": true,
+      "recent": false,
+      "url": "https://store.steampowered.com/app/1531602/"
+     },
+     {
+      "name": "Enshrouded - Winter Hearth Pack",
+      "reviews": 114,
+      "positive": 96,
+      "release": "Dec 1, 2026",
+      "released": true,
+      "recent": true,
+      "url": "https://store.steampowered.com/app/5610810/"
+     },
+     {
+      "name": "小游戏世界(中国版)",
+      "reviews": 50,
+      "positive": 38,
+      "release": "Jul 26, 2018",
+      "released": true,
+      "recent": false,
+      "url": "https://store.steampowered.com/app/868100/"
+     },
+     {
+      "name": "Greenhouse: Tidy Up!",
+      "reviews": 46,
+      "positive": 69,
+      "release": "Sep 28, 2026",
+      "released": true,
+      "recent": true,
+      "url": "https://store.steampowered.com/app/5146200/"
+     },
+     {
+      "name": "Protect Your Fool",
+      "reviews": 10,
+      "positive": 90,
+      "release": "Nov 26, 2019",
+      "released": true,
+      "recent": false,
+      "url": "https://store.steampowered.com/app/1135480/"
+     },
+     {
+      "name": "Protect Your Postcode \"Rockmen From Mars\"",
+      "reviews": 0,
+      "positive": null,
+      "release": "Dec 13, 2026",
+      "released": false,
+      "recent": true,
+      "url": "https://store.steampowered.com/app/5622900/"
+     }
+    ]
+   },
+   "crazygames": {
+    "found": 67,
+    "matching": 0,
+    "strong": 0,
+    "verdict": "пусто",
+    "top": [
+     {
+      "name": "Mine Shooter: Save Your World",
+      "rating": 9.3,
+      "votes": 136314,
+      "mobile": true,
+      "url": "https://www.crazygames.com/game/mine-shooter---save-your-world",
+      "match": false
+     },
+     {
+      "name": "Knock Your Mind",
+      "rating": 7.8,
+      "votes": 34145,
+      "mobile": true,
+      "url": "https://www.crazygames.com/game/knock-your-mind",
+      "match": false
+     },
+     {
+      "name": "Build your Rocket",
+      "rating": 8.8,
+      "votes": 18040,
+      "mobile": true,
+      "url": "https://www.crazygames.com/game/build-your-rocket",
+      "match": false
+     },
+     {
+      "name": "mySolar: Build Your Planets",
+      "rating": 9,
+      "votes": 8530,
+      "mobile": false,
+      "url": "https://www.crazygames.com/game/mysolar-build-your-planets",
+      "match": false
+     },
+     {
+      "name": "Your Chronicle",
+      "rating": 9.2,
+      "votes": 8335,
+      "mobile": false,
+      "url": "https://www.crazygames.com/game/your-chronicle",
+      "match": false
+     },
+     {
+      "name": "Grow Your Home",
+      "rating": 9,
+      "votes": 5612,
+      "mobile": true,
+      "url": "https://www.crazygames.com/game/grow-home-raq",
+      "match": false
+     },
+     {
+      "name": "Your Military",
+      "rating": 9.2,
+      "votes": 1693,
+      "mobile": true,
+      "url": "https://www.crazygames.com/game/your-military",
+      "match": false
+     },
+     {
+      "name": "Squishy: Grow Your 240 Toys",
+      "rating": 8.7,
+      "votes": 1312,
+      "mobile": true,
+      "url": "https://www.crazygames.com/game/squishy---grow-your-240-toys",
+      "match": false
+     }
+    ]
+   },
+   "playgama": {
+    "found": 0,
+    "verdict": "пусто",
+    "top": []
+   }
+  },
+  "skywars": {
+   "roblox": {
+    "found": 40,
+    "strong": 0,
+    "young_strong": 0,
+    "verdict": "пусто",
+    "direct": [
+     {
+      "name": "SkyWars [EGGWARS UPDATE!]🥚",
+      "universe": 3258873704,
+      "place": 8542259458,
+      "playing": 528,
+      "votes": 195088,
+      "like": 74,
+      "age_d": 1787,
+      "visits": 437650684,
+      "url": "https://www.roblox.com/games/8542259458",
+      "fake": false
+     },
+     {
+      "name": "SKYWARS ⚔️",
+      "universe": 354554209,
+      "place": 855499080,
+      "playing": 90,
+      "votes": 783775,
+      "like": 77,
+      "age_d": 3472,
+      "visits": 863439255,
+      "url": "https://www.roblox.com/games/855499080",
+      "fake": false
+     },
+     {
+      "name": "Skywars PVP [1.8 PVP]",
+      "universe": 10776345431,
+      "place": 84701929744583,
+      "playing": 66,
+      "votes": 93,
+      "like": 46,
+      "age_d": 24,
+      "visits": 352443,
+      "url": "https://www.roblox.com/games/84701929744583",
+      "fake": false
+     },
+     {
+      "name": "[BETA!] Skywars🏝️",
+      "universe": 10775455154,
+      "place": 121326389653835,
+      "playing": 66,
+      "votes": 51,
+      "like": 47,
+      "age_d": 29,
+      "visits": 56555,
+      "url": "https://www.roblox.com/games/121326389653835",
+      "fake": false
+     },
+     {
+      "name": "[❄️SNOWY SZN❄️] Lucky Block SkyWars🍀",
+      "universe": 10772153898,
+      "place": 138202668642101,
+      "playing": 5,
+      "votes": 222,
+      "like": 65,
+      "age_d": 48,
+      "visits": 306553,
+      "url": "https://www.roblox.com/games/138202668642101",
+      "fake": false
+     }
+    ],
+    "other": [
+     {
+      "name": "RIVALS",
+      "universe": 6035872082,
+      "place": 17625359962,
+      "playing": 97531,
+      "votes": 11878540,
+      "like": 94,
+      "age_d": 925,
+      "visits": 19676405095,
+      "url": "https://www.roblox.com/games/17625359962",
+      "fake": false
+     },
+     {
+      "name": "Huss Valley",
+      "universe": 10764627709,
+      "place": 107535308163741,
+      "playing": 18788,
+      "votes": 327793,
+      "like": 86,
+      "age_d": 98,
+      "visits": 349863475,
+      "url": "https://www.roblox.com/games/107535308163741",
+      "fake": false
+     },
+     {
+      "name": "[🛡️CLANS] Voxel Wars",
+      "universe": 10773416193,
+      "place": 78884249003161,
+      "playing": 18567,
+      "votes": 67851,
+      "like": 82,
+      "age_d": 40,
+      "visits": 53940748,
+      "url": "https://www.roblox.com/games/78884249003161",
+      "fake": false
+     },
+     {
+      "name": "[❄️ ADVENT] BedWars",
+      "universe": 2619619496,
+      "place": 6872265039,
+      "playing": 14482,
+      "votes": 3041023,
+      "like": 82,
+      "age_d": 2020,
+      "visits": 11892144334,
+      "url": "https://www.roblox.com/games/6872265039",
+      "fake": false
+     },
+     {
+      "name": "🌎 In This World",
+      "universe": 10774725421,
+      "place": 98272441761103,
+      "playing": 14226,
+      "votes": 100988,
+      "like": 86,
+      "age_d": 33,
+      "visits": 30434031,
+      "url": "https://www.roblox.com/games/98272441761103",
+      "fake": false
+     },
+     {
+      "name": "Block PVP",
+      "universe": 10777186015,
+      "place": 104293512812895,
+      "playing": 8066,
+      "votes": 12797,
+      "like": 92,
+      "age_d": 21,
+      "visits": 9719480,
+      "url": "https://www.roblox.com/games/104293512812895",
+      "fake": false
+     },
+     {
+      "name": "[RANKED] Towers of Fortune",
+      "universe": 10773001670,
+      "place": 108114331578868,
+      "playing": 6347,
+      "votes": 210270,
+      "like": 96,
+      "age_d": 43,
+      "visits": 24349062,
+      "url": "https://www.roblox.com/games/108114331578868",
+      "fake": false
+     }
+    ],
+    "top": [
+     {
+      "name": "SkyWars [EGGWARS UPDATE!]🥚",
+      "universe": 3258873704,
+      "place": 8542259458,
+      "playing": 528,
+      "votes": 195088,
+      "like": 74,
+      "age_d": 1787,
+      "visits": 437650684,
+      "url": "https://www.roblox.com/games/8542259458",
+      "fake": false
+     },
+     {
+      "name": "SKYWARS ⚔️",
+      "universe": 354554209,
+      "place": 855499080,
+      "playing": 90,
+      "votes": 783775,
+      "like": 77,
+      "age_d": 3472,
+      "visits": 863439255,
+      "url": "https://www.roblox.com/games/855499080",
+      "fake": false
+     },
+     {
+      "name": "Skywars PVP [1.8 PVP]",
+      "universe": 10776345431,
+      "place": 84701929744583,
+      "playing": 66,
+      "votes": 93,
+      "like": 46,
+      "age_d": 24,
+      "visits": 352443,
+      "url": "https://www.roblox.com/games/84701929744583",
+      "fake": false
+     },
+     {
+      "name": "[BETA!] Skywars🏝️",
+      "universe": 10775455154,
+      "place": 121326389653835,
+      "playing": 66,
+      "votes": 51,
+      "like": 47,
+      "age_d": 29,
+      "visits": 56555,
+      "url": "https://www.roblox.com/games/121326389653835",
+      "fake": false
+     },
+     {
+      "name": "[❄️SNOWY SZN❄️] Lucky Block SkyWars🍀",
+      "universe": 10772153898,
+      "place": 138202668642101,
+      "playing": 5,
+      "votes": 222,
+      "like": 65,
+      "age_d": 48,
+      "visits": 306553,
+      "url": "https://www.roblox.com/games/138202668642101",
+      "fake": false
+     }
+    ]
+   },
+   "steam": {
+    "found": 2,
+    "strong": 0,
+    "strong_recent": 0,
+    "upcoming": 0,
+    "verdict": "пусто",
+    "top": [
+     {
+      "name": "小游戏世界(中国版)",
+      "reviews": 50,
+      "positive": 38,
+      "release": "Jul 26, 2018",
+      "released": true,
+      "recent": false,
+      "url": "https://store.steampowered.com/app/868100/"
+     },
+     {
+      "name": "欢乐块队",
+      "reviews": 0,
+      "positive": null,
+      "release": "May 31, 2019",
+      "released": true,
+      "recent": false,
+      "url": "https://store.steampowered.com/app/998300/"
+     }
+    ]
+   },
+   "crazygames": {
+    "found": 0,
+    "matching": 0,
+    "strong": 0,
+    "verdict": "пусто",
+    "top": []
+   },
+   "playgama": {
+    "found": 0,
+    "verdict": "пусто",
+    "top": []
+   }
+  }
+ },
+ "diagnosis": {
+  "code": "слабое исполнение",
+  "gap": 0,
+  "text": "⚠️ игры слабые или их никто не видел, вывод об идее делать рано: Skywars PVP [1.8 PVP] 66 онлайн, 46%, 0.4M визитов, 24 д; [❄️SNOWY SZN❄️] Lucky Block  5 онлайн, 65%, 0.3M визитов, 48 д; [BETA!] Skywars🏝️ 66 онлайн, 47%, 0.1M визитов, 29 д"
+ }
+}

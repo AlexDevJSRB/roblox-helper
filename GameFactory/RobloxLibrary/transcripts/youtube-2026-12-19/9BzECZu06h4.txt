@@ -1,0 +1,4 @@
+[00:00:00] Making a game using only your comments date 13. Today's comment. Make it so when you type DJ it makes it rain tacos.
+[00:00:07] To make this work I added a part over the map and named it spawned tacos.
+[00:00:12] Then I found a taco model and placed it inside replicated storage. Lastly we added a taco script
+[00:00:17] and now every time you say DJ it is raining tacos. What stupid feature should I add next?

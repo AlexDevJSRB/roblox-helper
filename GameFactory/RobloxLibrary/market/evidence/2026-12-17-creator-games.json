@@ -1,0 +1,111 @@
+{
+  "timestamp": "2026-12-17T07:51:12+00:00",
+  "selection": [],
+  "games": {
+    "10783163192": {
+      "meta": {
+        "id": 10783163192,
+        "rootPlaceId": 127385168123404,
+        "name": "Copy Lip Art! 💄",
+        "description": "💄 In this 1v1 makeup duel, you both get the same lip design to copy!\n\n🎨 Pick your lipstick colors and paint every detail to match the original.\n\n🏆 The closer your match, the higher your score. Highest % wins!\n\n💯 Can you beat 99.9%?",
+        "sourceName": null,
+        "sourceDescription": null,
+        "creator": {
+          "id": 459761235,
+          "name": "LIMITLESS CCU",
+          "type": "Group",
+          "isRNVAccount": false,
+          "hasVerifiedBadge": false
+        },
+        "price": null,
+        "allowedGearGenres": [
+          "All"
+        ],
+        "allowedGearCategories": [],
+        "isGenreEnforced": false,
+        "copyingAllowed": false,
+        "playing": 39,
+        "visits": 63247,
+        "maxPlayers": 24,
+        "created": "2026-12-09T21:23:15.61Z",
+        "updated": "2026-12-17T05:58:46.599Z",
+        "studioAccessToApisAllowed": false,
+        "createVipServersAllowed": false,
+        "universeAvatarType": "MorphToR15",
+        "genre": "All",
+        "genre_l1": "Party & Casual",
+        "genre_l2": "Coloring & Drawing",
+        "untranslated_genre_l1": "party_and_casual",
+        "isAllGenre": true,
+        "isFavoritedByUser": false,
+        "favoritedCount": 1665,
+        "canonicalUrlPath": "/games/127385168123404/Copy-Lip-Art",
+        "isContentRestricted": false,
+        "isOfficiallyLicensed": false,
+        "isCommunityLicensed": false
+      },
+      "votes": {
+        "id": 10783163192,
+        "upVotes": 12,
+        "downVotes": 22
+      },
+      "history_retrieval": {
+        "at": "2026-12-17T07:51:13+00:00",
+        "error": null
+      }
+    },
+    "10773041272": {
+      "meta": {
+        "id": 10773041272,
+        "rootPlaceId": 75002740376179,
+        "name": "Make The Character 🧩",
+        "description": "🧩 Can you put the character back together faster than your opponent?\n\nEvery round you get a famous character cut into puzzle pieces — eyes, ears, mouths and all. Drag them into place, lock in, and beat the other player before the timer runs out! Lose a round and you lose a heart. Lose all 3 and you're OUT! 💥\n\n🏆 Win the match and take the cash prize rolled at the start — up to $100,000!\n🪑 Collect 50+ chairs — Common to Legendary — each one multiplies your cash\n🎁 Daily rewards, playtime gifts and daily quests\n🤖 Play a Bot in Speed Mode, or practice solo\n😈 Troll your opponent: blind them, reset their board, or steal a peek!\n🔥 Hard Mode for the real pros\n\n👍 Join the group for a FREE exclusive Upside Down Chair!\n🔔 Favorite for updates — new characters added all the time!",
+        "sourceName": null,
+        "sourceDescription": null,
+        "creator": {
+          "id": 318174564,
+          "name": "Bacondevs Games",
+          "type": "Group",
+          "isRNVAccount": false,
+          "hasVerifiedBadge": true
+        },
+        "price": null,
+        "allowedGearGenres": [
+          "All"
+        ],
+        "allowedGearCategories": [],
+        "isGenreEnforced": false,
+        "copyingAllowed": false,
+        "playing": 1228,
+        "visits": 13743016,
+        "maxPlayers": 16,
+        "created": "2026-10-26T00:46:41.395Z",
+        "updated": "2026-12-15T21:23:16.912Z",
+        "studioAccessToApisAllowed": false,
+        "createVipServersAllowed": false,
+        "universeAvatarType": "MorphToR15",
+        "genre": "All",
+        "genre_l1": "Party & Casual",
+        "genre_l2": "",
+        "untranslated_genre_l1": "party_and_casual",
+        "isAllGenre": true,
+        "isFavoritedByUser": false,
+        "favoritedCount": 27084,
+        "canonicalUrlPath": "/games/75002740376179/Make-The-Character",
+        "isContentRestricted": false,
+        "isOfficiallyLicensed": false,
+        "isCommunityLicensed": false
+      },
+      "votes": {
+        "id": 10773041272,
+        "upVotes": 2422,
+        "downVotes": 1506
+      },
+      "history_retrieval": {
+        "at": "2026-12-17T07:51:15+00:00",
+        "error": null
+      }
+    }
+  },
+  "errors": []
+}

@@ -1,0 +1,150 @@
+[00:00:00] This is Bob. Bob wants to make a Roblox
+[00:00:01] game that blows up and makes him rich.
+[00:00:03] But there's just one problem. He thinks
+[00:00:05] that making a good game is only for
+[00:00:07] developers who are geniuses stuck in
+[00:00:09] their basement and already have money to
+[00:00:10] make one. So, he creates a plan and it's
+[00:00:13] to copy whatever is trending, slap it
+[00:00:15] together and call it a day. Spoiler, it
+[00:00:17] does not work, but by the end of this
+[00:00:19] video, Bob is going to have a game
+[00:00:20] people actually play. You'll know
+[00:00:21] exactly how he did it. So, let's get
+[00:00:23] into it. So, Bob opens Roblox Studio and
+[00:00:26] he makes the first idea that pops into
+[00:00:27] his head. Something that he thinks is
+[00:00:29] cool that in a dream or whatever. It's a
+[00:00:31] game where you just walk around. No
+[00:00:33] goal, no reason to come back. He
+[00:00:34] publishes it, refreshes the page, and
+[00:00:37] zero players. Refreshes again, still
+[00:00:39] zero. Bob is confused because in his
+[00:00:41] head the idea was a banger. But this is
+[00:00:43] what he got wrong. He built a game based
+[00:00:45] on what he thought would be fun instead
+[00:00:47] of seeing what people actually want to
+[00:00:48] play. And that's the thing no one tells
+[00:00:50] beginners. The best games aren't just
+[00:00:52] something people created luckily. They
+[00:00:54] take an idea that's already proven to
+[00:00:56] work and they add a twist to it. And
+[00:00:58] that's what Bob didn't realize. You
+[00:00:59] don't have to guess what's working. You
+[00:01:01] can just look. If you check this
+[00:01:03] website, reblox.com, you can see a bunch
+[00:01:05] of games that are trending, that are,
+[00:01:07] you know, they have a score to see how
+[00:01:09] easy it is to be influenced by that type
+[00:01:11] of game. It will show you why the games
+[00:01:13] are trending and you can see what genres
+[00:01:15] are like growing and whatnot. So,
+[00:01:17] instead of guessing in the dark like Bob
+[00:01:18] did, with these types of websites, you
+[00:01:20] can find a proven idea with real demand
+[00:01:22] and you just add your twist to that.
+[00:01:24] It's the same skeleton that everyone
+[00:01:25] loves, you just add your little twist.
+[00:01:26] So, Bob does it the smart way. He finds
+[00:01:28] a proven type of game that's actually
+[00:01:30] growing. His own spin and this time he's
+[00:01:32] got something that has a chance of
+[00:01:35] getting him to where he wants to be. So,
+[00:01:36] Bob finishes his game. He's proud, he
+[00:01:38] tells his people, he publishes it, and
+[00:01:40] then nobody clicks.
+[00:01:42] And so Bob's about to rage quit until he
+[00:01:44] notices something. His game icon is
+[00:01:46] terrible. Like, it's ugly. It's made
+[00:01:48] with AI. It doesn't even show you what
+[00:01:50] the game is about. It doesn't even make
+[00:01:51] sense. Like, you don't even know what
+[00:01:52] you're looking at. And this is part of
+[00:01:54] the problem and beginners skip this all
+[00:01:56] the time. You can have a great game, but
+[00:01:58] if your icon and thumbnail don't want
+[00:01:59] people to click, you will never get
+[00:02:01] people to see your good game. And Bob
+[00:02:03] doesn't have to guess if his icon is any
+[00:02:05] good because on this website right here,
+[00:02:06] there's a feature icon analyzer, and you
+[00:02:09] can upload your game icon here, and it
+[00:02:11] will be scored based off a certain
+[00:02:13] criteria to see if it's even valid or
+[00:02:15] not to be put on your game. And it'll
+[00:02:17] tell you what to fix and what not. So,
+[00:02:19] with all the fixes, Bob made a clean
+[00:02:21] icon that actually shows what his game's
+[00:02:22] about, one that has a really good score
+[00:02:25] that proves that it's a working
+[00:02:27] thumbnail. And suddenly, people start to
+[00:02:29] click on his game. But it's not a lot
+[00:02:30] yet. But there's a new problem. People
+[00:02:32] click, but leave after 2 minutes. And
+[00:02:34] Bob is a little confused because he's
+[00:02:35] like, "Bro, people are joining, but
+[00:02:36] they're leaving literally immediately.
+[00:02:38] So, like, what's going on?" And that's
+[00:02:39] the big one because the thing that
+[00:02:40] actually makes a game a game is that
+[00:02:42] gameplay loop, the core loop, thing that
+[00:02:44] players do over and over that feels good
+[00:02:45] every time. So, he realized he had no
+[00:02:48] loop. Once you played, you saw
+[00:02:49] everything, there was no reason to come
+[00:02:50] back. So, he had to create a reason for
+[00:02:52] people to come back tomorrow. And here's
+[00:02:54] where Bob's impatience almost ruins it
+[00:02:56] again. He wants to add everything at
+[00:02:58] once, 100 features, months of work
+[00:03:00] before he can even release anything. But
+[00:03:02] bad idea. He does not need a
+[00:03:03] masterpiece. He needs the smallest
+[00:03:05] version that's actually fun, just the
+[00:03:07] core loop working. He watches real
+[00:03:09] players, sees what's working, and
+[00:03:10] improves from there. As long as he gets
+[00:03:12] it done, it doesn't matter if it's
+[00:03:13] perfect, okay? Don't be a perfectionist.
+[00:03:15] You're going to waste a lot of time
+[00:03:16] doing that. He's just testing, fixing,
+[00:03:18] and releasing, and repeat the process.
+[00:03:20] So, Bob does it, a proven idea that he
+[00:03:21] got from Reblocks when and then he made
+[00:03:23] the game and then he used the icon
+[00:03:25] analyzer to determine whether or not his
+[00:03:27] icon was even good enough to use on
+[00:03:28] Roblox, and he has a really good core
+[00:03:31] loop that keeps people playing. And
+[00:03:32] slowly but surely, the game grows.
+[00:03:34] People play, they tell their friends,
+[00:03:35] they come back the next day. It's And
+[00:03:37] it's because they're actually enjoying
+[00:03:38] it. You see, the thing is, Bob is not a
+[00:03:40] genius. He never was. He just stopped
+[00:03:42] guessing and started building the way
+[00:03:43] games actually get built. And the money
+[00:03:45] didn't come from a secret. It come from
+[00:03:46] making something that he got from
+[00:03:48] actually analyzing and slowing down. The
+[00:03:50] players came, and so did the Robux and
+[00:03:52] the money. Here's the Here's the thing.
+[00:03:53] At the beginning of this video, you were
+[00:03:55] Bob. You thought about making a real
+[00:03:56] game, but you stopped yourself because
+[00:03:58] you thought it was for other people, not
+[00:03:59] you. After watching the whole thing, you
+[00:04:01] saw that you can start from a proven
+[00:04:02] idea and make it yours. Make a good
+[00:04:04] icon, build a core loop that gets people
+[00:04:06] addicted, ship something small and fix
+[00:04:08] it slowly but surely. And that's it.
+[00:04:10] That's the whole secret, and it was
+[00:04:11] never really a secret. So, Final's
+[00:04:13] blowing up. The website is in the
+[00:04:14] description down below. It will help you
+[00:04:15] blow up on Roblox. Discord is in the
+[00:04:17] description as well if you want to join
+[00:04:18] the community. You'll be up You'll be
+[00:04:20] cooler than everyone else. Join us,
+[00:04:21] please.

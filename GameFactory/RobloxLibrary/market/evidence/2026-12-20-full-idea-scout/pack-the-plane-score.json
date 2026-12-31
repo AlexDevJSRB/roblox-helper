@@ -1,0 +1,58 @@
+{
+  "criteria": {
+    "demand": {
+      "score": 8,
+      "evidence": "Dear Passengers #2 wishlist, Real Plane Damage 36678 avg 19.12, Make Them Fit 2533 avg, две Load The Plane 1/0 playing.",
+      "anchored": true,
+      "market_fact": true
+    },
+    "gap": {
+      "score": 7,
+      "evidence": "Поисковые результаты и ограничения — полный отчёт, https://store.steampowered.com/app/4534960/",
+      "anchored": true,
+      "market_fact": true
+    },
+    "retention": {
+      "score": 8,
+      "evidence": "Гипотеза цикла: Баланс и форма авиагруза, первый рейс за 45–60 секунд, затем разные отсеки и совместный рекорд.; проверка 8/10 уложат первый предмет за 10 секунд, 7/10 завершат рейс, 5/10 добровольно начнут второй.",
+      "anchored": true,
+      "market_fact": false
+    },
+    "roblox_fit": {
+      "score": 9,
+      "evidence": "Продуктовый сценарий и мобильный тест: 8/10 уложат первый предмет за 10 секунд, 7/10 завершат рейс, 5/10 добровольно начнут второй.",
+      "anchored": true,
+      "market_fact": false
+    },
+    "virality": {
+      "score": 9,
+      "evidence": "Гипотеза: первый кадр показывает действие и результат; https://store.steampowered.com/app/4534960/",
+      "anchored": true,
+      "market_fact": false
+    },
+    "speed": {
+      "score": 7,
+      "evidence": "Оценка сроков: 2–3 д. / 10–12 рабочих дней, $150 (первый тест $40); объём определяется карточкой",
+      "anchored": true,
+      "market_fact": false
+    },
+    "monetization": {
+      "score": 5,
+      "evidence": "Оценка цены косметики и наблюдаемый продуктовый контекст: https://www.roblox.com/games/138528152638785",
+      "anchored": true,
+      "market_fact": false
+    },
+    "updates": {
+      "score": 8,
+      "evidence": "Гипотеза: новые предметы/задачи, частота в полном отчёте",
+      "anchored": true,
+      "market_fact": false
+    },
+    "timing": {
+      "score": 9,
+      "evidence": "Проверяемый рыночный момент: Dear Passengers #2 wishlist, Real Plane Damage 36678 avg 19.12, Make Them Fit 2533 avg, две Load The Plane 1/0 playing.",
+      "anchored": true,
+      "market_fact": false
+    }
+  }
+}

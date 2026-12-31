@@ -1,0 +1,683 @@
+{
+  "timestamp": "2026-12-22T07:46:55+00:00",
+  "selection": [],
+  "games": {
+    "10783202440": {
+      "meta": {
+        "id": 10783202440,
+        "rootPlaceId": 138528152638785,
+        "name": "Make Them Fit! ✂️",
+        "description": "Drag blocks onto the board to complete the puzzle 🧩\n\nSadly some blocks are just too big and need a little cutting ✂️\n\nTags: Block Puzzle, Puzzle",
+        "sourceName": null,
+        "sourceDescription": null,
+        "creator": {
+          "id": 1071189987,
+          "name": "KiziGames",
+          "type": "Group",
+          "isRNVAccount": false,
+          "hasVerifiedBadge": false
+        },
+        "price": null,
+        "allowedGearGenres": [
+          "All"
+        ],
+        "allowedGearCategories": [],
+        "isGenreEnforced": false,
+        "copyingAllowed": false,
+        "playing": 13188,
+        "visits": 4399894,
+        "maxPlayers": 50,
+        "created": "2026-12-09T21:54:17.815Z",
+        "updated": "2026-12-22T05:41:38.657Z",
+        "studioAccessToApisAllowed": false,
+        "createVipServersAllowed": false,
+        "universeAvatarType": "MorphToR15",
+        "genre": "All",
+        "genre_l1": "Puzzle",
+        "genre_l2": "",
+        "untranslated_genre_l1": "puzzle",
+        "isAllGenre": true,
+        "isFavoritedByUser": false,
+        "favoritedCount": 21305,
+        "canonicalUrlPath": "/games/138528152638785/Make-Them-Fit",
+        "isContentRestricted": false,
+        "isOfficiallyLicensed": false,
+        "isCommunityLicensed": false
+      },
+      "votes": {
+        "id": 10783202440,
+        "upVotes": 5915,
+        "downVotes": 3259
+      },
+      "history_retrieval": {
+        "at": "2026-12-22T07:46:58+00:00",
+        "error": "HTTP Error 401: Unauthorized"
+      }
+    },
+    "10787551808": {
+      "meta": {
+        "id": 10787551808,
+        "rootPlaceId": 110419815124197,
+        "name": "[✂️] Cut To Fit ",
+        "description": "Fit every block into the frame. Cut the ones that don't fit.\n\nThe little blocks have faces, and they really don't want to meet the scissors. Drag them into the wooden frame until no square is empty. When a block is too big, snip it to size. The blocks you don't need go in the blender when the level is done.\n\n• Endless levels, from small 4x4 frames to big 7x7 ones\n• Hints show your next move when you're stuck\n• Dark mode for late-night puzzling\n• Daily gifts and play-time gifts\n• Plays on phone, tablet, computer and console\n\nHow far can you get?",
+        "sourceName": null,
+        "sourceDescription": null,
+        "creator": {
+          "id": 988613879,
+          "name": "is that boin?",
+          "type": "Group",
+          "isRNVAccount": false,
+          "hasVerifiedBadge": false
+        },
+        "price": null,
+        "allowedGearGenres": [
+          "All"
+        ],
+        "allowedGearCategories": [],
+        "isGenreEnforced": false,
+        "copyingAllowed": false,
+        "playing": 10397,
+        "visits": 3013184,
+        "maxPlayers": 6,
+        "created": "2026-12-14T16:08:39.106Z",
+        "updated": "2026-12-22T00:32:54.705Z",
+        "studioAccessToApisAllowed": false,
+        "createVipServersAllowed": false,
+        "universeAvatarType": "MorphToR15",
+        "genre": "All",
+        "genre_l1": "Puzzle",
+        "genre_l2": "",
+        "untranslated_genre_l1": "puzzle",
+        "isAllGenre": true,
+        "isFavoritedByUser": false,
+        "favoritedCount": 36774,
+        "canonicalUrlPath": "/games/110419815124197/Cut-To-Fit",
+        "isContentRestricted": false,
+        "isOfficiallyLicensed": false,
+        "isCommunityLicensed": false
+      },
+      "votes": {
+        "id": 10787551808,
+        "upVotes": 2690,
+        "downVotes": 1438
+      },
+      "history_retrieval": {
+        "at": "2026-12-22T07:47:00+00:00",
+        "error": "HTTP Error 401: Unauthorized"
+      }
+    },
+    "10787667405": {
+      "meta": {
+        "id": 10787667405,
+        "rootPlaceId": 132335197074703,
+        "name": "Giftsplosion",
+        "description": "Give gifts. Get gifts. Open them all together.\n\nGiftsplosion is back! From December 17–31, Roblox HQ needs help sending out a mountain of end-of-year gifts. Pitch in by wrapping gifts for other players, and they’ll wrap gifts for you.\n\nHOW IT WORKS\n🎁 Once a day, pick up a mystery avatar item to wrap at Roblox HQ\n🎀 Decorate your gift with a unique choice of paper, ribbon and toppers\n📦 Send it off at the shipping chute and receive a gift from the gift stack every day\n🗺️ Explore the regions around HQ for wrapping materials and play featured games to earn special decor. Special decor you earn through partner games also grants bonus avatar items\n🗓️ Hang on to all of your gifts until the next Unwrapping Day\n\nUNWRAPPING DAYS\nEveryone opens all of their gifts together on Dec 21, Dec 26 and Dec 31. Every gift holds a free avatar item.\n\nCome back every day to give more gifts, get more gifts and grow your pile. See you at each Unwrapping Day!",
+        "sourceName": null,
+        "sourceDescription": null,
+        "creator": {
+          "id": 4111519,
+          "name": "Roblox Presents",
+          "type": "Group",
+          "isRNVAccount": false,
+          "hasVerifiedBadge": true
+        },
+        "price": null,
+        "allowedGearGenres": [
+          "All"
+        ],
+        "allowedGearCategories": [],
+        "isGenreEnforced": false,
+        "copyingAllowed": false,
+        "playing": 18149,
+        "visits": 44205775,
+        "maxPlayers": 30,
+        "created": "2026-12-14T21:07:46.163Z",
+        "updated": "2026-12-22T06:34:42.736Z",
+        "studioAccessToApisAllowed": false,
+        "createVipServersAllowed": false,
+        "universeAvatarType": "MorphToR15",
+        "genre": "All",
+        "genre_l1": "Entertainment",
+        "genre_l2": "Showcase & Hub",
+        "untranslated_genre_l1": "entertainment",
+        "isAllGenre": true,
+        "isFavoritedByUser": false,
+        "favoritedCount": 77506,
+        "canonicalUrlPath": "/games/132335197074703/Giftsplosion",
+        "isContentRestricted": false,
+        "isOfficiallyLicensed": false,
+        "isCommunityLicensed": false
+      },
+      "votes": {
+        "id": 10787667405,
+        "upVotes": 19886,
+        "downVotes": 7583
+      },
+      "history_retrieval": {
+        "at": "2026-12-22T07:47:02+00:00",
+        "error": "HTTP Error 401: Unauthorized"
+      }
+    },
+    "10781882949": {
+      "meta": {
+        "id": 10781882949,
+        "rootPlaceId": 127962920034579,
+        "name": "THE BLEAK",
+        "description": "☣️ Welcome to the SCP-facility\n\nSurvivors: Shut the gates, keep it contained and don't get caught!\nThe Bleak: Kill them all, leave no one standing. Do whatever it takes.\n\n💻 | All Devices\n👥 | 2-10 players\n🌐 | 18 Languages\n\nInspired by SCP-096, aka The Shy Guy.",
+        "sourceName": null,
+        "sourceDescription": null,
+        "creator": {
+          "id": 190525292,
+          "name": "Sime Interactive",
+          "type": "Group",
+          "isRNVAccount": false,
+          "hasVerifiedBadge": false
+        },
+        "price": null,
+        "allowedGearGenres": [
+          "All"
+        ],
+        "allowedGearCategories": [],
+        "isGenreEnforced": false,
+        "copyingAllowed": false,
+        "playing": 21930,
+        "visits": 4843219,
+        "maxPlayers": 10,
+        "created": "2026-12-06T17:44:58.205Z",
+        "updated": "2026-12-22T01:51:02.358Z",
+        "studioAccessToApisAllowed": false,
+        "createVipServersAllowed": false,
+        "universeAvatarType": "MorphToR15",
+        "genre": "All",
+        "genre_l1": "Survival",
+        "genre_l2": "1 vs All",
+        "untranslated_genre_l1": "survival",
+        "isAllGenre": true,
+        "isFavoritedByUser": false,
+        "favoritedCount": 54801,
+        "canonicalUrlPath": "/games/127962920034579/THE-BLEAK",
+        "isContentRestricted": false,
+        "isOfficiallyLicensed": false,
+        "isCommunityLicensed": false
+      },
+      "votes": {
+        "id": 10781882949,
+        "upVotes": 15070,
+        "downVotes": 1230
+      },
+      "history_retrieval": {
+        "at": "2026-12-22T07:47:04+00:00",
+        "error": "HTTP Error 401: Unauthorized"
+      }
+    },
+    "10780276483": {
+      "meta": {
+        "id": 10780276483,
+        "rootPlaceId": 94916318916766,
+        "name": "Mouse Hide & Seek",
+        "description": "🐭 Hide as a mouse or hunt as the cat in Mouse Hide & Seek!\n\n🐭 PLAY AS A MOUSE\nFind a clever hiding spot and stay out of sight. If the cat spots you, make a run for it!\n\n🐱 PLAY AS THE CAT\nThink like a mouse, search every corner, and catch every last one!\n\n⭐ Enjoyed the chase? Leave a like and add the game to your favorites!",
+        "sourceName": null,
+        "sourceDescription": null,
+        "creator": {
+          "id": 602214825,
+          "name": "KGGames x Cat & Mouse",
+          "type": "Group",
+          "isRNVAccount": false,
+          "hasVerifiedBadge": false
+        },
+        "price": null,
+        "allowedGearGenres": [
+          "All"
+        ],
+        "allowedGearCategories": [],
+        "isGenreEnforced": false,
+        "copyingAllowed": false,
+        "playing": 19494,
+        "visits": 7170136,
+        "maxPlayers": 12,
+        "created": "2026-12-01T21:39:29.484Z",
+        "updated": "2026-12-21T23:51:30.89Z",
+        "studioAccessToApisAllowed": false,
+        "createVipServersAllowed": false,
+        "universeAvatarType": "MorphToR15",
+        "genre": "All",
+        "genre_l1": "Party & Casual",
+        "genre_l2": "Childhood Game",
+        "untranslated_genre_l1": "party_and_casual",
+        "isAllGenre": true,
+        "isFavoritedByUser": false,
+        "favoritedCount": 629813,
+        "canonicalUrlPath": "/games/94916318916766/Mouse-Hide-Seek",
+        "isContentRestricted": false,
+        "isOfficiallyLicensed": false,
+        "isCommunityLicensed": false
+      },
+      "votes": {
+        "id": 10780276483,
+        "upVotes": 2337,
+        "downVotes": 496
+      },
+      "history_retrieval": {
+        "at": "2026-12-22T07:47:06+00:00",
+        "error": "HTTP Error 401: Unauthorized"
+      }
+    },
+    "10782324981": {
+      "meta": {
+        "id": 10782324981,
+        "rootPlaceId": 115997190865666,
+        "name": "Become The Boss!",
+        "description": "Start as an ordinary intern and climb your way to the top of the career ladder!\n\n🧹 Complete office tasks!\n📋 Handle your daily duties!\n📈 Get promoted every day!\n💼 Unlock new positions!\n👑 Go from an intern to the ultimate boss!\n\nCan you become the boss of the office? 🔥",
+        "sourceName": null,
+        "sourceDescription": null,
+        "creator": {
+          "id": 869288877,
+          "name": "Become The Boss !",
+          "type": "Group",
+          "isRNVAccount": false,
+          "hasVerifiedBadge": false
+        },
+        "price": null,
+        "allowedGearGenres": [
+          "All"
+        ],
+        "allowedGearCategories": [],
+        "isGenreEnforced": false,
+        "copyingAllowed": false,
+        "playing": 13332,
+        "visits": 3676944,
+        "maxPlayers": 30,
+        "created": "2026-12-08T10:44:17.15Z",
+        "updated": "2026-12-18T11:13:11.824Z",
+        "studioAccessToApisAllowed": false,
+        "createVipServersAllowed": false,
+        "universeAvatarType": "MorphToR15",
+        "genre": "All",
+        "genre_l1": "Simulation",
+        "genre_l2": "",
+        "untranslated_genre_l1": "simulation",
+        "isAllGenre": true,
+        "isFavoritedByUser": false,
+        "favoritedCount": 23798,
+        "canonicalUrlPath": "/games/115997190865666/Become-The-Boss",
+        "isContentRestricted": false,
+        "isOfficiallyLicensed": false,
+        "isCommunityLicensed": false
+      },
+      "votes": {
+        "id": 10782324981,
+        "upVotes": 2453,
+        "downVotes": 600
+      },
+      "history_retrieval": {
+        "at": "2026-12-22T07:47:07+00:00",
+        "error": "HTTP Error 401: Unauthorized"
+      }
+    },
+    "10789991794": {
+      "meta": {
+        "id": 10789991794,
+        "rootPlaceId": 71589465531690,
+        "name": "Santa Doesn't Knock [HORROR]",
+        "description": "🎄 Christmas Eve, 1997.\n\nYou've been hired to babysit a little boy while his parents are away for the evening.\n\nBake Christmas cookies, tuck him into bed, and make sure he's asleep before Santa arrives.\n\nEverything is going perfectly until you hear a knock at the front door.\n\nSanta's here.\n\n🎧 Headphones recommended\n👥 1–3 Players\n📱 PC, Mobile & Console\n\n⚠️ Contains intense jumpscares, flashing lights and disturbing imagery.",
+        "sourceName": null,
+        "sourceDescription": null,
+        "creator": {
+          "id": 851937710,
+          "name": "VENEBRIS",
+          "type": "Group",
+          "isRNVAccount": false,
+          "hasVerifiedBadge": true
+        },
+        "price": null,
+        "allowedGearGenres": [
+          "All"
+        ],
+        "allowedGearCategories": [],
+        "isGenreEnforced": false,
+        "copyingAllowed": false,
+        "playing": 8602,
+        "visits": 4934524,
+        "maxPlayers": 15,
+        "created": "2026-12-18T19:01:16.843Z",
+        "updated": "2026-12-21T22:31:20.441Z",
+        "studioAccessToApisAllowed": false,
+        "createVipServersAllowed": false,
+        "universeAvatarType": "MorphToR15",
+        "genre": "All",
+        "genre_l1": "Survival",
+        "genre_l2": "",
+        "untranslated_genre_l1": "survival",
+        "isAllGenre": true,
+        "isFavoritedByUser": false,
+        "favoritedCount": 23343,
+        "canonicalUrlPath": "/games/71589465531690/Santa-Doesnt-Knock",
+        "isContentRestricted": false,
+        "isOfficiallyLicensed": false,
+        "isCommunityLicensed": false
+      },
+      "votes": {
+        "id": 10789991794,
+        "upVotes": 4166,
+        "downVotes": 617
+      },
+      "history_retrieval": {
+        "at": "2026-12-22T07:47:09+00:00",
+        "error": "HTTP Error 401: Unauthorized"
+      }
+    },
+    "10780237328": {
+      "meta": {
+        "id": 10780237328,
+        "rootPlaceId": 97517793711454,
+        "name": "[RELEASE] Reverse Tower Defense",
+        "description": "You've defended the base a thousand times. Now it's your turn to destroy it.\n\nIn Reverse TD, the towers are the enemy. Build your squad, send your units down the path and take down the Main Base before your energy runs out.\n\n⚔️ Collect and upgrade lots of unique units\n🗺️ Conquer maps with rising difficulty\n🌳 Unlock powerful upgrades in the Skill Tree\n🏆 Earn titles and climb the leaderboards\n🤝 Team up with friends and invade together\n🔍 Discover secrets hidden around the lobby\n\n💰 Join the ・Void Squad・ group for +20% Gold from completion rewards!\n\nThe towers have had it easy for too long. 💀",
+        "sourceName": null,
+        "sourceDescription": null,
+        "creator": {
+          "id": 14061029,
+          "name": "・Void Squad・",
+          "type": "Group",
+          "isRNVAccount": false,
+          "hasVerifiedBadge": false
+        },
+        "price": null,
+        "allowedGearGenres": [
+          "All"
+        ],
+        "allowedGearCategories": [],
+        "isGenreEnforced": false,
+        "copyingAllowed": false,
+        "playing": 32004,
+        "visits": 19859223,
+        "maxPlayers": 30,
+        "created": "2026-12-01T17:50:04.892Z",
+        "updated": "2026-12-21T23:01:11.823Z",
+        "studioAccessToApisAllowed": false,
+        "createVipServersAllowed": false,
+        "universeAvatarType": "MorphToR15",
+        "genre": "All",
+        "genre_l1": "Strategy",
+        "genre_l2": "",
+        "untranslated_genre_l1": "strategy",
+        "isAllGenre": true,
+        "isFavoritedByUser": false,
+        "favoritedCount": 56298,
+        "canonicalUrlPath": "/games/97517793711454/Reverse-Tower-Defense",
+        "isContentRestricted": false,
+        "isOfficiallyLicensed": false,
+        "isCommunityLicensed": false
+      },
+      "votes": {
+        "id": 10780237328,
+        "upVotes": 20077,
+        "downVotes": 1693
+      },
+      "history_retrieval": {
+        "at": "2026-12-22T07:47:11+00:00",
+        "error": "HTTP Error 401: Unauthorized"
+      }
+    },
+    "10780320827": {
+      "meta": {
+        "id": 10780320827,
+        "rootPlaceId": 92528719214375,
+        "name": "Ragdoll Prison (MULTIPLAYER)",
+        "description": "Ragdoll Prison is a physics-driven prison sandbox. Play the story solo, or open ONLINE after the tutorial to share the island and the city with other players.\n\nEvery punch lands on a wobbly ragdoll that reacts to where it was hit: inmates stagger, see stars, limp to the infirmary and remember who started it.\n\nLife on Irongate Island: roll call, meals, yard, work shifts and lights-out. Join a gang, learn a fighting style, deal contraband or start a riot. Guards, SWAT and even the army come for you.\n\nServe your sentence or go over the wall, and Bayport is yours: take a job, buy a house and cars, hit the bank, the museum or an armored truck, and stay one step ahead of the police. One conviction sends you back.\n\n- Ragdoll fights, knockouts and fighting styles\n- Prison life, gangs, court, solitary and riots\n- Bayport city: jobs, homes, cars and heists\n- Story mode and Online multiplayer\n- PC, mobile and console controls",
+        "sourceName": null,
+        "sourceDescription": null,
+        "creator": {
+          "id": 502476408,
+          "name": "Ragdoll Prison Game",
+          "type": "Group",
+          "isRNVAccount": false,
+          "hasVerifiedBadge": false
+        },
+        "price": null,
+        "allowedGearGenres": [
+          "All"
+        ],
+        "allowedGearCategories": [],
+        "isGenreEnforced": false,
+        "copyingAllowed": false,
+        "playing": 28600,
+        "visits": 23559221,
+        "maxPlayers": 1,
+        "created": "2026-12-02T00:26:05.406Z",
+        "updated": "2026-12-22T07:42:28.715Z",
+        "studioAccessToApisAllowed": false,
+        "createVipServersAllowed": false,
+        "universeAvatarType": "MorphToR15",
+        "genre": "All",
+        "genre_l1": "Simulation",
+        "genre_l2": "Physics Sim",
+        "untranslated_genre_l1": "simulation",
+        "isAllGenre": true,
+        "isFavoritedByUser": false,
+        "favoritedCount": 79826,
+        "canonicalUrlPath": "/games/92528719214375/Ragdoll-Prison",
+        "isContentRestricted": false,
+        "isOfficiallyLicensed": false,
+        "isCommunityLicensed": false
+      },
+      "votes": {
+        "id": 10780320827,
+        "upVotes": 19209,
+        "downVotes": 11573
+      },
+      "history_retrieval": {
+        "at": "2026-12-22T07:47:13+00:00",
+        "error": "HTTP Error 401: Unauthorized"
+      }
+    },
+    "10781159079": {
+      "meta": {
+        "id": 10781159079,
+        "rootPlaceId": 100439867534934,
+        "name": "Siren: INVASION",
+        "description": "SIREN: INVASION\n\nThree nights ago, something fell from the sky over the hills outside Ashford County.\n\nIt is taller than the buildings, it imitates what it hears, and it is listening for you. Survival depends on staying out of its sight.\n\nChoose your role:\n\nSurvivor: No weapons. Hide and move carefully.\n\nMilitary: Rifles, armoured vehicles and air support. Kill it.\n\nSiren: Take control of the thing everyone is running from.\n\nFeatures:\nEarn weapons from supply crates\nDeploy in the Humvee, JLTV, Hawkei and Terradyne Gurkha\nAdvance through ranks in every class\nIncreased XP during the night\nTrigger tornadoes, missile strikes and earthquakes\nDaily rewards and missions\nDeploy alongside your squad\n\nSiren: INVASION is not connected to, or endorsed by, the creators of any other game, story or character.",
+        "sourceName": null,
+        "sourceDescription": null,
+        "creator": {
+          "id": 126535656,
+          "name": "Dark x Clofe",
+          "type": "Group",
+          "isRNVAccount": false,
+          "hasVerifiedBadge": false
+        },
+        "price": null,
+        "allowedGearGenres": [
+          "All"
+        ],
+        "allowedGearCategories": [],
+        "isGenreEnforced": false,
+        "copyingAllowed": false,
+        "playing": 24451,
+        "visits": 16684020,
+        "maxPlayers": 80,
+        "created": "2026-12-04T21:02:06.462Z",
+        "updated": "2026-12-22T00:10:45.689Z",
+        "studioAccessToApisAllowed": false,
+        "createVipServersAllowed": false,
+        "universeAvatarType": "MorphToR15",
+        "genre": "All",
+        "genre_l1": "Action",
+        "genre_l2": "Open World Action",
+        "untranslated_genre_l1": "action",
+        "isAllGenre": true,
+        "isFavoritedByUser": false,
+        "favoritedCount": 833585,
+        "canonicalUrlPath": "/games/100439867534934/Siren-INVASION",
+        "isContentRestricted": false,
+        "isOfficiallyLicensed": false,
+        "isCommunityLicensed": false
+      },
+      "votes": {
+        "id": 10781159079,
+        "upVotes": 12842,
+        "downVotes": 2501
+      },
+      "history_retrieval": {
+        "at": "2026-12-22T07:47:16+00:00",
+        "error": "HTTP Error 401: Unauthorized"
+      }
+    },
+    "10778937218": {
+      "meta": {
+        "id": 10778937218,
+        "rootPlaceId": 117141287453995,
+        "name": "Crash Down a Hill ⛰️",
+        "description": "Welcome to Crash Down a Hill!\n\nDrive down massive hills, break your bones, and watch your car get destroyed with realistic crash physics! The more destruction you cause, the more cash you earn.\n\n💥 Crash your car into pieces!\n🦴 Break bones with ragdoll physics!\n💵 Earn cash from every crash!\n🔧 Upgrade your stats for even crazier crashes!\n🏎️ Unlock new and cooler cars!\n🌎 Discover new worlds and massive hills!\n\n👍 Like and favorite the game for more updates!\n🎮 PC, Mobile, Tablet, Xbox, and PlayStation",
+        "sourceName": null,
+        "sourceDescription": null,
+        "creator": {
+          "id": 805342480,
+          "name": "ur so cool bro ur so cool xd",
+          "type": "Group",
+          "isRNVAccount": false,
+          "hasVerifiedBadge": false
+        },
+        "price": null,
+        "allowedGearGenres": [
+          "All"
+        ],
+        "allowedGearCategories": [],
+        "isGenreEnforced": false,
+        "copyingAllowed": false,
+        "playing": 15966,
+        "visits": 8334670,
+        "maxPlayers": 6,
+        "created": "2026-11-25T02:00:07.453Z",
+        "updated": "2026-12-22T07:36:48.836Z",
+        "studioAccessToApisAllowed": false,
+        "createVipServersAllowed": false,
+        "universeAvatarType": "MorphToR15",
+        "genre": "All",
+        "genre_l1": "Simulation",
+        "genre_l2": "Vehicle Sim",
+        "untranslated_genre_l1": "simulation",
+        "isAllGenre": true,
+        "isFavoritedByUser": false,
+        "favoritedCount": 21693,
+        "canonicalUrlPath": "/games/117141287453995/Crash-Down-a-Hill",
+        "isContentRestricted": false,
+        "isOfficiallyLicensed": false,
+        "isCommunityLicensed": false
+      },
+      "votes": {
+        "id": 10778937218,
+        "upVotes": 3271,
+        "downVotes": 1066
+      },
+      "history_retrieval": {
+        "at": "2026-12-22T07:47:18+00:00",
+        "error": "HTTP Error 401: Unauthorized"
+      }
+    },
+    "10777878094": {
+      "meta": {
+        "id": 10777878094,
+        "rootPlaceId": 98809730960814,
+        "name": "[UPD] Bed Battles 🛏️",
+        "description": "🛏️ **PROTECT YOUR BED. DESTROY THEIRS. BE THE LAST TEAM STANDING!** ⚔️\n\nWelcome to BED BATTLES! 🔥 Build, fight, and battle your way to victory in this action-packed Bed Wars PvP game!\n\n⚔️ **HOW TO PLAY:**\n- 🎮 Press play and join a game!\n- 🛏️ Protect your bed to keep respawning!\n- 🧱 Build bridges and rush enemy bases!\n- 💎 Collect resources and upgrade your gear!\n- 💥 Destroy enemy beds to stop them from respawning!\n- 🏆 Eliminate every enemy team to WIN!\n\n🔥 Team up with friends, defend your base, and dominate the battlefield!\n\n🖥️ PC CONTROLS:\n[Shift]: Sneak / Crouch\n[E]: Open Inventory\n[Q]: Drop Item\n[1-9]: Select Hotbar Slot or Scrollwheel\n[Left Click]: Attack / Break Blocks\n[Right Click]: Place Blocks / Use Items / Talk to NPC\n",
+        "sourceName": null,
+        "sourceDescription": null,
+        "creator": {
+          "id": 1086896680,
+          "name": "BloxPixel Games",
+          "type": "Group",
+          "isRNVAccount": false,
+          "hasVerifiedBadge": false
+        },
+        "price": null,
+        "allowedGearGenres": [
+          "All"
+        ],
+        "allowedGearCategories": [],
+        "isGenreEnforced": false,
+        "copyingAllowed": false,
+        "playing": 11896,
+        "visits": 18776901,
+        "maxPlayers": 24,
+        "created": "2026-11-19T17:44:47.156Z",
+        "updated": "2026-12-21T18:45:00.851Z",
+        "studioAccessToApisAllowed": false,
+        "createVipServersAllowed": false,
+        "universeAvatarType": "MorphToR15",
+        "genre": "All",
+        "genre_l1": "Action",
+        "genre_l2": "Battlegrounds & Fighting",
+        "untranslated_genre_l1": "action",
+        "isAllGenre": true,
+        "isFavoritedByUser": false,
+        "favoritedCount": 454357,
+        "canonicalUrlPath": "/games/98809730960814/Bed-Battles",
+        "isContentRestricted": false,
+        "isOfficiallyLicensed": false,
+        "isCommunityLicensed": false
+      },
+      "votes": {
+        "id": 10777878094,
+        "upVotes": 17347,
+        "downVotes": 2398
+      },
+      "history_retrieval": {
+        "at": "2026-12-22T07:47:19+00:00",
+        "error": "HTTP Error 401: Unauthorized"
+      }
+    },
+    "10781957975": {
+      "meta": {
+        "id": 10781957975,
+        "rootPlaceId": 132831063119847,
+        "name": "[REPORT CARDS] Be a teacher!",
+        "description": "🍎 Run your own classroom and work your way up to Principal! 🏫\n\n📋 Call the register and mark who's in\n✏️ Teach lessons and pick the right hands-up answers\n📝 Hand out tests, catch cheaters and set homework\n💯 Mark papers at the end of the day and get paid\n🏃 Stop students sneaking out of detention!\n🔔 Lead your class outside when the fire alarm goes off\n\n⭐ RANK UP TO UNLOCK MORE\n🪑 Teacher: make a seating plan and shout students back to their seats\n💼 Head of Department: your own office, covers and parent meetings\n📻 Vice Principal & Principal: run the whole school with radio calls, gate duty and assemblies\n\n🛍️ Spend your pay in the Staff Shop on outfits, posters, plants, an axolotl tank and more!\n\nEvery player gets their own class, so nobody gets in your way. 👩‍🏫👨‍🏫\n\n👍 Like and ⭐ favourite for updates!",
+        "sourceName": null,
+        "sourceDescription": null,
+        "creator": {
+          "id": 32969456,
+          "name": "Vast Studios!",
+          "type": "Group",
+          "isRNVAccount": false,
+          "hasVerifiedBadge": false
+        },
+        "price": null,
+        "allowedGearGenres": [
+          "All"
+        ],
+        "allowedGearCategories": [],
+        "isGenreEnforced": false,
+        "copyingAllowed": false,
+        "playing": 17579,
+        "visits": 26372035,
+        "maxPlayers": 6,
+        "created": "2026-12-06T21:57:03.833Z",
+        "updated": "2026-12-22T07:21:58.314Z",
+        "studioAccessToApisAllowed": false,
+        "createVipServersAllowed": false,
+        "universeAvatarType": "MorphToR15",
+        "genre": "All",
+        "genre_l1": "Simulation",
+        "genre_l2": "Incremental Simulator",
+        "untranslated_genre_l1": "simulation",
+        "isAllGenre": true,
+        "isFavoritedByUser": false,
+        "favoritedCount": 71779,
+        "canonicalUrlPath": "/games/132831063119847/Be-a-teacher",
+        "isContentRestricted": false,
+        "isOfficiallyLicensed": false,
+        "isCommunityLicensed": false
+      },
+      "votes": {
+        "id": 10781957975,
+        "upVotes": 9838,
+        "downVotes": 1816
+      },
+      "history_retrieval": {
+        "at": "2026-12-22T07:47:21+00:00",
+        "error": "HTTP Error 401: Unauthorized"
+      }
+    }
+  },
+  "errors": []
+}

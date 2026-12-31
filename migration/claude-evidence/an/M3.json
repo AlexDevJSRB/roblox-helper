@@ -1,0 +1,733 @@
+{
+ "date": "2026-12-07",
+ "keywords": {
+  "raft": {
+   "roblox": {
+    "found": 0,
+    "strong": 0,
+    "young_strong": 0,
+    "verdict": "нет данных",
+    "direct": [],
+    "other": [],
+    "top": []
+   },
+   "steam": {
+    "found": 312,
+    "strong": 1,
+    "strong_recent": 0,
+    "upcoming": 9,
+    "verdict": "пусто (+старые хиты)",
+    "top": [
+     {
+      "name": "Raft",
+      "reviews": 130993,
+      "positive": 93,
+      "release": "Jun 20, 2022",
+      "released": true,
+      "recent": false,
+      "url": "https://store.steampowered.com/app/648800/"
+     },
+     {
+      "name": "Super Raft Boat Classic",
+      "reviews": 937,
+      "positive": 93,
+      "release": "Feb 21, 2021",
+      "released": true,
+      "recent": false,
+      "url": "https://store.steampowered.com/app/1541250/"
+     },
+     {
+      "name": "Super Raft Boat Together",
+      "reviews": 212,
+      "positive": 82,
+      "release": "Jul 25, 2023",
+      "released": true,
+      "recent": false,
+      "url": "https://store.steampowered.com/app/1955340/"
+     },
+     {
+      "name": "Trash Sailors: Co-Op Trash Raft Simulator",
+      "reviews": 187,
+      "positive": 67,
+      "release": "Dec 16, 2021",
+      "released": true,
+      "recent": false,
+      "url": "https://store.steampowered.com/app/1132030/"
+     },
+     {
+      "name": "Super Raft Boat VR",
+      "reviews": 177,
+      "positive": 98,
+      "release": "Aug 3, 2021",
+      "released": true,
+      "recent": false,
+      "url": "https://store.steampowered.com/app/1595490/"
+     },
+     {
+      "name": "Island Raft Survival 2021: Ocean Escape",
+      "reviews": 43,
+      "positive": 37,
+      "release": "Feb 12, 2021",
+      "released": true,
+      "recent": false,
+      "url": "https://store.steampowered.com/app/1458460/"
+     },
+     {
+      "name": "Stupid Raft Battle Simulator",
+      "reviews": 37,
+      "positive": 56,
+      "release": "Feb 23, 2017",
+      "released": true,
+      "recent": false,
+      "url": "https://store.steampowered.com/app/598240/"
+     },
+     {
+      "name": "Sponge Break",
+      "reviews": 31,
+      "positive": 48,
+      "release": "Jul 30, 2026",
+      "released": true,
+      "recent": true,
+      "url": "https://store.steampowered.com/app/2657560/"
+     }
+    ]
+   },
+   "crazygames": {
+    "found": 59,
+    "matching": 4,
+    "strong": 1,
+    "verdict": "лидер",
+    "top": [
+     {
+      "name": "Raft Life",
+      "rating": 9.4,
+      "votes": 96990,
+      "mobile": true,
+      "url": "https://www.crazygames.com/game/raft-life",
+      "match": true
+     },
+     {
+      "name": "Zombie Raft",
+      "rating": 9.2,
+      "votes": 38891,
+      "mobile": true,
+      "url": "https://www.crazygames.com/game/zombie-raft",
+      "match": true
+     },
+     {
+      "name": "Raftcraft",
+      "rating": 9.2,
+      "votes": 5599,
+      "mobile": false,
+      "url": "https://www.crazygames.com/game/raftcraft",
+      "match": true
+     },
+     {
+      "name": "Sky Raft Survival",
+      "rating": 9,
+      "votes": 795,
+      "mobile": false,
+      "url": "https://www.crazygames.com/game/sky-raft-survival",
+      "match": true
+     },
+     {
+      "name": "Infection Town of Zombies",
+      "rating": 8.8,
+      "votes": 20219,
+      "mobile": true,
+      "url": "https://www.crazygames.com/game/raft-of-the-dead---zombie-survival",
+      "match": false
+     },
+     {
+      "name": "Rift War: Merge & Evolve Weapons",
+      "rating": 8.6,
+      "votes": 3633,
+      "mobile": true,
+      "url": "https://www.crazygames.com/game/rift-war-merge-evolve-weapons",
+      "match": false
+     },
+     {
+      "name": "Rift Expedition",
+      "rating": 9.3,
+      "votes": 513,
+      "mobile": true,
+      "url": "https://www.crazygames.com/game/rift-expedition",
+      "match": false
+     },
+     {
+      "name": "Rift Trooper",
+      "rating": 9.1,
+      "votes": 241,
+      "mobile": false,
+      "url": "https://www.crazygames.com/game/rift-trooper",
+      "match": false
+     }
+    ]
+   },
+   "playgama": {
+    "found": 17,
+    "verdict": "забито",
+    "top": [
+     {
+      "name": "shooting-master-craft-the-gun",
+      "url": "https://playgama.com/game/shooting-master-craft-the-gun"
+     },
+     {
+      "name": "noob-in-mine--sandbox-craft",
+      "url": "https://playgama.com/game/noob-in-mine--sandbox-craft"
+     },
+     {
+      "name": "sprunki-craft--sandbox-3d",
+      "url": "https://playgama.com/game/sprunki-craft--sandbox-3d"
+     },
+     {
+      "name": "cubeburg-survival-and-craft",
+      "url": "https://playgama.com/game/cubeburg-survival-and-craft"
+     },
+     {
+      "name": "craft-mobs-create-a-monster-and-fight",
+      "url": "https://playgama.com/game/craft-mobs-create-a-monster-and-fight"
+     },
+     {
+      "name": "craft-and-battle",
+      "url": "https://playgama.com/game/craft-and-battle"
+     },
+     {
+      "name": "raft-territory-clash",
+      "url": "https://playgama.com/game/raft-territory-clash"
+     },
+     {
+      "name": "raft-rescue",
+      "url": "https://playgama.com/game/raft-rescue"
+     }
+    ]
+   }
+  },
+  "river survival": {
+   "roblox": {
+    "found": 40,
+    "strong": 0,
+    "young_strong": 0,
+    "verdict": "пусто",
+    "direct": [],
+    "other": [
+     {
+      "name": "100 Miles Down the River",
+      "universe": 10770526777,
+      "place": 95105291546154,
+      "playing": 34197,
+      "votes": 128703,
+      "like": 95,
+      "age_d": 56,
+      "visits": 64017158,
+      "url": "https://www.roblox.com/games/95105291546154",
+      "fake": false
+     },
+     {
+      "name": "Stay the Night",
+      "universe": 10771533429,
+      "place": 93349291960708,
+      "playing": 21201,
+      "votes": 72859,
+      "like": 96,
+      "age_d": 51,
+      "visits": 31857893,
+      "url": "https://www.roblox.com/games/93349291960708",
+      "fake": false
+     },
+     {
+      "name": "[📝] Cheat During The Test",
+      "universe": 10773311103,
+      "place": 105124493334322,
+      "playing": 16291,
+      "votes": 11681,
+      "like": 82,
+      "age_d": 41,
+      "visits": 16313454,
+      "url": "https://www.roblox.com/games/105124493334322",
+      "fake": false
+     },
+     {
+      "name": "🌎 In This World",
+      "universe": 10774725421,
+      "place": 98272441761103,
+      "playing": 13935,
+      "votes": 100913,
+      "like": 86,
+      "age_d": 33,
+      "visits": 30404522,
+      "url": "https://www.roblox.com/games/98272441761103",
+      "fake": false
+     },
+     {
+      "name": "[CHAPTER 2] Jupiter Incident: 2011",
+      "universe": 10778750266,
+      "place": 71816964379167,
+      "playing": 11932,
+      "votes": 13664,
+      "like": 85,
+      "age_d": 14,
+      "visits": 11241728,
+      "url": "https://www.roblox.com/games/71816964379167",
+      "fake": false
+     },
+     {
+      "name": "Animal Hospital (Anomaly) 🧪",
+      "universe": 10148749921,
+      "place": 78515283254292,
+      "playing": 11557,
+      "votes": 1472336,
+      "like": 93,
+      "age_d": 211,
+      "visits": 2562221284,
+      "url": "https://www.roblox.com/games/78515283254292",
+      "fake": false
+     },
+     {
+      "name": "100 Days at Sea ",
+      "universe": 9167377564,
+      "place": 70411440483149,
+      "playing": 9715,
+      "votes": 745265,
+      "like": 97,
+      "age_d": 388,
+      "visits": 473216885,
+      "url": "https://www.roblox.com/games/70411440483149",
+      "fake": false
+     },
+     {
+      "name": "🎄 Survive Your Ideas",
+      "universe": 10769671316,
+      "place": 77900175935766,
+      "playing": 9679,
+      "votes": 146616,
+      "like": 88,
+      "age_d": 62,
+      "visits": 219426975,
+      "url": "https://www.roblox.com/games/77900175935766",
+      "fake": false
+     },
+     {
+      "name": "Fake Sick!",
+      "universe": 10773741519,
+      "place": 116365602177114,
+      "playing": 7885,
+      "votes": 14547,
+      "like": 89,
+      "age_d": 38,
+      "visits": 31135065,
+      "url": "https://www.roblox.com/games/116365602177114",
+      "fake": false
+     },
+     {
+      "name": "Escape Running Head",
+      "universe": 2274830359,
+      "place": 6205205961,
+      "playing": 5213,
+      "votes": 424182,
+      "like": 75,
+      "age_d": 2160,
+      "visits": 3091527033,
+      "url": "https://www.roblox.com/games/6205205961",
+      "fake": false
+     }
+    ],
+    "top": []
+   },
+   "steam": {
+    "found": 658,
+    "strong": 6,
+    "strong_recent": 3,
+    "upcoming": 11,
+    "verdict": "забито (+старые хиты)",
+    "top": [
+     {
+      "name": "Far Cry 3",
+      "reviews": 44430,
+      "positive": 83,
+      "release": "Dec 4, 2012",
+      "released": true,
+      "recent": false,
+      "url": "https://store.steampowered.com/app/220240/"
+     },
+     {
+      "name": "Conan Exiles Enhanced",
+      "reviews": 40121,
+      "positive": 79,
+      "release": "May 8, 2018",
+      "released": true,
+      "recent": false,
+      "url": "https://store.steampowered.com/app/440900/"
+     },
+     {
+      "name": "Grimshire",
+      "reviews": 2897,
+      "positive": 97,
+      "release": "Jul 22, 2025",
+      "released": true,
+      "recent": true,
+      "url": "https://store.steampowered.com/app/2238470/"
+     },
+     {
+      "name": "Gallipoli",
+      "reviews": 2410,
+      "positive": 79,
+      "release": "Aug 20, 2026",
+      "released": true,
+      "recent": true,
+      "url": "https://store.steampowered.com/app/3065940/"
+     },
+     {
+      "name": "Plan B: Terraform",
+      "reviews": 2005,
+      "positive": 91,
+      "release": "Aug 29, 2025",
+      "released": true,
+      "recent": true,
+      "url": "https://store.steampowered.com/app/1894430/"
+     },
+     {
+      "name": "Shelter",
+      "reviews": 1539,
+      "positive": 85,
+      "release": "Aug 28, 2013",
+      "released": true,
+      "recent": false,
+      "url": "https://store.steampowered.com/app/244710/"
+     },
+     {
+      "name": "The Gold River Project",
+      "reviews": 677,
+      "positive": 62,
+      "release": "Jan 23, 2026",
+      "released": true,
+      "recent": true,
+      "url": "https://store.steampowered.com/app/1253220/"
+     },
+     {
+      "name": "Black River",
+      "reviews": 56,
+      "positive": 50,
+      "release": "Apr 4, 2017",
+      "released": true,
+      "recent": false,
+      "url": "https://store.steampowered.com/app/585090/"
+     }
+    ]
+   },
+   "crazygames": {
+    "found": 1,
+    "matching": 0,
+    "strong": 0,
+    "verdict": "пусто",
+    "top": [
+     {
+      "name": "Obby & Dead River",
+      "rating": 8.8,
+      "votes": 17094,
+      "mobile": true,
+      "url": "https://www.crazygames.com/game/obby-dead-river",
+      "match": false
+     }
+    ]
+   },
+   "playgama": {
+    "found": 0,
+    "verdict": "пусто",
+    "top": []
+   }
+  },
+  "build a raft": {
+   "roblox": {
+    "found": 0,
+    "strong": 0,
+    "young_strong": 0,
+    "verdict": "нет данных",
+    "direct": [],
+    "other": [],
+    "top": []
+   },
+   "steam": {
+    "found": 200,
+    "strong": 1,
+    "strong_recent": 0,
+    "upcoming": 4,
+    "verdict": "пусто (+старые хиты)",
+    "top": [
+     {
+      "name": "Let's Build a Zoo",
+      "reviews": 2207,
+      "positive": 90,
+      "release": "Nov 5, 2021",
+      "released": true,
+      "recent": false,
+      "url": "https://store.steampowered.com/app/1547890/"
+     },
+     {
+      "name": "You Must Build A Boat",
+      "reviews": 836,
+      "positive": 81,
+      "release": "Jun 4, 2015",
+      "released": true,
+      "recent": false,
+      "url": "https://store.steampowered.com/app/290890/"
+     },
+     {
+      "name": "A Good Snowman Is Hard To Build",
+      "reviews": 693,
+      "positive": 96,
+      "release": "Feb 25, 2015",
+      "released": true,
+      "recent": false,
+      "url": "https://store.steampowered.com/app/316610/"
+     },
+     {
+      "name": "Let's Build a Dungeon Demo",
+      "reviews": 531,
+      "positive": 90,
+      "release": "Dec 4, 2024",
+      "released": true,
+      "recent": false,
+      "url": "https://store.steampowered.com/app/3340480/"
+     },
+     {
+      "name": "Horticular: Build a Garden, Attract Wildlife",
+      "reviews": 398,
+      "positive": 88,
+      "release": "Jul 11, 2024",
+      "released": true,
+      "recent": false,
+      "url": "https://store.steampowered.com/app/1928540/"
+     },
+     {
+      "name": "How to Build a Magnificent Kingdom",
+      "reviews": 380,
+      "positive": 80,
+      "release": "Aug 26, 2022",
+      "released": true,
+      "recent": false,
+      "url": "https://store.steampowered.com/app/1198850/"
+     },
+     {
+      "name": "Build-A-Lot",
+      "reviews": 79,
+      "positive": 91,
+      "release": "Dec 17, 2009",
+      "released": true,
+      "recent": false,
+      "url": "https://store.steampowered.com/app/38080/"
+     },
+     {
+      "name": "Galactic Getaway: Build a Home for Pets",
+      "reviews": 62,
+      "positive": 61,
+      "release": "Mar 27, 2025",
+      "released": true,
+      "recent": true,
+      "url": "https://store.steampowered.com/app/2012390/"
+     }
+    ]
+   },
+   "crazygames": {
+    "found": 111,
+    "matching": 0,
+    "strong": 0,
+    "verdict": "пусто",
+    "top": [
+     {
+      "name": "BuildNow GG",
+      "rating": 9.1,
+      "votes": 2446927,
+      "mobile": false,
+      "url": "https://www.crazygames.com/game/buildnow-gg",
+      "match": false
+     },
+     {
+      "name": "Build and Crush",
+      "rating": 8.7,
+      "votes": 300136,
+      "mobile": true,
+      "url": "https://www.crazygames.com/game/build-and-crush",
+      "match": false
+     },
+     {
+      "name": "Castle Craft",
+      "rating": 8.3,
+      "votes": 37937,
+      "mobile": true,
+      "url": "https://www.crazygames.com/game/castle-craft",
+      "match": false
+     },
+     {
+      "name": "World Craft Dream Island",
+      "rating": 8.6,
+      "votes": 31650,
+      "mobile": true,
+      "url": "https://www.crazygames.com/game/world-craft-dream-island",
+      "match": false
+     },
+     {
+      "name": "Build A Plane",
+      "rating": 9.1,
+      "votes": 13838,
+      "mobile": false,
+      "url": "https://www.crazygames.com/game/build-a-plane-xea",
+      "match": false
+     },
+     {
+      "name": "Mechacraft.io",
+      "rating": 9,
+      "votes": 10187,
+      "mobile": true,
+      "url": "https://www.crazygames.com/game/evergate-ivu",
+      "match": false
+     },
+     {
+      "name": "Raftcraft",
+      "rating": 9.2,
+      "votes": 5599,
+      "mobile": false,
+      "url": "https://www.crazygames.com/game/raftcraft",
+      "match": false
+     },
+     {
+      "name": "Wild West City: Building Sim",
+      "rating": 8.7,
+      "votes": 888,
+      "mobile": true,
+      "url": "https://www.crazygames.com/game/wild-west-city-building-sim",
+      "match": false
+     }
+    ]
+   },
+   "playgama": {
+    "found": 0,
+    "verdict": "пусто",
+    "top": []
+   }
+  },
+  "survive the night": {
+   "roblox": {
+    "found": 0,
+    "strong": 0,
+    "young_strong": 0,
+    "verdict": "нет данных",
+    "direct": [],
+    "other": [],
+    "top": []
+   },
+   "steam": {
+    "found": 6437,
+    "strong": 10,
+    "strong_recent": 3,
+    "upcoming": 8,
+    "verdict": "забито (+старые хиты)",
+    "top": [
+     {
+      "name": "Night in the Woods",
+      "reviews": 13658,
+      "positive": 94,
+      "release": "Feb 21, 2017",
+      "released": true,
+      "recent": false,
+      "url": "https://store.steampowered.com/app/481510/"
+     },
+     {
+      "name": "Bloodstained: Ritual of the Night",
+      "reviews": 11265,
+      "positive": 92,
+      "release": "Jun 18, 2019",
+      "released": true,
+      "recent": false,
+      "url": "https://store.steampowered.com/app/692850/"
+     },
+     {
+      "name": "Poker Night at the Inventory",
+      "reviews": 8363,
+      "positive": 96,
+      "release": "Mar 5, 2026",
+      "released": true,
+      "recent": true,
+      "url": "https://store.steampowered.com/app/3897800/"
+     },
+     {
+      "name": "Five Nights at Freddy's: Secret of the Mimic",
+      "reviews": 7244,
+      "positive": 86,
+      "release": "Jun 13, 2025",
+      "released": true,
+      "recent": true,
+      "url": "https://store.steampowered.com/app/2215390/"
+     },
+     {
+      "name": "Five Nights at Freddy's: Into the Pit",
+      "reviews": 5166,
+      "positive": 95,
+      "release": "Aug 7, 2024",
+      "released": true,
+      "recent": false,
+      "url": "https://store.steampowered.com/app/2638370/"
+     },
+     {
+      "name": "Smalland: Survive the Wilds",
+      "reviews": 4476,
+      "positive": 81,
+      "release": "Feb 15, 2024",
+      "released": true,
+      "recent": false,
+      "url": "https://store.steampowered.com/app/768200/"
+     },
+     {
+      "name": "Night of the Dead",
+      "reviews": 3197,
+      "positive": 76,
+      "release": "May 31, 2024",
+      "released": true,
+      "recent": false,
+      "url": "https://store.steampowered.com/app/1377380/"
+     },
+     {
+      "name": "Survive the Nights",
+      "reviews": 2187,
+      "positive": 67,
+      "release": "Dec 5, 2025",
+      "released": true,
+      "recent": true,
+      "url": "https://store.steampowered.com/app/541300/"
+     }
+    ]
+   },
+   "crazygames": {
+    "found": 1,
+    "matching": 1,
+    "strong": 0,
+    "verdict": "пусто",
+    "top": [
+     {
+      "name": "Hospital: Survive the Night",
+      "rating": 9.3,
+      "votes": 12009,
+      "mobile": false,
+      "url": "https://www.crazygames.com/game/hospital-survive-the-night",
+      "match": true
+     }
+    ]
+   },
+   "playgama": {
+    "found": 1,
+    "verdict": "пусто",
+    "top": [
+     {
+      "name": "survive-the-nights",
+      "url": "https://playgama.com/game/survive-the-nights"
+     }
+    ]
+   }
+  }
+ },
+ "diagnosis": {
+  "code": "прямых нет",
+  "gap": 4,
+  "text": "по этим словам пусто; проверь другие названия и спрос рядом (тот же цикл ≥ 10k онлайн под другой темой или Steam ≥ 3k), без него пробел = 0"
+ }
+}

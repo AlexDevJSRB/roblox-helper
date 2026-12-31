@@ -1,0 +1,21 @@
+{
+ "id": "com.puffer.basedemolish",
+ "t": "Base Demolish",
+ "dev": "VOODOO",
+ "dev_id": "VOODOO",
+ "real": 1969133,
+ "installs": "1,000,000+",
+ "score": 4.82,
+ "ratings": 7128,
+ "released": "Aug 5, 2026",
+ "age": 145,
+ "updated": "2026-12-23",
+ "genre": "Puzzle",
+ "gid": "GAME_PUZZLE",
+ "ads": false,
+ "iap": true,
+ "iap_range": "$1.99 - $99.99 per item",
+ "video": "https://www.youtube.com/watch?v=9yNlUR4-Hl4",
+ "summary": "Smash enemy bases, upgrade your power, and enjoy explosive challenges!",
+ "url": "https://play.google.com/store/apps/details?id=com.puffer.basedemolish"
+}

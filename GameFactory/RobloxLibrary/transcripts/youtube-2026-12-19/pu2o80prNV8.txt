@@ -1,0 +1,452 @@
+[00:00:00] Big update, new Roblox algorithm
+[00:00:01] changes, June 2026. In this video, I'm
+[00:00:04] going to go over basically everything
+[00:00:05] that I've come to understand about the
+[00:00:07] new algorithm, the updates, summarize
+[00:00:09] everything that's in the official
+[00:00:10] documentation, tell you guys what's
+[00:00:11] important, what's not, how this changes
+[00:00:14] how you should develop games.
+[00:00:15] Without further ado, let's just get into
+[00:00:17] it, okay? I'm going to show you guys
+[00:00:19] really quick. Let's go to
+[00:00:22] Anyways,
+[00:00:24] >> [snorts]
+[00:00:24] >> if I go here
+[00:00:26] and I go to acquisition home wrecks,
+[00:00:30] okay? You guys will see we got some new
+[00:00:32] stats where we're uh we're rocking with
+[00:00:34] here, all right? We got some new stats.
+[00:00:37] And I want to dispel some common myths
+[00:00:41] cuz god, dude, nothing like
+[00:00:45] Roblox myths on Twitter, people
+[00:00:48] spreading it misinformation on Twitter,
+[00:00:50] okay? So,
+[00:00:52] first things first, we have play through
+[00:00:54] rate, okay?
+[00:00:55] This used to be QPTR and we have this
+[00:00:57] new metric called first play bounce
+[00:00:59] rate. Basically, what they did
+[00:01:02] is they took QPTR and separated into two
+[00:01:05] metrics. Now, what's really important to
+[00:01:07] note that I've seen a lot of
+[00:01:09] misinformation on is bounce rate is not
+[00:01:11] a good thing. You'll see this is the
+[00:01:13] only stat where it says high rates
+[00:01:15] lower your home recommendations
+[00:01:16] exposure. Meaning this is a negative
+[00:01:18] stat, meaning you want this number to be
+[00:01:22] as low as possible. Because what is a
+[00:01:24] bounce rate? Bounce rate is basically
+[00:01:25] what is the percentage of people
+[00:01:27] that when they join your game leave
+[00:01:29] within the first 60 seconds. They also
+[00:01:31] have bounce rate for 61 to 180 seconds,
+[00:01:33] okay? So, you want this number to be
+[00:01:35] low. Ours is low-key cooked. Low-key
+[00:01:37] it's like 20%, that's too high, right?
+[00:01:39] You want this number to be low, okay?
+[00:01:41] Play through rate is basically just what
+[00:01:44] QPTR used to be, but they took the Q out
+[00:01:48] of it
+[00:01:49] and the qualified
+[00:01:52] is kind of being more measured through
+[00:01:54] bounce rate now. So, this is just sheer
+[00:01:56] um click through rate. Let's see what it
+[00:01:58] says. The percentage of home impressions
+[00:01:59] converting to play sessions. Okay?
+[00:02:02] Now, something I want to mention here
+[00:02:04] that a lot of devs also overlook. Shout
+[00:02:07] out to Derp, hit me up about this. And
+[00:02:09] um
+[00:02:10] I want to show you guys this. Okay? You
+[00:02:12] think about your game, okay? There's the
+[00:02:14] initial impression, right? Okay, we all
+[00:02:16] know what we're talking about here,
+[00:02:17] right? Impression.
+[00:02:19] Your thumbnail, your game shows on home
+[00:02:21] wreck, right? Okay. Someone clicks the
+[00:02:23] game, there's the experience detail page
+[00:02:25] right here. I can't tell you how many
+[00:02:27] devs I've seen completely ignore this
+[00:02:29] page. This page is very very important
+[00:02:32] when it comes to your overall
+[00:02:33] play-through rate, okay? If you go to
+[00:02:35] your stats, you go to acquisition here,
+[00:02:38] and you look at user detail page CTR.
+[00:02:41] This is users who played from detail
+[00:02:42] page {slash} users who viewed the detail
+[00:02:44] page. Okay? So, when we're talking about
+[00:02:48] PTR,
+[00:02:50] we're talking about the initial
+[00:02:51] impression, okay? They click to see
+[00:02:55] detail page, okay? And then from the
+[00:02:58] detail page, they decide to either play
+[00:03:01] or not, okay?
+[00:03:03] Play or not. Now,
+[00:03:04] this is important because if this number
+[00:03:07] I want you guys all to while you're
+[00:03:08] watching this right now, go look at what
+[00:03:09] this number is. User detail page CTR.
+[00:03:12] I've seen a lot of devs completely
+[00:03:13] neglect this page. They don't even put
+[00:03:15] thumbnails or anything. Simple one here
+[00:03:17] is to take your best performing
+[00:03:19] thumbnails, either from ads or from home
+[00:03:21] wrecks, and just put them here on the
+[00:03:22] user detail page. Now, you want to kind
+[00:03:24] of describe what the game play is going
+[00:03:25] to be like. Like you can see I'm not
+[00:03:27] just spamming the same thumbnail again
+[00:03:29] and again. I kind of give an idea of
+[00:03:31] like, "Hey, look at this guy stealing
+[00:03:33] the data. He's hacking. Okay, there's
+[00:03:36] some tycoon elements, blah blah blah."
+[00:03:37] All right, that's really important when
+[00:03:39] it comes to overall play-through rate.
+[00:03:42] That's a lot of yeah, but let's go back
+[00:03:43] to the new stats. I'm going to show you
+[00:03:45] guys what it says in official
+[00:03:46] documentation, which of the stats are
+[00:03:48] most important, and
+[00:03:50] how to bounce how to improve them from
+[00:03:53] my understanding. Now, bounce rate, I
+[00:03:54] don't know if you guys have noticed
+[00:03:55] this,
+[00:03:56] but I've seen some top devs
+[00:03:58] experimenting with cut scenes. Something
+[00:04:00] to think about. You play Grove Garden 2,
+[00:04:03] there's a 15-second cut scene, okay?
+[00:04:05] Bounce rate is really has to do with
+[00:04:08] is your game clickbait or not.
+[00:04:10] All right?
+[00:04:11] Before I keep yapping, let's just
+[00:04:13] consolidate this, okay?
+[00:04:15] We have these new metrics, which you can
+[00:04:18] see if you go acquisition home metrics,
+[00:04:20] you scroll down and we see play through
+[00:04:21] rate, we see bounce rate, okay? We see
+[00:04:23] play days per user. This is not new, but
+[00:04:25] what is new is that it's
+[00:04:27] D28 is now being measured, okay? Which
+[00:04:29] we'll also get into. But Roblox has
+[00:04:31] never been more clear on which metrics
+[00:04:33] are most important when it comes to
+[00:04:35] getting more distribution in the algo.
+[00:04:37] And these are engagement signals, okay?
+[00:04:39] Play through rate,
+[00:04:42] first play bounce rate.
+[00:04:44] These are highly, [snorts] highly
+[00:04:45] important. So, if you have templates or
+[00:04:47] you're running like
+[00:04:49] X999 modded clones, like you're kind of
+[00:04:51] cooked. Or I don't know if you guys have
+[00:04:52] seen those clickbait games where it'd be
+[00:04:54] like it would say like mysterious game,
+[00:04:57] right?
+[00:04:58] >> [laughter]
+[00:04:59] [snorts]
+[00:04:59] >> It would say like very mysterious game
+[00:05:01] like this. Look at these, all have zero
+[00:05:03] CCU. And you'd click and it's just a
+[00:05:04] steal a brain rot clone.
+[00:05:06] This shit's cooked. You can't do that
+[00:05:08] anymore. People were like kind of
+[00:05:09] exploiting how QPTR worked, and you
+[00:05:12] can't do that with first play bounce
+[00:05:13] rate anymore. Okay? Play days per user,
+[00:05:15] play time per user, this is just average
+[00:05:17] play time, and this has to do with
+[00:05:18] retention, okay? D1, D7, D28 is play
+[00:05:22] days, and the play time is just
+[00:05:23] basically how much they play on each of
+[00:05:26] those play days. Okay? So, really not
+[00:05:29] much has changed other than QPTR
+[00:05:31] deprecated, it's now play through rate,
+[00:05:33] first play bounce rate,
+[00:05:35] which again is a negative stat, you want
+[00:05:37] it to be low. I've seen a lot of uh
+[00:05:38] misinformation on this. You want bounce
+[00:05:41] rate to be low. I can probably do a
+[00:05:42] separate video on how to lower this once
+[00:05:44] I I it our game, cuz it's low-key
+[00:05:47] cooked. I think our title is a little
+[00:05:48] misleading. So, some things are
+[00:05:50] changing. All right, and I'm I'm
+[00:05:52] learning and I'm figuring it out. Some
+[00:05:54] things are changing.
+[00:05:55] I'm not saying that I'm an expert in all
+[00:05:56] of this, but I'm just learning and
+[00:05:57] sharing my learnings along the way.
+[00:05:59] Okay. Let's keep going.
+[00:06:01] What does this mean? So, engagement is
+[00:06:03] more important than mono, mostly. Okay?
+[00:06:05] Don't get mad at me. That's literally
+[00:06:06] how they spell it out right here.
+[00:06:09] Clickbait is cooked. So, these games
+[00:06:10] that say like mysterious game, yeah, you
+[00:06:12] can't do that anymore, bro. That's
+[00:06:13] cooked. If you do template games or
+[00:06:16] clones, in my opinion, this has always
+[00:06:19] not been the best way to learn game
+[00:06:21] design and get good at development.
+[00:06:23] Okay? Tell template games, clones, I
+[00:06:27] wouldn't
+[00:06:28] do it, bro.
+[00:06:30] I wouldn't do it.
+[00:06:31] Now, I want to make something very
+[00:06:35] clear. Is obviously Hack a Business is
+[00:06:37] inspired by
+[00:06:39] Oil Empire, right?
+[00:06:42] If you do do a
+[00:06:44] quote unquote clone, you need to make a
+[00:06:48] meaningful
+[00:06:51] twist to the core loop. If you play Oil
+[00:06:54] Empire, you play Hack a Business, you'll
+[00:06:55] see what I'm talking about. You'll see
+[00:06:56] the twist that we did. All right, that's
+[00:06:58] [snorts] that.
+[00:06:59] Now, I'm going to link these resources
+[00:07:02] below, cuz I mean, it's just crazy that
+[00:07:04] a lot of devs don't even read or watch
+[00:07:06] any of Roblox learn content, but they
+[00:07:08] spell it out for us. This guy right
+[00:07:10] here,
+[00:07:11] which I believe is um
+[00:07:13] who is he? He is the principal Yeah,
+[00:07:15] product manager, Sandy.
+[00:07:17] He says in that video, they want
+[00:07:19] high-quality games on the platform.
+[00:07:21] Okay? They want high-quality games
+[00:07:25] on the platform. So, let's let's just
+[00:07:26] summarize. What's with this new algo?
+[00:07:29] Everything is the same as it was before.
+[00:07:31] Ranking the algo takes the same time.
+[00:07:33] Okay?
+[00:07:34] From my understanding, based on what
+[00:07:36] they say in this video,
+[00:07:38] D28 retention is now tracked.
+[00:07:41] All right?
+[00:07:42] Q PTR got deprecated. It's now replaced
+[00:07:45] with PTR and bounce rate.
+[00:07:47] And this is all in an effort to get more
+[00:07:49] visibility into higher quality games.
+[00:07:52] Okay? Clickbait's cooked. You can't say
+[00:07:54] mysterious game and then, yeah, you'll
+[00:07:57] see. Those are all cooked. So,
+[00:08:00] how to win with this new algo? I'm
+[00:08:01] currently in the process of figuring
+[00:08:02] this out, right? Cuz we have Hack a
+[00:08:03] Business. I got a few other games that
+[00:08:05] I'm working on.
+[00:08:07] But as I've always said, read data,
+[00:08:09] iterative optimization, watch my
+[00:08:13] previous videos
+[00:08:14] on
+[00:08:16] how to actually improve your stats fast.
+[00:08:20] Okay? I share my thought process, how we
+[00:08:22] bumped the stats of Hack a Business.
+[00:08:24] Updates should be improving a specific
+[00:08:26] stat. Okay, I just said that. Just said
+[00:08:27] it twice. You want to read data, analyze
+[00:08:30] competitors, blah blah blah. I've said
+[00:08:31] this in like most of my videos. Go watch
+[00:08:34] them. Now,
+[00:08:36] what I want you guys to think about, and
+[00:08:37] this is what Sandy described in this
+[00:08:39] video, is
+[00:08:42] your game is basically a funnel. All
+[00:08:43] right, let me let me explain this to you
+[00:08:45] guys.
+[00:08:46] Because your game is really just a
+[00:08:47] funnel. All right? And if if you don't
+[00:08:50] know what a funnel is, it's a very
+[00:08:51] common term to use in internet
+[00:08:53] marketing. But let's say up here, these
+[00:08:56] are all the players on Roblox.
+[00:08:58] Okay? And this funnel represents your
+[00:09:00] game.
+[00:09:01] All right? So, we have these players on
+[00:09:03] Roblox, and at the very top of the
+[00:09:05] funnel is a home wreck impression,
+[00:09:08] which means if I go on home right here,
+[00:09:11] I see a game. Look at Farmer Digger. RIP
+[00:09:14] to it. New algo absolutely destroyed
+[00:09:15] this game cuz it has horrible retention.
+[00:09:17] Learning lessons, right?
+[00:09:19] Top of funnel, we have the impression.
+[00:09:21] Okay? They see the thumbnail. Do they
+[00:09:23] click? Yes or no? If they do, boom, we
+[00:09:25] have play through rate calculated. Now,
+[00:09:28] we're going to lose
+[00:09:30] a significant portion
+[00:09:32] of
+[00:09:33] these players
+[00:09:35] because they saw the game,
+[00:09:39] but they didn't click. Okay, there's a
+[00:09:41] leak in our funnel,
+[00:09:42] right? We need to get a better
+[00:09:45] thumbnail, maybe the packaging is messed
+[00:09:47] up. We need to optimize it better. Now,
+[00:09:48] what's going to happen
+[00:09:50] is a significant portion of these will
+[00:09:53] also bounce. So, we're going to get
+[00:09:56] players that go
+[00:09:57] actually play the game after they click,
+[00:10:01] and in the first 60 seconds, a
+[00:10:04] small chunk of them are going to bounce.
+[00:10:07] Okay? So, these guys are gone. They've
+[00:10:10] bounced. Now, you guys are starting to
+[00:10:12] see how we're losing players in our game
+[00:10:15] based on each of these metrics.
+[00:10:17] Okay? [snorts]
+[00:10:19] So, good amount of them play. Now, a
+[00:10:23] even smaller portion of them are going
+[00:10:24] to play the next day, which is D1. Okay?
+[00:10:28] So, we have these guys, they're they
+[00:10:30] enjoyed our game. They're playing the
+[00:10:31] next day. Boom, D1. But, again, another
+[00:10:36] portion of them
+[00:10:37] didn't enjoy the game enough, or
+[00:10:39] [snorts] onboarding was confusing, or
+[00:10:41] the tutorial's cooked, and you're
+[00:10:43] leaking players in your D1.
+[00:10:45] Okay?
+[00:10:46] Now, what's going to happen? I mean, you
+[00:10:48] can see the pattern, right? We have D7.
+[00:10:49] So, a even smaller portion of them are
+[00:10:52] going to play the game again a week from
+[00:10:55] now,
+[00:10:57] or over the next course of the next few
+[00:10:58] days, days two to seven.
+[00:11:01] All right?
+[00:11:02] Now, an even smaller portion of them
+[00:11:04] them are going to play from days 8 to
+[00:11:08] 28.
+[00:11:10] All right? And you can see how we
+[00:11:12] started with all of these guys at the
+[00:11:15] top on Roblox who initially saw our
+[00:11:17] game, and a lot of them were filtered
+[00:11:20] out because of how the funnel actually
+[00:11:23] works. Now,
+[00:11:25] how do we win in this new algorithm?
+[00:11:27] Well, we want to figure out where is the
+[00:11:29] biggest bottleneck in our funnel?
+[00:11:33] Is it play-through rate? Do we have a
+[00:11:35] crappy play-through rate? How do we know
+[00:11:37] if we have a crappy play-through rate?
+[00:11:38] We just look right here. How we
+[00:11:40] measuring up against other games in the
+[00:11:42] in the genre?
+[00:11:45] Okay, that's the first place you're
+[00:11:46] going to want to look. Do we have a high
+[00:11:47] bounce rate? If yes, we want to optimize
+[00:11:49] that. And what we want to do is come up
+[00:11:51] with a hypothesis
+[00:11:54] on how we can actually improve these
+[00:11:56] stats. So, play-through rate's very
+[00:11:57] simple, guys. It's usually just
+[00:11:59] packaging, which is thumbnail and title.
+[00:12:01] Okay?
+[00:12:02] If you already have a good title, just
+[00:12:03] test new thumbnails. Bounce rate has to
+[00:12:06] do with is there a
+[00:12:08] mismatch expectation between the title
+[00:12:10] and thumbnails and what the actual first
+[00:12:12] 60 seconds of gameplay show.
+[00:12:14] All right. D1 has entirely to do with
+[00:12:17] tutorial and onboarding.
+[00:12:20] A lot of devs I've seen and talked to,
+[00:12:23] yes, they use funnels, but what they
+[00:12:26] don't understand
+[00:12:29] is that you can actually filter
+[00:12:32] by device type here.
+[00:12:35] So, I have a 77% tutorial completion
+[00:12:37] rate, which is pretty good. It could be
+[00:12:38] a little bit better.
+[00:12:40] But, what was happening for us is I
+[00:12:42] noticed I went filter by console. I
+[00:12:44] noticed that our console
+[00:12:46] completion rate was a lot lower. And
+[00:12:49] it's starting to go up. This used to be
+[00:12:50] like 30%, and that's how I found a
+[00:12:52] console bug. All right. And this being
+[00:12:55] lower than the 77% average amongst all
+[00:12:59] users is bringing down our average. So,
+[00:13:01] we can start to use data to interpret,
+[00:13:03] okay, exactly where is the drop-off? I
+[00:13:05] know that I have a high bounce rate,
+[00:13:09] but on a which device type? On which
+[00:13:12] traffic source? I can start to break
+[00:13:14] down these metrics to really drill down,
+[00:13:15] where's the exact problem? Now,
+[00:13:18] D1, again, tutorial, onboarding. D7
+[00:13:22] has everything to do with, in my
+[00:13:24] opinion, from what I've come to
+[00:13:25] understand, is weekly events, so you're
+[00:13:28] admin abuse, but also just having enough
+[00:13:30] content in the game. And not just
+[00:13:32] content, but mechanics in the game that
+[00:13:36] offer deeper progression systems to the
+[00:13:39] players. Same thing with D28. So,
+[00:13:41] something we're doing for Hack a
+[00:13:42] Business is we're going to be
+[00:13:43] implementing an index, for example.
+[00:13:45] We're going to be implementing
+[00:13:47] certain mechanics in the game that allow
+[00:13:50] the player to have a much deeper
+[00:13:53] progressive experience. [laughter] I
+[00:13:55] don't know how else to explain it, but
+[00:13:56] like just more content, but more
+[00:14:00] meaningful content. Not just spamming
+[00:14:02] more models in the game, but ways to
+[00:14:04] interact with the models in different
+[00:14:06] ways. Okay? So, I hope this makes sense
+[00:14:08] to you guys.
+[00:14:09] This is really just a funnel. You have
+[00:14:11] to think about your game as a funnel,
+[00:14:12] and you want to identify where is the
+[00:14:14] biggest bottleneck in your funnel. And
+[00:14:16] you can do that by looking at your
+[00:14:17] stats. If it's PTR, I already went over
+[00:14:19] that. If it's bounce rate, right? And
+[00:14:21] you want to start to think about
+[00:14:23] how can I actually optimize each of
+[00:14:25] these stats. And there's different ways
+[00:14:26] to optimize each stat. D1 is usually
+[00:14:28] everything to do with first time user
+[00:14:30] experience, which I've gone over in
+[00:14:31] other videos. D7 almost always has
+[00:14:34] everything to do with how much content's
+[00:14:36] actually in the game, how quick the
+[00:14:38] player can actually complete the game. I
+[00:14:40] found with Hack a Business it takes
+[00:14:41] about 2 and 1/2 hours to complete the
+[00:14:42] game, so that's why we're launching a
+[00:14:43] huge update to have more content. And
+[00:14:46] then D28, this is still a question mark
+[00:14:48] in my head, but I imagine that it's just
+[00:14:50] deeper progression mechanics. All right,
+[00:14:52] this is a lot of yap, but this is how
+[00:14:53] you can win. And one thing I do want to
+[00:14:55] mention is the VP of engineering, Benam
+[00:14:59] right here, he himself suggests to
+[00:15:02] launch AB tests. I'm going to wrap up
+[00:15:03] this video. AB tests are something I
+[00:15:06] haven't even launched or tested yet in
+[00:15:08] Roblox, but I want to show this to you
+[00:15:09] guys cuz a lot of devs actually don't
+[00:15:10] know what this is. You can go here, go
+[00:15:12] to experiments, and you can actually
+[00:15:15] create an update for your game and have
+[00:15:17] it only show to a certain percentage of
+[00:15:19] your users and see the impact that
+[00:15:22] update is having on a specific stats.
+[00:15:24] So, that's how you optimize your entire
+[00:15:27] entire funnel iteratively.
+[00:15:29] Cuz you can AB test thumbnails, but you
+[00:15:31] can also AB test the updates and target
+[00:15:33] specific metrics that you want to
+[00:15:34] improve over time. So, a lot of yap.
+[00:15:38] Hope this was helpful, guys. Peace and
+[00:15:40] love.

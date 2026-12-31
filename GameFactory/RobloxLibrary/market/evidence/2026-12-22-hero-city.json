@@ -1,0 +1,48 @@
+{
+  "checked_at": "2026-12-22T09:48:53+02:00",
+  "source": "https://games.roblox.com/v1/games?universeIds=10777937910",
+  "place_source": "https://apis.roblox.com/universes/v1/places/87128315317117/universe",
+  "game": {
+    "id": 10777937910,
+    "rootPlaceId": 87128315317117,
+    "name": "[RELEASE] Hero City",
+    "description": "🦸 Welcome to Hero City!\n\nHero City is an open-world superhero simulator and roleplay game where you can become a HERO or a VILLAIN! Unlock superpowers, create your own superhero suit, fight powerful enemies, and explore a massive city with friends.\n\n⚡ SUPERPOWERS\nDiscover new DNA strains, unlock unique abilities, fly, swing between buildings, and run at superspeed!\n\n🦹 HERO OR VILLAIN?\nStop criminals and protect civilians or steal cars, commit robberies, and escape the police. Your actions affect your honor level and how NPCs react to you!\n\n🏙️ CITY ROLEPLAY\nDrive supercars, own luxury apartments, fly planes, sail yachts, and keep your superhero identity a secret.\n\n💥 BATTLES & EVENTS\nFight epic bosses, survive alien invasions, and defend the city from disasters!\n\n⭐ BECOME A LEGEND\nCreate a crew, gain fans, sign autographs, and build your reputation.\n\n🎁 FREE REWARDS\n• Claim daily login rewards\n• Earn cash while offline\n\n👍 Like the game and join our community for future updates!",
+    "sourceName": null,
+    "sourceDescription": null,
+    "creator": {
+      "id": 128188171,
+      "name": "Hero City Inc",
+      "type": "Group",
+      "isRNVAccount": false,
+      "hasVerifiedBadge": false
+    },
+    "price": null,
+    "allowedGearGenres": [
+      "All"
+    ],
+    "allowedGearCategories": [
+
+    ],
+    "isGenreEnforced": false,
+    "copyingAllowed": false,
+    "playing": 83,
+    "visits": 22226,
+    "maxPlayers": 20,
+    "created": "2026-11-20T01:26:04.251Z",
+    "updated": "2026-12-21T12:10:41.078Z",
+    "studioAccessToApisAllowed": false,
+    "createVipServersAllowed": false,
+    "universeAvatarType": "MorphToR15",
+    "genre": "All",
+    "genre_l1": "Simulation",
+    "genre_l2": "",
+    "untranslated_genre_l1": "simulation",
+    "isAllGenre": true,
+    "isFavoritedByUser": false,
+    "favoritedCount": 177,
+    "canonicalUrlPath": "/games/87128315317117/Hero-City",
+    "isContentRestricted": false,
+    "isOfficiallyLicensed": false,
+    "isCommunityLicensed": false
+  }
+}

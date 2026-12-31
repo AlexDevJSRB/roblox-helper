@@ -1,0 +1,242 @@
+[00:00] Alright guys welcome back to another video now in this video guys
+[00:03] It's gonna be more so of a tutorial
+[00:05] Rather than a like a game analysis type of video, but I'm gonna get straight into it
+[00:10] So you guys read the title how I make high CTR thumbnails. I'm not gonna waffle. Let's get straight into it
+[00:15] So first of all what I do is I look at other games in a similar niche where
+[00:22] Okay, let's say let's say for example this sort of game
+[00:24] I don't know I've never played this game before but you can clearly tell that this is AI generated
+[00:29] So and don't be afraid don't be like those
+[00:33] Goons that are afraid to use AI now even though literally everyone else is using it
+[00:39] My man look at every game Roblox bro
+[00:41] Like you're gonna be falling behind if you don't use AI. So
+[00:46] If you want to know exactly how they did this type of thing, I'm gonna show you guys
+[00:50] All right, there are many ways to achieve something like this
+[00:53] Now if you're making a slop brain or bullshit game where it's literally like similar to an already existing game
+[01:01] Mate, you don't even need to do any effort bro legit. What are you gonna do? Let's just look for a slop game real quick
+[01:06] I'm gonna show you guys
+[01:08] exactly
+[01:11] Slop slop slop. Nam. There's no more slop on Roblox now, bro. What is happening? Oh, there we go chicken farm
+[01:18] This looks like slop right guys. Yep
+[01:21] Perfect. So let's say you want this thumbnail, but instead of chickens your
+[01:26] Neish is something else. I don't know like cars. Okay, so let's go ahead first of all
+[01:31] We do is simply click on copy image and now all you're gonna do is go over to this
+[01:37] Website, I'm pretty sure you guys have heard of it. It's called chadgbt.com right guys chadgbt who has not heard of that
+[01:44] Go ahead and press ctrl V
+[01:46] Now you can see that
+[01:48] Chicken chicken jockey, bro chicken from Minecraft over there. So
+[01:54] Now
+[01:57] Okay, now you guys go to obviously
+[02:00] Do take the effort to have your own assets
+[02:04] Like the images of your own assets here and you could have pasted in
+[02:08] So that your thumbnail doesn't look completely like slop, but for this example, I'm just gonna copy this, right?
+[02:14] I'm a paste it inside here. Okay, and I'm gonna go like
+[02:20] Ah
+[02:21] Change the attached thumb. I'm pretty bad at prompt engineering. Just don't judge guys. Just
+[02:27] All right anyways change the attached thumbnails
+[02:32] Chickens to
+[02:37] Super cars
+[02:39] With similar design
+[02:42] To the second image. I'll just cut real quick. I don't waste time. All right guys
+[02:47] So this is my prompt, but I know it's pretty shit
+[02:51] But if it's shit like if y'all promise shit like mine
+[02:55] We can go ahead and copy and paste this into
+[02:59] Claude and
+[03:00] Use AI to make an AI prompt guys to make it even better
+[03:04] Now I will show you guys something quickly before we go ahead and do that
+[03:07] Let's go through a book studio. So let's say you're making that sort of game the chicken farm side of game
+[03:12] I'm new to this shit, but I don't even know what that chicken farm game is even about but I'm just guessing it's another slop number
+[03:20] Looking number rising game where it's satisfying to see high numbers. Well, what you would do guys is
+[03:27] Let me just go back to there. So since your game would probably be similar to this one
+[03:33] If you have the thing if you have that thing in the background
+[03:36] I don't know what you could even call this like it like a chicken storage. What is this?
+[03:40] I'm that thing in the background. What about and it'll probably be different. So let's say it was car themed. I
+[03:47] Would guess it like you make like a garage or something like that. Let's just search. I want up real quick
+[03:52] So like a parking lot. I mean
+[03:57] But what do you call those like
+[03:59] Those the parking lot was like a bunch of levels, but what do you call them? Oh my god, huh?
+[04:04] Yeah, well, I don't know. I just such a parking building like this one was good
+[04:08] So, well, look at that. Come on guys guys come on. This is bro
+[04:12] Well, I can literally just do is I can really just show you guys exactly how to do it on all right
+[04:16] Perfect. So what I what I would do is take the snipping tool go ahead and snip this exact part, right?
+[04:22] So now you're giving the AI
+[04:25] another image to work on so that
+[04:28] Okay, I can't I'm trying to cook. Okay. Look. I'm trying to cook here because I look so we're giving what is this
+[04:35] I'm not okay. We're giving the AI something to work on because right now all that has is this image and
+[04:40] If it doesn't have anything else, it's gonna make some random bullshit and it's gonna look kind of weird, right?
+[04:44] So that's why we we're gonna add
+[04:47] What how it actually looks like for our game?
+[04:50] Into this and we're gonna say replace the background. Okay. I'm gonna just say this real quick replace
+[04:57] replace the background
+[05:00] into a four into a
+[05:03] What do you call what do you call this again? I keep forgetting the name look what what is this?
+[05:09] parking building okay into a
+[05:12] parking
+[05:13] building with the different cars as
+[05:17] Attached on the third image. I don't know if it if it's ordered, but anyways
+[05:23] Decisors is kind of ass this um prompt. We're gonna go ahead and improve it using
+[05:28] Claude guys like it's a guy's I'll be like are you I don't even need to show you guys how to
+[05:34] Do this how to make this prompt even better legit copy and paste this
+[05:38] You can even do it in chat dbt copy and paste this into like a new chat or whatever and
+[05:44] Go like here's my prompt and then ask the AI to go go like make this prompt matter
+[05:51] I am putting it into chat GPT
+[05:56] For an image generation or my roblox
+[06:00] Game roblox shitty brain rot slop game
+[06:06] That is ass. I don't know. All right guys
+[06:11] All right guys, so just in case you're still um like I don't know dumb and I don't know how to do this
+[06:19] And you like me like just look at exactly how I did it look at this guy's I said
+[06:23] Can you please improve this prompt engineering for chat gbt?
+[06:26] I am making a roblox thunder for my game by every single similar game
+[06:30] So I'm able by changing the concept from a chicken farm to a car farm and I also attach the same exact images
+[06:34] So it knows exactly what the hell I'm talking about. So um, yeah, and I have
+[06:39] pros so
+[06:41] Holy shit, there you go guys. Look at that now all you got to do is click copy
+[06:46] Wow guys, we did copy and now what we do is paste in here
+[06:50] Look how good this is let's see exactly what it comes up with now
+[06:54] Let's press enter. So this is one way of making a thumbnail guys
+[06:59] This is for I'm gonna show you guys another one in this video
+[07:02] I think I don't know if I have the brain cells to do so or if I want to edge this video longer for the ads
+[07:09] You know that I don't have ads on because I'm not illegible
+[07:13] at the moment because I
+[07:15] What wait, hold on. I need time to let that sink in bro. Hold on. Wait. Why is this actually so good?
+[07:32] Gang wait, I didn't expect it to be this good. Where'd this guy come from? Was he in the original?
+[07:40] I'm a trippin. Oh
+[07:42] It was okay. No one. Oh my god
+[07:46] Alright, well, yeah, there you go guys
+[07:48] That is that simple if you're making a like a game similar to this so instead of chicken farm
+[07:54] This would be what?
+[07:56] Car farm look guys. Look at that. So yeah, if you want to learn more shit like this
+[08:01] And if you want to hang out with all the cool people and go ahead and join the developer vault
+[08:07] First link in the description. This is a community full of us developers
+[08:10] We help each other out and I help you guys get your game up there
+[08:14] And I'll try as much as I can to give you guys feedback for only $9 a month guys
+[08:19] And you can learn a lot about other stuff
+[08:23] And how to actually make games rather than just a thumbnail, but there you go. This is just one example for
+[08:31] Stealing a similar thumbnail, but I will show you guys how to make an actually unique thumbnail now. All right
+[08:38] So we're gonna be making a new game
+[08:40] It's like concept idea for this thumbnail guys
+[08:43] Well, which is hide from Tung Tung Tung Soho, okay?
+[08:48] Like I know you guys have heard of the hide games or hide from one of our games
+[08:53] So let's just say like well, let's just say we're being unique for once all right guys
+[08:57] and we're actually not being a copycat and
+[08:59] We're not gonna copy those other hide from blah blah blah games and we want to make an original thumbnail for once
+[09:07] simply
+[09:08] You need to go to your game. Obviously this is nothing here, right? So I mean just this would be a game
+[09:15] But to officer or what am I searching up Tung Tung?
+[09:18] All right, there we go. So we got to get to go over here. Oh, yeah, why is he cheeked up? Oh, I
+[09:27] Thought he was cheeked up my bad. What is that?
+[09:30] What okay? Well, I don't look at all right
+[09:35] So we're gonna get that and we're gonna get a bacon here because he's always the victim of every thumbnail for some
+[09:40] Reason, please be our six. Thanks. There we go. Now let's unname the guy so the AI doesn't
+[09:49] Have a heart attack. All right, and now let's add like a random horror map, but I'm just gonna
+[09:56] Yeah, just speed on in cool
+[09:59] Because I will show you guys exactly how to do this
+[10:02] We're just pretty much setting up the scene
+[10:05] And using the AI to do the rest of the work such as like the like the pop post processing if you want to
+[10:13] Say
+[10:14] Okay, let's just do that. And now we're gonna move the Tung Tung Tung. So we're
+[10:19] Somewhere in the lighting. We need good lighting guys
+[10:24] Okay, so here's what I want to do. This is a nice wall. I like to keep it like this
+[10:29] and then
+[10:32] Okay
+[10:33] Let's make him big
+[10:34] Because why not?
+[10:36] We all love big things. All right
+[10:39] and then we rotate him
+[10:41] that
+[10:42] Facing the camera. All right
+[10:45] And let's make him a little bit closer
+[10:47] to the thumbnail camera
+[10:50] All right, and then we'll move him to a little bit right. All right
+[10:54] Um, I should have skipped it, but I know you guys have low-toucher spans, but it's all right
+[10:58] You guys can lock in guys. Come on lock in. All right. Look at this
+[11:02] so
+[11:03] Now simply we don't really need to do much
+[11:07] I would recommend making the pose
+[11:09] Like let's go to moon animator. This is how I do it. So go to the moon animator
+[11:13] If you don't have me animator
+[11:15] Then womp womp because like you're really unlucky. It's like the best thing ever because now it costs money
+[11:20] Well, it's it's been costing money for the longest time ever. Okay, and also if this doesn't work
+[11:25] Just click on primary part
+[11:27] Set to the human root part so now you can actually
+[11:30] animate it. All right, so near a rig animation
+[11:33] um
+[11:35] So as I do this I want I'm a yap about the future of this channel. So I'm probably going to be
+[11:39] um, what do you call it making
+[11:42] Devlogs sort of videos coming up soon because you guys have been hating
+[11:46] I don't know why because it's been based off of the same exact game guys
+[11:50] Let me milk it bro. Like respect the hustle. I know it's been most of these videos that
+[11:55] Have been on spin or die
+[11:58] But guys that is like pretty much the only game right now that I have that's that has a decent play count at the moment
+[12:05] well
+[12:07] Okay, anyways, let's do this and then it's uh, like
+[12:11] I don't know like let's just um, like making holding this holding his stomach or something. Okay. That looks weird
+[12:17] That that looks wrong
+[12:20] Hold on my fault. We go we go
+[12:23] Where we go up
+[12:26] Oh, yeah
+[12:27] I don't know. What is this post? Let's move this. Let's do world
+[12:32] Okay, and
+[12:33] All right. Yeah that
+[12:35] AI is gonna have a heart attack. It doesn't know what it's looking at
+[12:38] Because this is blending in with the wall, but all right now, but don't click the x button. What you do is anchor this
+[12:44] This is a pretty like rough
+[12:48] Idea, but anyways, let's add. Let's make the lighting real better. Let's go to lighting ambience
+[12:54] Just for the oh, there we go. Boom
+[12:56] Make it
+[12:58] Much better now. It's oh god. What is this pose man? All right now simply all we're going to do is
+[13:04] Um, what do you call it? Snipping tool is?
+[13:08] Okay, and now we go back to the AI
+[13:12] Okay, now what we can do is use um, we call it this
+[13:16] um
+[13:17] Okay, so um, you guys could pause and take the time to read all that if you want to know how I
+[13:22] Waffled here, but I don't want to take more time because um, this video is already like 13 minutes long. So
+[13:28] All right, come on quick quick guys. All right. So yeah, let me just same drill guys just copy and paste this into chat should be
+[13:35] T
+[13:36] Okay, so now on a new chat guys, we do on a new chat not on this chat
+[13:41] All right, so we want to go ahead and paste that in
+[13:43] And we also want to just wait. Let's copy this. Okay. Wait, I just realized bro's dabbing
+[13:50] whatever, okay
+[13:52] um, there we go
+[13:54] and
+[13:56] Let's go ahead and see what I can do. Okay, so it's going to turn this
+[14:02] crappy as
+[14:03] screenshot into a
+[14:06] Um, highly polished roblox gfx.no. Watch this guys
+[14:10] Watch this. Watch this. All right
+[14:13] Welcome to the future guys
+[14:16] What is that?
+[14:17] Okay, bro. Um, yeah, obviously a i ain't perfect. Like what is what am I looking at?
+[14:24] Why is his arm like that? So just a few tweaking and a few adjustments and it'll look even
+[14:32] Why does he look so fucking ugly bro? What is that?
+[14:36] Um
+[14:39] Yeah, um, so as you can see it's worked guys. So hide from tongue tongue is
+[14:47] Now here guys. Wow. Look at that
+[14:50] So my recommendation for you guys is to make like 20 plus thumbnails
+[14:55] Like this, but I mean obviously not at a similar like
+[14:59] Look thing like make it different
+[15:02] Um, and just like have text have no text
+[15:06] I have like a different style isn't that so you can experiment and see
+[15:10] Which thumbnails actually have the highest ctr and what I usually do is to put these to the test
+[15:16] You guys ain't gonna need some money for this or robux for this obviously. Well, um, I'll put in
+[15:21] um
+[15:23] As many thumbnails as possible into like ads
+[15:26] I'll put in 30 ad credits and then the results will show me
+[15:30] How much like ctr which thumbnails had that highest ctr
+[15:34] And then with the highest thumbnail ctr
+[15:36] I will use that from now on and use and run the next ads with a high budget
+[15:42] And that's how you get a game to
+[15:45] Bob off pretty much because of the thumbnail. So I hope this video helped you guys. Um, yeah, it was more in depth and more
+[15:54] um
+[15:54] Chill I guess
+[15:56] I mean not really
+[15:57] chill because
+[15:59] Man, whatever, bro. I don't know what I'm saying
+[16:01] But um, yeah, make sure you guys go ahead and join the developer for the description and the pinned comments, bro
+[16:05] Um, yeah only for nine dollars a month. Um, you literally learn to create six six
+[16:11] Sense for robux games with almost zero effort guys
+[16:14] Um, and this is actually true one of my games because minnow die homeless got
+[16:17] Got 2.1 thousand
+[16:19] Visits i'm at ccu. I don't keep using the same example, but bro. Let me
+[16:24] Let me make more games and then I'll use more examples. Okay guys. I'll show you guys. It's not luck. All right
+[16:29] Well, um in my next videos. Okay, so stay tuned. But all right like and subscribe to subscribe subscribe
+[16:35] We need to get to a thousand subs

@@ -1,0 +1,57 @@
+[
+  {
+    "source": "https://create.roblox.com/docs/production/analytics/acquisition.md",
+    "checked_at": "2026-12-31T09:48:31+02:00",
+    "result": {
+      "fields": [
+        "title: \"Acquisition\"",
+        "last_updated: 2026-12-18T21:25:12Z"
+      ],
+      "sha256": "6ed6ca740c305f5337a64fad679ad7b18b397a55f10687ca7fc40c2a3da5ff07"
+    }
+  },
+  {
+    "source": "https://create.roblox.com/docs/production/promotion/share-links.md",
+    "checked_at": "2026-12-31T09:48:32+02:00",
+    "result": {
+      "fields": [
+        "title: \"Share links\"",
+        "last_updated: 2026-12-18T21:25:15Z"
+      ],
+      "sha256": "9c1a8535ac68cf5cdc9ca103cc69f825caf9c137731779922fb99541b9211936"
+    }
+  },
+  {
+    "source": "https://create.roblox.com/docs/discovery.md",
+    "checked_at": "2026-12-31T09:48:32+02:00",
+    "result": {
+      "fields": [
+        "title: \"Discovery\"",
+        "last_updated: 2026-12-18T21:25:05Z"
+      ],
+      "sha256": "a0bf5ae5b9be5dc0ced3433cc3cbcd133eb0d0786a8e55760b1a6d61626372e3"
+    }
+  },
+  {
+    "source": "https://create.roblox.com/docs/production/analytics/retention.md",
+    "checked_at": "2026-12-31T09:48:33+02:00",
+    "result": {
+      "fields": [
+        "title: \"Retention\"",
+        "last_updated: 2026-12-18T21:25:12Z"
+      ],
+      "sha256": "9d3460281fc8e58f3f7156b2a32410a2de18bd02b54691a1f59ba6ab7017b432"
+    }
+  },
+  {
+    "source": "https://create.roblox.com/docs/projects/collaboration.md",
+    "checked_at": "2026-12-31T09:48:33+02:00",
+    "result": {
+      "fields": [
+        "title: \"Collaboration\"",
+        "last_updated: 2026-12-18T21:25:16Z"
+      ],
+      "sha256": "d1ac9103a83d9c187189687f2a7be0beffe5405ecc031b24c780fc8201638670"
+    }
+  }
+]

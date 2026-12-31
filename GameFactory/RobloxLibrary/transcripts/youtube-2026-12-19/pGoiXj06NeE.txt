@@ -1,0 +1,19 @@
+[00:00:00] Day 3 of scripting your funny throw blocks ideas.
+[00:00:03] The dogs are definitely not annoying.
+[00:00:05] Every tool does the opposite of what it should actually do.
+[00:00:09] For an example, a speed coil slows you down.
+[00:00:11] So let's make that.
+[00:00:12] First, let me go to toolbox and let's find the speed coil.
+[00:00:15] Let's play the game just to see if it works.
+[00:00:18] No, this speed coil actually does not even work.
+[00:00:20] Look at that, it's not even working.
+[00:00:23] Okay, this is different speed coil.
+[00:00:24] Let's see if it works.
+[00:00:25] Okay, this one works.
+[00:00:27] Okay.
+[00:00:27] So instead of speeding up, it should slow us down.
+[00:00:31] Current flux speed is 30, I'm gonna reduce it to 8 because 16 is standard.
+[00:00:36] Oh my God, it actually slows us down now.
+[00:00:39] Look at that.
+[00:00:40] The dogs are definitely not annoying.
+[00:00:42] Comment your idea down below.

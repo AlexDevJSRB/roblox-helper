@@ -1,0 +1,194 @@
+[00:00] how my Roblox game makes $95,110 a month. We're going to get straight into it. We have managed to
+[00:07] double the revenue yet again. If you guys remember in the previous video is around $1.2 million. Now
+[00:13] we are at $2.5 million, which is ridiculous, bro. So if you guys see here, this is the hourly
+[00:19] spend, which equates to around $9,500 more or less. And then this is hourly. So it's like
+[00:27] every three days, as you can see right here. So times that by 10, you get this figure right here,
+[00:32] which is around almost $100k a month. I'd say it is over $100k a month because with the DevX rates
+[00:38] of like 18 plus, which is like almost like 20%, like even more, bro, like more than 30% of our
+[00:44] Roblox comes from 18 plus users. We are definitely crossing over $100k a month,
+[00:51] which is a very crazy landmark for a game. Like honestly, I'm very excited. And I'm also going
+[00:59] to be showing what it is. Last video guys were asking me like what the game is and stuff like
+[01:03] that it is on my profile, you guys can check it out. It's called Ride Storm currently
+[01:07] sitting around 10k CCU and I can pull up my monetization chart right here so you guys
+[01:11] can see fresh the page. Let me just refresh it again just so you guys can see that this
+[01:15] loads 2.5 million over the last three days, we have our like daily Roblox band, like DevX rates,
+[01:23] paying users, paid conversion rate and everything like that. But in this video, we're going to be
+[01:28] talking about what actually makes this game earn this much, what the core fantasy of this game
+[01:34] is and how some of you guys can actually take this and learn from it from someone who has
+[01:41] built games like this before. I coined this game with a few of my friends and we're going to be
+[01:46] getting straight into it. Subscribe and turn notifications on and drop some comments that would
+[01:51] mean a ton to me. I'm trying to get this channel to 100k and we're just on a grind. I've been
+[01:57] posting a lot of these videos. I have a ton of my other videos based on some of the games that
+[02:01] I've made. So it'll be pretty cool. But other than that, let's get straight into the video.
+[02:06] So the first thing that I'm going to be talking about is running ads every update. And this
+[02:10] is something not a lot of developers talk about on this platform. And most people think you just
+[02:14] run ads once and like your game is just going to blow up like right off the bat for no reason.
+[02:20] I've had games that sat idle for five months without any updates like zero updates. And then
+[02:27] they just blew up randomly for no reason. And I also had games that just got revived after
+[02:32] running ads, which is one of my games concrete cleaning. I showed you guys that that's what
+[02:36] I made. One of my first, I think original videos of like my game hit 5k CCU and stuff like that.
+[02:42] And then how much it was earning and stuff like that. But yeah, that game got revived like it
+[02:47] died. And then I ran ads on an update. And it literally just revived again and got like 4k CCU.
+[02:54] So the point is, ads are literally like meta and Google ads, if you ever did like campaigns
+[02:58] there, you'd understand how ads work there. It is a ROI investment. Every single update that
+[03:03] we push for our game, we get a new fresh set of creatives, like everything like new
+[03:10] visuals, new thumbnails, new descriptions, everything. And we try to test out and see
+[03:15] what gives us the most clicks, which again brings in new players who stay and spend in
+[03:21] our game and become fans of our game. So pretty important thing is to run ads every single update
+[03:27] like, especially every single big update, especially over the weekends, especially like
+[03:30] if you have a game that does decent like 5k 10k CCU 10k CCU plus even like I'm not even going to talk
+[03:36] about like 50k CCU or whatever, you're having those games. And let's say you're running admin
+[03:41] abuse events, you should be running ads every single weekend. So your game gets like
+[03:45] on the top of like the page of everything. Because the more players you have like at
+[03:51] that current state plus your running ads, like you're just having your game plaster
+[03:56] everywhere on the front page of Roblox, just waiting for people to join in. So big, big thing.
+[04:03] If you can do this, make sure you run ads every single update and just make sure you run ads
+[04:06] in general, because I see a lot of people trying to make a game without running ads at all.
+[04:10] And I just don't get that because you're literally missing out on the most impactful
+[04:15] resource that Roblox has to offer, which is the ads manager. Now, second thing, I talk
+[04:20] about it in my previous videos, I'm not going to yap too much about it, but it's listening
+[04:24] to your own demographic. If you can see here, from our game, we literally have all these
+[04:30] countries playing and you can see United States is only 4% of the whole population playing.
+[04:35] So our main audience is in Mexico. Now, what did we do? As I said, I already talked about this.
+[04:40] We have the prices of all of our dev products and game passes because of our demographic we
+[04:46] saw and we said, okay, so our consumers are not entirely US based. So that means
+[04:52] they probably have lesser of an economy. So we're working with lesser of an economy.
+[04:57] So let's just cut prices in half and see what happens. We're earning five times more even though
+[05:01] we cut prices because higher prices does not mean better revenue. You have to understand
+[05:07] sometimes even having lower prices is going to make you do a lot better and perform a lot
+[05:12] better than if you up the prices. I see a lot of people up the prices and that could
+[05:16] work if you have a huge US audience and stuff like that. But honestly, we cut the prices
+[05:22] and we still have managed pricing on and we managed like almost five times our revenue
+[05:26] just by doing this little change and listening to what your own demographic is.
+[05:30] And if they're complaining about the prices being too high, if you're hanging on a discord,
+[05:34] et cetera. Now, third thing is what we're branching into is listen to your fucking
+[05:38] audience. So we have a 50k Discord server tied to this game and we listen to every single
+[05:44] feedback that is in there or at least try to take it into consideration. Why? Because
+[05:49] these people play the game day in and day out. They know better than me and my friends.
+[05:53] Like these guys are die hard fans for this game and they know what the game needs, right?
+[05:59] They're playing every single day, every single day after school or every single day wherever,
+[06:02] like it can be older audience, younger audience. These guys are die hard fans and you need to
+[06:07] listen to what they're saying. Every single update, we listen to the community basically
+[06:12] and what they requested. Obviously are some of the requests they do stupid and unreasonable?
+[06:18] Yes, some of them don't make sense at all. But you have to be open-minded and look at these
+[06:22] requests and you need to take it into account and try to pull it off to make your game better.
+[06:26] Because most of the times you're just going to be like a lot of these big, big studios are just
+[06:33] going to be ignoring the community and just doing whatever they want to like mill the game
+[06:37] out of most of the money. If you can actually like learn, that's why I don't like selling
+[06:41] games to like companies unless it's like a ridiculous offer because like if you sell a game,
+[06:48] they're most likely going to kill it. So you usually need to realize that listening to community
+[06:54] is like a lot better than just, you know, letting the game flow by itself for you,
+[06:58] planning your own content updates. A lot of ideas and content updates that we push for
+[07:03] the game we had from the community. And honestly, that has helped us a ton because it
+[07:06] kept those players playing for longer. So you have to listen to your community,
+[07:09] like please just listen to your audience and trust into what they're saying because
+[07:14] they play the game more than you. Fourth is TikTok is king. And people don't understand
+[07:18] how much this helps in terms of like just not just retention, but like everything in general,
+[07:24] people make videos of our game and hit like 200k likes. They make millions of like,
+[07:29] there's videos with millions of views in the Spanish community of just people like speaking
+[07:33] Spanish and play the game. And there's like 200k likes on the video, like you guys need
+[07:37] to understand how broad of a world this is, like how much of an audience you can actually garner
+[07:43] just from having a game that is either like easily clippable or it's like a social game.
+[07:49] It's a game about you where you can just do cool things. Like every single day you join,
+[07:52] you can just do something. You can make up your own story. You can role play, like you can
+[07:57] do whatever you want. You can, I don't know, become police. You can like, you know,
+[08:01] what I'm saying, like you can create your own like kind of story. And that's what pushes
+[08:06] these videos to be so successful. Every single time a person joins, he has a new experience. And
+[08:11] this is what I'm going to talk about a lot in this video, which is the main key takeaway of this
+[08:15] video is your game, having a new experience every time you join. So why are we the king
+[08:21] of engagement when it comes to that is because every new join equals a new experience. Every
+[08:26] time someone joins, they can do something different. They can become something different.
+[08:30] They can try something different. It's not just like, oh, I joined and I do the same thing all
+[08:36] over again. Every single day just a grind, right? When you join the game, you can make up your own
+[08:41] story and what happens every single time. Like you can make up what happens when you join. Like
+[08:46] you can make up, okay, today I'm doing this, today I'm doing that. Today I might just
+[08:50] chill with my friends. Tomorrow I might like do this quest, whatever it might be.
+[08:54] That's why we have such a high play time just off the bat of joining daily average.
+[09:00] Now there's like games with like 40 minutes plus, but like for a game of this genre, this is pretty
+[09:05] good. And almost all of our stats are green, so that is even like a bigger plus. This is a huge
+[09:11] factor and a lot of games miss this completely. They don't like seem to understand that
+[09:17] you should have a new experience every time you join. Your game needs to have the ability
+[09:21] to create a unique feeling of joining every single time and not just joining to like fucking grind
+[09:26] for an egg or like grind for this item. Like you joined day two just to claim an item and grind
+[09:33] for this and you leave. Like your game needs to have a unique feeling of creating your own story
+[09:38] every time you join. So it needs to be expandable. It needs to be something that can be crafted
+[09:43] upon. That's the games that usually do the best. Like obviously there's slop games that
+[09:48] still do better numbers than mine. I'm not saying this game is the best game in the world and
+[09:52] like oh we do ridiculous numbers. These are just small numbers in the space of Roblox. Like
+[09:57] trust me like these big games like do millions a month. Like it's not even funny. But you have
+[10:03] to understand you have to create these sort of feelings in order for players to stick and
+[10:08] actually play because let's say even like comparing it to something like steal an egg like which
+[10:14] is a completely different genre of a game like it's obviously a slop game. But you have to
+[10:19] understand that game still instills something into the kids. They join every day their way
+[10:24] for an admin abuse something different is happening every day. They're waiting for new content.
+[10:28] They're waiting for someone to join and give them something like every time they join it's
+[10:34] still a new experience. And like you can hate on slop games. Doesn't matter. Right. But
+[10:40] like you have to understand still they're meeting these criteria that a lot of you
+[10:44] guys aren't meeting when you're creating your own games. Now that brings me to my
+[10:48] next point is stop making a slot bullshit. And this doesn't mean stop making slop games which
+[10:54] obviously again I know a lot of you guys hate. This may mean stop making a slot bullshit.
+[11:01] Does this mean you should fully stop using AI. No. This means stop producing bullshit and
+[11:06] misusing the AI. Now I see so many people use AI to create the most absolute dog shit of a
+[11:12] game and but zero effort thinking it's going to do good. And that is simply not the case
+[11:17] like maybe not now. I don't know. In a year or two I do not really know right now.
+[11:23] Like you need to actually put some effort into your game. Like you cannot just have AI prompt
+[11:28] the whole game like make AI do the map make AI do the UI and everything and put in zero effort.
+[11:32] It has a tool to fasten your process of development. Right. Now obviously if you're
+[11:37] doing commissions like don't use AI because like you're doing client work but for personal
+[11:42] games and stuff like that. Like if you don't have enough time or like let's say you're
+[11:46] doing commission you don't have enough time for your own games. Just use it because it's
+[11:50] going to help fast track your process into your own games. But again AI is a tool not a whole thing.
+[11:58] You just let it like make a whole game. Right. So it's a tool to fasten your process of
+[12:02] development. It does not mean it replaces building. It does not mean it replaces UI.
+[12:06] It does not mean it replaced scripting. I didn't mean this but it doesn't. I
+[12:09] you should just read it. It does not mean that does not mean it replaced the building
+[12:13] replace UI and replace scripting. It does not mean that. So you know how to speed up the process
+[12:19] without deteriorating the quality of the game. So you need to understand making the game with
+[12:24] the AI and fastening the process of making the game with AI is not the same thing. People
+[12:29] are also turned off by AI a ton. So they will leave fast if you can't understand how to
+[12:34] actually mask it a little bit and make it so okay like the UI you make your own UI you use
+[12:40] template like do something and just like let it like be a bit different than just like letting
+[12:46] get a prompt the whole UI or whatever it might be. You know because a lot of people can tell
+[12:50] if a game has AI UI or like has some AI stuff. So I recommend you just like make up your own
+[12:56] UI or like you know just try to have something like a map built by yourself or something that
+[13:02] will make the game have a unique feeling to it. Now do AI slob games like take off most of
+[13:08] the time? Yeah but like do you really want to have a game that just stays there for two weeks
+[13:13] and just dies? Like honestly no in my opinion I'm trying to build games that are more longer term
+[13:20] so I'm trying to transition from that. So as I said people are turned off by AI and
+[13:25] Claude or GPT should be your own personal assistant. MCP Studio is a very powerful tool
+[13:31] if you can connect Claude or GPT to your own studio you can have it scan your own
+[13:36] games can your infrastructure of code tell you what to improve give you ideas do this do that
+[13:41] it should not tell you like you know with that meme going on hey grok raise my fucking kid
+[13:46] like make no mistakes like you cannot just tell a hey grok make me a fucking game like
+[13:51] it does not work like that you have to understand that right now again as I said I don't know about
+[13:55] the future right now that does not work like that you have to understand that you need to
+[13:59] actually put in some work a draft an actual proper game idea not like AI give you a fucking game
+[14:04] idea and just do like AI do everything like hey make me a game idea and make the game in
+[14:08] studio that doesn't work like that you need to realize you have to put in some actual work
+[14:12] in order to have a quality game sure do you want a slob game that dies after two weeks and makes
+[14:17] you like 5k or do you want a game that can generate you substantial revenue for months on end
+[14:23] honestly you can decide um I've built games before that are like like more on the lower
+[14:29] quality side I did manage to make some money off of it like concrete cleaning at its peak was
+[14:35] making 1015k a month um but it did die in like a month or two so that like really doesn't matter you
+[14:42] just you know rack up 20k and you're done for some of you that might be like oh my god like life
+[14:47] changing but if you're actually having high aspirations and aiming to be like a high end
+[14:52] developer like you need to have way larger aspirations than goals and you need to like
+[14:57] aim higher never be afraid to aim higher because a lot of people settle for less than their
+[15:04] like destined to do and a lot of people settle for less for no reason like you have to actually
+[15:10] be comfortable with aiming higher like sure am I satisfied and like do I like that the game
+[15:16] is making this much and like it's having this many players it's having this community yes I'm
+[15:20] very grateful and obviously I'm very grateful where I am at this point but am I aiming for
+[15:26] higher yes obviously never be ashamed to aim for higher and like try to reach higher heights because
+[15:32] you should be aiming to become the best version of yourself be grateful for where you are at this
+[15:38] certain moment like a lot of you guys are not grateful for where you are right now be grateful
+[15:42] for the person you are at this moment and then aim for higher heights and aim to be a person
+[15:48] who's even better that is going to be a key takeaway lesson in this video hope you guys
+[15:53] enjoy this content um I'm probably I'm trying to post every week but honestly it's been kind of
+[15:59] stressful with a lot of things that I have to do and all that so hopefully you guys enjoy this I'd
+[16:04] say weekly videos I want to try like posting much more often so we can like reach 100k because I
+[16:10] really always it's been a dream of mine to like have a huge youtube channel and honestly we're
+[16:15] like 33k now so we're like one third of the way there so I'm very grateful for all of you guys
+[16:20] and for all of you that are subscribed hopefully some of you guys that just find out on a channel
+[16:24] out would subscribe and support me in this journey and if you have any questions leave them in the
+[16:31] comments I'll be answering a lot of comments on any questions that you might have that'll be
+[16:36] for this video thank you guys so much for watching peace out

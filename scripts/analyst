@@ -1,0 +1,44 @@
+#!/bin/bash
+set -euo pipefail
+scripts="$(cd "$(dirname "$0")" && pwd -P)"
+python="${ROBLOX_PYTHON:-python3}"
+case "${1:-}" in
+  ccu) run=ccu.py ;;
+  collect) run=collect_games.py ;;
+  dossiers) run=render_dossiers.py ;;
+  competition) run=scout/scout_compete.py ;;
+  roblox) run=scout/scout_roblox.py ;;
+  origin) run=scout/scout_origin.py ;;
+  steam) run=scout/scout_steam.py ;;
+  hits) run=scout/scout_hits.py ;;
+  screen) run=scout/scout_screen.py ;;
+  youtube) run=scout/scout_youtube.py ;;
+  creators) run=creator_feeds.py ;;
+  ideas) run=scout/roblox_ideas.py ;;
+  ledger) run=scout/scout_ledger.py ;;
+  templates) run=scout/scout_templates.py ;;
+  portals)
+    run=web/market.py
+    if [[ "${2:-}" == gp && -z "${ROBLOX_PYTHON:-}" && -x /usr/local/bin/python3.11 ]]; then
+      python=/usr/local/bin/python3.11
+    fi
+    ;;
+  market-kb) run=web/kb.py ;;
+  sources) run=source_probe.py ;;
+  score) run=score.py ;;
+  update) run=update.py ;;
+  backtest) run=backtest.py ;;
+  *)
+    echo 'analyst ccu|collect|dossiers|competition|roblox|origin|steam|hits|screen|youtube|creators|ideas|ledger|templates|portals|market-kb|sources|score|update|backtest'
+    exit 2 ;;
+esac
+shift
+runner="$HOME/.local/bin/resource-run"
+if [[ -x "$runner" ]]; then
+  exec "$runner" "$python" -B "$scripts/$run" "$@"
+fi
+if [[ -f "$HOME/.config/mac-resource-policy/resource_policy.py" ]]; then
+  echo "Не найден $runner" >&2
+  exit 1
+fi
+exec "$python" -B "$scripts/$run" "$@"

@@ -1,0 +1,58 @@
+{
+  "criteria": {
+    "demand": {
+      "score": 6,
+      "evidence": "Rail Route 1153 EN reviews; The Last Train 22604 avg 19.12; My Train Station 0 playing.",
+      "anchored": true,
+      "market_fact": false
+    },
+    "gap": {
+      "score": 6,
+      "evidence": "Поисковые результаты и ограничения — полный отчёт, https://store.steampowered.com/app/1124180/",
+      "anchored": true,
+      "market_fact": true
+    },
+    "retention": {
+      "score": 7,
+      "evidence": "Гипотеза цикла: Переключать стрелки для цветных поездов, сыграть 3–5 минут, открыть новые маршруты.; проверка 8/10 поймут стрелку за 10 секунд, 5/10 захотят следующий раунд.",
+      "anchored": true,
+      "market_fact": false
+    },
+    "roblox_fit": {
+      "score": 8,
+      "evidence": "Продуктовый сценарий и мобильный тест: 8/10 поймут стрелку за 10 секунд, 5/10 захотят следующий раунд.",
+      "anchored": true,
+      "market_fact": false
+    },
+    "virality": {
+      "score": 7,
+      "evidence": "Гипотеза: первый кадр показывает действие и результат; https://store.steampowered.com/app/1124180/",
+      "anchored": true,
+      "market_fact": false
+    },
+    "speed": {
+      "score": 7,
+      "evidence": "Оценка сроков: 2–3 д. / 9–12 рабочих дней, $80; объём определяется карточкой",
+      "anchored": true,
+      "market_fact": false
+    },
+    "monetization": {
+      "score": 4,
+      "evidence": "Оценка цены косметики и наблюдаемый продуктовый контекст: https://www.roblox.com/games/135410206508285",
+      "anchored": true,
+      "market_fact": false
+    },
+    "updates": {
+      "score": 8,
+      "evidence": "Гипотеза: новые предметы/задачи, частота в полном отчёте",
+      "anchored": true,
+      "market_fact": false
+    },
+    "timing": {
+      "score": 6,
+      "evidence": "Проверяемый рыночный момент: Rail Route 1153 EN reviews; The Last Train 22604 avg 19.12; My Train Station 0 playing.",
+      "anchored": true,
+      "market_fact": false
+    }
+  }
+}

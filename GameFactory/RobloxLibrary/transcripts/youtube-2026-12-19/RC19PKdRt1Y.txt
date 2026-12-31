@@ -1,0 +1,238 @@
+[00:00:00] All right, guys. Today's video, we're
+[00:00:01] going to be looking at the new rules of
+[00:00:02] the Roblox algorithm. You see, the thing
+[00:00:04] about the Roblox algorithm is that it's
+[00:00:06] always changing every single month of
+[00:00:08] the year. You could literally go to
+[00:00:10] sleep and wake up tomorrow and the
+[00:00:11] algorithm just can have something brand
+[00:00:13] new that you wouldn't even know. For
+[00:00:14] example, we went from 500 engaged
+[00:00:17] players to 250 and now going as low as
+[00:00:22] 100. I check all the Roblox games every
+[00:00:24] day on my website so devs can see which
+[00:00:26] games the algorithm is pushing right now
+[00:00:28] and build something players already
+[00:00:30] want. And by the end of this video, you
+[00:00:31] will understand the algorithm's new
+[00:00:33] rules and exactly how to use them to get
+[00:00:35] tons of players. So, the first shift I
+[00:00:36] want to talk about is from 7 days to 28
+[00:00:38] days. You see, Roblox used to judge your
+[00:00:40] game on its first 7 days. And since June
+[00:00:42] 18th, it judges your first 28 days. And
+[00:00:45] there are three windows that it looks at
+[00:00:47] separately. There's day one, days two to
+[00:00:49] seven, and days eight to 28. And in each
+[00:00:51] window, it measures six things: play
+[00:00:53] time, how many days people play, real
+[00:00:55] play sessions, days people play with
+[00:00:57] friends, days people spend, and Robux
+[00:01:00] spent. Only players who found you and
+[00:01:01] recommended for you count. Players from
+[00:01:03] ads, search, friends, or features don't.
+[00:01:06] Let's take a look at Stealing 8.
+[00:01:08] Stealing 8 spikes to around 10 million
+[00:01:10] players CCU during like events, but on
+[00:01:13] normal days, it's bouncing between 2.5
+[00:01:16] mil to about a mil. But let's take a
+[00:01:18] game like NFL Universe. You see, this
+[00:01:20] game doesn't really have crazy peaks,
+[00:01:22] but instead it has a slow gradual climb
+[00:01:24] that is stable. And under the new rules,
+[00:01:27] games like this is what the algorithm
+[00:01:29] wants to see. Plan your day eight before
+[00:01:31] you launch your game. So, give players a
+[00:01:33] reason to come back a week after you
+[00:01:36] play. So, promise an update, a feature,
+[00:01:38] a live event, whatever the case may be
+[00:01:40] to increase and improve the stats of
+[00:01:42] your game. Because at the end of the
+[00:01:44] day, if people play your game one time
+[00:01:46] and they don't come back, that's going
+[00:01:47] to hurt you in the long run more than it
+[00:01:49] will help you. Now, the second shift is
+[00:01:51] keeping the click. Roblox removed the
+[00:01:53] old qualified play through rate and
+[00:01:55] replace it with two new things: the play
+[00:01:57] through rate and the first play bounce
+[00:01:59] rate. So, this is the bounce rate
+[00:02:00] simplified. Somebody joins, leaves
+[00:02:03] quickly, as a result, you get a bounce.
+[00:02:05] And this hurts you. Roblox said this
+[00:02:07] themselves, that if the algorithm only
+[00:02:09] looked at short-term games, it could
+[00:02:12] favor games that win attention with
+[00:02:14] exciting thumbnails, even if they don't
+[00:02:16] keep players. So, Roblox is trying to
+[00:02:18] make sure that the game itself is good.
+[00:02:21] So, your icon has to promise exactly
+[00:02:23] what the first 30 seconds deliver. If
+[00:02:25] you want to know whether or not your
+[00:02:27] icon will get clicked, I built a test
+[00:02:29] for that on my website you can check out
+[00:02:30] for free. The link is in the description
+[00:02:32] down below. It puts your icon on a front
+[00:02:34] page to see it planned against other
+[00:02:36] games. Now, the third shift I want to
+[00:02:37] talk about is from solo players to
+[00:02:40] friends. There's a signal called
+[00:02:42] intentional co-play days, which means
+[00:02:44] days people play your game with friends
+[00:02:46] on purpose. And at RDC, Roblox added a
+[00:02:49] friends chat that follows you across
+[00:02:51] games, so friends can jump into a new
+[00:02:53] game together. And games that are more
+[00:02:55] fun with friends will give you more of a
+[00:02:56] boost because that will increase the
+[00:02:58] amount of players playing your games,
+[00:03:00] which increases the amount of people who
+[00:03:01] are going to spend money on your game,
+[00:03:03] which indirectly gives Roblox more
+[00:03:05] money, which is exactly what they want.
+[00:03:06] You got to remember, you're working for
+[00:03:08] a corporation that wants money, and the
+[00:03:10] whole goal is to have many people play
+[00:03:13] your game. Now, the next shift I want to
+[00:03:14] talk about are the videos on the front
+[00:03:17] page. On the front page of Roblox, you
+[00:03:19] can see gameplay videos that auto play
+[00:03:21] on the recommended for you. Roblox says
+[00:03:23] that games with a gameplay video saw up
+[00:03:25] to a 39%more play time increase from
+[00:03:30] recommendations. This is honestly an
+[00:03:31] amazing feature that I have preached in
+[00:03:33] a previous video, stating that this is
+[00:03:35] going to be the best way to promote your
+[00:03:37] game, to show people what's inside of
+[00:03:39] your game to get them to click. There
+[00:03:40] are two new places that your video shows
+[00:03:43] up. First of all, is the recommended for
+[00:03:44] you. The gameplay is on the tile. But,
+[00:03:46] there is a new feature mostly in the
+[00:03:48] United States, but there is a new
+[00:03:50] feature in the United States called a
+[00:03:52] moments tab. It's like a TikTok but for
+[00:03:54] Roblox. I'll put the footage up here.
+[00:03:57] It's a brand new feature. The thing
+[00:03:59] about moments or the gameplay on the
+[00:04:01] thing, there are a few rules, right?
+[00:04:03] First of all, it cannot be a cinematic
+[00:04:05] trailer. It has to be real current
+[00:04:07] gameplay. No voice over, no narration,
+[00:04:10] and don't put graphics that aren't real
+[00:04:14] on your game. And don't put graphics
+[00:04:16] that are better than what players
+[00:04:17] actually see when they join. Also, your
+[00:04:19] 16 by 9 image is very important because
+[00:04:22] when you search up your game or any game
+[00:04:23] on Roblox, the bigger image is what
+[00:04:25] shows up in the search and that image
+[00:04:28] has become more important for everybody
+[00:04:30] now. And it matters a lot that you get
+[00:04:31] this image right, not just a little icon
+[00:04:34] as well. Now, the next shift, since June
+[00:04:36] 16th, players under 16 only see games
+[00:04:38] that cleared Roblox's bar, having enough
+[00:04:41] highly engaged players or a paid
+[00:04:43] expedited review. So, to reach kids, you
+[00:04:45] need 250 highly engaged players, which
+[00:04:48] was changed this August and will be
+[00:04:50] changed to 100 in November. And to stay
+[00:04:52] in, you need just over 25 over 60 days.
+[00:04:56] And the discovery is age aware now. So,
+[00:04:58] the bar decides whether most of Roblox
+[00:05:00] can even see you. Like I said earlier,
+[00:05:02] I'll put it again here, it is dropping.
+[00:05:05] These are the new rules of the Roblox
+[00:05:06] algorithm in 2026. It's going to drop to
+[00:05:09] 100 highly engaged players in November.
+[00:05:12] And Roblox's fall roadmap listed kids in
+[00:05:14] select requirements for late 2026. And
+[00:05:17] every move this year that they've been
+[00:05:18] making has been making it easier for
+[00:05:20] small games to reach kids. Now, they
+[00:05:22] were honestly bugging earlier this year
+[00:05:24] and I remember people were going crazy,
+[00:05:26] but it looks like they're backtracking
+[00:05:28] and making things a lot easier. So, now
+[00:05:29] I want to talk about this next shift.
+[00:05:31] Ads now show up blended inside the
+[00:05:32] recommended for you. And Roblox says
+[00:05:34] that ad players don't change your
+[00:05:36] organic ranking. And there's a new ad
+[00:05:39] goal called engagement, which is still
+[00:05:41] in beta, that goes after players who
+[00:05:43] count towards the 250 engaged players.
+[00:05:46] It can cost more play than normal ads,
+[00:05:48] and it won't stop on its own, so you
+[00:05:50] have to pause it yourself even after you
+[00:05:52] reach 250 players. Now, I want to talk
+[00:05:54] about the standout game. So, there was a
+[00:05:56] feature called today's games that became
+[00:05:58] standout games, and these are games that
+[00:06:00] are handpicked by Roblox, and there is a
+[00:06:03] form to nominate your game. Now, I am a
+[00:06:05] personal fan of this because there are
+[00:06:07] pretty cool games that come up on here,
+[00:06:08] and they have that cool video feature
+[00:06:10] where if you hover your mouse over the
+[00:06:12] game, you will see gameplay of that
+[00:06:14] game. A great example is Caramel, as you
+[00:06:16] can see on the screen. It's a really
+[00:06:18] cool-looking game, and I don't have to
+[00:06:19] play the game to find out what it's
+[00:06:21] about or search it up on YouTube. I can
+[00:06:22] simply just hover my mouse over it and
+[00:06:24] know what it's about. One thing that
+[00:06:26] freaks devs out, your recommended
+[00:06:28] impressions drop after an ad or a
+[00:06:30] feature, but that's super chill, okay?
+[00:06:33] Because once someone plays from an ad,
+[00:06:35] your game moves to their continue row
+[00:06:37] instead. Now, I want to talk about
+[00:06:38] copying games. Now, this has been the
+[00:06:40] big thing on the Roblox platform for a
+[00:06:42] long time now. Roblox has a road map,
+[00:06:45] and that road map includes taking down
+[00:06:48] copies of other games where whether or
+[00:06:50] not you copy the title, the thumbnail,
+[00:06:52] whatever the case may be. But, copycats
+[00:06:54] die anyways. Do you guys remember the
+[00:06:56] game Keyboard Escape? Of course, you
+[00:06:58] remember it because it's a very popular
+[00:06:59] Roblox game, and the copy Monkey Escape
+[00:07:02] had a billion players at one point, but
+[00:07:05] now it's just sitting at 6K, while the
+[00:07:07] original Keyboard Escape is sitting
+[00:07:10] roughly 200,000 players right now. So,
+[00:07:13] let's look at games who are winning
+[00:07:15] right now. Finder Die, these are all
+[00:07:17] underrated games I found on my website
+[00:07:19] that I just wanted to share. Build a
+[00:07:21] house, Wanted, Lethal Ape Experience,
+[00:07:24] just random shout-outs. But, the thing
+[00:07:25] is, these games are doing it right. They
+[00:07:28] give players a reason to come back, and
+[00:07:30] that's why they are stable games getting
+[00:07:32] a nice CCU, making a decent amount of
+[00:07:35] money per month. And quick story, for
+[00:07:38] YouTube, I use tools to show me what's
+[00:07:39] blowing up to get tons and tons of views
+[00:07:42] on YouTube. And when I got into Roblox,
+[00:07:44] I didn't think there was anything like
+[00:07:46] that for devs. And most devs don't
+[00:07:48] really know how games blow up or what
+[00:07:50] trends to follow because psychology is
+[00:07:52] the most important thing here. So,
+[00:07:54] that's why I built RBLX. It tracks
+[00:07:56] thousands of games, shows you what's
+[00:07:58] blowing up, and helps you turn that into
+[00:08:00] thousands of players on your Roblox game
+[00:08:03] with all the data on there. So, I'm
+[00:08:05] trying I want to give everybody an equal
+[00:08:07] shot on Roblox. So, if you want to try
+[00:08:08] it out, check out rblx. com. Check out
+[00:08:11] the front page test if you want. It's
+[00:08:12] free. And yeah, if you guys enjoyed this
+[00:08:14] video, peace.

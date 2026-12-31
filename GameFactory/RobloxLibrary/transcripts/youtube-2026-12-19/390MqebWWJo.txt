@@ -1,0 +1,452 @@
+[00:00:00] The new era of Roblox games has just
+[00:00:02] begun. This morning, a Roblox game had
+[00:00:04] almost 200,000 people playing. It was 16
+[00:00:06] days old with 21 million visits, but
+[00:00:08] tonight, it's gone. You can't even play
+[00:00:10] it. That's how fast Roblox is moving
+[00:00:11] right now, and it just rewrote the rules
+[00:00:14] for all of us. Here's what I looked at.
+[00:00:16] Every month, I count the Roblox games
+[00:00:18] averaging over 10,000 people playing at
+[00:00:20] the same time. This month, that's 172
+[00:00:23] games. That's the big leagues on Roblox,
+[00:00:25] and the question that matters is how
+[00:00:26] many of those games are brand new. In
+[00:00:28] June, about one in four of them were
+[00:00:30] new. This month, it's half. Half of the
+[00:00:33] big games on Roblox right now didn't
+[00:00:35] even exist three months ago. And it's
+[00:00:37] not just one game. Look at the top 50
+[00:00:39] games on all of Roblox right now. Five
+[00:00:42] of them are less than a month old. Games
+[00:00:44] are blowing up in weeks, and some are
+[00:00:46] gone just as fast, which means you can't
+[00:00:49] spend 6 months on one game anymore. The
+[00:00:51] old rules, which were to script for a
+[00:00:54] year, polish forever, hope the algorithm
+[00:00:56] finds you, came from a version of Roblox
+[00:00:58] that just is not what we have anymore.
+[00:01:01] So here's what it looks like in real
+[00:01:02] life. Look at ragdoll games. 5 weeks
+[00:01:04] ago, my site was tracking eight of them.
+[00:01:06] Now it's 79. That's almost 10 times more
+[00:01:10] in about a month. The issue is you had
+[00:01:12] the same idea, but a completely
+[00:01:13] different result because you were too
+[00:01:15] late. The only issue here was timing. So
+[00:01:16] you need to know what to make before a
+[00:01:18] trend blows up. That's what my site
+[00:01:20] Roblox is for. It shows you what's
+[00:01:21] taking off right now so you can get
+[00:01:23] players before everyone else, and it
+[00:01:25] shows you the trends before they blow
+[00:01:27] up. And here's the thing nobody says.
+[00:01:29] Roblox has reset before. And if you
+[00:01:32] think that sounds dramatic, this already
+[00:01:33] happened. Last year, in March of 2025, a
+[00:01:36] teenager made a game called Grow a
+[00:01:37] Garden. By June, it had 21.3 million
+[00:01:41] players playing it at the same time.
+[00:01:42] This game was outperforming Fortnite or
+[00:01:45] every game ever made on any platform,
+[00:01:48] and that launched a huge wave of
+[00:01:50] different types of games. And then all
+[00:01:52] the people that were making the same
+[00:01:53] types of simulators never even saw it
+[00:01:55] coming. I'm going to show you the five
+[00:01:57] shifts that are happening right now,
+[00:01:59] what AI can't do for you, and exactly
+[00:02:02] what I'd do if I was starting a game
+[00:02:04] today. So, shift number one. For years,
+[00:02:07] the hard part of Roblox was building the
+[00:02:09] game. If you couldn't script, you
+[00:02:11] couldn't play. But the new reality is
+[00:02:12] that building isn't the hard part
+[00:02:14] anymore. As a matter of fact, it's just
+[00:02:16] as easy as speaking. Roblox just
+[00:02:18] released a tool called Build. You type a
+[00:02:21] sentence on your phone and it makes a
+[00:02:22] playable game almost instantly. And in
+[00:02:25] its test countries, over 500,000 people
+[00:02:28] used it and published over 70,000 games.
+[00:02:31] Roblox is making sure that everyone can
+[00:02:32] make a game, but not a hit. You see,
+[00:02:34] that's a different thing, but I'll
+[00:02:35] explain later. And the crazy part is
+[00:02:37] that three in four people using the new
+[00:02:39] Build mobile app have actually never
+[00:02:41] used Roblox Studio, which is the normal
+[00:02:43] way to make Roblox games and what
+[00:02:46] majority, at least 99% of Roblox games
+[00:02:48] are made in. These are brand new people
+[00:02:50] who have never made a game deciding to
+[00:02:52] just open up Roblox and make a game
+[00:02:54] because that's where the money is at.
+[00:02:56] And it's not just beginners, actually.
+[00:02:58] Roblox says more than 80% of its top 100
+[00:03:01] games used AI tools in the past month.
+[00:03:04] The best devs on the platform with the
+[00:03:05] biggest studios are already implementing
+[00:03:07] AI into so many different types of ways
+[00:03:10] to help make their game. And we've seen
+[00:03:12] this before, actually. When every phone
+[00:03:14] got a good camera, filming stopped
+[00:03:16] becoming a giant skill on YouTube.
+[00:03:18] Instead, since everyone had good
+[00:03:20] cameras, the thing that set you apart
+[00:03:22] were the ideas of your YouTube videos.
+[00:03:24] So that became a different type of ball
+[00:03:26] game. You have to know what people want
+[00:03:28] to watch. And the same thing is
+[00:03:29] happening here. Building is cheap now.
+[00:03:32] It's just like YouTube. Standing out is
+[00:03:34] the expensive part. That's the new rule.
+[00:03:36] It's very cheap to build, but it's still
+[00:03:38] hard to stand out. AI will not make your
+[00:03:41] game blow up. That's the thing. AI is
+[00:03:43] going to help you build games, but in
+[00:03:46] order to make art, to make popular
+[00:03:48] ideas, to make people enjoy your game,
+[00:03:50] AI can never do that. It has to come
+[00:03:52] from you and research that you do.
+[00:03:54] That's one thing I want to express and
+[00:03:56] really state because people think AI is
+[00:03:59] everything. AI will change how every
+[00:04:01] game is made. AI slop. The reason why
+[00:04:03] there's AI slop in the first place is
+[00:04:05] because people claim to hate AI, but
+[00:04:08] they just hate the trash stuff that
+[00:04:09] comes from AI. And a lot of people don't
+[00:04:11] understand how to use AI to make high
+[00:04:13] quality games. And even if they know how
+[00:04:15] to make high quality games, there's so
+[00:04:17] much to making a game that AI will never
+[00:04:19] be able to do, which people just
+[00:04:21] completely ignore. And here's why AI is
+[00:04:24] actually good news for you. You see, if
+[00:04:25] every game took you 6 months, you only
+[00:04:27] get two shots a year to blow up. And if
+[00:04:29] you both of those games fail, you just
+[00:04:31] wasted an entire year doing nothing. But
+[00:04:33] if a first version of a game takes you a
+[00:04:35] weekend, you can try a new idea every
+[00:04:37] couple of weeks. It's not like you're
+[00:04:39] putting everything or all your eggs into
+[00:04:40] one basket anymore and you're testing.
+[00:04:42] And honestly, guys, unfortunately, the
+[00:04:44] dev that shoots out more Roblox games
+[00:04:46] has the highest chance of success than
+[00:04:48] any other dev who isn't shooting as many
+[00:04:50] shots as they are. So the question
+[00:04:52] becomes, which shots are worth taking?
+[00:04:55] All right, shift number two, and this
+[00:04:56] one is good news. The old story was that
+[00:04:59] the same 10 giant games on Roblox and
+[00:05:02] you can't break in. But the new reality
+[00:05:04] is that half the big games on Roblox are
+[00:05:07] brand new. So how big is the pie? Roblox
+[00:05:11] says players spent 29 billion hours on
+[00:05:15] the platform in a single quarter. 3
+[00:05:17] years ago, the top 10 games took about
+[00:05:19] 30% of all that time. Almost a third of
+[00:05:22] everything just going to 10 games. But
+[00:05:25] now it's about 20%. The giants are
+[00:05:27] holding less of the pie every year.
+[00:05:29] Roblox says that in August, 28% of its
+[00:05:32] top 100 games have launched in the last
+[00:05:35] 90 days. And my own data shows the same
+[00:05:37] thing getting stronger every month.
+[00:05:40] Here's one more way to see it. Go back
+[00:05:42] to the top 50 games on Roblox right now.
+[00:05:44] Five of them are less than a month old,
+[00:05:46] but 12 of them, almost a quarter, are
+[00:05:49] less than 3 months old. And that's not
+[00:05:51] like one lucky game sneaking in. That's
+[00:05:54] the front page of Roblox like switching
+[00:05:56] completely every few months. So if
+[00:05:58] somebody tells you that the top of
+[00:06:00] Roblox is locked and you can't make it,
+[00:06:02] the data that I have and the data that's
+[00:06:04] being presented to all us is telling you
+[00:06:06] the complete opposite. There are spots
+[00:06:07] opening up every day, but the question
+[00:06:09] is, who's ready when those spots open
+[00:06:11] up? The new rule is you're not too late.
+[00:06:13] The door is wider than it's ever been.
+[00:06:16] The catch is that since the door is
+[00:06:18] wider, more people are entering, meaning
+[00:06:20] the hallway is more crowded, which
+[00:06:21] brings us to shift number three. The old
+[00:06:24] dream was to make a good game, and the
+[00:06:26] algorithm would find it for free. But
+[00:06:28] the new reality is that even the top
+[00:06:30] games pay to be seen. Roblox's CEO said
+[00:06:33] that on their last earnings call that
+[00:06:35] over 70% of the top 100 games are
+[00:06:37] running sponsored ads. 70%. Isn't that
+[00:06:40] crazy? Of the top 100 games, they're
+[00:06:42] already at the top and they're still
+[00:06:43] running ads. He even said that games
+[00:06:45] made with Build are already starting to
+[00:06:47] buy ads. So even brand new devs that
+[00:06:49] have never touched like Roblox Studio
+[00:06:51] ever are paying for attention. And this
+[00:06:53] happened on the App Store and YouTube as
+[00:06:55] well. You see, early on everything was
+[00:06:57] free, like free reach, everyone can see
+[00:06:59] you, and then it became crowded. So the
+[00:07:00] people who won and stood out learned to
+[00:07:02] either pay smart or stand out really
+[00:07:05] hard. So the new rule is that free
+[00:07:07] players come from standing out. Extra
+[00:07:09] players that you add come from like
+[00:07:11] having a plan. And you don't really need
+[00:07:13] a big budget. You just have to know what
+[00:07:14] your game is worth before you start
+[00:07:16] pushing it. Before you spend a single
+[00:07:18] bit of Robux, you need to check three
+[00:07:20] things. Do people click your game? If
+[00:07:21] your icon and thumbnail don't get
+[00:07:23] clicks, ads literally all they do that
+[00:07:26] you're paying for is to get people to
+[00:07:27] scroll past your game. You can check
+[00:07:29] your icon and title for free on my
+[00:07:30] website, Reblocks. I have a I front page
+[00:07:32] test where you I mean, you put your icon
+[00:07:34] and your title, and you can compare
+[00:07:35] yourself to the front page with other
+[00:07:37] Roblox games to see if you stand out.
+[00:07:39] And two, do they stay? If people leave
+[00:07:41] in the first minute, you're just paying
+[00:07:42] for people to leave your game instantly,
+[00:07:44] and it's going to kill you. And if all
+[00:07:46] three questions are a yes, then you
+[00:07:49] start pushing for advertising because
+[00:07:51] advertising will not fix your game. Just
+[00:07:53] because you paid for advertising doesn't
+[00:07:54] mean people are going to be playing it
+[00:07:56] and having fun. The fundamentals of your
+[00:07:57] game have to be correct first. So shift
+[00:07:59] number four. Everyone still talks about
+[00:08:01] Roblox like it's only for little kids,
+[00:08:03] but the brand new reality is that adults
+[00:08:06] are the fastest growing group on Roblox.
+[00:08:09] And Roblox doesn't see itself as just
+[00:08:11] only for young kids. At its developer
+[00:08:13] conference this year, Roblox said that
+[00:08:15] it changed how it recommends games
+[00:08:17] across age groups. You see, younger
+[00:08:19] players get shorter games, while older
+[00:08:21] players get more of the deeper games
+[00:08:23] that they come back to every time. You
+[00:08:24] see, Roblox wouldn't waste their time
+[00:08:26] making a recommendation system for older
+[00:08:28] players if they weren't a significant
+[00:08:30] part of the player base. So here's how
+[00:08:32] many. In the US, 37% of Roblox's age
+[00:08:35] checked daily players are 18 or older.
+[00:08:38] And the wild part is that Roblox
+[00:08:40] actually lost players this year, but US
+[00:08:42] adults still grew by 18%. And here's why
+[00:08:45] this matters and here's why I'm telling
+[00:08:46] you in the first place. Roblox says that
+[00:08:48] US players over 18 spend at least 50%
+[00:08:51] more than younger players. And Roblox is
+[00:08:54] spending their own money trying to bring
+[00:08:55] bring these older players in, which
+[00:08:57] means more money for Roblox and more
+[00:08:58] money for developers. So the new rule is
+[00:09:01] to not build for just 10-year-olds. The
+[00:09:03] fastest growing, highest spending
+[00:09:05] players are old enough to have a job and
+[00:09:07] spend even more money on your game.
+[00:09:08] These are the new players that are
+[00:09:09] coming in, and I want you guys to know
+[00:09:11] this before everyone else. So if you
+[00:09:12] watch these videos, you're ahead of the
+[00:09:14] curve and you're actually going to beat
+[00:09:16] out your competition. Shift number five
+[00:09:18] is the one that nobody is talking about.
+[00:09:20] You see, the old rule was a Roblox game
+[00:09:22] lives and dies inside Roblox, but the
+[00:09:24] new reality is that your game can become
+[00:09:27] its own app outside of Roblox. Roblox
+[00:09:30] announced something called Roblox
+[00:09:31] everywhere. Creators will be able to
+[00:09:33] publish their Roblox games as their own
+[00:09:35] apps, standalone apps for PC, console,
+[00:09:38] and mobile on any apps where they
+[00:09:40] choose. And the first phase is for
+[00:09:42] select top games starting in the first
+[00:09:44] half of 2027. So think about what that
+[00:09:46] is now. A hit Roblox game isn't just
+[00:09:48] tied to Roblox anymore. It could be its
+[00:09:50] own brand, its own thing now. And that's
+[00:09:52] exactly what happened with YouTubers
+[00:09:54] when they stopped becoming individuals
+[00:09:56] and started being run by companies and
+[00:09:58] became brands. And this isn't some
+[00:09:59] far-off idea, you see. It's already
+[00:10:02] happening. Adopt Me has toys, plush
+[00:10:05] pets, official book in stores like
+[00:10:07] Target and Walmart. Piggy has toys,
+[00:10:10] clothes, blocks, fruit, sells its own
+[00:10:12] figure sets. And the thing about it is
+[00:10:15] Roblox doesn't own any of these. The
+[00:10:17] devs do. They make their own deals. And
+[00:10:19] then put Roblox everywhere on top of
+[00:10:21] that. Now you have a separate game with
+[00:10:23] its own identity that people are going
+[00:10:24] to recognize that it's going to be way
+[00:10:26] It's going to be worth way more than the
+[00:10:28] Robux they make. So the new rule is that
+[00:10:30] you're not making a game, you're
+[00:10:31] starting to build brands now. This is
+[00:10:33] the the direction that Roblox is going
+[00:10:35] in. And to capitalize on this will
+[00:10:37] literally change your life. Now one
+[00:10:39] thing I want to talk about, and it's so
+[00:10:40] important, is that if AI can build games
+[00:10:43] for you, what's left? Well, actually
+[00:10:46] three things like I mentioned earlier.
+[00:10:47] And these are three things that decides
+[00:10:49] what and who is going to win on the
+[00:10:51] Roblox algorithm. So AI can build any
+[00:10:54] game that you ask for, but it can't tell
+[00:10:56] you which game players want right now.
+[00:10:58] You see, that's a data question, not a
+[00:11:00] coding question. And that's what I built
+[00:11:02] Roblox to solve. Trend Finder shows you
+[00:11:04] which kinds of games are getting players
+[00:11:06] right now. And if you find something
+[00:11:07] that you like, you can use Game Builder
+[00:11:09] to build a plan that you can put into
+[00:11:11] AI. Two, AI makes the first version. It
+[00:11:13] doesn't make players come back tomorrow.
+[00:11:16] In order to get people to come back
+[00:11:17] tomorrow, you have to update your game,
+[00:11:18] listen to your players, have taste, make
+[00:11:20] your game actually good. And three,
+[00:11:22] shipping a game has never been the same
+[00:11:25] as people playing it. No AI tool is able
+[00:11:27] to get you onto someone's home screen.
+[00:11:29] You have to know how to be able to do
+[00:11:30] that. So if everyone can build, the
+[00:11:33] advantage becomes the people who know
+[00:11:35] what to build based off of data and how
+[00:11:38] to get it seen. And that's the whole new
+[00:11:40] era of Roblox in one sentence. So if I
+[00:11:42] started today, what would I do exactly?
+[00:11:44] So the first thing I would do is use AI
+[00:11:46] for the building. Don't spend 6 months
+[00:11:48] learning Lua or doing something a tool
+[00:11:51] can do in like literally a day. People
+[00:11:53] are going to hate it. People hate AI.
+[00:11:55] Don't listen to them. They hate the slop
+[00:11:57] that comes from AI. People have yet to
+[00:11:59] master making good things with AI, at
+[00:12:01] least majority of people. Step two,
+[00:12:04] spend that saved time on the idea. The
+[00:12:06] idea matters. So instead of wasting all
+[00:12:08] that time building a game, use all that
+[00:12:10] time finding out what's blowing up right
+[00:12:12] now, growing. So, let me tell you
+[00:12:14] exactly how I pick an idea and it takes
+[00:12:16] about five minutes. So, one, I look at
+[00:12:18] what's growing this week. You can use
+[00:12:19] the Roblox website just see what's
+[00:12:21] growing this week, not what's the
+[00:12:22] biggest, what's growing the fastest, cuz
+[00:12:24] what's the biggest has already
+[00:12:25] capitalized on a trend that has passed.
+[00:12:27] So, the second thing that I do is look
+[00:12:29] for three new games blowing up on the
+[00:12:31] same idea. And then the third thing that
+[00:12:34] I would do is make the version no one
+[00:12:35] has made yet. So, find a little twist to
+[00:12:38] the idea that's blowing up. So, if
+[00:12:39] ragdoll games are blowing up, I would
+[00:12:41] make it like ragdoll with guns or
+[00:12:43] something, ragdoll Call of Duty. No
+[00:12:45] one's made that yet. I can guarantee it.
+[00:12:47] That's how you get in early without just
+[00:12:49] being another copy. And I'm going to
+[00:12:50] tell you guys, actually, I think that
+[00:12:52] the ragdoll era is at its peak right
+[00:12:55] now. So, do not make a ragdoll game.
+[00:12:57] Make something else. Look at the data.
+[00:12:58] Look at my website or look at any
+[00:13:00] website. I don't even care. Don't even
+[00:13:01] look at my website if you don't want to.
+[00:13:02] I want you guys to win. Find out what's
+[00:13:04] about to blow up because the games that
+[00:13:05] are going to blow up in about a month
+[00:13:07] from now, they're literally sitting at
+[00:13:08] like 200 concurrent players. So, then
+[00:13:10] when you build these ideas, ship small
+[00:13:12] and very quickly, push what players
+[00:13:13] stick with, and build a brand. Think
+[00:13:16] bigger than just a small game. Think of
+[00:13:18] world products and everything. And this
+[00:13:20] might be a lot, but you don't have to do
+[00:13:21] all that. Just create an outline with
+[00:13:22] AI. It's very simple. Build for the
+[00:13:24] players who are growing. There's a new
+[00:13:26] growing player base on Roblox, and
+[00:13:28] that's the older players, not just
+[00:13:29] little kids. And these older players are
+[00:13:31] spending so much on the platform. You
+[00:13:34] can capitalize on it and take it. And
+[00:13:36] here are three mistakes that I would not
+[00:13:38] do that would waste months, which is
+[00:13:40] first of all, copying last year's hit.
+[00:13:42] Do not make a grow offline, grow a
+[00:13:44] garden type thing. That's done. Don't
+[00:13:46] waste your time polish your game before
+[00:13:47] anybody plays that. People play it and
+[00:13:49] if they like it, then polish it. If they
+[00:13:50] don't like it, then leave it. You didn't
+[00:13:51] waste your time fixing a game that
+[00:13:53] nobody wanted to play in the first
+[00:13:54] place. And three, buying ads before
+[00:13:57] people are staying. You see, people have
+[00:13:58] to stay in your game for Roblox to
+[00:14:00] promote it. If people are joining and
+[00:14:02] leaving your game in an instant, what's
+[00:14:03] the point of paying for advertising? If
+[00:14:05] you pay for advertising, you're paying
+[00:14:06] for Roblox to tell you that your game is
+[00:14:08] ass. So, stop it. So, here are the five
+[00:14:10] new rules. It's cheap to build, but it's
+[00:14:12] very expensive to stand out. That
+[00:14:13] requires a lot more brain power,
+[00:14:14] creativity, and knowledge on how to do
+[00:14:16] that. The door is wider, but that means
+[00:14:18] there are more people coming in, which
+[00:14:20] means that you have to find a way to
+[00:14:22] push to the crowd and stand out on top.
+[00:14:24] And then the third rule is to stand out
+[00:14:26] and then push your game. The fourth
+[00:14:27] rule, build for the new growing player
+[00:14:29] base, which are the older people above
+[00:14:31] 18. And five, make a brand. If you make
+[00:14:33] a brand and not just a game, you're
+[00:14:35] going to capitalize on it and make an
+[00:14:36] empire. A lot of people are going to
+[00:14:37] watch this and think that the Roblox
+[00:14:39] game and Roblox community is even more
+[00:14:41] crowded and you're too late, but you're
+[00:14:42] not. Look at the data. Half of the big
+[00:14:44] games this month are new, and the door
+[00:14:46] has never been so open for everyone. So
+[00:14:48] the new rule is that old rules lose and
+[00:14:51] not AI. AI is the future of Roblox and
+[00:14:53] life, honestly. But right now we're
+[00:14:55] talking about the Roblox stratosphere,
+[00:14:56] the Roblox galaxy, okay? And if your
+[00:14:58] game isn't getting players, check out
+[00:15:00] Reblocked. It shows you what to fix. So
+[00:15:02] Roblox actually pushes your game. If you
+[00:15:03] guys want to see the next video,
+[00:15:05] like and subscribe. Let me know if you
+[00:15:07] enjoyed it. Peace.

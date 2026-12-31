@@ -1,0 +1,193 @@
+[00:00:01] This is how you make high click-through
+[00:00:01] rate thumbnails for your Roblox game to
+[00:00:03] ensure you get the most players possible
+[00:00:05] and make as much Robux as possible so
+[00:00:07] you can buy that beautiful headless
+[00:00:08] horseman you've always wanted. Do people
+[00:00:10] still buy that? Anyway, let's get
+[00:00:12] started. I've made over 20 games and I
+[00:00:14] created all the icons and thumbnails
+[00:00:16] myself. And the reason I did this is
+[00:00:19] because it takes time and money to hire
+[00:00:21] other people to do it. And you'll see by
+[00:00:23] some of these on a recent game I made
+[00:00:25] that they're actually pretty decent. And
+[00:00:27] if you look back a couple days at one
+[00:00:29] point, they almost had a click-through
+[00:00:30] rate of almost 3%, which is absolutely
+[00:00:33] great. It's pretty hard to go above
+[00:00:35] that. But I always tell people you need
+[00:00:37] to learn to make your own thumbnails
+[00:00:39] because hiring artists takes time. And
+[00:00:41] as you can see by this downward chart,
+[00:00:43] in only the matter of less than a week
+[00:00:45] here, my thumbnail went down by at least
+[00:00:48] 0.8% in click-through rate. So you don't
+[00:00:51] have time to wait around for artists to
+[00:00:53] make you thumbnails every single week.
+[00:00:55] Instead, you have to learn to make them
+[00:00:57] your own like I did and you can
+[00:00:58] eventually make some pretty decent
+[00:01:00] results like this. And I'll show you
+[00:01:01] exactly how. First of all, reference
+[00:01:03] images are your savior. If you want to
+[00:01:05] know how to make a good thumbnail, the
+[00:01:07] first thing you got to do is look at
+[00:01:08] somebody else's thumbnail that has a
+[00:01:10] good performing game.
+[00:01:11] And I like this one right here, so we're
+[00:01:12] going to try to recreate this. And we're
+[00:01:14] going to do so by using Photopea. This
+[00:01:17] is a free version of Photoshop that will
+[00:01:19] do everything you need to make your
+[00:01:20] thumbnails. The way I get started is
+[00:01:22] simply by pressing new project and
+[00:01:24] choosing a 1920 by 1080 pixels image
+[00:01:27] because that's the size of your Roblox
+[00:01:28] thumbnails. And now that we're on this
+[00:01:30] screen, an efficient way to use your
+[00:01:32] reference image is to simply save it
+[00:01:34] from the Roblox website by right
+[00:01:36] clicking on it and then importing it
+[00:01:38] into Photopea and placing it on the
+[00:01:40] image. From here, I do pretty much what
+[00:01:43] you'd expect and I would take this image
+[00:01:45] and just basically try to recreate it my
+[00:01:47] own way. There's some lines here in the
+[00:01:49] middle so we can open a shape and drag a
+[00:01:51] shape across the screen.
+[00:01:53] And we can add another one for this
+[00:01:54] other line. Of course, I'm not going to
+[00:01:56] be doing this perfect and spending every
+[00:01:58] little second on it, but you'll get the
+[00:02:00] And just like this, we can start to
+[00:02:02] recreate the image. It's got some kind
+[00:02:04] of gradient background here. So what I
+[00:02:06] like to do is go on Google and do
+[00:02:08] exactly that, look up gradient
+[00:02:11] And with that, we can save this to our
+[00:02:14] computer. And now that I have a gradient
+[00:02:15] saved, I'll just import it. And you got
+[00:02:18] to make sure to place it in the
+[00:02:19] background so it's not in front of
+[00:02:20] everything. Now we have a gradient in
+[00:02:22] the background, two black lines going
+[00:02:24] across the screen that aren't even at
+[00:02:25] all. And we're going to try to recreate
+[00:02:28] each section like this. Although all
+[00:02:30] different colors, so the way we're going
+[00:02:31] to separate the three sections is by
+[00:02:33] selecting the gradient in the background
+[00:02:36] and then using the lasso tool
+[00:02:38] which I can then use to drag across this
+[00:02:41] square here and select the bottom row.
+[00:02:44] And then I'll copy that row and make
+[00:02:46] sure it's above the gradient and then go
+[00:02:48] to layer and give it a color overlay and
+[00:02:52] make this one blue.
+[00:02:54] And just like that, you can see we can
+[00:02:55] start to separate each of the three
+[00:02:57] sections, give them different colors.
+[00:02:59] And then eventually I would add icons by
+[00:03:01] doing the same thing I did with the
+[00:03:02] gradient, going online and looking up
+[00:03:04] what icon I need. Or if you have an
+[00:03:07] in-game object you want to use in a as
+[00:03:09] an icon, you can use the snipping tool
+[00:03:11] to take a picture of it. And then I like
+[00:03:13] to go to this website and it'll remove
+[00:03:16] the background of that icon and you can
+[00:03:18] put it into Photopea and add a stroke to
+[00:03:21] it there. Now, I'll show you how to do
+[00:03:22] that. You select the layer over here on
+[00:03:25] the right side of the screen, click
+[00:03:26] layer, layer style, and then stroke. And
+[00:03:29] that's how you would add stroke to any
+[00:03:30] of your objects, icons, whatever. And
+[00:03:32] that's how you make high CTR thumbnails
+[00:03:34] all by yourself without any money, just
+[00:03:37] like I did with my game and got a 3% CTR
+[00:03:40] here. There's one more way that I use
+[00:03:42] sometimes that's even faster and more
+[00:03:44] efficient and it's even better than what
+[00:03:47] I do. Now, if you don't want to make the
+[00:03:48] thumbnails yourself, this is going to be
+[00:03:50] your best bet. This is RoVis who was
+[00:03:52] nice enough to sponsor the video.
+[00:03:54] However, I was actually using RoVis
+[00:03:56] before they sponsored me. So let me show
+[00:03:58] you some of the cool things it can do.
+[00:04:00] As you can see here, I've already tried
+[00:04:01] making some thumbnails and icons before
+[00:04:04] and I found that it works best when you
+[00:04:06] give it a reference image. So this one
+[00:04:08] looks similar to an icon or a thumbnail
+[00:04:10] I showed you previously from my game
+[00:04:12] Water Incremental
+[00:04:13] and that's pretty much exactly what it
+[00:04:15] is. I just copied this image from my
+[00:04:17] game and asked RoVis to change the water
+[00:04:20] icons into different tiers of fire and
+[00:04:22] it came out with something pretty
+[00:04:23] amazing. So I found it works best with
+[00:04:26] reference images. Unless you're doing
+[00:04:28] icons, those seem to work fine for me by
+[00:04:30] just giving it a decent prompt. I made
+[00:04:31] these cool little fire icons. This one's
+[00:04:33] a tiny one and this is a big ball of
+[00:04:35] fire. So let me show you what that looks
+[00:04:37] like now. So we're going to click this
+[00:04:38] plus sign to make a new thumbnail and
+[00:04:40] add the image that I showed you guys
+[00:04:42] earlier from a different game that I
+[00:04:44] took reference from. And to change it,
+[00:04:46] we're just going to ask it to change the
+[00:04:48] icons of the dice into something a
+[00:04:51] little bit cooler like bread. And just
+[00:04:54] like that, we got a very similar
+[00:04:56] thumbnail but with different tiers of
+[00:04:57] bread that looks pretty good. It's
+[00:04:59] missing some text here, but you could
+[00:05:01] add that yourself in Photopea like I
+[00:05:02] showed earlier. Or you can edit the
+[00:05:04] image right here at the bottom and ask
+[00:05:06] it to put whatever text you want. And
+[00:05:08] here's what that looks like. It didn't
+[00:05:10] come out super good because I'm not very
+[00:05:11] good at prompting and I just told it to
+[00:05:13] show some money signs. But like I said,
+[00:05:16] if you're having trouble making it add
+[00:05:18] something like text, you can always go
+[00:05:20] to Photopea and edit it yourself. So
+[00:05:22] when you go to make your own thumbnails
+[00:05:23] and icons here, don't make the same
+[00:05:25] mistake I did originally without a
+[00:05:27] reference image. Make sure you save an
+[00:05:29] image of a better-looking thumbnail you
+[00:05:31] found online and ask it to recreate it
+[00:05:33] with whatever you're trying to
+[00:05:35] represent. Now, of course, the only
+[00:05:36] downside to RoVis is that it isn't free.
+[00:05:39] Unlike a lot of other services, you
+[00:05:41] don't have to pay for a subscription.
+[00:05:42] You can just buy some credits and only
+[00:05:44] spend a couple dollars which will give
+[00:05:46] you 18 credits and that's more than
+[00:05:48] enough to make some good thumbnails for
+[00:05:50] your game for the first time to see if
+[00:05:52] you like it because it only takes about
+[00:05:54] two to five credits to make a thumbnail.
+[00:05:56] And a very unique thing I've seen with
+[00:05:58] this service unlike any other is that
+[00:06:00] you can actually buy your credits with
+[00:06:02] Robux. So if you want to make some high
+[00:06:03] CTR thumbnails like this, you can use my
+[00:06:06] creator code DOGE15 to get a discount on
+[00:06:10] buying your first few credits. Or you
+[00:06:12] can even get a couple credits for free
+[00:06:13] by linking your Discord and that's
+[00:06:15] enough to make a thumbnail or an icon
+[00:06:17] for your game. Links to everything I
+[00:06:19] used in the video will be in the
+[00:06:20] description and subscribe so I can feed
+[00:06:22] my DOGE.

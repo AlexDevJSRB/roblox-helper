@@ -1,0 +1,9 @@
+[00:00:00] Day 3 of making a game with your comments.
+[00:00:02] Today's comment says,
+[00:00:03] When you press a button, a clone spawns and follows you.
+[00:00:06] Forget this working, first I had to build a button.
+[00:00:09] Then I added a new script inside Server Script Service
+[00:00:12] and I named it a button script.
+[00:00:14] I pasted it in the code and tested it in the game.
+[00:00:16] Now every time you press a button, a new clone follows you around the game.
+[00:00:20] What stupid feature should I add next?

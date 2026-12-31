@@ -1,0 +1,6 @@
+[00:00:00] Day 2 of making a game with your comments.
+[00:00:02] This comment says each step equals plus one forehead size.
+[00:00:06] So I added a normal script inside starter character scripts.
+[00:00:10] I gave the script a cool name and I pasted it in the code.
+[00:00:13] When I joined the game and I took a few steps, the players had got bigger.
+[00:00:17] What stupid feature should I add next?

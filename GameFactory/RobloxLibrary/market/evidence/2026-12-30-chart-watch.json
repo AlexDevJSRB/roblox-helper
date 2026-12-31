@@ -1,0 +1,1310 @@
+{
+  "timestamp": "2026-12-30T11:39:44+00:00",
+  "selection": [],
+  "games": {
+    "10780756298": {
+      "meta": {
+        "id": 10780756298,
+        "rootPlaceId": 80903798759215,
+        "name": "[NEW] Juragan Kost Simulator",
+        "description": "🏠 Mulai dari kost kecil, jadilah juragan kost paling sukses di gang!\n\nTerima penghuni, tagih sewa, perbaiki kamar, lalu kembangkan kostmu jadi kompleks besar. Hati-hati, kadang ada maling!\n\n🔑 Cek KTP dan pilih calon penghuni\n💰 Tagih sewa lewat tunai, kartu, atau HP\n🛠️ Perbaiki lampu putus, pipa bocor, sampai kamar penuh kecoa\n🛋️ Upgrade kamar dan tambah fasilitas\n👷 Rekrut karyawan untuk membantumu\n🚨 Kejar maling dan pantau kost lewat CCTV\n🎉 Adakan pesta dan ngobrol di grup chat kost\n🏢 Beli petak baru dan perluas kostmu\n\n👥 Avatar temanmu bisa muncul jadi penghuni kost!\n💾 Tersedia 3 slot simpanan\n🎮 Maksimal 6 pemain per server\n\n👍 Suka gamenya? Klik Like dan Favorite, ya!\n\nTag: kost, tycoon, simulator, Indonesia, juragan, rumah",
+        "sourceName": null,
+        "sourceDescription": null,
+        "creator": {
+          "id": 2862716383,
+          "name": "DR_TINZ",
+          "type": "User",
+          "isRNVAccount": false,
+          "hasVerifiedBadge": false
+        },
+        "price": null,
+        "allowedGearGenres": [
+          "All"
+        ],
+        "allowedGearCategories": [],
+        "isGenreEnforced": false,
+        "copyingAllowed": false,
+        "playing": 54819,
+        "visits": 7315506,
+        "maxPlayers": 6,
+        "created": "2026-12-03T15:07:59.942Z",
+        "updated": "2026-12-04T21:39:57.681Z",
+        "studioAccessToApisAllowed": false,
+        "createVipServersAllowed": false,
+        "universeAvatarType": "MorphToR15",
+        "genre": "All",
+        "genre_l1": "Simulation",
+        "genre_l2": "Tycoon",
+        "untranslated_genre_l1": "simulation",
+        "isAllGenre": true,
+        "isFavoritedByUser": false,
+        "favoritedCount": 18144,
+        "canonicalUrlPath": "/games/80903798759215/Juragan-Kost-Simulator",
+        "isContentRestricted": false,
+        "isOfficiallyLicensed": false,
+        "isCommunityLicensed": false
+      },
+      "votes": {
+        "id": 10780756298,
+        "upVotes": 5595,
+        "downVotes": 243
+      }
+    },
+    "10779859122": {
+      "meta": {
+        "id": 10779859122,
+        "rootPlaceId": 111608858745844,
+        "name": "Thrift Off!",
+        "description": "Welcome to Thrift Off 👚\n\nHOW TO PLAY:\n👗 THRIFT for clothing!\n🆚 COMPETE for the best board using your clothing\n🏆 WIN rounds to earn cash and grow your collection! \n\nJoin the community for updates 💓 adding new styles every few days!",
+        "sourceName": null,
+        "sourceDescription": null,
+        "creator": {
+          "id": 783933330,
+          "name": "Thrift Alchemy",
+          "type": "Group",
+          "isRNVAccount": false,
+          "hasVerifiedBadge": false
+        },
+        "price": null,
+        "allowedGearGenres": [
+          "All"
+        ],
+        "allowedGearCategories": [],
+        "isGenreEnforced": false,
+        "copyingAllowed": false,
+        "playing": 112189,
+        "visits": 70522874,
+        "maxPlayers": 12,
+        "created": "2026-11-29T19:39:37.849Z",
+        "updated": "2026-12-30T10:52:40.497Z",
+        "studioAccessToApisAllowed": false,
+        "createVipServersAllowed": false,
+        "universeAvatarType": "MorphToR15",
+        "genre": "All",
+        "genre_l1": "Roleplay & Avatar Sim",
+        "genre_l2": "",
+        "untranslated_genre_l1": "roleplay_and_avatar_sim",
+        "isAllGenre": true,
+        "isFavoritedByUser": false,
+        "favoritedCount": 358298,
+        "canonicalUrlPath": "/games/111608858745844/Thrift-Off",
+        "isContentRestricted": false,
+        "isOfficiallyLicensed": false,
+        "isCommunityLicensed": false
+      },
+      "votes": {
+        "id": 10779859122,
+        "upVotes": 95364,
+        "downVotes": 5217
+      }
+    },
+    "10771959469": {
+      "meta": {
+        "id": 10771959469,
+        "rootPlaceId": 113191753203169,
+        "name": "CALAMITY [RELEASE] ",
+        "description": "CALAMITY is a Open World Voxel Jujutsu Kaisen Game.\n\n💻 | All Devices \n\nDeveloped by Sushi Deluxe Studios",
+        "sourceName": null,
+        "sourceDescription": null,
+        "creator": {
+          "id": 819859458,
+          "name": "Sushi Deluxe Studios",
+          "type": "Group",
+          "isRNVAccount": false,
+          "hasVerifiedBadge": true
+        },
+        "price": null,
+        "allowedGearGenres": [
+          "All"
+        ],
+        "allowedGearCategories": [],
+        "isGenreEnforced": false,
+        "copyingAllowed": false,
+        "playing": 109171,
+        "visits": 21125738,
+        "maxPlayers": 15,
+        "created": "2026-10-19T18:37:19.488Z",
+        "updated": "2026-12-30T04:57:37.083Z",
+        "studioAccessToApisAllowed": false,
+        "createVipServersAllowed": false,
+        "universeAvatarType": "MorphToR15",
+        "genre": "All",
+        "genre_l1": "RPG",
+        "genre_l2": "Action RPG",
+        "untranslated_genre_l1": "rpg",
+        "isAllGenre": true,
+        "isFavoritedByUser": false,
+        "favoritedCount": 113161,
+        "canonicalUrlPath": "/games/113191753203169/CALAMITY",
+        "isContentRestricted": false,
+        "isOfficiallyLicensed": false,
+        "isCommunityLicensed": false
+      },
+      "votes": {
+        "id": 10771959469,
+        "upVotes": 153586,
+        "downVotes": 10272
+      }
+    },
+    "10787602997": {
+      "meta": {
+        "id": 10787602997,
+        "rootPlaceId": 93424865142343,
+        "name": "Last Warzone",
+        "description": "🧟 Welcome to Last Warzone!\n\nThe world is falling apart, but you refuse to give up!\n\nHow to Play:\n🔫 Fight through waves of enemies\n➕ Choose gates to grow your army\n💥 Shoot obstacles in your path\n💰 Collect coins to upgrade your weapons",
+        "sourceName": null,
+        "sourceDescription": null,
+        "creator": {
+          "id": 1054548040,
+          "name": "Last Warzone Group",
+          "type": "Group",
+          "isRNVAccount": false,
+          "hasVerifiedBadge": false
+        },
+        "price": null,
+        "allowedGearGenres": [
+          "All"
+        ],
+        "allowedGearCategories": [],
+        "isGenreEnforced": false,
+        "copyingAllowed": false,
+        "playing": 52895,
+        "visits": 18759291,
+        "maxPlayers": 30,
+        "created": "2026-12-14T19:03:08.051Z",
+        "updated": "2026-12-28T20:53:37.894Z",
+        "studioAccessToApisAllowed": false,
+        "createVipServersAllowed": false,
+        "universeAvatarType": "MorphToR15",
+        "genre": "All",
+        "genre_l1": "Shooter",
+        "genre_l2": "PvE Shooter",
+        "untranslated_genre_l1": "shooter",
+        "isAllGenre": true,
+        "isFavoritedByUser": false,
+        "favoritedCount": 77362,
+        "canonicalUrlPath": "/games/93424865142343/Last-Warzone",
+        "isContentRestricted": false,
+        "isOfficiallyLicensed": false,
+        "isCommunityLicensed": false
+      },
+      "votes": {
+        "id": 10787602997,
+        "upVotes": 65414,
+        "downVotes": 4099
+      }
+    },
+    "10787987220": {
+      "meta": {
+        "id": 10787987220,
+        "rootPlaceId": 77232387362321,
+        "name": "PorePop! Removes Blackheads ASMR",
+        "description": "Move the camera closer, remove nails and acne, and enjoy a satisfying ASMR experience!\n👥 Invite your friend and clean the same face together, in real-time!\n\n🍥 Nose blackhead remover\n🤏 Use different extraction tools.\n🧴 Apply products and take care of your skin.\n🌀 Collect several cloves at once.\n🧼 Wash your accessories in the sink.\n🪙 Earn Pop Coins and unlock new tools.\n🏆 Complete faces and earn badges.\n\nEach face is different. Some pimples hide surprises!\n\n🎧 Use headphones to better enjoy ASMR.\n⭐ Favorite the game and leave your like!\n\n⚠️ Fictional simulation. Do not reproduce in real life. Contains images that may cause discomfort to people with trypophobia.\n\nTags: Acne ASMR Skincare Blackhead Removal Pimple Popping Satisfying Relaxing Spa Beauty Simulator Coop PorePop Vacuum Cosmetics Hygiene Relaxation Skin Care Pore Care Aesthetic Massage Cleansing Calm Duo Multiplayer Friends",
+        "sourceName": null,
+        "sourceDescription": null,
+        "creator": {
+          "id": 278641804,
+          "name": "UtopiaWorks",
+          "type": "Group",
+          "isRNVAccount": false,
+          "hasVerifiedBadge": false
+        },
+        "price": null,
+        "allowedGearGenres": [
+          "All"
+        ],
+        "allowedGearCategories": [],
+        "isGenreEnforced": false,
+        "copyingAllowed": false,
+        "playing": 18794,
+        "visits": 12430045,
+        "maxPlayers": 6,
+        "created": "2026-12-15T02:32:16.558Z",
+        "updated": "2026-12-29T03:16:15.123Z",
+        "studioAccessToApisAllowed": false,
+        "createVipServersAllowed": false,
+        "universeAvatarType": "MorphToR15",
+        "genre": "All",
+        "genre_l1": "Simulation",
+        "genre_l2": "Incremental Simulator",
+        "untranslated_genre_l1": "simulation",
+        "isAllGenre": true,
+        "isFavoritedByUser": false,
+        "favoritedCount": 93924,
+        "canonicalUrlPath": "/games/77232387362321/PorePop-Remove-Blackheads-ASMR",
+        "isContentRestricted": false,
+        "isOfficiallyLicensed": false,
+        "isCommunityLicensed": false
+      },
+      "votes": {
+        "id": 10787987220,
+        "upVotes": 12858,
+        "downVotes": 4653
+      }
+    },
+    "10791341545": {
+      "meta": {
+        "id": 10791341545,
+        "rootPlaceId": 103768140718781,
+        "name": "Surf Giant Wave",
+        "description": "🌊 Surf giant waves in a wild open ocean!\n\nRide anywhere you want, climb walls of water as tall as buildings, launch off the top and land huge tricks.\n\n🏄 Surf giant tubes from one end to the other\n🤸 Flips, spins, grabs and stunts in the air\n💵 Chain your tricks, earn cash and unlock new boards\n🎨 Paint your board with colors, camos and stickers\n🏆 Complete quests to win rare stickers\n👥 Ride the same ocean with your friends\n\nPlay on phone, tablet, PC or console.\n\nTip: let go of your grab before you land!",
+        "sourceName": null,
+        "sourceDescription": null,
+        "creator": {
+          "id": 888473735,
+          "name": "Rampit Studio",
+          "type": "Group",
+          "isRNVAccount": false,
+          "hasVerifiedBadge": false
+        },
+        "price": null,
+        "allowedGearGenres": [
+          "All"
+        ],
+        "allowedGearCategories": [],
+        "isGenreEnforced": false,
+        "copyingAllowed": false,
+        "playing": 37149,
+        "visits": 12107280,
+        "maxPlayers": 12,
+        "created": "2026-12-20T09:10:03.227Z",
+        "updated": "2026-12-30T01:36:02.048Z",
+        "studioAccessToApisAllowed": false,
+        "createVipServersAllowed": false,
+        "universeAvatarType": "MorphToR15",
+        "genre": "All",
+        "genre_l1": "Sports & Racing",
+        "genre_l2": "Sports",
+        "untranslated_genre_l1": "sports_and_racing",
+        "isAllGenre": true,
+        "isFavoritedByUser": false,
+        "favoritedCount": 49452,
+        "canonicalUrlPath": "/games/103768140718781/Surf-Giant-Wave",
+        "isContentRestricted": false,
+        "isOfficiallyLicensed": false,
+        "isCommunityLicensed": false
+      },
+      "votes": {
+        "id": 10791341545,
+        "upVotes": 30864,
+        "downVotes": 827
+      }
+    },
+    "10779111683": {
+      "meta": {
+        "id": 10779111683,
+        "rootPlaceId": 137507173301352,
+        "name": "Be the Worst Student!",
+        "description": "📚 Welcome to the NAUGHTIEST CLASS in school! Drive the TEACHER crazy and be the WORST STUDENT ever! 😈\n🎯 PRANK HER when she looks away: paper balls, stink bombs, fake spiders… and whatever you do, DON'T get caught: she's watching, she's suspicious, she's coming for you!\n🔔 Fill the CLASS GOAL before the last bell or everyone loses a heart! Caught? Corner, trash can or DUNCE CAP…\n🛒 At recess, grab new pranks at the PRANK SHOP, save your friends and survive until FRIDAY!\n🏆 FRIDAY: be the worst student of the week and get EXPELLED… through the window! Or BECOME THE TEACHER and catch the pranksters!\n👥 Play solo or with your friends!\n👍 LIKE + ⭐ FAVORITE if you're having fun, it helps a LOT! Caught too often? Check out the fun boosts in the shop 🛒\nBE THE WORST STUDENT! – made by Strandawn",
+        "sourceName": null,
+        "sourceDescription": null,
+        "creator": {
+          "id": 7814200192,
+          "name": "Strandawn",
+          "type": "User",
+          "isRNVAccount": false,
+          "hasVerifiedBadge": true
+        },
+        "price": null,
+        "allowedGearGenres": [
+          "All"
+        ],
+        "allowedGearCategories": [],
+        "isGenreEnforced": false,
+        "copyingAllowed": false,
+        "playing": 42499,
+        "visits": 29145947,
+        "maxPlayers": 30,
+        "created": "2026-11-26T03:52:36.005Z",
+        "updated": "2026-12-30T04:55:45.398Z",
+        "studioAccessToApisAllowed": false,
+        "createVipServersAllowed": false,
+        "universeAvatarType": "MorphToR15",
+        "genre": "All",
+        "genre_l1": "Survival",
+        "genre_l2": "1 vs All",
+        "untranslated_genre_l1": "survival",
+        "isAllGenre": true,
+        "isFavoritedByUser": false,
+        "favoritedCount": 29176,
+        "canonicalUrlPath": "/games/137507173301352/Be-the-Worst-Student",
+        "isContentRestricted": false,
+        "isOfficiallyLicensed": false,
+        "isCommunityLicensed": false
+      },
+      "votes": {
+        "id": 10779111683,
+        "upVotes": 15205,
+        "downVotes": 991
+      }
+    },
+    "10786038008": {
+      "meta": {
+        "id": 10786038008,
+        "rootPlaceId": 140143617091915,
+        "name": "Velo [Release]",
+        "description": "Ride through a winding course over the water in Velo, a cycling game.",
+        "sourceName": null,
+        "sourceDescription": null,
+        "creator": {
+          "id": 8743650079,
+          "name": "job_sybaufn",
+          "type": "User",
+          "isRNVAccount": false,
+          "hasVerifiedBadge": false
+        },
+        "price": null,
+        "allowedGearGenres": [
+          "All"
+        ],
+        "allowedGearCategories": [],
+        "isGenreEnforced": false,
+        "copyingAllowed": false,
+        "playing": 39063,
+        "visits": 7111113,
+        "maxPlayers": 50,
+        "created": "2026-12-12T18:52:41.476Z",
+        "updated": "2026-12-30T11:21:01.559Z",
+        "studioAccessToApisAllowed": false,
+        "createVipServersAllowed": false,
+        "universeAvatarType": "MorphToR15",
+        "genre": "All",
+        "genre_l1": "Sports & Racing",
+        "genre_l2": "Sports",
+        "untranslated_genre_l1": "sports_and_racing",
+        "isAllGenre": true,
+        "isFavoritedByUser": false,
+        "favoritedCount": 14546,
+        "canonicalUrlPath": "/games/140143617091915/Velo",
+        "isContentRestricted": false,
+        "isOfficiallyLicensed": false,
+        "isCommunityLicensed": false
+      },
+      "votes": {
+        "id": 10786038008,
+        "upVotes": 8918,
+        "downVotes": 435
+      }
+    },
+    "10786821804": {
+      "meta": {
+        "id": 10786821804,
+        "rootPlaceId": 123731982401408,
+        "name": "✈️ Half Ragdoll",
+        "description": "Endlessly Expressive Combat Sandbox.\n\nInspired by Ragdolls, Fun, and Half Sword\n\n⚠️ Good Ping Recommended for the Best Experience\n🎮 Available on Mobile, Computer, Console, and VR [Beta]",
+        "sourceName": null,
+        "sourceDescription": null,
+        "creator": {
+          "id": 234855814,
+          "name": "Ragdoll Shenanigans",
+          "type": "Group",
+          "isRNVAccount": false,
+          "hasVerifiedBadge": false
+        },
+        "price": null,
+        "allowedGearGenres": [
+          "All"
+        ],
+        "allowedGearCategories": [],
+        "isGenreEnforced": false,
+        "copyingAllowed": false,
+        "playing": 49554,
+        "visits": 29411117,
+        "maxPlayers": 8,
+        "created": "2026-12-13T14:51:38.259Z",
+        "updated": "2026-12-30T05:05:04.788Z",
+        "studioAccessToApisAllowed": false,
+        "createVipServersAllowed": false,
+        "universeAvatarType": "MorphToR15",
+        "genre": "All",
+        "genre_l1": "Action",
+        "genre_l2": "Battlegrounds & Fighting",
+        "untranslated_genre_l1": "action",
+        "isAllGenre": true,
+        "isFavoritedByUser": false,
+        "favoritedCount": 118261,
+        "canonicalUrlPath": "/games/123731982401408/Half-Ragdoll",
+        "isContentRestricted": false,
+        "isOfficiallyLicensed": false,
+        "isCommunityLicensed": false
+      },
+      "votes": {
+        "id": 10786821804,
+        "upVotes": 15715,
+        "downVotes": 4835
+      }
+    },
+    "10781131971": {
+      "meta": {
+        "id": 10781131971,
+        "rootPlaceId": 91379343125946,
+        "name": "+1 Animal Rampage",
+        "description": "🦍 ANIMAL RAMPAGE 🦍\nStart as a tiny Snail. Smash the town. Become a monster!\n\n💥 SMASH: break everything you can to fill your power bar. Bigger animals break bigger things!\n⚡ EVOLVE: when the bar is full, press R to become the next animal. 100 to unlock!\n🔥 SPECIAL: press E to use your animal's special attack\n⚔️ FIGHT: other players can take you down, so watch your back\n🚨 SURVIVE: Animal Control shows up with tasers. Beat them for a bonus!\n🔁 REBIRTH: reach the final animal and start again with +25% points\n\nCONTROLS\nClick or F = attack\nE = special\nR = evolve\nG = your animals\nOn phone, use the buttons on screen.",
+        "sourceName": null,
+        "sourceDescription": null,
+        "creator": {
+          "id": 3517793,
+          "name": "/toast.",
+          "type": "Group",
+          "isRNVAccount": false,
+          "hasVerifiedBadge": false
+        },
+        "price": null,
+        "allowedGearGenres": [
+          "All"
+        ],
+        "allowedGearCategories": [],
+        "isGenreEnforced": false,
+        "copyingAllowed": false,
+        "playing": 37098,
+        "visits": 13402327,
+        "maxPlayers": 5,
+        "created": "2026-12-04T19:05:14.566Z",
+        "updated": "2026-12-25T20:49:31.384Z",
+        "studioAccessToApisAllowed": false,
+        "createVipServersAllowed": false,
+        "universeAvatarType": "MorphToR15",
+        "genre": "All",
+        "genre_l1": "Simulation",
+        "genre_l2": "Incremental Simulator",
+        "untranslated_genre_l1": "simulation",
+        "isAllGenre": true,
+        "isFavoritedByUser": false,
+        "favoritedCount": 17056,
+        "canonicalUrlPath": "/games/91379343125946/1-Animal-Rampage",
+        "isContentRestricted": false,
+        "isOfficiallyLicensed": false,
+        "isCommunityLicensed": false
+      },
+      "votes": {
+        "id": 10781131971,
+        "upVotes": 2188,
+        "downVotes": 665
+      }
+    },
+    "10788077468": {
+      "meta": {
+        "id": 10788077468,
+        "rootPlaceId": 101258063161533,
+        "name": "THATS NOT AUNTIE",
+        "description": "You're staying at Auntie Dot's for the evening. Mom will be back at seven.\n\nDinner's ready. The lights are on. Auntie is so happy to see you.\n\nBut something isn't right about her...\n\n\n👥 1 to 6 players\n🚪 More than one ending\n🎧 Best with headphones\n\n⚠️ Contains jumpscares and flashing lights.",
+        "sourceName": null,
+        "sourceDescription": null,
+        "creator": {
+          "id": 7502896,
+          "name": "Rainy's Games",
+          "type": "Group",
+          "isRNVAccount": false,
+          "hasVerifiedBadge": false
+        },
+        "price": null,
+        "allowedGearGenres": [
+          "All"
+        ],
+        "allowedGearCategories": [],
+        "isGenreEnforced": false,
+        "copyingAllowed": false,
+        "playing": 32866,
+        "visits": 33160835,
+        "maxPlayers": 16,
+        "created": "2026-12-15T05:09:36.274Z",
+        "updated": "2026-12-29T08:13:35.223Z",
+        "studioAccessToApisAllowed": false,
+        "createVipServersAllowed": false,
+        "universeAvatarType": "MorphToR15",
+        "genre": "All",
+        "genre_l1": "Adventure",
+        "genre_l2": "Story",
+        "untranslated_genre_l1": "adventure",
+        "isAllGenre": true,
+        "isFavoritedByUser": false,
+        "favoritedCount": 764244,
+        "canonicalUrlPath": "/games/101258063161533/THATS-NOT-AUNTIE",
+        "isContentRestricted": false,
+        "isOfficiallyLicensed": false,
+        "isCommunityLicensed": false
+      },
+      "votes": {
+        "id": 10788077468,
+        "upVotes": 90755,
+        "downVotes": 6868
+      }
+    },
+    "10787551808": {
+      "meta": {
+        "id": 10787551808,
+        "rootPlaceId": 110419815124197,
+        "name": "[UPD✂️] Cut To Fit ",
+        "description": "Fit every block into the frame. Cut the ones that don't fit.\n\nDrag the wooden blocks into the frame until no square is empty. When a block is too big, snip it to size. The blocks you don't need go in the bin when the level is done.\n\n• Endless levels, from small 4x4 frames to big 7x7 ones\n• Two styles to pick from: CHAOS and CUTE\n• Hints show your next move when you're stuck\n• Dark mode for late-night puzzling\n• Daily gifts and play-time gifts\n• Plays on phone, tablet, computer and console\n\nHow far can you get?",
+        "sourceName": null,
+        "sourceDescription": null,
+        "creator": {
+          "id": 988613879,
+          "name": "is that boin?",
+          "type": "Group",
+          "isRNVAccount": false,
+          "hasVerifiedBadge": false
+        },
+        "price": null,
+        "allowedGearGenres": [
+          "All"
+        ],
+        "allowedGearCategories": [],
+        "isGenreEnforced": false,
+        "copyingAllowed": false,
+        "playing": 17043,
+        "visits": 26734505,
+        "maxPlayers": 6,
+        "created": "2026-12-14T16:08:39.106Z",
+        "updated": "2026-12-30T10:06:36.785Z",
+        "studioAccessToApisAllowed": false,
+        "createVipServersAllowed": false,
+        "universeAvatarType": "MorphToR15",
+        "genre": "All",
+        "genre_l1": "Puzzle",
+        "genre_l2": "",
+        "untranslated_genre_l1": "puzzle",
+        "isAllGenre": true,
+        "isFavoritedByUser": false,
+        "favoritedCount": 242191,
+        "canonicalUrlPath": "/games/110419815124197/Cut-To-Fit",
+        "isContentRestricted": false,
+        "isOfficiallyLicensed": false,
+        "isCommunityLicensed": false
+      },
+      "votes": {
+        "id": 10787551808,
+        "upVotes": 16098,
+        "downVotes": 8836
+      }
+    },
+    "10790264741": {
+      "meta": {
+        "id": 10790264741,
+        "rootPlaceId": 109198498098714,
+        "name": "[🎄] Color Mix",
+        "description": "🎨 Welcome to Color Mix!\n\nYou get a target swatch, nine paints, and a palette knife. Pick your colors, swirl them together, and press Done to see how close you got.\n\n🌈 Chase a perfect 100% across 1000+ shades!\n⚡ See how many colors you can match in 60-Second Rush.\n⚔️ Go head-to-head in Duels and watch your rival mix live.\n📖 Track your best matches in your Swatch Book.\n\nThink one more drop will do it? Give it a stir and find out.",
+        "sourceName": null,
+        "sourceDescription": null,
+        "creator": {
+          "id": 773958691,
+          "name": "1000 CCU!",
+          "type": "Group",
+          "isRNVAccount": false,
+          "hasVerifiedBadge": false
+        },
+        "price": null,
+        "allowedGearGenres": [
+          "All"
+        ],
+        "allowedGearCategories": [],
+        "isGenreEnforced": false,
+        "copyingAllowed": false,
+        "playing": 28138,
+        "visits": 6007800,
+        "maxPlayers": 10,
+        "created": "2026-12-19T01:17:47.749Z",
+        "updated": "2026-12-29T18:12:42.497Z",
+        "studioAccessToApisAllowed": false,
+        "createVipServersAllowed": false,
+        "universeAvatarType": "MorphToR15",
+        "genre": "All",
+        "genre_l1": "Puzzle",
+        "genre_l2": "Match & Merge",
+        "untranslated_genre_l1": "puzzle",
+        "isAllGenre": true,
+        "isFavoritedByUser": false,
+        "favoritedCount": 25006,
+        "canonicalUrlPath": "/games/109198498098714/Color-Mix",
+        "isContentRestricted": false,
+        "isOfficiallyLicensed": false,
+        "isCommunityLicensed": false
+      },
+      "votes": {
+        "id": 10790264741,
+        "upVotes": 4275,
+        "downVotes": 493
+      }
+    },
+    "10783133984": {
+      "meta": {
+        "id": 10783133984,
+        "rootPlaceId": 91145445032382,
+        "name": "Firecracker Mayhem  🧨",
+        "description": "🧨 Welcome to Firecracker Mayhem!\n\n💥 Discover over 100 fireworks, from tiny firecrackers to massive sky-filling explosions!\n💰 Earn coins, unlock new fireworks and create spectacular shows with friends!\n🎆 Experience immersive sounds, stunning effects and absolute mayhem!\n\n👍 Like & favorite for more updates!\n📱 Available on PC & Mobile.",
+        "sourceName": null,
+        "sourceDescription": null,
+        "creator": {
+          "id": 767072260,
+          "name": "Any CCU Appreciated",
+          "type": "Group",
+          "isRNVAccount": false,
+          "hasVerifiedBadge": false
+        },
+        "price": null,
+        "allowedGearGenres": [
+          "All"
+        ],
+        "allowedGearCategories": [],
+        "isGenreEnforced": false,
+        "copyingAllowed": false,
+        "playing": 15684,
+        "visits": 2057842,
+        "maxPlayers": 5,
+        "created": "2026-12-09T20:56:37.669Z",
+        "updated": "2026-12-29T22:14:15.269Z",
+        "studioAccessToApisAllowed": false,
+        "createVipServersAllowed": false,
+        "universeAvatarType": "MorphToR15",
+        "genre": "All",
+        "genre_l1": "Simulation",
+        "genre_l2": "Sandbox",
+        "untranslated_genre_l1": "simulation",
+        "isAllGenre": true,
+        "isFavoritedByUser": false,
+        "favoritedCount": 3965,
+        "canonicalUrlPath": "/games/91145445032382/Firecracker-Mayhem",
+        "isContentRestricted": false,
+        "isOfficiallyLicensed": false,
+        "isCommunityLicensed": false
+      },
+      "votes": {
+        "id": 10783133984,
+        "upVotes": 1258,
+        "downVotes": 156
+      }
+    },
+    "10785898290": {
+      "meta": {
+        "id": 10785898290,
+        "rootPlaceId": 118491569200856,
+        "name": "One Armed Drivers [ALPHA]",
+        "description": "It's time for a joy ride, be careful! The road looks very dangerous today...\n\n🚗 Avoid the traffic and other obstacles\n⛽Keep an eye on your fuel and upcoming stations\n⭐Upgrade your car and climb the leaderboard\n🫶 This game is best experienced with friends!\n\nGame inspired by Enviro-Bear 2000",
+        "sourceName": null,
+        "sourceDescription": null,
+        "creator": {
+          "id": 33879112,
+          "name": "QualifiedGames",
+          "type": "Group",
+          "isRNVAccount": false,
+          "hasVerifiedBadge": false
+        },
+        "price": null,
+        "allowedGearGenres": [
+          "All"
+        ],
+        "allowedGearCategories": [],
+        "isGenreEnforced": false,
+        "copyingAllowed": false,
+        "playing": 25889,
+        "visits": 6981444,
+        "maxPlayers": 25,
+        "created": "2026-12-12T16:35:59.997Z",
+        "updated": "2026-12-29T20:37:35.623Z",
+        "studioAccessToApisAllowed": false,
+        "createVipServersAllowed": false,
+        "universeAvatarType": "MorphToR15",
+        "genre": "All",
+        "genre_l1": "Adventure",
+        "genre_l2": "",
+        "untranslated_genre_l1": "adventure",
+        "isAllGenre": true,
+        "isFavoritedByUser": false,
+        "favoritedCount": 109285,
+        "canonicalUrlPath": "/games/118491569200856/One-Armed-Drivers",
+        "isContentRestricted": false,
+        "isOfficiallyLicensed": false,
+        "isCommunityLicensed": false
+      },
+      "votes": {
+        "id": 10785898290,
+        "upVotes": 20065,
+        "downVotes": 941
+      }
+    },
+    "10781594103": {
+      "meta": {
+        "id": 10781594103,
+        "rootPlaceId": 110301899020581,
+        "name": "Drag a Zombie Home",
+        "description": "Fight zombies with combo skills, dashes and heavy weapons. Knock them out, drag them home, lock them in your pen. Every zombie earns you cash.\n\nNew update every week!\nJoin my group for suggestions, bug reports and updates! =]\n\nCONTROLS (PC)\nLeft Click - attack\nF - block (tap right before a hit to parry)\nQ - dash / dodge\nCtrl / C - slide\nR / T / Z / X - weapon skills\nG - grab / drop zombie\nE - shop, sell, revive a friend\nK - menu\nAlt / Caps Lock - shift lock",
+        "sourceName": null,
+        "sourceDescription": null,
+        "creator": {
+          "id": 396343611,
+          "name": "Press Cult",
+          "type": "Group",
+          "isRNVAccount": false,
+          "hasVerifiedBadge": false
+        },
+        "price": null,
+        "allowedGearGenres": [
+          "All"
+        ],
+        "allowedGearCategories": [],
+        "isGenreEnforced": false,
+        "copyingAllowed": false,
+        "playing": 25275,
+        "visits": 1378025,
+        "maxPlayers": 12,
+        "created": "2026-12-05T21:52:04.662Z",
+        "updated": "2026-12-30T11:25:03.422Z",
+        "studioAccessToApisAllowed": false,
+        "createVipServersAllowed": false,
+        "universeAvatarType": "MorphToR6",
+        "genre": "All",
+        "genre_l1": "Simulation",
+        "genre_l2": "",
+        "untranslated_genre_l1": "simulation",
+        "isAllGenre": true,
+        "isFavoritedByUser": false,
+        "favoritedCount": 10070,
+        "canonicalUrlPath": "/games/110301899020581/Drag-a-Zombie-Home",
+        "isContentRestricted": false,
+        "isOfficiallyLicensed": false,
+        "isCommunityLicensed": false
+      },
+      "votes": {
+        "id": 10781594103,
+        "upVotes": 2241,
+        "downVotes": 457
+      }
+    },
+    "10776404377": {
+      "meta": {
+        "id": 10776404377,
+        "rootPlaceId": 80185241599008,
+        "name": " [🔨] Block Building Sandbox [PLOTS]",
+        "description": "🏡 Get your OWN plot and build anything! Save your builds and show them off!\n\n🧱 450+ blocks & 170+ furniture: houses, kitchens, gaming rooms, playgrounds, trees, glass, signs and more\n🛡️ Your plot is SAFE - nobody can break your builds\n💾 FREE Save slots for your best builds\n🌍 MAPS - publish your build and visit the most-liked maps\n👥 Build with friends and ❤️ like their plots\n\n📱 Play on phone, tablet & PC\n\nWhat will you build first? 👀\n\n👍 Like & ⭐ Favorite for new blocks and updates!",
+        "sourceName": null,
+        "sourceDescription": null,
+        "creator": {
+          "id": 1046311243,
+          "name": "1 CCU Building Games",
+          "type": "Group",
+          "isRNVAccount": false,
+          "hasVerifiedBadge": false
+        },
+        "price": null,
+        "allowedGearGenres": [
+          "All"
+        ],
+        "allowedGearCategories": [],
+        "isGenreEnforced": false,
+        "copyingAllowed": false,
+        "playing": 23239,
+        "visits": 52635221,
+        "maxPlayers": 12,
+        "created": "2026-11-13T18:49:44.38Z",
+        "updated": "2026-12-27T13:42:34.832Z",
+        "studioAccessToApisAllowed": false,
+        "createVipServersAllowed": false,
+        "universeAvatarType": "MorphToR15",
+        "genre": "All",
+        "genre_l1": "Simulation",
+        "genre_l2": "Sandbox",
+        "untranslated_genre_l1": "simulation",
+        "isAllGenre": true,
+        "isFavoritedByUser": false,
+        "favoritedCount": 3703939,
+        "canonicalUrlPath": "/games/80185241599008/Block-Building-Sandbox",
+        "isContentRestricted": false,
+        "isOfficiallyLicensed": false,
+        "isCommunityLicensed": false
+      },
+      "votes": {
+        "id": 10776404377,
+        "upVotes": 4615,
+        "downVotes": 2097
+      }
+    },
+    "10770755130": {
+      "meta": {
+        "id": 10770755130,
+        "rootPlaceId": 131614127560969,
+        "name": "Moped Street Racing [BETA]",
+        "description": "MOPED STREET RACING\n\nVERSION: BETA\nFound a bug? Report it in our community server. Updates and sneak peeks are posted there too!\n\nPC Controls:\nGas / Brake: W / S\nSteer: A / D\nGear Up / Down: E / Q\nWheelie: T\nHand Clutch: Left Shift\nSuperman: F\nHeadlight: L\nHigh Beam: H\nSignal Left / Right: , / .\nHazard: N\nDouble Stand: Z\nFirst Person: V\nMouse Look: B\nMSR360 Camera: C (X to change angle)\nFree Cam: Shift + P\n\nController:\nGas / Brake: R2 / L2\nGear Up / Down: Y / X\nWheelie: R1\nSuperman: L3\nFirst Person: R3\nLights and Signals: D-pad\n\nMobile players get on-screen buttons for everything, and you can move and resize them in Settings.",
+        "sourceName": null,
+        "sourceDescription": null,
+        "creator": {
+          "id": 1061768892,
+          "name": "Moped Street Racer",
+          "type": "Group",
+          "isRNVAccount": false,
+          "hasVerifiedBadge": false
+        },
+        "price": null,
+        "allowedGearGenres": [
+          "All"
+        ],
+        "allowedGearCategories": [],
+        "isGenreEnforced": false,
+        "copyingAllowed": false,
+        "playing": 21590,
+        "visits": 693310,
+        "maxPlayers": 25,
+        "created": "2026-10-14T01:22:57.069Z",
+        "updated": "2026-12-30T11:15:01.176Z",
+        "studioAccessToApisAllowed": false,
+        "createVipServersAllowed": false,
+        "universeAvatarType": "MorphToR15",
+        "genre": "All",
+        "genre_l1": "Simulation",
+        "genre_l2": "Vehicle Sim",
+        "untranslated_genre_l1": "simulation",
+        "isAllGenre": true,
+        "isFavoritedByUser": false,
+        "favoritedCount": 3050,
+        "canonicalUrlPath": "/games/131614127560969/Moped-Street-Racing",
+        "isContentRestricted": false,
+        "isOfficiallyLicensed": false,
+        "isCommunityLicensed": false
+      },
+      "votes": {
+        "id": 10770755130,
+        "upVotes": 2597,
+        "downVotes": 43
+      }
+    },
+    "10790028966": {
+      "meta": {
+        "id": 10790028966,
+        "rootPlaceId": 75607901520618,
+        "name": "Run a Country",
+        "description": "👑 You just became President. Now RUN A COUNTRY!\n\nStart with a few small houses and grow into a SUPERPOWER. Every choice is yours!\n\n🏛️ Sit in the White House and decide who gets the money\n🏗️ Build hospitals, stadiums, an airport and even a space program\n📜 Sign laws and watch them change your city\n🎤 Give big speeches to your people\n⚔️ Go to war with rockets, airstrikes and tanks\n🛡️ Build a strong defense, because other countries attack too\n🚀 Annoying visitor? LAUNCH them out of your office!\n\n😡 But be careful! If your people get too unhappy, they protest, they riot... and they KICK YOU OUT!\n\nWill you be the best president ever, or the worst?\n\n💾 Your country saves by itself\n👍 Like and ⭐ favorite for more updates!",
+        "sourceName": null,
+        "sourceDescription": null,
+        "creator": {
+          "id": 75507998,
+          "name": "Zero Theory",
+          "type": "Group",
+          "isRNVAccount": false,
+          "hasVerifiedBadge": false
+        },
+        "price": null,
+        "allowedGearGenres": [
+          "All"
+        ],
+        "allowedGearCategories": [],
+        "isGenreEnforced": false,
+        "copyingAllowed": false,
+        "playing": 19815,
+        "visits": 2489967,
+        "maxPlayers": 3,
+        "created": "2026-12-18T20:12:18.432Z",
+        "updated": "2026-12-30T01:53:29.985Z",
+        "studioAccessToApisAllowed": false,
+        "createVipServersAllowed": false,
+        "universeAvatarType": "MorphToR15",
+        "genre": "All",
+        "genre_l1": "Simulation",
+        "genre_l2": "Tycoon",
+        "untranslated_genre_l1": "simulation",
+        "isAllGenre": true,
+        "isFavoritedByUser": false,
+        "favoritedCount": 184596,
+        "canonicalUrlPath": "/games/75607901520618/Run-a-Country",
+        "isContentRestricted": false,
+        "isOfficiallyLicensed": false,
+        "isCommunityLicensed": false
+      },
+      "votes": {
+        "id": 10790028966,
+        "upVotes": 1682,
+        "downVotes": 330
+      }
+    },
+    "10778469535": {
+      "meta": {
+        "id": 10778469535,
+        "rootPlaceId": 103334120494551,
+        "name": "Build Your House! 🔨",
+        "description": "🏠 GET YOUR OWN PLOT & BUILD YOUR DREAM HOME! 🔨\n\n🧱 900+ blocks: wood, marble, glass, stone, doors & more\n🛋️ Furniture for every room\n🪑 Sit, lie down & relax\n🗺️ Explore other players' builds & share your own\n🤝 Build together with friends\n💎 Show off your base & collect likes\n💥 Prank other plots with TNT, meteors & disco parties\n\nDig down, build up, decorate every room. Make it a cozy cabin or a giant mansion with a pool!",
+        "sourceName": null,
+        "sourceDescription": null,
+        "creator": {
+          "id": 935205662,
+          "name": "Highmeridian Games",
+          "type": "Group",
+          "isRNVAccount": false,
+          "hasVerifiedBadge": false
+        },
+        "price": null,
+        "allowedGearGenres": [
+          "All"
+        ],
+        "allowedGearCategories": [],
+        "isGenreEnforced": false,
+        "copyingAllowed": false,
+        "playing": 18786,
+        "visits": 11341174,
+        "maxPlayers": 8,
+        "created": "2026-11-22T14:14:24.224Z",
+        "updated": "2026-12-29T15:41:43.832Z",
+        "studioAccessToApisAllowed": false,
+        "createVipServersAllowed": false,
+        "universeAvatarType": "MorphToR15",
+        "genre": "All",
+        "genre_l1": "Simulation",
+        "genre_l2": "Sandbox",
+        "untranslated_genre_l1": "simulation",
+        "isAllGenre": true,
+        "isFavoritedByUser": false,
+        "favoritedCount": 15017,
+        "canonicalUrlPath": "/games/103334120494551/Build-Your-House",
+        "isContentRestricted": false,
+        "isOfficiallyLicensed": false,
+        "isCommunityLicensed": false
+      },
+      "votes": {
+        "id": 10778469535,
+        "upVotes": 1536,
+        "downVotes": 848
+      }
+    },
+    "10787394840": {
+      "meta": {
+        "id": 10787394840,
+        "rootPlaceId": 133967258170017,
+        "name": "Anomaly Elevator",
+        "description": "Only let the humans in.\n\nRide the elevator with up to 4 friends, inspect everyone waiting outside, and close the doors before an anomaly gets in.\n\nClose the doors too late... and it comes for you.\n\n⚠️ Contains flashing lights and loud jumpscares.\n🛗 Reach the final floor to escape\n👁️ Discover 10+ terrifying anomalies\n🤝 Protect your friends and save everyone\n🚪 Let the humans in, keep the anomalies out\n\n👍 Like and favorite for new anomalies every update!",
+        "sourceName": null,
+        "sourceDescription": null,
+        "creator": {
+          "id": 158900134,
+          "name": "EX10 Horror",
+          "type": "Group",
+          "isRNVAccount": false,
+          "hasVerifiedBadge": false
+        },
+        "price": null,
+        "allowedGearGenres": [
+          "All"
+        ],
+        "allowedGearCategories": [],
+        "isGenreEnforced": false,
+        "copyingAllowed": false,
+        "playing": 10895,
+        "visits": 3021131,
+        "maxPlayers": 20,
+        "created": "2026-12-14T03:56:08.757Z",
+        "updated": "2026-12-29T22:44:24.927Z",
+        "studioAccessToApisAllowed": false,
+        "createVipServersAllowed": false,
+        "universeAvatarType": "MorphToR15",
+        "genre": "All",
+        "genre_l1": "Survival",
+        "genre_l2": "Escape",
+        "untranslated_genre_l1": "survival",
+        "isAllGenre": true,
+        "isFavoritedByUser": false,
+        "favoritedCount": 14643,
+        "canonicalUrlPath": "/games/133967258170017/Anomaly-Elevator",
+        "isContentRestricted": false,
+        "isOfficiallyLicensed": false,
+        "isCommunityLicensed": false
+      },
+      "votes": {
+        "id": 10787394840,
+        "upVotes": 3008,
+        "downVotes": 344
+      }
+    },
+    "10768041537": {
+      "meta": {
+        "id": 10768041537,
+        "rootPlaceId": 129447363985995,
+        "name": "[UPD] Handyman: Build & Rent ",
+        "description": "Build a house brick by brick, rent it out and become the richest landlord on the street!\n\nHandyman: Build & Rent is a building tycoon where YOU do the real work. Lay the foundation, stack every brick, plaster the walls, put in windows and floors - then hand the keys to a tenant and collect rent.\n\nHOW TO PLAY\n- Talk to tenants on Willow Street and make a deal\n- Build every wall by hand, brick by brick\n- Plaster, fix and renovate until it's perfect\n- Finish the building and earn passive rent income\n- Build the next house and grow your street\n\nFEATURES\n- Satisfying build and renovation simulator\n- Real bricklaying and plastering - no instant buttons\n- Rent tycoon: your buildings earn money for you\n- Grow from a handyman to a rich landlord\n\nBuild to rent, build to earn, build to get rich!\nLike and Favorite to get new buildings and updates!",
+        "sourceName": null,
+        "sourceDescription": null,
+        "creator": {
+          "id": 891468897,
+          "name": "Dofaminum Studio",
+          "type": "Group",
+          "isRNVAccount": false,
+          "hasVerifiedBadge": true
+        },
+        "price": null,
+        "allowedGearGenres": [
+          "All"
+        ],
+        "allowedGearCategories": [],
+        "isGenreEnforced": false,
+        "copyingAllowed": false,
+        "playing": 15,
+        "visits": 4109832,
+        "maxPlayers": 6,
+        "created": "2026-09-25T21:38:46.445Z",
+        "updated": "2026-10-24T10:11:26.986Z",
+        "studioAccessToApisAllowed": false,
+        "createVipServersAllowed": false,
+        "universeAvatarType": "MorphToR15",
+        "genre": "All",
+        "genre_l1": "Simulation",
+        "genre_l2": "Incremental Simulator",
+        "untranslated_genre_l1": "simulation",
+        "isAllGenre": true,
+        "isFavoritedByUser": false,
+        "favoritedCount": 13740,
+        "canonicalUrlPath": "/games/129447363985995/Handyman-Build-Rent",
+        "isContentRestricted": false,
+        "isOfficiallyLicensed": false,
+        "isCommunityLicensed": false
+      },
+      "votes": {
+        "id": 10768041537,
+        "upVotes": 1012,
+        "downVotes": 778
+      }
+    },
+    "10771193889": {
+      "meta": {
+        "id": 10771193889,
+        "rootPlaceId": 110340264345310,
+        "name": "Landlord Tycoon",
+        "description": "🏢 From evicted to LANDLORD EMPIRE!\n\nYou just got kicked out of your home... but a millionaire gives you a shot. Build your own real estate empire from nothing!\n\n💰 Buy properties around the world and collect rent every second\n⬆️ Tap to upgrade each property and boost its income\n🏙️ Build your glass tower floor by floor and expand it wider\n👔 Hire agents, upgrade them and fill every desk\n🖥️ Build data centers to multiply your income\n🔐 Collect your earnings from the vault before it fills up\n🚗 Park your cars in your own garage\n🎁 Redeem codes and claim gifts\n\nStart with a free property and grow into the richest landlord on the server. Can you build the biggest empire?\n\n👍 Like and ⭐ Favorite to support the game!\n🎟️ Use codes in the CODES menu for free rewards!",
+        "sourceName": null,
+        "sourceDescription": null,
+        "creator": {
+          "id": 10007865281,
+          "name": "EdgarPolloSinoalense",
+          "type": "User",
+          "isRNVAccount": false,
+          "hasVerifiedBadge": false
+        },
+        "price": null,
+        "allowedGearGenres": [
+          "All"
+        ],
+        "allowedGearCategories": [],
+        "isGenreEnforced": false,
+        "copyingAllowed": false,
+        "playing": 0,
+        "visits": 154391,
+        "maxPlayers": 6,
+        "created": "2026-10-16T07:42:06.51Z",
+        "updated": "2026-12-28T20:38:49.185Z",
+        "studioAccessToApisAllowed": false,
+        "createVipServersAllowed": false,
+        "universeAvatarType": "MorphToR15",
+        "genre": "All",
+        "genre_l1": "Simulation",
+        "genre_l2": "Tycoon",
+        "untranslated_genre_l1": "simulation",
+        "isAllGenre": true,
+        "isFavoritedByUser": false,
+        "favoritedCount": 2964,
+        "canonicalUrlPath": "/games/110340264345310/Landlord-Tycoon",
+        "isContentRestricted": false,
+        "isOfficiallyLicensed": false,
+        "isCommunityLicensed": false
+      },
+      "votes": {
+        "id": 10771193889,
+        "upVotes": 370,
+        "downVotes": 92
+      }
+    },
+    "10772028037": {
+      "meta": {
+        "id": 10772028037,
+        "rootPlaceId": 115421280851964,
+        "name": "🏠Pocket Landlord 🏗️ Build Your Town",
+        "description": "🏠 BUILD YOUR DREAM APARTMENTS! 🏠\n\nDecorate cute rooms, find tenants, collect rent and grow the coolest town! 🔑💰\n\n🛋️ Tons of furniture to choose from\n🎨 Paint walls and floors any colour\n🐶 Tenants bring their pets: dogs, cats and bunnies!\n🏗️ Build more apartments, lofts and villas\n☕ Open a café, gym, karaoke bar and more\n⭐ Level up to unlock new neighbourhoods\n\nCan you build the BEST town? 🏆\n\n👍 Like + ⭐ Favourite for new updates!",
+        "sourceName": null,
+        "sourceDescription": null,
+        "creator": {
+          "id": 430513366,
+          "name": "UGDEVS | Underground Developers",
+          "type": "Group",
+          "isRNVAccount": false,
+          "hasVerifiedBadge": true
+        },
+        "price": null,
+        "allowedGearGenres": [
+          "All"
+        ],
+        "allowedGearCategories": [],
+        "isGenreEnforced": false,
+        "copyingAllowed": false,
+        "playing": 335,
+        "visits": 15026200,
+        "maxPlayers": 6,
+        "created": "2026-10-20T05:14:13.071Z",
+        "updated": "2026-12-15T17:25:41.18Z",
+        "studioAccessToApisAllowed": false,
+        "createVipServersAllowed": false,
+        "universeAvatarType": "MorphToR15",
+        "genre": "All",
+        "genre_l1": "Simulation",
+        "genre_l2": "Tycoon",
+        "untranslated_genre_l1": "simulation",
+        "isAllGenre": true,
+        "isFavoritedByUser": false,
+        "favoritedCount": 608392,
+        "canonicalUrlPath": "/games/115421280851964/Pocket-Landlord-Build-Your-Town",
+        "isContentRestricted": false,
+        "isOfficiallyLicensed": false,
+        "isCommunityLicensed": false
+      },
+      "votes": {
+        "id": 10772028037,
+        "upVotes": 14214,
+        "downVotes": 1599
+      }
+    },
+    "10765786590": {
+      "meta": {
+        "id": 10765786590,
+        "rootPlaceId": 95042285620072,
+        "name": "[BETA!] Paupahan!",
+        "description": "Welcome to your very own boarding house!\n\nStart with a small house and turn it into a successful boarding house. Manage tenants, unlock new rooms, collect rent, repair utilities, decorate your property, and grow your business!\n\n🔑 Unlock & Upgrade Rooms\n🛏️ Expand your boarding house and create more spaces for tenants.\n\n👨‍👩‍👧 Manage Tenants\nWelcome new tenants, assign them rooms, and keep your boarding house running smoothly.\n\n💰 Collect Rent & Earn Cash\nUse your earnings to improve your house and unlock new opportunities.\n\n🔧 Repair & Maintain\nFix broken utilities and keep your tenants happy.\n\n🎨 Decorate Your Boarding House\nCustomize your rooms with furniture, colors, materials, and cosmetics.\n\n⭐ Build Your Reputation\nProvide a better boarding experience and grow your business.\n\nExperience Filipino Boarding House Life!\n\nCan you build the biggest and most successful boarding house?\n\nMore features and updates coming soon!",
+        "sourceName": null,
+        "sourceDescription": null,
+        "creator": {
+          "id": 684464525,
+          "name": "tahimikave.",
+          "type": "Group",
+          "isRNVAccount": false,
+          "hasVerifiedBadge": false
+        },
+        "price": null,
+        "allowedGearGenres": [
+          "All"
+        ],
+        "allowedGearCategories": [],
+        "isGenreEnforced": false,
+        "copyingAllowed": false,
+        "playing": 45,
+        "visits": 1996091,
+        "maxPlayers": 6,
+        "created": "2026-09-09T13:17:27.191Z",
+        "updated": "2026-12-29T11:15:34.71Z",
+        "studioAccessToApisAllowed": false,
+        "createVipServersAllowed": false,
+        "universeAvatarType": "MorphToR15",
+        "genre": "All",
+        "genre_l1": "Simulation",
+        "genre_l2": "",
+        "untranslated_genre_l1": "simulation",
+        "isAllGenre": true,
+        "isFavoritedByUser": false,
+        "favoritedCount": 14270,
+        "canonicalUrlPath": "/games/95042285620072/Paupahan",
+        "isContentRestricted": false,
+        "isOfficiallyLicensed": false,
+        "isCommunityLicensed": false
+      },
+      "votes": {
+        "id": 10765786590,
+        "upVotes": 6795,
+        "downVotes": 642
+      }
+    },
+    "6767269646": {
+      "meta": {
+        "id": 6767269646,
+        "rootPlaceId": 106864012560716,
+        "name": "[🎲] Tenant Tycoon",
+        "description": "Welcome to Tenant Tycoon! 🏗️🏙️💰\n\nBuild your apartment empire, collect unique tenants, and stack your tower all the way to the clouds! 🌤️\n\n🏠 Buy Apartments – expand your building and earn more rent!\n🎲 Roll for Tenants – collect unique tenants to boost your apartments!\n💵 Collect Rent – watch your cash pile up!\n🏙️ Unlock New Floors – build higher and higher!\n🔄 Rebirth – start again with powerful new unlocks!\n\n\n🍀 Like + join the group for FREE boosts every 50 likes!\n💚 Thanks for playing! Follow the game for updates!",
+        "sourceName": null,
+        "sourceDescription": null,
+        "creator": {
+          "id": 16013242,
+          "name": "Terrible Tycoons!",
+          "type": "Group",
+          "isRNVAccount": false,
+          "hasVerifiedBadge": false
+        },
+        "price": null,
+        "allowedGearGenres": [
+          "All"
+        ],
+        "allowedGearCategories": [],
+        "isGenreEnforced": false,
+        "copyingAllowed": false,
+        "playing": 0,
+        "visits": 1655881,
+        "maxPlayers": 6,
+        "created": "2024-11-07T01:28:10.793Z",
+        "updated": "2026-08-09T10:35:18.534Z",
+        "studioAccessToApisAllowed": false,
+        "createVipServersAllowed": false,
+        "universeAvatarType": "MorphToR15",
+        "genre": "All",
+        "genre_l1": "Simulation",
+        "genre_l2": "Tycoon",
+        "untranslated_genre_l1": "simulation",
+        "isAllGenre": true,
+        "isFavoritedByUser": false,
+        "favoritedCount": 62118,
+        "canonicalUrlPath": "/games/106864012560716/Tenant-Tycoon",
+        "isContentRestricted": false,
+        "isOfficiallyLicensed": false,
+        "isCommunityLicensed": false
+      },
+      "votes": {
+        "id": 6767269646,
+        "upVotes": 7594,
+        "downVotes": 1848
+      }
+    },
+    "10783202440": {
+      "votes": {
+        "id": 10783202440,
+        "upVotes": 13371,
+        "downVotes": 6741
+      }
+    },
+    "10777937910": {
+      "meta": {
+        "id": 10777937910,
+        "rootPlaceId": 87128315317117,
+        "name": "[UPD] Hero City",
+        "description": "🦸 Welcome to Hero City!\n\nHero City is an open-world superhero simulator and roleplay game where you can become a HERO or a VILLAIN! Unlock superpowers, create your own superhero suit, fight powerful enemies, and explore a massive city with friends.\n\n⚡ SUPERPOWERS\nDiscover new DNA strains, unlock unique abilities, fly, swing between buildings, and run at superspeed!\n\n🦹 HERO OR VILLAIN?\nStop criminals and protect civilians or steal cars, commit robberies, and escape the police. Your actions affect your honor level and how NPCs react to you!\n\n🏙️ CITY ROLEPLAY\nDrive supercars, own luxury apartments, fly planes, sail yachts, and keep your superhero identity a secret.\n\n💥 BATTLES & EVENTS\nFight epic bosses, survive alien invasions, and defend the city from disasters!\n\n⭐ BECOME A LEGEND\nCreate a crew, gain fans, sign autographs, and build your reputation.\n\n🎁 FREE REWARDS\n• Claim daily login rewards\n• Earn cash while offline\n\n👍 Like the game and join our community for future updates!",
+        "sourceName": null,
+        "sourceDescription": null,
+        "creator": {
+          "id": 128188171,
+          "name": "Hero City Inc",
+          "type": "Group",
+          "isRNVAccount": false,
+          "hasVerifiedBadge": false
+        },
+        "price": null,
+        "allowedGearGenres": [
+          "All"
+        ],
+        "allowedGearCategories": [],
+        "isGenreEnforced": false,
+        "copyingAllowed": false,
+        "playing": 1676,
+        "visits": 1105777,
+        "maxPlayers": 20,
+        "created": "2026-11-20T01:26:04.251Z",
+        "updated": "2026-12-30T04:42:00.485Z",
+        "studioAccessToApisAllowed": false,
+        "createVipServersAllowed": false,
+        "universeAvatarType": "MorphToR15",
+        "genre": "All",
+        "genre_l1": "Simulation",
+        "genre_l2": "",
+        "untranslated_genre_l1": "simulation",
+        "isAllGenre": true,
+        "isFavoritedByUser": false,
+        "favoritedCount": 15273,
+        "canonicalUrlPath": "/games/87128315317117/Hero-City",
+        "isContentRestricted": false,
+        "isOfficiallyLicensed": false,
+        "isCommunityLicensed": false
+      },
+      "votes": {
+        "id": 10777937910,
+        "upVotes": 1037,
+        "downVotes": 239
+      }
+    }
+  },
+  "errors": []
+}

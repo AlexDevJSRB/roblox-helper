@@ -1,0 +1,1836 @@
+{
+"date": "2026-12-07",
+"taken": "2026-12-07T23:09",
+"games": {
+"drive-mad": {
+"title": "Drive Mad",
+"dev": "Fancade",
+"src": [
+"/en/new",
+"/en"
+]
+},
+"perfect-landing-plane-pilot": {
+"title": "Perfect Landing, Plane Pilot",
+"dev": "GeniGames",
+"src": [
+"/en/new",
+"/en"
+]
+},
+"polytrack": {
+"title": "PolyTrack",
+"dev": "Kodub",
+"src": [
+"/en/new",
+"/en"
+]
+},
+"chess-pro": {
+"title": "Chess Pro",
+"dev": "Classic Games",
+"src": [
+"/en/new",
+"/en/new",
+"/en/new",
+"/en",
+"/en"
+]
+},
+"find-the-needle-in-haystack": {
+"title": "Find The Needle in Haystack",
+"dev": "sapling",
+"src": [
+"/en/new",
+"/en/new",
+"/en"
+]
+},
+"level-devil": {
+"title": "Level Devil",
+"dev": "Unept",
+"src": [
+"/en/new",
+"/en/new",
+"/en/new",
+"/en",
+"/en",
+"/en"
+]
+},
+"my-perfect-hotel": {
+"title": "My Perfect Hotel",
+"dev": "SayGames",
+"src": [
+"/en/new",
+"/en"
+]
+},
+"tic-tac-toe-3": {
+"title": "Tic Tac Toe Ultimate",
+"dev": "Classic Games",
+"src": [
+"/en/new",
+"/en/new",
+"/en"
+]
+},
+"gas-station": {
+"title": "Gas Station",
+"dev": "StoreRider",
+"src": [
+"/en/new",
+"/en"
+]
+},
+"upgrade-the-cars": {
+"title": "Upgrade the CARS",
+"dev": "CHEPERGame",
+"src": [
+"/en/new",
+"/en"
+]
+},
+"penalty-shooters-2": {
+"title": "Penalty Shooters 2",
+"dev": "10x10games",
+"src": [
+"/en/new",
+"/en"
+]
+},
+"count-control-legends": {
+"title": "Count Control Legends",
+"dev": "Jungle Tavern",
+"src": [
+"/en/new",
+"/en"
+]
+},
+"country-balls-world-war": {
+"title": "Country Balls World War",
+"dev": "Mad Pixel Games LTD",
+"src": [
+"/en/new",
+"/en/new",
+"/en"
+]
+},
+"slice-master": {
+"title": "Slice Master",
+"dev": "PlayCalm",
+"src": [
+"/en/new",
+"/en"
+]
+},
+"car-circle": {
+"title": "Car Circle",
+"dev": "Shoom Games",
+"src": [
+"/en/new",
+"/en"
+]
+},
+"blumgi-slime": {
+"title": "Blumgi Slime",
+"dev": "Blumgi",
+"src": [
+"/en/new",
+"/en"
+]
+},
+"blumgi-bounce": {
+"title": "Blumgi Bounce",
+"dev": "Blumgi",
+"src": [
+"/en/new",
+"/en"
+]
+},
+"robo-cleaner-simulator": {
+"title": "Robo Cleaner Simulator",
+"dev": "Camu",
+"src": [
+"/en/new",
+"/en/new",
+"/en"
+]
+},
+"blumgi-splash": {
+"title": "Blumgi Splash",
+"dev": "Blumgi",
+"src": [
+"/en/new",
+"/en"
+]
+},
+"stickman-climb-3d": {
+"title": "Stickman Climb 3D",
+"dev": "No Pressure Studios",
+"src": [
+"/en/new",
+"/en"
+]
+},
+"beauty-salon": {
+"title": "Beauty Salon",
+"dev": "WeLoPlay",
+"src": [
+"/en/new",
+"/en"
+]
+},
+"voxel-wreck": {
+"title": "Voxel Wreck",
+"dev": "SwiftRoll",
+"src": [
+"/en/new",
+"/en/new",
+"/en"
+]
+},
+"stunt-bike-extreme": {
+"title": "Stunt Bike Extreme",
+"dev": "Hyperkani",
+"src": [
+"/en/new",
+"/en"
+]
+},
+"moving-blocks": {
+"title": "Moving Blocks",
+"dev": "Delfino",
+"src": [
+"/en/new",
+"/en"
+]
+},
+"captcha": {
+"title": "CAPTCHA",
+"dev": "stupidella",
+"src": [
+"/en/new",
+"/en/new",
+"/en"
+]
+},
+"neon-challenge-legends": {
+"title": "Neon Challenge Legends",
+"dev": "Jungle Tavern",
+"src": [
+"/en/new",
+"/en"
+]
+},
+"cars-racing-masters": {
+"title": "Cars Racing Masters",
+"dev": "Tuki Tuki Games",
+"src": [
+"/en/new",
+"/en/new",
+"/en"
+]
+},
+"kick-the-buddy": {
+"title": "Kick The Buddy",
+"dev": "StoreRider",
+"src": [
+"/en/new",
+"/en/new",
+"/en"
+]
+},
+"bot-crash-combat-arena": {
+"title": "Bot Crash Combat Arena",
+"dev": "GeniGames",
+"src": [
+"/en/new",
+"/en"
+]
+},
+"basketball-real": {
+"title": "Basketball REAL",
+"dev": "splax.net",
+"src": [
+"/en/new",
+"/en"
+]
+},
+"tiny-fishing": {
+"title": "Tiny Fishing",
+"dev": "BuyHTML5",
+"src": [
+"/en/new",
+"/en"
+]
+},
+"prankster-3d": {
+"title": "Prankster 3D",
+"dev": "ZnK Games",
+"src": [
+"/en/new",
+"/en"
+]
+},
+"subway-surfers": {
+"title": "Subway Surfers",
+"dev": "SYBO",
+"src": [
+"/en/new",
+"/en/new",
+"/en",
+"/en"
+]
+},
+"dont-drop-em": {
+"title": "Don’t Drop ’Em!",
+"dev": "Lispa Games",
+"src": [
+"/en/new",
+"/en/new",
+"/en"
+]
+},
+"airplane-manager": {
+"title": "Airplane Manager",
+"dev": "StoreRider",
+"src": [
+"/en/new",
+"/en"
+]
+},
+"demolition-derby-crash-racing": {
+"title": "Demolition Derby Crash Racing",
+"dev": "No Pressure Studios",
+"src": [
+"/en/new",
+"/en"
+]
+},
+"build-league": {
+"title": "Build League",
+"dev": "OnRush Studio",
+"src": [
+"/en/new",
+"/en"
+]
+},
+"speedway-racing": {
+"title": "Speedway Racing",
+"dev": "Rabbit Mountain",
+"src": [
+"/en/new",
+"/en/new",
+"/en"
+]
+},
+"harvest-loop": {
+"title": "Harvest Loop",
+"dev": "Kreativitas",
+"src": [
+"/en/new",
+"/en/new",
+"/en"
+]
+},
+"drift-boss": {
+"title": "Drift Boss",
+"dev": "MarketJS",
+"src": [
+"/en/new",
+"/en/new",
+"/en",
+"/en"
+]
+},
+"tds-tower-destiny-survive": {
+"title": "Tower Destiny Survive",
+"dev": "SayGames",
+"src": [
+"/en/new",
+"/en"
+]
+},
+"talking-tom-gold-run": {
+"title": "Talking Tom Gold Run",
+"dev": "Outfit7",
+"src": [
+"/en/new",
+"/en"
+]
+},
+"longcat": {
+"title": "Longcat",
+"dev": "Fancade",
+"src": [
+"/en/new",
+"/en"
+]
+},
+"fashion-legends": {
+"title": "Fashion Legends",
+"dev": "Jungle Tavern",
+"src": [
+"/en/new",
+"/en"
+]
+},
+"super-dress": {
+"title": "Super Dress",
+"dev": "WeLoPlay",
+"src": [
+"/en/new",
+"/en/new",
+"/en"
+]
+},
+"stickman-hook": {
+"title": "Stickman Hook",
+"dev": "Madbox",
+"src": [
+"/en/new",
+"/en/new",
+"/en",
+"/en"
+]
+},
+"slime-keyboard-escape": {
+"title": "Slime Keyboard Escape",
+"dev": "Blasters",
+"src": [
+"/en/new",
+"/en/new",
+"/en/new",
+"/en",
+"/en"
+]
+},
+"knife-merge": {
+"title": "Knife Merge",
+"dev": "WeDoYouPlay",
+"src": [
+"/en/new",
+"/en/new",
+"/en"
+]
+},
+"snek-left": {
+"title": "Snek Left",
+"dev": "Fancade",
+"src": [
+"/en/new",
+"/en"
+]
+},
+"happy-glass": {
+"title": "Happy Glass",
+"dev": "Lion Studios",
+"src": [
+"/en/new",
+"/en"
+]
+},
+"merge-blast": {
+"title": "Merge Blast",
+"dev": "Kimchi Soup Studios",
+"src": [
+"/en/new",
+"/en/new",
+"/en"
+]
+},
+"travel-merge": {
+"title": "Travel Merge",
+"dev": "Potato Jam",
+"src": [
+"/en/new",
+"/en/new",
+"/en"
+]
+},
+"diva-dream-horse": {
+"title": "Diva Dream Horse",
+"dev": "Happylander Ltd",
+"src": [
+"/en/new",
+"/en/new",
+"/en"
+]
+},
+"war-the-knights": {
+"title": "War The Knights",
+"dev": "Prime",
+"src": [
+"/en/new",
+"/en/new",
+"/en"
+]
+},
+"cryzen-io": {
+"title": "Cryzen.io",
+"dev": "Vectaria",
+"src": [
+"/en/new",
+"/en/new",
+"/en",
+"/en"
+]
+},
+"escape-from-school": {
+"title": "Escape From School",
+"dev": "emolingo games",
+"src": [
+"/en/new",
+"/en"
+]
+},
+"plonky": {
+"title": "Plonky",
+"dev": "Gametornado",
+"src": [
+"/en/new",
+"/en"
+]
+},
+"blast-buddies": {
+"title": "Blast Buddies",
+"dev": "Blasters",
+"src": [
+"/en/new",
+"/en"
+]
+},
+"vortellas-dress-up": {
+"title": "Vortella's Dress Up",
+"dev": "Devortel",
+"src": [
+"/en/new",
+"/en"
+]
+},
+"love-match-calculator": {
+"title": "Love Match Calculator",
+"dev": "Mibbon",
+"src": [
+"/en/new",
+"/en/new",
+"/en"
+]
+},
+"theft-city": {
+"title": "Theft City",
+"dev": "Boop Games",
+"src": [
+"/en/new",
+"/en/new",
+"/en/new",
+"/en",
+"/en"
+]
+},
+"blacktop-police-chase": {
+"title": "Blacktop Police Chase",
+"dev": "Steelpan Interactive",
+"src": [
+"/en/new",
+"/en"
+]
+},
+"war-of-sticks": {
+"title": "War of Sticks",
+"dev": "Shoom Games",
+"src": [
+"/en/new",
+"/en"
+]
+},
+"blocky-blast-puzzle": {
+"title": "Blocky Blast Puzzle",
+"dev": "OPlay Games",
+"src": [
+"/en/new",
+"/en/new",
+"/en",
+"/en"
+]
+},
+"snapstyle-dress-up": {
+"title": "SnapStyle Dress Up",
+"dev": "PlayCap",
+"src": [
+"/en/new",
+"/en"
+]
+},
+"toy-repair-shop": {
+"title": "Toy Repair Shop",
+"dev": "Clap Clap Games",
+"src": [
+"/en/new",
+"/en/new",
+"/en"
+]
+},
+"hexellent": {
+"title": "Hexellent",
+"dev": "Seal Unicorn Games",
+"src": [
+"/en/new",
+"/en"
+]
+},
+"bounce-ball": {
+"title": "Bounce Ball",
+"dev": "WeDoYouPlay",
+"src": [
+"/en/new",
+"/en"
+]
+},
+"cubevalleyio": {
+"title": "Cubevalley.io",
+"dev": "CubeValley.io",
+"src": [
+"/en/new",
+"/en/new",
+"/en"
+]
+},
+"nuke-policy": {
+"title": "Nuke Policy",
+"dev": "Kachki Productions",
+"src": [
+"/en/new",
+"/en/new",
+"/en"
+]
+},
+"nsr-street-car-racing": {
+"title": "NSR Street Car Racing",
+"dev": "Yes2Games",
+"src": [
+"/en/new",
+"/en/new",
+"/en"
+]
+},
+"dragon-the-dragon": {
+"title": "Dragon the Dragon",
+"dev": "Mibbon",
+"src": [
+"/en/new",
+"/en/new",
+"/en"
+]
+},
+"mr-racer-car-racing": {
+"title": "MR RACER - Car Racing",
+"dev": "ChennaiGames",
+"src": [
+"/en/new",
+"/en"
+]
+},
+"hatch-your-pets": {
+"title": "Hatch Your Pets",
+"dev": "Blasters",
+"src": [
+"/en/new",
+"/en/new",
+"/en"
+]
+},
+"blockpost-2-0": {
+"title": "Blockpost 2.0",
+"dev": "Skullcap Studios",
+"src": [
+"/en/new",
+"/en/new",
+"/en"
+]
+},
+"decor-life": {
+"title": "Decor Life",
+"dev": "SayGames",
+"src": [
+"/en/new",
+"/en"
+]
+},
+"gladihoppers": {
+"title": "Gladihoppers",
+"dev": "Dreamon Studios AB",
+"src": [
+"/en/new",
+"/en"
+]
+},
+"soccer-real": {
+"title": "Soccer REAL",
+"dev": "splax.net",
+"src": [
+"/en/new",
+"/en"
+]
+},
+"idle-mining-empire": {
+"title": "Idle Mining Empire",
+"dev": "MarketJS",
+"src": [
+"/en/new",
+"/en"
+]
+},
+"little-farm-world": {
+"title": "Little Farm World",
+"dev": "Tapfire",
+"src": [
+"/en/new",
+"/en/new",
+"/en"
+]
+},
+"police-vs-thief": {
+"title": "Police vs Thief",
+"dev": "Process Games",
+"src": [
+"/en/new",
+"/en/new",
+"/en"
+]
+},
+"zombit": {
+"title": "Zombit",
+"dev": "FGL Games",
+"src": [
+"/en/new",
+"/en"
+]
+},
+"ragdoll-shooter": {
+"title": "Ragdoll Shooter",
+"dev": "Viseron",
+"src": [
+"/en/new",
+"/en/new",
+"/en"
+]
+},
+"moto-trap": {
+"title": "Moto Trap",
+"dev": "LongStar",
+"src": [
+"/en/new",
+"/en"
+]
+},
+"sprint-league": {
+"title": "Sprint League",
+"dev": "OnRush Studio",
+"src": [
+"/en/new",
+"/en"
+]
+},
+"world-soccer-champions": {
+"title": "World Soccer Champions",
+"dev": "Finz Games",
+"src": [
+"/en/new",
+"/en"
+]
+},
+"rainbow-obby": {
+"title": "Rainbow Obby",
+"dev": "emolingo games",
+"src": [
+"/en/new",
+"/en/new",
+"/en",
+"/en"
+]
+},
+"dino-simulator": {
+"title": "Dino Simulator",
+"dev": "Mibbon",
+"src": [
+"/en/new",
+"/en"
+]
+},
+"hide-and-paint": {
+"title": "Hide and Paint",
+"dev": "OnRush Studio",
+"src": [
+"/en/new",
+"/en"
+]
+},
+"ragdoll-chaos": {
+"title": "Ragdoll Chaos",
+"dev": "OSA Studio",
+"src": [
+"/en/new",
+"/en/new",
+"/en"
+]
+},
+"push-titans": {
+"title": "Push Titans",
+"dev": "Toonminator",
+"src": [
+"/en/new",
+"/en"
+]
+},
+"minefun-io": {
+"title": "MineFun.io",
+"dev": "Vectaria",
+"src": [
+"/en/new",
+"/en/new",
+"/en",
+"/en"
+]
+},
+"machine-eater": {
+"title": "Machine Eater",
+"dev": "NitrodogStudio",
+"src": [
+"/en/new",
+"/en/new",
+"/en"
+]
+},
+"family-sort": {
+"title": "Family Sort",
+"dev": "Unico Studio",
+"src": [
+"/en/new",
+"/en/new",
+"/en"
+]
+},
+"super-star-car": {
+"title": "Super Star Car",
+"dev": "Barnzmu",
+"src": [
+"/en/new",
+"/en"
+]
+},
+"cola-simulator": {
+"title": "Cola Simulator",
+"dev": "emolingo games",
+"src": [
+"/en/new",
+"/en/new",
+"/en"
+]
+},
+"lethal-sniper-3d-army-soldier": {
+"title": "Lethal Sniper 3D: Army Soldier",
+"dev": "PaperBunker",
+"src": [
+"/en/new",
+"/en"
+]
+},
+"a-small-world-cup-2": {
+"title": "A Small World Cup 2",
+"dev": "Rujo Games",
+"src": [
+"/en/new",
+"/en"
+]
+},
+"farm-and-mine": {
+"title": "Farm and Mine",
+"dev": "Airapport",
+"src": [
+"/en/new",
+"/en"
+]
+},
+"supercars-city": {
+"title": "Supercars City",
+"dev": "Fuego! Games",
+"src": [
+"/en/new",
+"/en/new",
+"/en"
+]
+},
+"fish-to-survive": {
+"title": "Fish to Survive",
+"dev": "Playrea",
+"src": [
+"/en/new",
+"/en/new",
+"/en"
+]
+},
+"stickman-battle": {
+"title": "Stickman Battle",
+"dev": "EasyCats",
+"src": [
+"/en/new",
+"/en/new",
+"/en",
+"/en"
+]
+},
+"hole-io": {
+"title": "Hole.io",
+"dev": "Voodoo",
+"src": [
+"/en/new",
+"/en/new",
+"/en"
+]
+},
+"petnest-io": {
+"title": "Petnest.io",
+"dev": "Vectaria",
+"src": [
+"/en/new",
+"/en/new",
+"/en"
+]
+},
+"nails-diy-manicure-master": {
+"title": "Nails DIY: Manicure Master",
+"dev": "WeLoPlay",
+"src": [
+"/en/new",
+"/en"
+]
+},
+"stickman-climb-2": {
+"title": "Stickman Climb 2",
+"dev": "No Pressure Studios",
+"src": [
+"/en/new",
+"/en"
+]
+},
+"diva-hair-salon": {
+"title": "Diva Hair Salon",
+"dev": "Happylander Ltd",
+"src": [
+"/en/new",
+"/en"
+]
+},
+"ninja-slash": {
+"title": "Ninja Slash",
+"dev": "OSA Studio",
+"src": [
+"/en/new",
+"/en/new",
+"/en"
+]
+},
+"no-fault-cup-2026": {
+"title": "No Fault Cup 2026",
+"dev": "Invent4.com",
+"src": [
+"/en/new",
+"/en/new",
+"/en"
+]
+},
+"city-destruction": {
+"title": "City Destruction",
+"dev": "Boop Games",
+"src": [
+"/en/new",
+"/en/new",
+"/en"
+]
+},
+"anycolor-by-numbers": {
+"title": "Anycolor by Numbers",
+"dev": "Aniway",
+"src": [
+"/en/new",
+"/en"
+]
+},
+"rail-in-the-air": {
+"title": "Rail in the Air",
+"dev": "OPlay Games",
+"src": [
+"/en/new",
+"/en"
+]
+},
+"jelly-fruit-merge": {
+"title": "Jelly Fruit Merge",
+"dev": "StarNosed Studio",
+"src": [
+"/en/new",
+"/en"
+]
+},
+"anycolor": {
+"title": "Anycolor",
+"dev": "Aniway",
+"src": [
+"/en/new",
+"/en"
+]
+},
+"draw-cat": {
+"title": "Draw Cat",
+"dev": "usaya",
+"src": [
+"/en/new",
+"/en/new",
+"/en"
+]
+},
+"goods-master": {
+"title": "Goods Master",
+"dev": "Tuki Tuki Games",
+"src": [
+"/en/new",
+"/en/new",
+"/en"
+]
+},
+"park-out": {
+"title": "Park Out",
+"dev": "Okashi Games",
+"src": [
+"/en/new",
+"/en"
+]
+},
+"jetpack-speed-obby": {
+"title": "Jetpack Speed Obby",
+"dev": "skarb",
+"src": [
+"/en/new",
+"/en/new",
+"/en"
+]
+},
+"goalheads-io": {
+"title": "GoalHeads.io",
+"dev": "GamesMrkt",
+"src": [
+"/en/new",
+"/en/new",
+"/en"
+]
+},
+"tear-blocks-down": {
+"title": "Tear Blocks Down",
+"dev": "AM-Games",
+"src": [
+"/en/new",
+"/en"
+]
+},
+"planet-destruction": {
+"title": "Planet Destruction",
+"dev": "Boop Games",
+"src": [
+"/en/new",
+"/en"
+]
+},
+"rope-man": {
+"title": "Rope Man",
+"dev": "skarb",
+"src": [
+"/en/new",
+"/en/new",
+"/en"
+]
+},
+"satisbox-mini-games": {
+"title": "SatisBox Mini Games",
+"dev": "Ercin",
+"src": [
+"/en/new",
+"/en"
+]
+},
+"car-detailing-master": {
+"title": "Car Detailing Master",
+"dev": "Gamebole Studios",
+"src": [
+"/en/new",
+"/en"
+]
+},
+"cat-pizza": {
+"title": "Cat Pizza",
+"dev": "Cosmonautic Games",
+"src": [
+"/en/new",
+"/en"
+]
+},
+"poor-bunny": {
+"title": "Poor Bunny",
+"dev": "Adventure Islands",
+"src": [
+"/en/new",
+"/en"
+]
+},
+"papas-burgeria": {
+"title": "Papa's Burgeria",
+"dev": "Flipline Studios",
+"src": [
+"/en/new",
+"/en"
+]
+},
+"capitalist-bus-driver": {
+"title": "Capitalist Bus Driver",
+"dev": "Xscape",
+"src": [
+"/en/new",
+"/en"
+]
+},
+"soccer-skills-2-world-cup": {
+"title": "Soccer Skills 2 World Cup",
+"dev": "Radical Play",
+"src": [
+"/en/new",
+"/en"
+]
+},
+"tnt-sandbox": {
+"title": "TNT Sandbox",
+"dev": "Kachki Productions",
+"src": [
+"/en/new",
+"/en/new",
+"/en"
+]
+},
+"under-the-red-sky": {
+"title": "Under the Red Sky",
+"dev": "Dedra Games × Federico",
+"src": [
+"/en/new",
+"/en"
+]
+},
+"hill-climb-racing-lite": {
+"title": "Hill Climb Racing Lite",
+"dev": "Fingersoft",
+"src": [
+"/en/new",
+"/en"
+]
+},
+"funny-rescue-sumo": {
+"title": "Funny Rescue Sumo",
+"dev": "Go Panda Games Studio",
+"src": [
+"/en/new",
+"/en"
+]
+},
+"family-life-simulator": {
+"title": "Family Life Simulator",
+"dev": "GeniGames",
+"src": [
+"/en/new",
+"/en/new",
+"/en"
+]
+},
+"slime-laboratory": {
+"title": "Slime Laboratory",
+"dev": "Neutronized",
+"src": [
+"/en/new",
+"/en"
+]
+},
+"collect-n-evolve": {
+"title": "Collect n Evolve",
+"dev": "Kimchi Soup Studios",
+"src": [
+"/en/new",
+"/en"
+]
+},
+"noob-archer-2": {
+"title": "Noob Archer 2",
+"dev": "Vanorium",
+"src": [
+"/en/new",
+"/en/new",
+"/en"
+]
+},
+"pro-referee-simulator": {
+"title": "Pro Referee Simulator",
+"dev": "Peynir Games",
+"src": [
+"/en/new",
+"/en/new",
+"/en"
+]
+},
+"tiger-tank-2": {
+"title": "Tiger Tank 2",
+"dev": "Devoting",
+"src": [
+"/en/new",
+"/en"
+]
+},
+"gobattle2": {
+"title": "GoBattle 2",
+"dev": "YouDevice!",
+"src": [
+"/en/new",
+"/en"
+]
+},
+"beast-barber": {
+"title": "Beast Barber",
+"dev": "Petit Kyanpu",
+"src": [
+"/en/new",
+"/en"
+]
+},
+"wheel-master": {
+"title": "Wheel Master",
+"dev": "Gametornado",
+"src": [
+"/en/new",
+"/en"
+]
+},
+"party-time": {
+"title": "Party Time",
+"dev": "Peeps*",
+"src": [
+"/en/new",
+"/en"
+]
+},
+"tunnel-rush": {
+"title": "Tunnel Rush",
+"dev": "Deer Cat Games",
+"src": [
+"/en/new",
+"/en"
+]
+},
+"watermelon-drop": {
+"title": "Watermelon Drop",
+"dev": "yeqwep",
+"src": [
+"/en/new",
+"/en"
+]
+},
+"master-chess": {
+"title": "Master Chess",
+"dev": "Codethislab",
+"src": [
+"/en/new",
+"/en"
+]
+},
+"tag": {
+"title": "Tag",
+"dev": "WeLoPlay",
+"src": [
+"/en/new",
+"/en"
+]
+},
+"basketball-stars": {
+"title": "Basketball Stars",
+"dev": "Madpuffers",
+"src": [
+"/en/new",
+"/en"
+]
+},
+"retro-bowl": {
+"title": "Retro Bowl",
+"dev": "New Star Games",
+"src": [
+"/en/new",
+"/en"
+]
+},
+"monkey-mart": {
+"title": "Monkey Mart",
+"dev": "TinyDobbins",
+"src": [
+"/en/new",
+"/en"
+]
+},
+"real-bus-driving": {
+"title": "Real Bus Driving",
+"dev": "ZGen Studio",
+"src": [
+"/en/new"
+]
+},
+"moorko": {
+"title": "Moorko",
+"dev": "Rapid Snail",
+"src": [
+"/en/new"
+]
+},
+"nick-parkour-3d": {
+"title": "Nick Parkour 3D",
+"dev": "ZnK Games",
+"src": [
+"/en/new"
+]
+},
+"market-mahjong": {
+"title": "Market Mahjong",
+"dev": "Adgard",
+"src": [
+"/en/new"
+]
+},
+"my-super-tiny-gas-station": {
+"title": "My Super Tiny Gas Station",
+"dev": "Dinobros",
+"src": [
+"/en/new"
+]
+},
+"blumgi-zoo": {
+"title": "Blumgi Zoo",
+"dev": "Blumgi",
+"src": [
+"/en/new"
+]
+},
+"sudoku-hanko": {
+"title": "Sudoku Hanko",
+"dev": "Classic Games",
+"src": [
+"/en/new"
+]
+},
+"claw-defense": {
+"title": "Claw Defense",
+"dev": "Yodco Media",
+"src": [
+"/en/new"
+]
+},
+"mahjong-riddles-egypt": {
+"title": "Mahjong Riddles: Egypt",
+"dev": "Star Mill B.V.",
+"src": [
+"/en/new"
+]
+},
+"tap-away-arrows": {
+"title": "Tap Away Arrows",
+"dev": "Yellowbird Games",
+"src": [
+"/en/new"
+]
+},
+"star-chase-clicker": {
+"title": "Star Chase Clicker",
+"dev": "Dinobros",
+"src": [
+"/en/new"
+]
+},
+"connect-2-balls": {
+"title": "Connect 2 Balls",
+"dev": "Rabbit Mountain",
+"src": [
+"/en/new"
+]
+},
+"butterfly-catch": {
+"title": "Butterfly Catch",
+"dev": "Kreativitas",
+"src": [
+"/en/new"
+]
+},
+"splat-rumble": {
+"title": "Splat Rumble",
+"dev": "Happylander Ltd",
+"src": [
+"/en/new"
+]
+},
+"city-coloring": {
+"title": "City Coloring",
+"dev": "Refold",
+"src": [
+"/en/new"
+]
+},
+"platypus-coffee": {
+"title": "Platypus Coffee",
+"dev": "Plampstudio",
+"src": [
+"/en/new"
+]
+},
+"crown-hunters": {
+"title": "CROWN HUNTERS",
+"dev": "Docski",
+"src": [
+"/en/new"
+]
+},
+"adopt-merge": {
+"title": "Adopt Merge",
+"dev": "Adgard",
+"src": [
+"/en/new"
+]
+},
+"froogoo": {
+"title": "FROOGOO",
+"dev": "Skal",
+"src": [
+"/en/new"
+]
+},
+"little-planet-lumberjack": {
+"title": "Little Planet Lumberjack",
+"dev": "mtsai",
+"src": [
+"/en/new"
+]
+},
+"forgotten-hill-injustice-chapter-i": {
+"title": "Forgotten Hill Injustice: Chapter I",
+"dev": "FM Studio",
+"src": [
+"/en/new"
+]
+},
+"diy-world-fashion": {
+"title": "DIY World Fashion",
+"dev": "Go Panda Games Studio",
+"src": [
+"/en/new"
+]
+},
+"cat-ghost-hunter": {
+"title": "Cat Ghost Hunter",
+"dev": "Cosmonautic",
+"src": [
+"/en/new"
+]
+},
+"reroute": {
+"title": "Reroute",
+"dev": "Yodco Media",
+"src": [
+"/en/new"
+]
+},
+"emoji-factory": {
+"title": "Emoji Factory",
+"dev": "Dinobros",
+"src": [
+"/en/new"
+]
+},
+"siegeward": {
+"title": "Siegeward",
+"dev": "Pinkfun Studio",
+"src": [
+"/en/new"
+]
+},
+"anthill-wars": {
+"title": "Anthill Wars",
+"dev": "Playrea",
+"src": [
+"/en/new"
+]
+},
+"my-snack-bar": {
+"title": "My Snack Bar",
+"dev": "Camu",
+"src": [
+"/en/new"
+]
+},
+"ragdoll-bonk": {
+"title": "Ragdoll Bonk",
+"dev": "LongStar",
+"src": [
+"/en/new"
+]
+},
+"solitaire-ultimate": {
+"title": "Solitaire Ultimate",
+"dev": "Classic Games",
+"src": [
+"/en/new"
+]
+},
+"pilot-life": {
+"title": "Pilot Life",
+"dev": "Rabbit Mountain",
+"src": [
+"/en/new"
+]
+},
+"mountain-climb-stunt": {
+"title": "Mountain Climb Stunt",
+"dev": "Silevel Games",
+"src": [
+"/en/new"
+]
+},
+"ghost-rush": {
+"title": "Ghost Rush",
+"dev": "OSA Studio",
+"src": [
+"/en/new"
+]
+},
+"brainrot-miner": {
+"title": "Brainrot Miner",
+"dev": "Basurita Games",
+"src": [
+"/en/new"
+]
+},
+"zoeys-bag-boutique": {
+"title": "Zoey's Bag Boutique",
+"dev": "Orenji Spark",
+"src": [
+"/en/new"
+]
+},
+"my-dream-house-makeover": {
+"title": "My Dream House Makeover",
+"dev": "GeniGames",
+"src": [
+"/en/new"
+]
+},
+"bugs-io": {
+"title": "Bugs.io",
+"dev": "gogagamez",
+"src": [
+"/en/new"
+]
+},
+"cafe-merge": {
+"title": "Cafe Merge",
+"dev": "Refold",
+"src": [
+"/en/new"
+]
+},
+"crazy-motorcycle-pro": {
+"title": "Crazy Motorcycle Pro",
+"dev": "AM-Games",
+"src": [
+"/en/new"
+]
+},
+"backroom-bill": {
+"title": "Backroom Bill",
+"dev": "Basurita Games",
+"src": [
+"/en/new"
+]
+},
+"aquaparkio": {
+"title": "Aquapark.io",
+"dev": "Voodoo",
+"src": [
+"/en/new"
+]
+},
+"pet-mahjong-3d": {
+"title": "Pet Mahjong 3D",
+"dev": "Adgard",
+"src": [
+"/en/new"
+]
+},
+"build-a-bud": {
+"title": "Build a Bud",
+"dev": "Kuyi Mobile",
+"src": [
+"/en/new"
+]
+},
+"sling-star-kick": {
+"title": "Sling Star Kick",
+"dev": "Finz Games",
+"src": [
+"/en/new"
+]
+},
+"mad-stick": {
+"title": "Mad Stick",
+"dev": "FPDA",
+"src": [
+"/en/new"
+]
+},
+"critters-puzzle": {
+"title": "Critters Puzzle",
+"dev": "Critters Studio",
+"src": [
+"/en/new"
+]
+},
+"little-steps-big-troubles": {
+"title": "Little Steps, Big Troubles",
+"dev": "ZnK Games",
+"src": [
+"/en/new"
+]
+},
+"dress-up-duck": {
+"title": "Dress Up Duck",
+"dev": "Sakkat Studio",
+"src": [
+"/en/new"
+]
+},
+"teleport-master": {
+"title": "Teleport Master",
+"dev": "Fluffy",
+"src": [
+"/en/new"
+]
+},
+"beauty-superstar": {
+"title": "Beauty Superstar",
+"dev": "Go Panda Games Studio",
+"src": [
+"/en/new"
+]
+},
+"robot-police-iron-panther": {
+"title": "Robot Police Iron Panther",
+"dev": "Go Panda Games Studio",
+"src": [
+"/en/new"
+]
+},
+"dino-merge": {
+"title": "Dino Merge",
+"dev": "Ape Made",
+"src": [
+"/en/new"
+]
+},
+"catch-a-pet": {
+"title": "Catch a Pet",
+"dev": "Kimchi Soup Studios",
+"src": [
+"/en/new"
+]
+},
+"crowd-rush": {
+"title": "Crowd Rush",
+"dev": "Refold",
+"src": [
+"/en/new"
+]
+},
+"sword-legends": {
+"title": "Sword Legends",
+"dev": "Fluffy",
+"src": [
+"/en/new"
+]
+},
+"build-your-island": {
+"title": "Build Your Island",
+"dev": "SwiftRoll",
+"src": [
+"/en/new"
+]
+},
+"word-solitaire": {
+"title": "Word Solitaire",
+"dev": "Unico Studio",
+"src": [
+"/en/new"
+]
+},
+"color-shapes": {
+"title": "Color Shapes",
+"dev": "The Good Guys",
+"src": [
+"/en/new"
+]
+},
+"clean-the-roof": {
+"title": "Clean The Roof",
+"dev": "StoreRider",
+"src": [
+"/en/new"
+]
+},
+"demolition-simulator": {
+"title": "Demolition Simulator",
+"dev": "dotekse",
+"src": [
+"/en/new"
+]
+},
+"tiny-sticker-town": {
+"title": "Tiny Sticker Town",
+"dev": "Clap Clap Games",
+"src": [
+"/en/new"
+]
+},
+"chick-flix": {
+"title": "Chick Flix",
+"dev": "Playerthree",
+"src": [
+"/en/new"
+]
+},
+"cuboy-adventure": {
+"title": "Cuboy Adventure",
+"dev": "Andgo Games",
+"src": [
+"/en/new"
+]
+},
+"backrooms-recovery": {
+"title": "Backrooms Recovery",
+"dev": "Sleepless Games",
+"src": [
+"/en/new"
+]
+},
+"snow-train-odyssey": {
+"title": "Snow Train Odyssey",
+"dev": "StoreRider",
+"src": [
+"/en/new"
+]
+},
+"boomy-world": {
+"title": "Boomy World",
+"dev": "Obscure Interactive",
+"src": [
+"/en/new"
+]
+},
+"paperio-2": {
+"title": "Paper.io 2",
+"dev": "Voodoo",
+"src": [
+"/en/new"
+]
+},
+"flip-pounce": {
+"title": "Flip Pounce",
+"dev": "Finz Games",
+"src": [
+"/en/new"
+]
+},
+"dogs-life": {
+"title": "Dog's Life",
+"dev": "Critters Studio",
+"src": [
+"/en/new"
+]
+},
+"perfect-shape": {
+"title": "Perfect Shape",
+"dev": "Sunday Monday",
+"src": [
+"/en/new"
+]
+},
+"20f8": {
+"title": "20f8",
+"dev": "Seal Unicorn Games",
+"src": [
+"/en/new"
+]
+},
+"moms-diary-cooking-games": {
+"title": "Mom's Diary Cooking Games",
+"dev": "a1games",
+"src": [
+"/en/new"
+]
+},
+"scary-teacher-hide-seek-games": {
+"title": "Scary Teacher Hide & Seek Games",
+"dev": "ZnK Games",
+"src": [
+"/en/new"
+]
+},
+"sandbox-of-elements": {
+"title": "Sandbox of Elements",
+"dev": "Flagwin",
+"src": [
+"/en/new"
+]
+},
+"tiny-baker-ocean-jelly-cake": {
+"title": "Tiny Baker Ocean Jelly Cake",
+"dev": "Go Panda Games Studio",
+"src": [
+"/en/new"
+]
+},
+"undead-slayer": {
+"title": "Undead Slayer",
+"dev": "ANV Games",
+"src": [
+"/en/new"
+]
+},
+"tiny-game-shop-tycoon": {
+"title": "Tiny Game Shop Tycoon",
+"dev": "Done23",
+"src": [
+"/en/new"
+]
+},
+"dummies-fight": {
+"title": "Dummies Fight",
+"dev": "Dinobros",
+"src": [
+"/en/new"
+]
+},
+"snow-yeet": {
+"title": "Snow Yeet",
+"dev": "Adriatic Games",
+"src": [
+"/en/new"
+]
+}
+}
+}

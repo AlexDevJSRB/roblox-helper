@@ -1,0 +1,167 @@
+{
+ "date": "2026-12-21",
+ "keywords": {
+  "boba simulator": {
+   "roblox": {
+    "found": 40,
+    "strong": 0,
+    "young_strong": 0,
+    "verdict": "пусто",
+    "direct": [],
+    "other": [
+     {
+      "name": "Build a Bakery 🥐",
+      "universe": 9469309118,
+      "place": 113450637321433,
+      "playing": 49880,
+      "votes": 103885,
+      "like": 98,
+      "age_d": 356,
+      "visits": 51644980,
+      "url": "https://www.roblox.com/games/113450637321433",
+      "fake": false
+     },
+     {
+      "name": "911 operator simulator",
+      "universe": 10774761250,
+      "place": 115015965869678,
+      "playing": 26033,
+      "votes": 28841,
+      "like": 93,
+      "age_d": 46,
+      "visits": 9638296,
+      "url": "https://www.roblox.com/games/115015965869678",
+      "fake": false
+     }
+    ],
+    "top": []
+   }
+  },
+  "make boba": {
+   "roblox": {
+    "found": 0,
+    "strong": 0,
+    "young_strong": 0,
+    "verdict": "нет данных",
+    "direct": [],
+    "other": [],
+    "top": []
+   }
+  },
+  "bubble tea": {
+   "roblox": {
+    "found": 0,
+    "strong": 0,
+    "young_strong": 0,
+    "verdict": "нет данных",
+    "direct": [],
+    "other": [],
+    "top": []
+   }
+  },
+  "ramp car": {
+   "roblox": {
+    "found": 0,
+    "strong": 0,
+    "young_strong": 0,
+    "verdict": "нет данных",
+    "direct": [],
+    "other": [],
+    "top": []
+   }
+  },
+  "ramp buggy": {
+   "roblox": {
+    "found": 0,
+    "strong": 0,
+    "young_strong": 0,
+    "verdict": "нет данных",
+    "direct": [],
+    "other": [],
+    "top": []
+   }
+  },
+  "launch cars": {
+   "roblox": {
+    "found": 0,
+    "strong": 0,
+    "young_strong": 0,
+    "verdict": "нет данных",
+    "direct": [],
+    "other": [],
+    "top": []
+   }
+  },
+  "concert simulator": {
+   "roblox": {
+    "found": 0,
+    "strong": 0,
+    "young_strong": 0,
+    "verdict": "нет данных",
+    "direct": [],
+    "other": [],
+    "top": []
+   }
+  },
+  "stage light": {
+   "roblox": {
+    "found": 0,
+    "strong": 0,
+    "young_strong": 0,
+    "verdict": "нет данных",
+    "direct": [],
+    "other": [],
+    "top": []
+   }
+  },
+  "music tycoon": {
+   "roblox": {
+    "found": 0,
+    "strong": 0,
+    "young_strong": 0,
+    "verdict": "нет данных",
+    "direct": [],
+    "other": [],
+    "top": []
+   }
+  },
+  "moon cleaning": {
+   "roblox": {
+    "found": 0,
+    "strong": 0,
+    "young_strong": 0,
+    "verdict": "нет данных",
+    "direct": [],
+    "other": [],
+    "top": []
+   }
+  },
+  "space junk": {
+   "roblox": {
+    "found": 0,
+    "strong": 0,
+    "young_strong": 0,
+    "verdict": "нет данных",
+    "direct": [],
+    "other": [],
+    "top": []
+   }
+  },
+  "moon mining": {
+   "roblox": {
+    "found": 0,
+    "strong": 0,
+    "young_strong": 0,
+    "verdict": "нет данных",
+    "direct": [],
+    "other": [],
+    "top": []
+   }
+  }
+ },
+ "diagnosis": {
+  "code": "прямых нет",
+  "gap": 0,
+  "text": "по этим словам пусто; проверь другие названия и спрос рядом (тот же цикл ≥ 10k онлайн под другой темой или Steam ≥ 3k), без него пробел = 0; ⚠ поиск упал по 11 из 12 фраз (make boba, bubble tea, ramp car, ramp buggy, launch cars, concert simulator, stage light, music tycoon, moon cleaning, space junk, moon mining) — «прямых нет» не доказано"
+ }
+}

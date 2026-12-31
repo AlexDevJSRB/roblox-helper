@@ -1,0 +1,257 @@
+[00:00:00] So the Roblox front page is lying to
+[00:00:02] you. Open Roblox right now. There's one
+[00:00:04] giant game at the top and right under
+[00:00:05] it, a bunch of games that look exactly
+[00:00:07] like it. It's the same idea, same kind
+[00:00:09] of icon, just a different name. So you
+[00:00:11] think, okay, that's it. Like that's what
+[00:00:13] players want. So then you build one too.
+[00:00:15] You spend weeks on it. You launch it,
+[00:00:18] and then nobody comes. And you figure
+[00:00:20] out it was you. It was your idea, your
+[00:00:21] icon, your skills. But it wasn't you. So
+[00:00:24] in this video, I'm going to answer three
+[00:00:26] questions. How do we know that the front
+[00:00:28] page is lying? What is it hiding? And
+[00:00:31] how do you get around it before everyone
+[00:00:32] else figures it out with the one rule
+[00:00:35] that makes your game beat all of them?
+[00:00:36] So to find out, I tracked every egg game
+[00:00:38] on Roblox for 30 days, every single one.
+[00:00:41] And here is what I found. Right now,
+[00:00:42] there are 51 egg games on Roblox with
+[00:00:44] real players. Together, about 645,000
+[00:00:48] people are playing them. That seems like
+[00:00:49] a big trend, right? So there's room for
+[00:00:51] everyone. There's a slice of cake for
+[00:00:52] every single person. But one game, Steal
+[00:00:55] an Egg, has about 532,000
+[00:00:57] of those players by itself. That's 82%.
+[00:01:00] The other 50 games are fighting over
+[00:01:02] what's left. And it's worse at the
+[00:01:03] bottom. 15 of those egg games have zero
+[00:01:06] players right now. Zero. Somebody built
+[00:01:09] a game with AI, published it, and no one
+[00:01:11] came to play their game. So when you see
+[00:01:13] a row of egg games on the front page,
+[00:01:15] you're not looking at 50 winners. You're
+[00:01:16] looking at one winner and then the 50
+[00:01:19] other people who didn't know that the
+[00:01:21] idea was taken and they made the game
+[00:01:23] and got zero players. And that's the
+[00:01:24] thing. Before you build, you have to
+[00:01:26] check to see if the idea is still open.
+[00:01:28] Reblocks, the site I built, tells you in
+[00:01:29] 10 seconds so you don't lose weeks like
+[00:01:31] those 15 devs did. But it gets worse
+[00:01:33] because this is not just an egg thing.
+[00:01:35] It's a loop. And here is how it works. A
+[00:01:37] game blows up and lands on the front
+[00:01:39] page. Thousands of devs see it and
+[00:01:41] hundreds of them copy it. Now the front
+[00:01:43] page is full of copies. So the next wave
+[00:01:45] of devs see copies everywhere and think
+[00:01:48] that copying a game is what wins. So
+[00:01:49] they do that too. And it's not just
+[00:01:51] Roblox. There's a video on YouTube
+[00:01:53] called Why Everyone on Instagram Looks
+[00:01:55] the Same Now with almost 200,000 views.
+[00:01:58] And when everyone copies the feed, the
+[00:01:59] feed just looks so bland. And this is
+[00:02:02] what happens when there's just so many
+[00:02:04] copies of a game. In the last 30 days,
+[00:02:06] Break and Steal an Egg went from about
+[00:02:07] 117k to 22,000 players, down 82%. That's
+[00:02:12] crazy. Steal a Pet and Ride it went from
+[00:02:13] about 26,000 to 2,600, down 90%. And
+[00:02:17] even the original isn't safe. Steal an
+[00:02:19] Egg itself is down 28% in 30 days, from
+[00:02:23] around 700k to 550k. So the winner of
+[00:02:27] the whole loop is shrinking too. And
+[00:02:29] remember Steal a Brain Rot? It peaked
+[00:02:31] over 25 million players at once, and in
+[00:02:34] just the last 30 days, it dropped from
+[00:02:36] 92k players to 54,000. So if the copies
+[00:02:39] are dying and even the originals are
+[00:02:41] dying, where is everybody going? And
+[00:02:44] that is what the front page hides. Old
+[00:02:46] games are climbing back. Toilet Tower
+[00:02:49] Defense went from around 7k to 40k
+[00:02:51] players in 30 days. That's almost six
+[00:02:54] times bigger, and it went up every
+[00:02:55] single week. Pet Simulator went up 84%.
+[00:02:58] Soul's RNG went up 46%. Fish it up every
+[00:03:03] single week. And 99 Nights in the Forest
+[00:03:05] went up 19%. And let me show you how
+[00:03:08] Toilet Tower Defense did it week by
+[00:03:10] week. On November 3rd, it had about
+[00:03:12] 7,000 players. A week later, about
+[00:03:14] 8,000. It was barely moving, and then
+[00:03:17] something changed. By November 19th, it
+[00:03:19] was at 19,000 players, and by the 26th,
+[00:03:22] 29,000. And finally, by December 1st,
+[00:03:25] over 40,000. So they're getting a
+[00:03:27] Christmas present, honestly. So what
+[00:03:29] happened? They didn't really launch a
+[00:03:30] new game. They didn't change the name.
+[00:03:32] They just kept on improving and shipping
+[00:03:34] their game. They kept updating and
+[00:03:35] updating and then having events and then
+[00:03:39] another thing on top of another thing,
+[00:03:40] and they were just continuously
+[00:03:42] improving their game. These aren't new
+[00:03:43] games. They've been around for months,
+[00:03:45] for years, honestly. And almost every
+[00:03:47] jump lines up with an update. They
+[00:03:49] didn't make a whole new game. They
+[00:03:50] didn't give up. They didn't start from
+[00:03:52] scratch. They put what they had and
+[00:03:54] improved it, and it worked. And Roblox
+[00:03:56] literally said it themselves. In the
+[00:03:58] last earning report, they said that
+[00:03:59] players were moving towards new and
+[00:04:01] evergreen games, the ones that keep
+[00:04:03] coming back to after years and years.
+[00:04:06] So, the front page shows you what's new,
+[00:04:07] what's flashy, but people are actually
+[00:04:10] just going back to games that they love
+[00:04:11] and that they know, that they recognize.
+[00:04:13] But most devs actually never see this.
+[00:04:15] So when their copy dies, they blame
+[00:04:17] themselves. Oh, I'm a terrible
+[00:04:18] developer. I wasted my time. Why did I
+[00:04:20] even do this? And I'm going to tell you
+[00:04:22] the truth. I looked at 184 new games
+[00:04:24] that hit over 10,000 players. 78% of
+[00:04:28] them lost more than half their players
+[00:04:29] by day 30. The typical ones kept about a
+[00:04:32] quarter. So most of these games, to be
+[00:04:34] honest, they never had a chance. They
+[00:04:35] copied what was hot, got a spike, and
+[00:04:37] then people left for games that already
+[00:04:39] exist. And the devs thought they just
+[00:04:40] weren't good enough. You guys thought
+[00:04:42] you weren't good enough. And the people
+[00:04:43] getting hurt the most are young devs
+[00:04:45] like you guys. And if you just started,
+[00:04:47] the front page is your whole map. You
+[00:04:49] see steal an egg, you make an egg game
+[00:04:51] because that's what you think winning
+[00:04:52] looks like. But you're walking into a
+[00:04:54] very crowded space on Roblox. You're
+[00:04:56] fighting a game that has over half a
+[00:04:59] million players and that game is
+[00:05:00] actively shrinking every day. So if
+[00:05:02] that's you, this is what I would do
+[00:05:04] instead. So don't start with the game
+[00:05:06] that everybody is playing. Start with
+[00:05:08] what's climbing that nobody has crowded
+[00:05:10] yet. The second thing, make it small.
+[00:05:12] Make one fun thing a player can do in
+[00:05:14] the first 10 seconds in your game. You
+[00:05:16] don't really need a giant game. You need
+[00:05:18] to have one thing that's actually fun.
+[00:05:20] And then you have to find out why the
+[00:05:22] games that are at the top for so long
+[00:05:24] are there for the longest. And the
+[00:05:26] reason why is because they brought one
+[00:05:28] unique thing to the platform that wasn't
+[00:05:30] seen before. And then before you
+[00:05:32] publish, write down what you will add
+[00:05:33] next week and the week after that
+[00:05:35] because these games that have been up
+[00:05:37] for so long, that have been a staple on
+[00:05:39] Roblox platform, they don't keep their
+[00:05:40] player base by doing nothing. They
+[00:05:42] constantly update and improve and that's
+[00:05:44] what you need to do. And there's real
+[00:05:45] money on the line, guys. In 2025, Roblox
+[00:05:49] paid creators about $1.5 billion and
+[00:05:53] more and more of it goes to games that
+[00:05:55] players come back to, not the ones that
+[00:05:57] have the fastest copy. So how do you get
+[00:05:59] around the lie? So first, let's be clear
+[00:06:01] about what doesn't really work because
+[00:06:03] this is where most devs get
+[00:06:05] Changing the theme of a game that's
+[00:06:07] popular isn't enough. Steal an egg for
+[00:06:09] SCP monsters went from about 535 players
+[00:06:13] to 23 in a month. Steal an egg for
+[00:06:15] squishy dumplings went from around 2,300
+[00:06:18] players to 176. Adding one word to the
+[00:06:21] front is also not enough. Jump to steal
+[00:06:23] an egg went from about 1,100 players to
+[00:06:25] 161. And all the other copies are under
+[00:06:28] 200 players now. And adding a new icon
+[00:06:30] is not enough either. Players can tell
+[00:06:32] and it's getting harder to fake every
+[00:06:34] month. Roblox's algorithm judges over 28
+[00:06:37] days. So if your game is only fun for
+[00:06:38] the first seven and people get bored,
+[00:06:40] your game's going to die. It's going to
+[00:06:41] fall deep into the algorithm and nobody
+[00:06:43] will see it again. And I'm going to be
+[00:06:45] honest, there is a gray area. You can
+[00:06:47] still borrow a trend. Like throw an egg
+[00:06:49] into space has almost 40,000 players
+[00:06:51] right now and it did copy one of the
+[00:06:53] most popular games on the platform. But
+[00:06:55] it didn't copy the stealing. It mixed
+[00:06:57] eggs with throwing, which is a different
+[00:06:59] trend that is climbing. It made
+[00:07:00] something that did not exist yet and the
+[00:07:02] copies that are being made get zero
+[00:07:05] players, but the ones that are able to
+[00:07:06] twist it are the ones that get players.
+[00:07:08] And it's not just eggs. Look at throw
+[00:07:10] dice for anime. Throwing is a trend that
+[00:07:12] is still climbing right now. But instead
+[00:07:14] of making another throw food for animals
+[00:07:16] copy, this game took throwing and mixed
+[00:07:18] it with anime and dice rolls. And in one
+[00:07:21] week, it went from 1,300 players to over
+[00:07:23] 2,800. And 99% of players like it. So
+[00:07:27] take something that's climbing and then
+[00:07:28] add something players haven't seen with
+[00:07:30] it yet. Not a new name, just something
+[00:07:32] new that they can actually do that's
+[00:07:34] probably borrowed from somewhere else.
+[00:07:36] Steal like an artist. And here is the
+[00:07:38] harder truth. Those copy devs are not
+[00:07:40] stupid. It's just that the front page
+[00:07:42] was rewarding copying, so more people
+[00:07:44] copied. They did exactly what the front
+[00:07:46] page showed them until it stopped
+[00:07:48] working. But flip it around and look at
+[00:07:50] it like a player. You open Roblox and
+[00:07:51] you try two egg games and you realize
+[00:07:53] it's the same game with a different
+[00:07:55] name. So you leave because who's trying
+[00:07:56] to play that? And you go back to the
+[00:07:58] game that dropped an update and has been
+[00:07:59] consistently being updated for the past
+[00:08:01] like five years. Like that could be
+[00:08:02] Rivals, that could be 99 Nights in the
+[00:08:04] Forest, any game. That's exactly why
+[00:08:07] Toilet Tower Defense went up every
+[00:08:09] single week. So here's the one rule.
+[00:08:11] Don't build a copy of what's on the
+[00:08:13] front page. Build something that did not
+[00:08:15] exist on Roblox before you made it and
+[00:08:18] keep giving players a reason to come
+[00:08:20] back. If your game passes that test,
+[00:08:21] then people copying games is not a
+[00:08:23] threat to you. You're better than that.
+[00:08:25] You're above that. You're able to keep
+[00:08:26] your players for a very long time.
+[00:08:28] That's what I want you guys to leave
+[00:08:30] here with. Have a game that lasts
+[00:08:31] forever, that's unique, that brings
+[00:08:33] something new to the platform, because I
+[00:08:34] believe in you guys. So stop copying the
+[00:08:36] feed. It tells you who already won.
+[00:08:38] Follow the rules of this video. And if
+[00:08:40] you want to stay ahead of the curve and
+[00:08:42] beat all of everyone on the platform,
+[00:08:44] subscribe to me so you can get ahead of
+[00:08:46] people who are trying really hard.

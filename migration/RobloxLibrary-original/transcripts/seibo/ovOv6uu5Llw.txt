@@ -1,0 +1,213 @@
+[00:00:02] Hello guys. So,
+[00:00:02] long time no see you guys. Today I'm
+[00:00:03] going to be directing you guys through
+[00:00:06] my game, Draw Perfect Circle.
+[00:00:08] I I released it
+[00:00:10] and I think it was like very recently
+[00:00:13] in October 27th and I updated it today.
+[00:00:16] I'm updating
+[00:00:17] it like
+[00:00:18] daily and I've also made a video about
+[00:00:20] this game. So, check this game if you
+[00:00:22] guys want if you guys are interested.
+[00:00:24] But anyways, I'm going through the
+[00:00:25] analytics, okay?
+[00:00:27] So, if we go to the you know overview,
+[00:00:30] we can see that 400 people are playing
+[00:00:32] and session time in place is 8.8
+[00:00:34] minutes, which is rising like daily and
+[00:00:37] And let's go to see more. And as we can
+[00:00:40] see, let's go to maybe last 7 days
+[00:00:43] in hours.
+[00:00:45] So, there's like a fluctuation of
+[00:00:48] spikes, you know.
+[00:00:50] And as you guys can see, it just reached
+[00:00:53] what was it? 600 CCU today.
+[00:00:55] And I think it's going to be growing
+[00:00:57] even more.
+[00:00:58] And as we can see in the session time in
+[00:01:01] it's it was like fluctuating a lot
+[00:01:03] until in this period, but now it's like
+[00:01:06] pretty stable or at least it's
+[00:01:07] stabilizing, starting to stabilize.
+[00:01:10] And the crash rate is pretty awful, I
+[00:01:14] think, because a lot of people are
+[00:01:18] But we don't really care about that
+[00:01:19] because we can fix that easily and
+[00:01:23] And next, let's go look at the game
+[00:01:26] details, okay? I'm going to be
+[00:01:27] showcasing you guys the thumbnails and
+[00:01:29] the performance.
+[00:01:31] you know, the qualified play through
+[00:01:33] rate is 5.29 %, which is pretty insane,
+[00:01:42] with qualified play through rate with
+[00:01:44] like 1 % or something, but it's like
+[00:01:46] times five of that. So, it's pretty
+[00:01:47] insane to think of that. I'm really
+[00:01:49] happy about this.
+[00:01:51] And if we go to
+[00:01:54] analytics, okay?
+[00:01:56] Day one retention, we can see that it's
+[00:01:58] I don't know what happened here,
+[00:02:00] it's growing exponentially, and I think
+[00:02:02] it's going to like go over the 90th
+[00:02:05] And the day seven retention is also
+[00:02:07] rising, so I think it will go to the
+[00:02:08] mean like 1.5% stabilize at that, but
+[00:02:11] that's still super duper good. And this
+[00:02:14] is the cohort analysis
+[00:02:16] as you guys can see. Guys, I please
+[00:02:20] um how to improve the day seven
+[00:02:21] retention because I've seen a big like
+[00:02:24] down spike
+[00:02:25] in these like seven days, and I don't
+[00:02:27] know I don't know how to stabilize it. I
+[00:02:28] don't know how to like
+[00:02:30] make people make these percentages like
+[00:02:34] not decrease a lot day by day. So please
+[00:02:36] help me. Okay, anyways, engagement.
+[00:02:40] Average playtime is rising actually. I
+[00:02:41] didn't really expect this because my
+[00:02:43] game is like mainly focused on like
+[00:02:45] short session times, but yeah, it's
+[00:02:47] increasing, and the total playtime is
+[00:02:49] increasing also. The average session
+[00:02:51] time is yeah, it's increasing.
+[00:02:54] And what's kind of odd is that normal
+[00:02:57] Roblox games like
+[00:02:59] games has have more returning user
+[00:03:02] session time. The returning user session
+[00:03:04] time is longer than the new user session
+[00:03:05] time, but in my game's case, it's
+[00:03:08] shorter. So that's pretty concerning,
+[00:03:10] but yeah, and new user first session
+[00:03:14] is pretty important. 62% Okay, it's not
+[00:03:18] bad. It's not bad, yeah.
+[00:03:19] I'm pretty happy about that also.
+[00:03:26] Hmm, okay, never mind.
+[00:03:29] We can see that for the past let's do
+[00:03:32] last 28 days.
+[00:03:36] as we can see, the home recommendation
+[00:03:38] started increasing,
+[00:03:39] and because it got increased, I
+[00:03:42] [clears throat] stopped using my ads
+[00:03:44] right here. Wait, let me just go to last
+[00:03:45] seven days.
+[00:03:47] As you can see
+[00:03:48] this cross right here I stopped the ads
+[00:03:51] when the home recommendations
+[00:03:53] numbers um crossed and went higher than
+[00:03:56] the ads numbers. So yeah.
+[00:03:58] And as you can see
+[00:04:01] yeah, it's sad to know that the charts
+[00:04:03] are not that high. There's only like two
+[00:04:05] to one
+[00:04:08] recommendations, but yeah.
+[00:04:09] And just take a screenshot or just stop
+[00:04:12] the video if you are interested in like
+[00:04:14] analyzing these stats.
+[00:04:17] And yeah, basically. And let's go to
+[00:04:19] home recommendations.
+[00:04:21] Acquisitions. The play through it is
+[00:04:24] super duper crazy. Like 7%, 6%
+[00:04:27] stabilizing at like 5% or something. And
+[00:04:29] the first play bounce rate is not that
+[00:04:31] bad also. And the play days per user is
+[00:04:35] it's pretty decent, but yeah, I'm still
+[00:04:36] happy about this. I hope it increases
+[00:04:39] even more.
+[00:04:40] And yeah.
+[00:04:42] These are all these stats. Just stop the
+[00:04:43] video. This is pretty awful in 10 core
+[00:04:46] play days per user.
+[00:04:47] And qualified play sessions per user is
+[00:04:49] increasing and it's in the 90th
+[00:04:51] percentile, I think, almost.
+[00:04:55] this stat is kind of increasing right
+[00:04:57] now. I don't know what will happen soon,
+[00:04:58] but yeah, and let's go to demographics.
+[00:05:01] United States 25% USA players. It's kind
+[00:05:04] of crazy because it's good to know this
+[00:05:06] because US players, fun fact, US players
+[00:05:09] spend more Robux, the most Robux in
+[00:05:11] Roblox. So and female 70%. This doesn't
+[00:05:15] really matter. 21 per
+[00:05:17] 21 aged more than 21 players are like
+[00:05:21] half of the players, which is pretty
+[00:05:22] crazy to know because I thought this
+[00:05:24] game was
+[00:05:25] based on like kids' gameplay, but I
+[00:05:27] guess 21 plus players are playing the
+[00:05:31] Economy. I don't know I don't really
+[00:05:32] know what economy is, so let me just
+[00:05:33] skip that. Let's go to funnels. And
+[00:05:35] let's go to funnels 25.
+[00:05:39] So it seems like
+[00:05:42] 65% of players
+[00:05:44] are staying in the third match and like
+[00:05:46] about 65%
+[00:05:49] or 63% leave in the fifth match,
+[00:05:52] which is pretty decent actually. And
+[00:05:54] yeah. Just stop the video if you're
+[00:05:56] interested in this.
+[00:05:58] If you're interested in analyzing this,
+[00:06:00] let me just showcase you all of the
+[00:06:05] wait, actually, no, I'm not going
+[00:06:06] showcase you all of the funnels,
+[00:06:07] actually, because it will be a waste of
+[00:06:09] time. So, let me just go to Journey. I
+[00:06:11] don't know what Journey is. I think this
+[00:06:12] is new, right? And let's go to Explore.
+[00:06:17] there's nothing really to show you guys
+[00:06:20] Let's go to Monetization.
+[00:06:22] I mean, it's not bad, but it's not good
+[00:06:24] at the same time considering the fact
+[00:06:25] that my game has like 400 CCU because a
+[00:06:28] lot of games with 400 CCU has like
+[00:06:31] 10,000 Robux per day or something. So,
+[00:06:34] yeah. But mine's
+[00:06:36] is 6,000 Robux in 3 days. So, that means
+[00:06:38] 2,000 Robux in a day, which is
+[00:06:41] pretty bad. But at least it's
+[00:06:42] increasing, you know? So, yeah.
+[00:06:45] And the average Robux spent per daily
+[00:06:47] user is 0.1, which is pretty awful
+[00:06:49] yeah, again, considering the fact that
+[00:06:51] my game has 400 users. And also
+[00:06:55] yeah, I hope it increases somehow,
+[00:06:58] somewhere, in some way.
+[00:07:00] But yeah. Um
+[00:07:02] developer products. The most sold
+[00:07:04] developer product was
+[00:07:06] actually it was Let me just load
+[00:07:10] Auto Perfect, which is a game pass um
+[00:07:13] that make makes the circle to 100%
+[00:07:18] 381 sales is a banger, actually. Pretty
+[00:07:20] incredible. I didn't expect this to have
+[00:07:23] this much sales. Should I raise the
+[00:07:25] price, guys? Please let me know in the
+[00:07:26] comments. I think I should raise the
+[00:07:29] price because 90 Robux is too small of a
+[00:07:33] And no one literally bought the game
+[00:07:36] Oh my god. Okay. Pretty incredible
+[00:07:38] stuff. Let's go to Monitoring
+[00:07:41] go to Hours.
+[00:07:45] And yeah, that's pretty much it. Wait,
+[00:07:47] let me just show you guys the thumbnail.
+[00:07:50] Um 41 likes and 29 dislikes.
+[00:07:52] And you guys can
+[00:07:54] the video
+[00:07:57] on your own eyes, on your own mobile.
+[00:08:00] So, please make sure to try this game
+[00:08:02] and give me tips on what to improve and
+[00:08:04] what to not improve and what to delete
+[00:08:06] and stuff.
+[00:08:07] And yeah, I'll see guys in the next
+[00:08:09] video. Thank you so so much for watching
+[00:08:10] this video. I'll keep updating you guys
+[00:08:12] on this game. So please make sure to
+[00:08:14] subscribe and turn on notifications so
+[00:08:16] that you guys know when I post another
+[00:08:19] video on this
+[00:08:20] um game. And yeah, I'll see you guys in
+[00:08:22] the next video and peace out. Bye.

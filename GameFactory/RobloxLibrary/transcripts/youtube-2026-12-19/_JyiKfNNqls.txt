@@ -1,0 +1,747 @@
+[00:00:00] This video is called I made three viral
+[00:00:02] Roblox games in a row and here's what I
+[00:00:04] wish I knew sooner. Guys,
+[00:00:06] most of my videos, you know, we're
+[00:00:07] celebrating wins, but in this video I
+[00:00:09] want to go over all of the lessons I've
+[00:00:12] learned, the mistakes I've made, the
+[00:00:15] failures for one of my games which I'm
+[00:00:18] going to get into.
+[00:00:19] That way you guys don't have to make
+[00:00:21] these mistakes yourself. If you're new
+[00:00:22] here, I mean, just look at my channel,
+[00:00:24] here's proof. Each of these videos I go
+[00:00:27] over
+[00:00:28] three different games. We have Hack a
+[00:00:30] Business, Build a Base and Steal, and
+[00:00:31] Raisin Domly. Those are my three
+[00:00:33] previous releases that went viral, okay?
+[00:00:36] Now,
+[00:00:37] without further ado, let's just [ __ ]
+[00:00:39] dive in, man. We got a lot to go over
+[00:00:40] today. I got screenshots, I got a lot of
+[00:00:42] validated data. I just want to chop this
+[00:00:44] up with you guys, all right? Let's start
+[00:00:45] here, okay?
+[00:00:47] Lesson number one, details matter a lot,
+[00:00:50] especially for onboarding. You can see
+[00:00:52] our game, Raisin Domly, it went viral
+[00:00:54] around last month, you know, Caylus
+[00:00:56] played it, Foltyn played it, etc., etc.
+[00:00:59] I want to be crystal clear about
+[00:01:00] something, all right? Time to be
+[00:01:02] radically transparent. You guys see this
+[00:01:05] title here?
+[00:01:06] I made another $44,000 month Roblox
+[00:01:08] game.
+[00:01:09] This revenue screenshot was taken on a
+[00:01:14] Monday after we had weekend revenue and
+[00:01:17] I extrapolated it out. I did expect the
+[00:01:19] game to make around 40 grand.
+[00:01:22] Full transparency though, the game is
+[00:01:24] now pretty much dead. You can see 235
+[00:01:26] CCU and here's how much total USD it's
+[00:01:30] made accounting for
+[00:01:32] DevEx rates. So, around 10 to 12 grand
+[00:01:35] short from what my video title said, but
+[00:01:37] that's just radical transparency. And
+[00:01:39] also, I'm moving away from simulators
+[00:01:41] for this reason cuz I just can't [ __ ]
+[00:01:43] sustain a family
+[00:01:44] by
+[00:01:45] making games that only survive for a
+[00:01:47] month. So, that's a whole different
+[00:01:48] story for a different day, but if you
+[00:01:50] are trying to, you know, make a nice
+[00:01:52] little bag here, this video is going to
+[00:01:54] be perfect for you, dude. I'm going to
+[00:01:55] break down, now that this game's dead, I
+[00:01:57] can like finally like go back and show
+[00:01:59] you guys everything. It's hard for me to
+[00:02:01] make videos cuz you guys just copy my
+[00:02:02] [ __ ] when the game's actively popping
+[00:02:04] off. But now that it's dead, good news
+[00:02:05] for you, I can share everything I've
+[00:02:07] learned along the way. So,
+[00:02:10] lessons learned from onboarding. Let's
+[00:02:12] take a look at our onboarding funnel
+[00:02:14] here. All right?
+[00:02:15] Here's the biggest thing.
+[00:02:17] Okay?
+[00:02:18] First things first, I've said this in
+[00:02:19] previous videos, but if you're new, I'm
+[00:02:21] going to reiterate here. You want to
+[00:02:23] track every single little step in your
+[00:02:25] onboarding. You can see first step is
+[00:02:26] always join, okay? Then we have steal
+[00:02:29] the egg, enter a safe zone, return to
+[00:02:31] plot, equip egg, place egg, hatch egg.
+[00:02:34] All right?
+[00:02:35] Biggest drop-off is steal the egg.
+[00:02:37] Reason being, our title was misleading.
+[00:02:40] I actually wish that we took this game's
+[00:02:43] core loop a different direction. I think
+[00:02:45] it was kind of a cop-out for us to go
+[00:02:47] with the steal the egg route. I think
+[00:02:48] there's a lot of potential with this
+[00:02:49] fantasy of raising an anomaly.
+[00:02:52] But again, lessons learned, right?
+[00:02:55] Lessons learned. Another huge thing when
+[00:02:57] it comes to onboarding, guys, especially
+[00:02:58] for these simulators, okay? We noticed
+[00:03:01] previously there was a drop-off with
+[00:03:03] like even just equipping the egg in the
+[00:03:04] hot bar. You guys would need to
+[00:03:05] understand
+[00:03:07] for the first 90 seconds, you want to
+[00:03:08] create a frictionless experience, okay?
+[00:03:11] So, forcing the player to actually equip
+[00:03:14] the egg in their hot bar creates
+[00:03:16] friction. If you look at Stealing Egg,
+[00:03:18] you look at the biggest egg games, when
+[00:03:20] the player actually
+[00:03:22] brings that egg over the finish line,
+[00:03:24] okay, into the safe zone. A lot of those
+[00:03:27] games that are crushing it will have the
+[00:03:29] player auto equip the egg. Meaning, they
+[00:03:31] don't have to go into their hot bar to
+[00:03:34] actually select and equip the egg. All
+[00:03:36] right? That's very minor, but these
+[00:03:37] little things add up for a frictionless
+[00:03:39] experience for the first 90 seconds. We
+[00:03:41] did the same thing with the food.
+[00:03:43] Okay? Big lesson we learned with
+[00:03:45] onboarding is, you know, previously our
+[00:03:47] onboarding was player goes to steal egg,
+[00:03:50] they bring it back to the safe zone,
+[00:03:52] okay? They hatch the egg,
+[00:03:54] they go to the food shop, get food, feed
+[00:03:57] food to anomaly, and then go to
+[00:03:59] treadmill. It was too much friction.
+[00:04:00] Why?
+[00:04:02] Because we don't need to teach the
+[00:04:04] player
+[00:04:05] where food comes from until
+[00:04:07] they contextually need to understand
+[00:04:10] where food comes from. Let me give you
+[00:04:11] an example. What we did to change
+[00:04:13] onboarding is player brings
+[00:04:17] the anomaly, you know, back to their
+[00:04:18] plot via the egg, hatches the
+[00:04:20] We put food already in their inventory.
+[00:04:23] A lot of big games do this, okay? Food
+[00:04:25] is already in their inventory.
+[00:04:27] And when they get to that actual feed
+[00:04:30] the anomaly step, they don't have to go
+[00:04:32] to the shop to buy food. And we teach
+[00:04:34] where food comes from the moment they
+[00:04:36] run out of food. This is called
+[00:04:39] contextual tutorial, okay? So, what
+[00:04:41] would happen is
+[00:04:43] And man, I mean, this video might be
+[00:04:44] [ __ ] long cuz I'm explaining in in
+[00:04:46] detail all this [ __ ] But what what
+[00:04:48] would happen is the player has three
+[00:04:50] hamburgers in their hot bar, right? Once
+[00:04:53] they run out of those three hamburgers,
+[00:04:55] that's when we then teach them, "Hey, go
+[00:04:57] to the food shop. This is where food
+[00:04:59] comes from, okay?" A player could
+[00:05:01] theoretically just feed the anomaly
+[00:05:02] once, one hamburger, and
+[00:05:05] not learn where food comes from
+[00:05:08] until 5 minutes into the session when
+[00:05:10] they finally run out of food. You get
+[00:05:11] what I'm saying? All right? Another
+[00:05:13] thing we did during onboarding is, you
+[00:05:15] know, in our game when you feed the
+[00:05:16] anomaly, it gets bigger, but for that
+[00:05:18] first feed, we intentionally made that
+[00:05:21] first feed be a big wow moment. So, you
+[00:05:24] feed the anomaly and it gets like five
+[00:05:26] times
+[00:05:27] the size, right? It gets five times
+[00:05:28] bigger than it normally would in the
+[00:05:30] regular game just to kind of teach that
+[00:05:32] wow moment. This is the core loop, okay?
+[00:05:35] And feeding this thing makes it big.
+[00:05:38] Another thing I learned is introduce
+[00:05:39] them to the core loop and set them free
+[00:05:40] immediately, right? In the beginning,
+[00:05:42] when we're doing onboarding for this
+[00:05:43] game, we were just trying to do too
+[00:05:45] much, bro. We were trying to teach them
+[00:05:46] where food comes from. We're trying to
+[00:05:48] teach them, you know, how to operate
+[00:05:50] their treadmill, how to upgrade their
+[00:05:51] plot, how to get trails. It was just too
+[00:05:53] much. And another big thing I learned is
+[00:05:56] you don't want to context switch too
+[00:05:57] fast. Okay?
+[00:05:59] What I mean by that is if you just
+[00:06:02] taught the player, you know,
+[00:06:04] where anomalies come from, let them go
+[00:06:06] steal another egg before you're like,
+[00:06:08] "Hey, here's how to buy this and here's
+[00:06:10] how to buy this and here's how to buy
+[00:06:11] this." This is a big thing I see when
+[00:06:12] reviewing games is you guys will just
+[00:06:15] spam these players with just too much at
+[00:06:17] once. Like, teach them the core loop.
+[00:06:19] Here's how to get the thing. Here's how
+[00:06:21] to get money from the thing. And here's
+[00:06:23] how you can progress to go get more
+[00:06:25] things. Okay?
+[00:06:27] That's a literally it. And then you can
+[00:06:28] fire contextual tutorials. What's a
+[00:06:31] contextual tutorial? Contextual tutorial
+[00:06:33] is basically like a mini tutorial that
+[00:06:35] you can fire, you know, 5 or 10 minutes
+[00:06:38] into the session. You don't have to
+[00:06:39] bombard them with everything all at once
+[00:06:42] in the beginning of the session, bro.
+[00:06:44] Okay? The way we would do this is
+[00:06:47] basically we would have a trigger in the
+[00:06:48] back end where it'd be like player
+[00:06:51] reaches, let's say,
+[00:06:53] 1K cash equals fire contextual tutorial
+[00:06:56] teaching, you know,
+[00:06:59] where to buy trails. Okay? Another
+[00:07:01] example is first time player reaches max
+[00:07:05] plot capacity.
+[00:07:07] Okay?
+[00:07:08] Equals teach how to upgrade plot. All
+[00:07:12] right? So, what we would do is like the
+[00:07:13] first time they go to place an anomaly
+[00:07:15] when their plot's already full, that's
+[00:07:17] when we would then teach them how to
+[00:07:19] upgrade your plot. Okay? That's what a
+[00:07:21] contextual tutorial is, guys. And you
+[00:07:22] should use them more often than not. For
+[00:07:24] actual onboarding, the first 90 seconds,
+[00:07:26] keep it super short, quick, and easy,
+[00:07:29] and just let them engage. Don't spam
+[00:07:31] them with arrows and go here and do this
+[00:07:33] and upgrade this and upgrade this and
+[00:07:34] also upgrade this. It's like if you
+[00:07:36] teach them,
+[00:07:37] in this example, how to upgrade a
+[00:07:39] treadmill, let them feel that upgrade
+[00:07:41] first before teaching them another
+[00:07:44] upgrade that they haven't felt how that
+[00:07:46] actually affects the gameplay. You get
+[00:07:48] what I'm saying?
+[00:07:50] Anyways, let's let's keep going cuz we
+[00:07:51] got a lot to go over here. Okay, number
+[00:07:53] two, and this is like the biggest thing
+[00:07:55] I've seen requested in my server. Do not
+[00:07:58] wing it with progression. Big mistake we
+[00:08:01] made with this game. Let me show you
+[00:08:02] guys something.
+[00:08:03] Okay? Look at our [ __ ] D1, bro, when
+[00:08:07] we first launched this game. This is
+[00:08:08] home wreck D1, okay? This is atrocious,
+[00:08:11] dude. 6%, 8%, 7%. Look at our D1 after
+[00:08:16] we overhauled progression.
+[00:08:19] Okay?
+[00:08:20] Now, this is going to get into balancing
+[00:08:22] cuz everyone's like, "How do you
+[00:08:23] actually balance a game?" Guys, am I the
+[00:08:25] perfect guy to ask when it comes to
+[00:08:27] balancing? No, but I use the same mental
+[00:08:29] model I've taught in all my videos,
+[00:08:31] which is looking at qualitative and
+[00:08:33] quantitative data to come up with a
+[00:08:35] hypothesis on how to improve a
+[00:08:37] bottleneck in the game. And we had a
+[00:08:39] huge progression wall for the first 5 to
+[00:08:43] 10 minutes, okay? And this is my fault.
+[00:08:46] I made the mistake by not playing my own
+[00:08:49] game on a fresh alt account. Okay? I
+[00:08:52] kept testing the game on my account that
+[00:08:54] I already had stuff progressed. I
+[00:08:56] already had treadmills unlocked. I
+[00:08:57] already had [ __ ] unlocked.
+[00:08:59] And I made the mistake when we launched
+[00:09:01] by not playing the game on a fresh alt
+[00:09:04] account. Guys, when I play a game,
+[00:09:07] okay, and I'm testing progression,
+[00:09:10] let me just zoom this [ __ ] out.
+[00:09:12] This is what I'll do, right? I'll be
+[00:09:14] like, "Okay, minute one, okay? First
+[00:09:17] treadmill unlock, okay? Uh min five,
+[00:09:20] right?
+[00:09:21] [ __ ] zone three reached, okay? Min
+[00:09:25] six, you know, first trail unlocked."
+[00:09:28] And that's what I'll do. I'll take a
+[00:09:30] note of that, okay? So, I'll play it
+[00:09:31] myself. I'll also give it to testers,
+[00:09:33] which I'm going to get into, okay? But,
+[00:09:36] this is this was the problem with the
+[00:09:37] game. We had a huge progression wall
+[00:09:41] around minute 10 in the user's first
+[00:09:44] session. So, how did I actually solve
+[00:09:46] this? Cuz like look at this. This D1 was
+[00:09:47] [ __ ] right? Absolutely [ __ ] And
+[00:09:49] then after this, I think it peaked at
+[00:09:51] around like 16%. So, it just started
+[00:09:52] going up because that first 5 to 10
+[00:09:55] minutes, there was just two It was like
+[00:09:56] a downward spiral progression wall. It's
+[00:09:58] like it was too hard to progress in the
+[00:09:59] next zone. The treadmills were too
+[00:10:01] expensive, and they didn't know how to
+[00:10:03] upgrade their plot. So, they were just
+[00:10:04] stuck. Okay? So, I found that by first
+[00:10:08] testing on an alt account and then using
+[00:10:09] qualitative and quantitative data. What
+[00:10:11] is quantitative data? Quantitative data
+[00:10:13] is just numbers, bro. So, what I highly
+[00:10:15] recommend, and shout out to Scripted
+[00:10:17] Eli, he's the goat, you know, one of my
+[00:10:19] programmers, just absolutely cracked,
+[00:10:22] okay? Follow him on Twitter. Check out
+[00:10:23] my Twitter. You can see I yap about him
+[00:10:25] all the time. Anyways, what he did is he
+[00:10:27] set up funnels for us for progression,
+[00:10:29] okay? I actually had never done this in
+[00:10:31] my previous games. I was always just
+[00:10:32] focused on the first time user
+[00:10:34] experience, right? onboarding.
+[00:10:36] But, we started tracking actual, you
+[00:10:38] know, progression milestones, okay? When
+[00:10:40] did they buy the first treadmill? When
+[00:10:41] they buy the second treadmill? You can
+[00:10:42] see in this this screenshot was taken
+[00:10:45] around the same
+[00:10:46] time when progression was [ __ ]
+[00:10:49] is
+[00:10:50] dude,
+[00:10:51] only around 60% of people purchased
+[00:10:54] their first treadmill, okay? So, it's
+[00:10:56] like either it's confusing on how to
+[00:10:58] purchase a treadmill or we're not
+[00:10:59] introducing at the right time or the
+[00:11:01] first treadmill's too expensive. So, we
+[00:11:02] made the first treadmill cheaper. After
+[00:11:04] that, it just got progressively worse,
+[00:11:05] like the second, third, fourth, fifth,
+[00:11:07] sixth, seventh, eighth treadmills were
+[00:11:10] just like too expensive, okay? More
+[00:11:12] specifically, the early game.
+[00:11:14] All right? And then look at this, bro.
+[00:11:17] Only 26% of players were upgrading their
+[00:11:20] plot. So, again, the first plot upgrade
+[00:11:23] was too expensive, and they didn't know
+[00:11:24] how to do it. So, you want to track
+[00:11:27] [ __ ] everything, bro. Everything.
+[00:11:29] This is really good data to look at.
+[00:11:31] Okay? So, now I have two points of data.
+[00:11:32] I have
+[00:11:34] you know, my own personal anecdote like
+[00:11:36] testing the game, I felt a progression
+[00:11:38] wall. I'm actually looking at data here.
+[00:11:40] I can see that players are reaching a
+[00:11:41] progression wall, okay? And then what I
+[00:11:44] do personally, this is a hack, is I will
+[00:11:46] have my testers go and make an entire
+[00:11:49] [ __ ] document. You can see this.
+[00:11:52] Treadmill one, he it cost him 1K, he
+[00:11:54] unlocked it at 45 seconds. Zone one,
+[00:11:56] okay, he has 1K speed, he got to zone
+[00:11:59] one in 50 seconds. And then he takes
+[00:12:00] note, "SCP hits me even when I have the
+[00:12:02] required speed plus a little more."
+[00:12:03] Okay, that's a [ __ ] problem cuz he
+[00:12:06] can't even progress, the thing's too
+[00:12:07] fast. We had to nerf that several times.
+[00:12:09] Zone two, 10K speed, 5 minutes 40. So,
+[00:12:13] he'll go and note all of this. I'll
+[00:12:15] usually get like two or three guys to do
+[00:12:17] this and I'll pay them, you know,
+[00:12:18] anywhere from, you know, 1,000 to 2,000
+[00:12:21] Robux to just grind the game for like
+[00:12:23] three [ __ ] hours and make a big ass
+[00:12:25] document like this. And then I'll feed
+[00:12:27] all of this [ __ ] to GPT. I'll be like,
+[00:12:30] "Hey GPT, here's our reference game,
+[00:12:32] it's called Stealing Egg. Study how that
+[00:12:33] progression works. Here's all of our
+[00:12:36] data, okay?" I'll send it all the
+[00:12:38] screenshots and then I'll give it this
+[00:12:39] all of this information that my testers
+[00:12:41] laid out for me and I'll just be like,
+[00:12:42] "All right, let's brainstorm. How do we
+[00:12:44] [ __ ] balance this game, okay?" And
+[00:12:46] that's what we did. We fixed early game
+[00:12:48] and then we had an issue with mid to
+[00:12:49] late game and we had to smooth that over
+[00:12:51] and it's just like a continuous thing.
+[00:12:53] Looking back, I wish I did this like
+[00:12:55] before we launched because we were on
+[00:12:56] home wreck, which is like absolutely
+[00:12:58] cooked D1 for about a week or two.
+[00:13:01] Not two weeks, it was definitely like a
+[00:13:02] week and it was just like [ __ ] us. I
+[00:13:04] think the game would have scaled and hit
+[00:13:06] a much higher peak. I think it's
+[00:13:08] all-time peak was around 20K CCU during
+[00:13:10] admin abuse, by the way, if you guys are
+[00:13:11] curious. But, yeah, man.
+[00:13:13] Progression, how do you actually do it?
+[00:13:15] Um, track everything, every single
+[00:13:17] progression milestone. If, you know, a
+[00:13:19] user in your game purchases treadmills
+[00:13:21] or it's like a pickaxe or whatever the
+[00:13:22] [ __ ] it is, whatever's that core thing
+[00:13:24] that allows them to progress, track
+[00:13:26] every single milestone for that, and
+[00:13:27] then have your
+[00:13:30] play testers go in there, pay them, you
+[00:13:32] know, some Robux, and be like, "Here is
+[00:13:34] the format that I want you to follow,
+[00:13:36] and just, you know, grind the game for 3
+[00:13:38] hours and tell me when you start feeling
+[00:13:40] like you're getting stuck." Okay? And
+[00:13:42] that's that's how I do progression. Is
+[00:13:43] it the best way?
+[00:13:45] I don't [ __ ] know, man. There's
+[00:13:46] probably some dude out there, some dev
+[00:13:48] that knows like calculus that uses
+[00:13:50] spreadsheets and and raw math to
+[00:13:52] calculate the [ __ ] That's That's not
+[00:13:53] how I do it, okay? I try to use several
+[00:13:55] different data sources.
+[00:13:56] Anyways, moving on. Launch with good
+[00:13:58] mono from the start, don't neglect it,
+[00:14:00] okay? NewFissy actually taught me this
+[00:14:02] recently in the server, and I'm I'm
+[00:14:04] starting to realize this, and this is
+[00:14:05] what we're doing for our next game. And
+[00:14:06] like I said, guys, I'm I'm getting out
+[00:14:08] of the sim market. It's just like it's
+[00:14:09] it's [ __ ] with AI. I'll make a
+[00:14:11] separate video about it. You can still
+[00:14:12] definitely make a bag from it. Like it's
+[00:14:14] definitely still a good time to make a
+[00:14:15] bag from it, but are these games going
+[00:14:17] to, you know, pay the bills for years on
+[00:14:19] end? Probably not, unless you have the
+[00:14:21] next Steel 'n Egg. So, that's just my
+[00:14:22] personal opinion, but let's let's get
+[00:14:24] into this. Launch with a good mono from
+[00:14:25] the start, because our game, the issue
+[00:14:27] with our game is, I mean, we had dev
+[00:14:29] products similar to Steel 'n Egg. I'll
+[00:14:31] just call it what it is, right? Player
+[00:14:33] goes on the treadmill, they can purchase
+[00:14:35] their speed upgrades, right? They have
+[00:14:36] speed multiplier. You can see here, this
+[00:14:38] is all of our best-selling products from
+[00:14:39] the past 29 days. And where I [ __ ] up
+[00:14:41] is I launched limiteds way too late. We
+[00:14:44] didn't have those whale products soon
+[00:14:46] enough. Okay? You can see, this is now
+[00:14:48] our second best-selling product. It's a
+[00:14:50] literally just, "Hey, here's this
+[00:14:51] character. It's a locust. We have a
+[00:14:53] thousand of them in stock. The scarcity
+[00:14:55] is real. It's not like we just like
+[00:14:56] restock them all the time. And it's for
+[00:14:59] a thousand Robux. You can see, it's
+[00:15:01] making us good money, right? But we
+[00:15:03] launched with this probably like 2 weeks
+[00:15:06] into the game being live, and added some
+[00:15:08] more products for whales, like the admin
+[00:15:10] treadmill. And listen,
+[00:15:12] listen.
+[00:15:14] Take this [ __ ] with a grain of salt,
+[00:15:16] okay? Cuz let's look at the facts. This
+[00:15:18] This game has died, okay? This game has
+[00:15:20] died. Most games like this die.
+[00:15:23] Could the game have been stretched a
+[00:15:25] little bit more? Did some of these
+[00:15:26] products potentially fry our economy?
+[00:15:29] Maybe. So, just keep that in mind, bro.
+[00:15:32] Like, you don't want to make [ __ ] too
+[00:15:33] OP. Another regret I have with this game
+[00:15:34] is selling cash packs. I think that was
+[00:15:36] really stupid. I think that contributed
+[00:15:38] to frying our economy. Also, just
+[00:15:40] spammed the like good [ __ ] way too often
+[00:15:42] during admin abuse, okay? This This
+[00:15:44] video is just me yapping about like
+[00:15:45] lessons learned, okay? Um also, you
+[00:15:47] know, something I noticed looking at our
+[00:15:49] demographics we had around the time the
+[00:15:51] peak of this game, around 50% of our
+[00:15:53] players were female. So, I wanted to
+[00:15:55] launch a limited that was catered
+[00:15:56] towards the female audience cuz this guy
+[00:15:58] is kind of scary, right? So, I added
+[00:15:59] like a snake corgi for the female
+[00:16:01] audience, and it also sold decently
+[00:16:03] well, okay? Not as well as the locus,
+[00:16:05] but like decent, right? And then also,
+[00:16:07] what we did is like we have food in our
+[00:16:09] game. So, I just made the most OP food
+[00:16:13] more scarce cuz it makes sense for
+[00:16:14] balancing issues, and then I also jacked
+[00:16:17] up the price. So, there was actual real
+[00:16:20] scarcity in the game cuz we didn't want
+[00:16:21] people to just have this OP food all the
+[00:16:23] time. It would cook our economy. And
+[00:16:25] this ended up being our best-selling
+[00:16:26] food. So, I'm not surprised. So, what's
+[00:16:29] the actual mono strat? Spam consumables,
+[00:16:32] okay?
+[00:16:33] What's a consumable?
+[00:16:35] This is like the instant hatch. This is
+[00:16:37] like the uh well, yeah, instant hatch is
+[00:16:39] basically the only consumable. And then
+[00:16:41] you kind of want to have these um
+[00:16:44] what's it called? Cheap entry-level
+[00:16:46] products
+[00:16:47] that stack on top of each other just so
+[00:16:49] the player can get over that
+[00:16:51] player-to-payer
+[00:16:53] threshold. It's a psychological
+[00:16:54] threshold. A lot of e-commerce stores
+[00:16:56] will do this with something called a
+[00:16:57] loss leader, where they'll lose money on
+[00:16:59] the first purchase and make money in the
+[00:17:00] back end.
+[00:17:01] All right? So, we had, you know, the
+[00:17:04] speed multiplier tier one, look at the
+[00:17:06] volume, right? 61,000 sales, only five
+[00:17:09] Robux, and then nine Robux, and then it
+[00:17:12] stacked from there on, going up to I
+[00:17:14] think I think tier 12, okay?
+[00:17:16] Then we had our consumables here, which
+[00:17:18] is instant hatch, all right?
+[00:17:21] If you want to have even more sauce and
+[00:17:23] specifically just monetization, check
+[00:17:25] out this video. I think a lot of people
+[00:17:26] are new to the channel and like think
+[00:17:27] that I just repeat the same [ __ ] but
+[00:17:29] there's a lot of good early days sauce
+[00:17:31] on my channel that you guys are missing
+[00:17:32] out on. Watch this video, it's really
+[00:17:33] good in my opinion. I break down hacking
+[00:17:35] business, all the best selling products
+[00:17:37] as well. Let me show you guys our
+[00:17:38] ARPDAU, okay? This is right around where
+[00:17:41] we implemented whale sinks.
+[00:17:44] Okay?
+[00:17:45] ARPDAU was around like I think it was
+[00:17:46] like 0.9, maybe one. Implemented whale
+[00:17:49] sinks, boom, shot up to like 2.0, okay?
+[00:17:52] Started dying cuz you know, the game
+[00:17:54] started dying, and then boom, fixed some
+[00:17:56] mobile UX issues with the shop. Go check
+[00:17:58] our game, you'll see what I'm talking
+[00:18:00] about, and back up to around 2.0 ARPDAU,
+[00:18:03] which is not bad for a sim like this,
+[00:18:07] okay? What's next here? Player feedback
+[00:18:10] is everything. Something we did with
+[00:18:12] this game that I'd never previously
+[00:18:13] done, which seems so stupidly obvious,
+[00:18:15] is have an actual feedback proxy prompt
+[00:18:19] in the game. So, we have a little
+[00:18:20] mailbox in the game, if you can check it
+[00:18:21] out. Player walks up to it, they can
+[00:18:23] leave feedback, okay? This is a field
+[00:18:25] day for me cuz I love [ __ ] data,
+[00:18:26] right? Now, I can see even more
+[00:18:28] feedback.
+[00:18:29] Okay, so that's the first thing. You can
+[00:18:30] also like summarize here, guys. If you
+[00:18:32] go here, you'll see full report.
+[00:18:36] Very valuable, like AI will summarize,
+[00:18:38] you know, lag issues, inventory
+[00:18:40] management, game balance, okay? And this
+[00:18:43] is another thing that I'm doing with my
+[00:18:44] new game that I wish I did sooner is
+[00:18:46] have a dedicated group of testers before
+[00:18:48] you launch, okay? The issue with this
+[00:18:49] game is we kind of launched it, and then
+[00:18:51] we started like patching daily after it
+[00:18:54] was already live in algo, and I think it
+[00:18:56] kind of
+[00:18:57] bit us in the ass, honestly. I wish we
+[00:18:59] had testers go in there and find all
+[00:19:01] these bugs before we launched. So, keep
+[00:19:04] that in mind. And also, you're always
+[00:19:07] going to want to have a dedicated test
+[00:19:08] place,
+[00:19:10] okay? That's published to Roblox, so you
+[00:19:12] can test on live Roblox, not Studio
+[00:19:15] because there's going to be bugs on live
+[00:19:16] Roblox that don't show up in Studio,
+[00:19:19] bro. Another thing to note, guys, if you
+[00:19:20] make good games and you treat people
+[00:19:22] well, testers will follow you through
+[00:19:24] all your games. Like we have the same
+[00:19:26] testers follow us throughout our games
+[00:19:28] and they just love us and we love them.
+[00:19:29] Shout out to them. And testers are how
+[00:19:33] we found major game-breaking things that
+[00:19:36] were just frying our economy. Like one
+[00:19:38] of our testers is a sweat and he just
+[00:19:40] spammed like the best toy ever and got
+[00:19:43] like one quadrillion
+[00:19:45] freaking in-game cash and just like
+[00:19:47] climbed to the leading leaderboard way
+[00:19:50] too fast. So, shout out to that tester.
+[00:19:51] So, fifth and final thing here,
+[00:19:54] you are responsible for the
+[00:19:57] final outcome of the product. What do I
+[00:20:00] mean by product? I'm talking about your
+[00:20:02] game, bro. Okay? If your team sucks,
+[00:20:05] it's your [ __ ] fault. Take ownership.
+[00:20:08] Suck it up, buddy.
+[00:20:10] Huge issue with this game. Okay, huge
+[00:20:12] issue with this game. We chewed through
+[00:20:14] probably, I [ __ ] you not, this is not
+[00:20:16] even an exaggeration, probably eight
+[00:20:17] different modelers for this game. Okay?
+[00:20:20] Here's where I [ __ ] up as the project
+[00:20:24] manager {slash} producer {slash} game
+[00:20:25] owner, whatever you want to [ __ ] call
+[00:20:26] me, okay? Is I contracted these modelers
+[00:20:30] and I just told them, "Hey, here's like
+[00:20:32] a loose idea. We kind of want plushy
+[00:20:33] style for anomalies and yeah, cook up
+[00:20:36] whatever comes to your mind, full
+[00:20:37] creative freedom." The result was we
+[00:20:40] have three different art styles. We
+[00:20:41] didn't even use these models. I paid
+[00:20:43] $800 for these models from two modelers
+[00:20:46] that I found out later were completely
+[00:20:48] using AI and just were terribly rigged,
+[00:20:51] animations were cooked. It was just
+[00:20:53] [ __ ] dude. So, $800 down the drain,
+[00:20:55] right? This modeler, great art style. We
+[00:20:57] loved it. You know, then my third
+[00:20:59] modeler here was just kind of doing his
+[00:21:00] own thing. And this is my fault, okay?
+[00:21:03] This is completely my fault because I
+[00:21:04] let the modelers come up with their own
+[00:21:06] art style. The result was three
+[00:21:08] different art styles, bro. So, guys, use
+[00:21:11] AI to give references from the start,
+[00:21:15] okay?
+[00:21:16] If you have a talented team member
+[00:21:18] that's not delivering the outcome you
+[00:21:20] want, usually it's because you're not
+[00:21:21] communicating clearly enough exactly
+[00:21:23] what you want. You need to use AI, take
+[00:21:26] some time to give them clear references,
+[00:21:28] okay? If they're good, they will get it
+[00:21:30] done. Here's another lesson. Hire fast,
+[00:21:33] but fire faster. Issue I had, early days
+[00:21:36] with this game, we had an entire map we
+[00:21:37] had to scrap. I wasted $300. I mean,
+[00:21:39] this [ __ ] happens to me all the time
+[00:21:41] because I hire someone, I think they can
+[00:21:42] do the job, and then it ends up they
+[00:21:44] can't do the job. I just got to get them
+[00:21:46] out of the [ __ ] team, okay? So,
+[00:21:48] here's an example, you know, one of my
+[00:21:49] modelers said they'd have 25 models done
+[00:21:51] by X time. Let's say they're like, "Hey,
+[00:21:53] by Wednesday next week, I'm going to
+[00:21:54] have 25 models done." Wednesday arrives,
+[00:21:57] they have four models done. I'm like,
+[00:21:58] "Bro, I'm on a time crunch. This is a
+[00:21:59] trend game. I need this game launched by
+[00:22:01] end of week." Like, this happened
+[00:22:03] several times, several broken promises.
+[00:22:06] Where I [ __ ] up as a leader is I just
+[00:22:08] let him get away with it, okay? And if
+[00:22:10] your team fails, it's your fault. So, I
+[00:22:11] had to let this guy go. All right?
+[00:22:13] Because he just could not keep up with
+[00:22:15] the pace in the workload. And And that's
+[00:22:18] my fault. I think I put too much on him,
+[00:22:20] okay? I was asking him to create unique
+[00:22:22] characters in a compressed time window
+[00:22:25] when he was just not the guy for the
+[00:22:26] job. It doesn't mean he's not talented,
+[00:22:28] it just means like it was too much for
+[00:22:30] him specifically at the time. He had a
+[00:22:31] lot on his plate, right? So, I need to
+[00:22:34] recognize that and just like peacefully
+[00:22:35] let it be. Hey bro, I'll pay you for the
+[00:22:37] models. Thanks for your work. Boom,
+[00:22:38] let's cut it here. Lessons from
+[00:22:40] management. Give your art style guide
+[00:22:43] from the [ __ ] start. Or you're going
+[00:22:46] to get three different art styles, and
+[00:22:48] it's going to be major bottleneck for
+[00:22:49] you. Do not settle for mediocrity, bro.
+[00:22:52] >> [laughter]
+[00:22:53] >> We had this kid that I hired for a map,
+[00:22:57] and, you know, he's saying, "Yeah, you
+[00:22:58] know, I'll get the map done." I And I
+[00:23:00] like, "Bro, you really need to like get
+[00:23:01] on this. Like, what are you doing?
+[00:23:02] You're lacking. He's like, I have a test
+[00:23:04] I have to study for Monday.
+[00:23:06] He sends me a video of the map, bro. You
+[00:23:08] know, showing off the work he's done.
+[00:23:09] And I can hear him [ __ ] playing
+[00:23:11] Roblox in the background of his video.
+[00:23:14] Right then and there, I'm like, yeah,
+[00:23:15] it's wraps, dude. It's wraps. Like, you
+[00:23:17] no integrity, you're making [ __ ] up,
+[00:23:19] you're making up excuses. You know, kid
+[00:23:21] was a young kid. So, do not settle for
+[00:23:22] mediocrity. Fired him. Boom, got a new
+[00:23:24] builder in there, right? One bad seed,
+[00:23:27] guys, can poison your entire team's
+[00:23:30] culture. Okay? This same kid was like
+[00:23:34] giving weird feedback to other team
+[00:23:36] members, you know, kind of like teasing
+[00:23:38] them, saying weird [ __ ] about their
+[00:23:39] their work, and then just kind of like
+[00:23:41] moaning and groaning and be like, oh, I
+[00:23:43] don't want to do this. Can I have an
+[00:23:44] extension on this and blah blah blah?
+[00:23:45] And I'm just like, hey, bro, like, I
+[00:23:47] don't want to deal with this. It's
+[00:23:48] wraps. Let me pay you for what you've
+[00:23:49] done. Get the [ __ ] out of here. Okay?
+[00:23:51] All love, but like, we're This team is A
+[00:23:54] players. We move fast. And if you're in
+[00:23:56] here complaining, it brings down the
+[00:23:58] vibe of the entire team. And this is
+[00:23:59] your fault as a leader for your studio,
+[00:24:02] whatever you're running here, you can't
+[00:24:04] settle for that [ __ ] dude. Okay? If
+[00:24:06] I showed you guys the map he built, I
+[00:24:08] mean, it's it's it's a night and day
+[00:24:09] from the new builder we hired. We got a
+[00:24:10] new builder on.
+[00:24:12] Fault to Deep, shout out to him.
+[00:24:14] Bro cooked up
+[00:24:15] an exceptional [ __ ] map. I mean, just
+[00:24:17] look at the game within like 2 days. No
+[00:24:19] excuses, right? So, that's it for this
+[00:24:21] video, guys. This is
+[00:24:23] all of the things I wish I knew sooner.
+[00:24:25] Kind of sharing all the lessons for
+[00:24:27] Reason Anomaly. We got a new game coming
+[00:24:29] out, FPS game that we've been working on
+[00:24:30] for almost 6 months now. Super stoked.
+[00:24:32] Should be releasing this Saturday. If
+[00:24:34] you're curious, maybe we'll play test it
+[00:24:36] in the Tizzy Town server. But, yeah,
+[00:24:38] man, I'm moving on from Sims. It's just
+[00:24:40] too much for me. Like, I'm not trying to
+[00:24:41] pump out slop monthly. Rather pump out
+[00:24:44] some high-quality [ __ ] and innovate.
+[00:24:46] That's That's no no shame. Use slop,
+[00:24:48] stack cash, and then work on those
+[00:24:50] passion projects, guys. You got this.
+[00:24:52] Much love to y'all. Peace.

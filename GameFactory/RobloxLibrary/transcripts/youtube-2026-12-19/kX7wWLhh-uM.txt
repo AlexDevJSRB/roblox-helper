@@ -1,0 +1,24 @@
+[00:00:00] Day one of scripting your funniest Roblox ideas.
+[00:00:02] I think I am shot by a p***.
+[00:00:06] Potato cannon gets launched at you every time you jump.
+[00:00:10] Okay, we have a cannon right here.
+[00:00:12] It says it's a working cannon.
+[00:00:14] I'm not sure what that means, so let's find out.
+[00:00:16] Oh, well it's a working cannon.
+[00:00:20] But it does not shoot potatoes.
+[00:00:22] So I'm going to add a attachment in here like that.
+[00:00:27] Let's name this attachment potato.
+[00:00:29] Now let's group that again.
+[00:00:32] Inside the replicated storage I'm going to make a new folder and just call it items.
+[00:00:37] And in here we will add a potato model.
+[00:00:39] This is a perfect potato.
+[00:00:41] Look at that.
+[00:00:42] So we have our trusted potato gun which follows us and now if I jump,
+[00:00:47] I'm being shot by a potato.
+[00:00:50] This is amazing.
+[00:00:51] Look at that.
+[00:00:52] Oh, oh it missed me.
+[00:00:54] Look, it misses me.
+[00:00:55] Let's try now.
+[00:00:57] Oh, there we go.
+[00:00:59] Comment your idea down below.

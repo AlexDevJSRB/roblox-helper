@@ -1,0 +1,163 @@
+{
+  "timestamp": "2026-12-12T08:50:10+00:00",
+  "selection": [],
+  "games": {
+    "10778875696": {
+      "meta": {
+        "id": 10778875696,
+        "rootPlaceId": 134478737307892,
+        "name": "ROB RUSH",
+        "description": "🚨 Welcome to ROB RUSH\n\nYou start with a trailer in Looty Sands and an empty bag. Across the water, the map is full of jewelry cases, locked safes, and stores worth a second look. Pick a target, plan your getaway, and see how much you can bring home.\n\n🏃 How to Play\n\n💰 Make a score. Rob stores and grab what you can carry. Leave room in your bag for the good stuff.\n🚗 Make your getaway. Pick your ride, learn the side streets, and lose the police before they catch you with the loot.\n🤝 Bring a crew. Hit a store solo or have a friend ready with the getaway car.\n🏠 Build up your home. Sell your haul, clean your cash, and put it toward better gear, a new ride, or a mansion back in Looty Sands.\n\nMultiple vehicles, guns and several plot upgrades. (More to come)\n\n🧪 ROB RUSH is in beta. Found a bug or have an idea? Join our Discord community and tell us about it.\n\n📋 Play fair. Respect other players, follow the rules, and keep cheats and exploits out of the game.",
+        "sourceName": null,
+        "sourceDescription": null,
+        "creator": {
+          "id": 371134111,
+          "name": "Polsia Studio",
+          "type": "Group",
+          "isRNVAccount": false,
+          "hasVerifiedBadge": false
+        },
+        "price": null,
+        "allowedGearGenres": [
+          "All"
+        ],
+        "allowedGearCategories": [],
+        "isGenreEnforced": false,
+        "copyingAllowed": false,
+        "playing": 6273,
+        "visits": 3970668,
+        "maxPlayers": 30,
+        "created": "2026-11-24T18:45:13.995Z",
+        "updated": "2026-12-11T10:41:28.381Z",
+        "studioAccessToApisAllowed": false,
+        "createVipServersAllowed": false,
+        "universeAvatarType": "MorphToR15",
+        "genre": "All",
+        "genre_l1": "Action",
+        "genre_l2": "Open World Action",
+        "untranslated_genre_l1": "action",
+        "isAllGenre": true,
+        "isFavoritedByUser": false,
+        "favoritedCount": 166428,
+        "canonicalUrlPath": "/games/134478737307892/ROB-RUSH",
+        "isContentRestricted": false,
+        "isOfficiallyLicensed": false,
+        "isCommunityLicensed": false
+      },
+      "votes": {
+        "id": 10778875696,
+        "upVotes": 5256,
+        "downVotes": 1787
+      },
+      "history_retrieval": {
+        "at": "2026-12-12T08:50:12+00:00",
+        "error": null
+      }
+    },
+    "10776415800": {
+      "meta": {
+        "id": 10776415800,
+        "rootPlaceId": 107048881548426,
+        "name": "100% MURDERER",
+        "description": "A classic murder game... but you can use tokens to boost your murderer chance to 100%!!!\n\n-Innocents: survive and search for tokens!\n-Murderer: hunt down every player before the round ends!\n-Sheriff: find the murderer and stop them!",
+        "sourceName": null,
+        "sourceDescription": null,
+        "creator": {
+          "id": 146566258,
+          "name": "100% Murderer",
+          "type": "Group",
+          "isRNVAccount": false,
+          "hasVerifiedBadge": false
+        },
+        "price": null,
+        "allowedGearGenres": [
+          "All"
+        ],
+        "allowedGearCategories": [],
+        "isGenreEnforced": false,
+        "copyingAllowed": false,
+        "playing": 18461,
+        "visits": 9996603,
+        "maxPlayers": 12,
+        "created": "2026-11-13T19:57:31.826Z",
+        "updated": "2026-12-07T23:12:58.458Z",
+        "studioAccessToApisAllowed": false,
+        "createVipServersAllowed": false,
+        "universeAvatarType": "MorphToR15",
+        "genre": "All",
+        "genre_l1": "Survival",
+        "genre_l2": "1 vs All",
+        "untranslated_genre_l1": "survival",
+        "isAllGenre": true,
+        "isFavoritedByUser": false,
+        "favoritedCount": 580842,
+        "canonicalUrlPath": "/games/107048881548426/100-MURDERER",
+        "isContentRestricted": false,
+        "isOfficiallyLicensed": false,
+        "isCommunityLicensed": false
+      },
+      "votes": {
+        "id": 10776415800,
+        "upVotes": 25182,
+        "downVotes": 758
+      },
+      "history_retrieval": {
+        "at": "2026-12-12T08:50:13+00:00",
+        "error": null
+      }
+    },
+    "10777913332": {
+      "meta": {
+        "id": 10777913332,
+        "rootPlaceId": 104499608142331,
+        "name": "Fishing Universe 🎣",
+        "description": "🎣 Welcome to Fishing Universe!\n\nExperience realistic fishing with over 50 real species to catch, and feel every fight as the rod bends and the line pulls.\n\n🐊 Fish swamps, lakes, rivers and the open ocean\n🚤 Take out kayaks, airboats and bass boats\n🏠 Own and decorate your own house\n💰 Sell your catch and buy better gear\n\nHow to Play\n1. Hold click to cast \n2. Wait for a bite, then reel\n3. Let go when the fish pulls hard, reel when it rests",
+        "sourceName": null,
+        "sourceDescription": null,
+        "creator": {
+          "id": 344518637,
+          "name": "Piroomuyo",
+          "type": "Group",
+          "isRNVAccount": false,
+          "hasVerifiedBadge": true
+        },
+        "price": null,
+        "allowedGearGenres": [
+          "All"
+        ],
+        "allowedGearCategories": [],
+        "isGenreEnforced": false,
+        "copyingAllowed": false,
+        "playing": 8157,
+        "visits": 2431552,
+        "maxPlayers": 15,
+        "created": "2026-11-19T22:12:37.466Z",
+        "updated": "2026-12-09T16:58:51.517Z",
+        "studioAccessToApisAllowed": false,
+        "createVipServersAllowed": false,
+        "universeAvatarType": "MorphToR15",
+        "genre": "All",
+        "genre_l1": "Simulation",
+        "genre_l2": "",
+        "untranslated_genre_l1": "simulation",
+        "isAllGenre": true,
+        "isFavoritedByUser": false,
+        "favoritedCount": 10444,
+        "canonicalUrlPath": "/games/104499608142331/Fishing-Universe",
+        "isContentRestricted": false,
+        "isOfficiallyLicensed": false,
+        "isCommunityLicensed": false
+      },
+      "votes": {
+        "id": 10777913332,
+        "upVotes": 5204,
+        "downVotes": 228
+      },
+      "history_retrieval": {
+        "at": "2026-12-12T08:50:15+00:00",
+        "error": null
+      }
+    }
+  },
+  "errors": []
+}

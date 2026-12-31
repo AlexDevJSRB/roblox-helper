@@ -1,0 +1,6 @@
+[00:00:00] Day 9 of making a viral Roblox game.
+[00:00:02] Today we are locking treadmills behind a reaper.
+[00:00:05] Currently anyone can use the best treadmill.
+[00:00:07] To fix that I added a reaper requirement for each treadmill.
+[00:00:11] If you don't have enough reapers you get yeeted away.
+[00:00:14] Subscribe to find out what happens next.

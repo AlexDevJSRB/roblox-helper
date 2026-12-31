@@ -1,0 +1,124 @@
+[00:00:00] How much I made in November as a
+[00:00:02] 15-year-old Roblox developer. So, in
+[00:00:06] total, my Roblox games have earned me
+[00:00:10] 4.7
+[00:00:12] million Robux, which is about $18,000
+[00:00:16] USD. Now, real quick, I'm not here to
+[00:00:19] larp and say I'm rich. I've only been
+[00:00:21] making Roblox games for 4 months and
+[00:00:23] only two of those months I have been
+[00:00:25] actually making money.
+[00:00:27] So, I'm just showing you these numbers
+[00:00:29] to be transparent into how much money
+[00:00:32] you can really make as a teenager. So,
+[00:00:35] I'm not saying I'm some guru, but yeah,
+[00:00:37] these are just transparent numbers. So,
+[00:00:39] let's go ahead and break this down. So,
+[00:00:41] if you guys are new to the video, I have
+[00:00:44] made two viral games so far these past
+[00:00:47] months or about a month now.
+[00:00:49] And my first biggest hit was Make a
+[00:00:51] Pancake, which earned me about 3.2
+[00:00:53] million Robux. And then following that,
+[00:00:56] I made Make a Character, which is my
+[00:00:57] newest viral game, which hit me 1.5
+[00:01:01] million Robux. So, basically my first
+[00:01:04] viral game, which peaked at 20 million
+[00:01:06] visits and a 12k CCU peak, earned me 68%
+[00:01:11] of my income during the month of
+[00:01:13] November.
+[00:01:15] So, real quick guys, if you guys are
+[00:01:17] enjoying the video and appreciate my
+[00:01:19] transparency, you know, join my Discord
+[00:01:21] server because I'm dropping free
+[00:01:23] knowledge there and I'm teaching you
+[00:01:25] guys how to become successful in Roblox
+[00:01:29] development. So, link in the description
+[00:01:31] for that. So, moving on to number two,
+[00:01:34] where the Robux came from. So, 3.2
+[00:01:38] million of that came from dev products
+[00:01:40] and game sales, while the other third of
+[00:01:43] that came from creator rewards.
+[00:01:46] And as you can see, 89% of my game sales
+[00:01:48] were developer products and not passes.
+[00:01:53] Moving on to Make a Pancake breakdown.
+[00:01:56] As you see here, here are the actual
+[00:01:58] pictures from it. And as you can see the
+[00:02:00] first day of November to the last day of
+[00:02:02] November, 29, we made 2 million Robux
+[00:02:05] from dev products and game passes. And
+[00:02:08] creator rewards, we have made from
+[00:02:10] November 1st to November 29, 943 and
+[00:02:13] 805,000 Robux.
+[00:02:16] So yeah, these are all the numbers and
+[00:02:18] overall, this all totals up to about
+[00:02:20] 12,000 USD just from one of my games.
+[00:02:24] Now moving on to make a character
+[00:02:26] breakdown.
+[00:02:27] As you can see here, from November 1st
+[00:02:29] to November 29, it made about 846,000
+[00:02:33] Robux from dev products and another 116
+[00:02:37] from passes.
+[00:02:39] So overall, and plus creator rewards,
+[00:02:42] 565k.
+[00:02:45] Overall, it has made over 1.5 million
+[00:02:48] Robux, which is about $5,800.
+[00:02:51] And that's actually so crazy. Like all
+[00:02:55] of this would have been a dream, you
+[00:02:56] know, like 3 months ago, but now I don't
+[00:02:59] know. This is moving on. I don't know
+[00:03:02] what to say there. Okay. Number five,
+[00:03:04] how Robux turns into real money. So if
+[00:03:08] you guys didn't know, Robox has a DevEx
+[00:03:10] program where you can exchange Robux for
+[00:03:13] money. If you all saw my recent bid on
+[00:03:15] my DevEx video, make sure to watch that.
+[00:03:19] So as you can see, this is for make a
+[00:03:21] character and yeah, as you can see, this
+[00:03:24] is just the rates.
+[00:03:26] So sales from US players 18 plus
+[00:03:29] actually make more on each Robux, so
+[00:03:32] it's a zero it's a better rate. So
+[00:03:34] that's why there's a standard rate and a
+[00:03:35] US 18 rate.
+[00:03:37] And 185,000
+[00:03:39] of make a pancake's Robux got that
+[00:03:42] higher rate. So that's more money for me
+[00:03:44] basically. And that was about 18,000 for
+[00:03:47] make a pancake.
+[00:03:49] Now, so this part of the video is
+[00:03:51] sponsored by Forge, but a lot of you ask
+[00:03:54] how I make my games look so polished and
+[00:03:57] this is exactly what I do. So step one,
+[00:04:00] I supercharge my Claude with Forge GUI.
+[00:04:03] So, Forge GUI plugs right into Claude,
+[00:04:05] so it can make game art and not just
+[00:04:07] code. And it's both on the cloud prompt,
+[00:04:10] so you can prompt basically both at the
+[00:04:12] same time with one prompt.
+[00:04:14] Now, step two, I make Forge GUI do all
+[00:04:17] the builds. So, every build you see in
+[00:04:19] Make It Character, every build you see
+[00:04:20] in Make a Pancake, it was either from
+[00:04:22] the toolbox. Toolbox, guys, I said it.
+[00:04:25] Or it's from Forge GUI. So, only those
+[00:04:28] two. And step three, the game looks
+[00:04:32] super polished and professional because
+[00:04:34] of, you know, I use other AI's other
+[00:04:36] resources than other than what I did
+[00:04:39] myself.
+[00:04:40] So, you guys can try Forge GUI for free
+[00:04:42] in your games. Link in the description
+[00:04:44] for that.
+[00:04:46] And yeah. So, if you guys want to learn
+[00:04:49] how to make viral games that make you
+[00:04:52] millions of Robux, I'm creating a
+[00:04:54] community to teach fellow 15 year olds
+[00:04:57] or other teenagers or even adults how to
+[00:05:00] make real money from online stuff like
+[00:05:04] Roblox development. So, stay tuned for
+[00:05:06] that. My community is releasing on
+[00:05:09] December 20th and it's going to be lit.
+[00:05:12] So, hope you guys see you guys there. I
+[00:05:15] hope you guys have a nice day. See you
+[00:05:17] later, boys. Peace.

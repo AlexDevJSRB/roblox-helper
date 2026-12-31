@@ -1,0 +1,8 @@
+[00:00:00] Day 1 of making a Roblox game with your comments.
+[00:00:02] Since I don't have any comments, I asked Janis for the first feature.
+[00:00:06] If you type in chat, you get heated in the space.
+[00:00:08] So I added a script inside the server script service, and I pasted it in the code, but it didn't work.
+[00:00:14] That's when I realized the script used the old chat system and not the new text chat service.
+[00:00:20] I fixed that, but it still didn't work.
+[00:00:22] Then I added the same script inside starter player scripts, and when I typed hello, I got heated into the air.
+[00:00:28] What stupid feature should I add next?

@@ -1,0 +1,92 @@
+{
+  "pack-the-plane-score": {
+    "points": {
+      "demand": "16",
+      "gap": "10.5",
+      "retention": "12",
+      "roblox_fit": "9",
+      "virality": "9",
+      "speed": "7",
+      "monetization": "5",
+      "updates": "4",
+      "timing": "4.5"
+    },
+    "total": "77.0",
+    "raw_tier": "A",
+    "tier": "A",
+    "confidence": "средняя",
+    "applied": []
+  },
+  "shape-a-gem-score": {
+    "points": {
+      "demand": "14",
+      "gap": "9",
+      "retention": "12",
+      "roblox_fit": "8",
+      "virality": "9",
+      "speed": "7",
+      "monetization": "6",
+      "updates": "4",
+      "timing": "4"
+    },
+    "total": "73",
+    "raw_tier": "A",
+    "tier": "A",
+    "confidence": "низкая",
+    "applied": []
+  },
+  "dont-stop-the-trains-score": {
+    "points": {
+      "demand": "12",
+      "gap": "9",
+      "retention": "10.5",
+      "roblox_fit": "8",
+      "virality": "7",
+      "speed": "7",
+      "monetization": "4",
+      "updates": "4",
+      "timing": "3"
+    },
+    "total": "64.5",
+    "raw_tier": "B",
+    "tier": "B",
+    "confidence": "низкая",
+    "applied": []
+  },
+  "ragdoll-rescue-crew-score": {
+    "points": {
+      "demand": "16",
+      "gap": "10.5",
+      "retention": "10.5",
+      "roblox_fit": "8",
+      "virality": "9",
+      "speed": "5",
+      "monetization": "5",
+      "updates": "4",
+      "timing": "4"
+    },
+    "total": "72.0",
+    "raw_tier": "A",
+    "tier": "A",
+    "confidence": "средняя",
+    "applied": []
+  },
+  "fix-it-for-a-fortune-score": {
+    "points": {
+      "demand": "16",
+      "gap": "7.5",
+      "retention": "12",
+      "roblox_fit": "9",
+      "virality": "9",
+      "speed": "6",
+      "monetization": "6",
+      "updates": "4",
+      "timing": "4.5"
+    },
+    "total": "74.0",
+    "raw_tier": "A",
+    "tier": "A",
+    "confidence": "средняя",
+    "applied": []
+  }
+}

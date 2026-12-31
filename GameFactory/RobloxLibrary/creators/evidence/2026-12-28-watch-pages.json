@@ -1,0 +1,21 @@
+{
+  "checked_at": "2026-12-28T10:48:50+02:00",
+  "videos": [
+    {
+      "id": "nPSJLG19pZ0",
+      "name": "RapstrikeDev",
+      "channel_id": "UCRxymGLB2pYoN4_l04ULnAQ",
+      "url": "https://www.youtube.com/watch?v=nPSJLG19pZ0&hl=en",
+      "availability": "LOGIN_REQUIRED",
+      "error": "metadata unavailable"
+    },
+    {
+      "id": "LOoJ8GrQeEg",
+      "name": "VuukStudios",
+      "channel_id": "UC373RfD8X7e0xg-iWp40z6A",
+      "url": "https://www.youtube.com/watch?v=LOoJ8GrQeEg&hl=en",
+      "availability": "LOGIN_REQUIRED",
+      "error": "metadata unavailable"
+    }
+  ]
+}

@@ -1,0 +1,167 @@
+[00:00] Roblox ads explained in 10 minutes.
+[00:02] We're going to be going over everything from budgets, audience, campaigns, timing of ads, stats, what to do, what to improve and what to look at.
+[00:10] If you don't know who I am, my name is VOOX Studios.
+[00:13] I have a few successful games on Roblox currently averaging anywhere from 10 to 14K CCU.
+[00:19] You can check out my games in my previous videos.
+[00:21] But without further ado, let's get straight into this video and explaining Roblox ads.
+[00:26] I'd appreciate it if you guys can hit that subscribe button and turn notifications on.
+[00:30] I really appreciate that.
+[00:31] Other than that, let's get straight into the video.
+[00:33] We're going to be first of all talking about budgets, time and audience.
+[00:37] We're going to be talking about what campaigns you should be setting up, what budgets should be on each campaign, timing, like how long you should be running ads for and the audience, like what you should be targeting is pretty simple.
+[00:49] There's not really any proven formula for this.
+[00:52] It depends on your budgets or what you want to do.
+[00:56] I'll always tell you, like, OK, that's maybe too low or that's maybe too high because I've seen people who put less than this and did way better.
+[01:04] And I've seen people who put more than this and did even worse.
+[01:08] So it really does depend on your game and how good your game sticks.
+[01:13] So ads aren't the biggest thing.
+[01:15] This is like literally getting a dessert after dinner.
+[01:18] You should look at it like that.
+[01:19] So you're making a game, you're making a dinner, you eat it, and then you're getting dessert like a small cookie.
+[01:26] Ads are literally that they're literally like just a small step towards your game.
+[01:30] The biggest and most important thing is your actual game.
+[01:34] And as are just like a thing to push your game a little bit.
+[01:37] Right. So I usually do 16 to 20 ad credits a day and you put that for 12 to 14 days.
+[01:45] So for around a week or so, a week and a half, I'd say a week and a half to two weeks is a good timing for ads.
+[01:53] Just because it lets the game settle down a bit.
+[01:55] And also, you should be aiming for above 3% CTR.
+[01:59] Now, we're going to be talking about CTR after this, but you should be aiming the whole campaign should be aimed to be over 3% CTR.
+[02:06] Anything better is like as good.
+[02:09] So like if you get four or five, six, maybe even 10, that's insane.
+[02:12] So you need to be getting high CTR.
+[02:14] Anything below that means the campaign really wasn't going to be that profitable at all.
+[02:19] So you better off or just shutting it off.
+[02:22] Two types of campaigns that this is what a lot of people don't know and don't realize is that you should be having at least two types of campaigns when you're running them.
+[02:32] Doesn't have to be both at once could be one after another, but you should be running either a genre only campaign or you should be running a regular campaign.
+[02:43] I'm going to explain what genre only is and what regular is.
+[02:46] So for genre only, you're targeting, as you saw right here, should only be like your own genre.
+[02:51] So you should target simulation if you have a simulation game or obby, if you have a obby game or runner, if you have like a runner game or I don't know whatever type of genres there are on Roblox, you should be targeting only your own genre.
+[03:04] So don't target anything else.
+[03:06] Just target the genre that you're doing and just do broad targeting of the genre.
+[03:10] So like all ages, all genders and just your genre.
+[03:15] Right. So don't target anything else that is going to be called a genre only campaign.
+[03:20] Now, for the regular campaign, you literally do the most broad targeting.
+[03:22] So all audiences, all genres, everything, and you run that too.
+[03:26] So you can do one or the other, or you can do both at the same time and split add credits between them and see what really works best for you and your own setup.
+[03:34] So you can do only one.
+[03:37] You can do both at the same time.
+[03:39] You can do one or the other.
+[03:40] You can do one after another.
+[03:42] It does not really matter like the order of it or whatever.
+[03:45] But what does matter is actually setting these up properly and just making sure your ad credit span is like similar between them and you're running them for a decent amount of time.
+[03:56] Because I can't tell you how many times I've seen people say I'm going to put $20 in ads in like in three days.
+[04:01] Like it makes no if you're running ads, it makes no sense to put anything under seven days, like even 10 days because it just makes no sense.
+[04:11] You're not giving yourself a long enough time.
+[04:13] You need to be giving yourself like at least two weeks of ads and actually having a decent ad spend if you want to see some results into what you're doing.
+[04:21] And for again, for genre only, just please target your own genre.
+[04:24] And for regular, you just do the most broad targeting is pretty simple.
+[04:27] See what works best for you and your own setup.
+[04:30] Now CTR and creatives are going to be talking about thumbnails and what to do, how to eliminate bad ones, how to use good ones and stuff like that.
+[04:38] So out of everything you see here, only this one and this one were like the main ones that were kept in the campaign.
+[04:43] Everything else except maybe I think these because these were close to three were in these were cut off.
+[04:49] So you always are cutting off the ones that are below 30 percent CTR.
+[04:53] That's usually my ground rule when I do this above 30 percent CTR.
+[04:59] You just keep it. So how many test with as many as possible in the ad.
+[05:02] So as many I think 10 you can do or whatever.
+[05:06] Can you do 10? I think I'm pretty sure.
+[05:09] Yes, I just do like whatever is the maximum amount in it.
+[05:13] And then if multiple fall below this number, make new ones and swap them.
+[05:17] So if something falls below one percent, you swap them and then do not keep low CTR ones as you're just wasting money.
+[05:24] So please don't keep them as you're just going to be wasting money.
+[05:27] Now, as far as making thumbnails and how you do it, I use for you, I for thumbnails for all of my thumbnails and for you, I was also kind enough to sponsor this video.
+[05:37] So I'll be leaving them as a first link in the description and also in the pin comment if you want to check them out.
+[05:42] But basically, I've been using it. It's kind of something similar to GPT, but way better.
+[05:46] So before I was using like GPT to generate thumbnails and stuff like that.
+[05:50] And it did decent, but I never got like any very, very high like converting thumbnails.
+[05:54] And you could just see off of a few prompts like how good this one is, for example, or how good like this icon is just off of like giving it a few references
+[06:03] because it really has high CTR conversions.
+[06:05] It's trained off of Roblox data because a lot of people who use this, you guys probably heard of it.
+[06:11] A lot of people use it. And every time you use it, it trains data more and more.
+[06:15] So every single time you prompt it is going to do better and better and better.
+[06:18] And it's going to just keep on improving.
+[06:19] So that's why it has high CTR and then easy to reference off with popular games like you can just drop a few thumbnails and they'll like recreate something similar very fast.
+[06:28] And again, usage efficient because it really just is trained off the data.
+[06:32] And usually any thumbnail I placed on it got over like three or four percent CTR with one I got that I got five point two percent CTR, which is a recent one in a campaign that I did.
+[06:41] So five percent CTR is very good.
+[06:43] It should be your like goal to aim.
+[06:45] It's not really anything insane.
+[06:47] Like what what is insane is really 10 percent CTR.
+[06:49] That's when it started getting into the insane territory.
+[06:52] Had it happened with Rides Storm, we did get 10 percent CTR on one campaign, which was crazy.
+[06:57] It wasn't with this, but this is the most recent test that I've did.
+[07:00] We managed to get pretty, pretty close.
+[07:02] So yeah, five percent CTR.
+[07:03] Very good.
+[07:04] Now, how to read stats during ads.
+[07:06] Now, this is going to be a very good sort of metric that I'm going to tell you on what to look at your first seven to 10 days of ads.
+[07:15] So there's only three things you should be looking at in the first seven days of your ads.
+[07:19] Your average playtime, your PTR and your bounce rate.
+[07:22] That is it.
+[07:23] So that's all you need to be looking at.
+[07:25] So average playtime, how long people play in a session, PTR, your playthrough rate and bounce rate, which is.
+[07:32] How many players leave in the first 30 to 180 seconds?
+[07:35] That's it. That's literally all playtime should be over 10 minutes.
+[07:38] Minimum 15 plus should be the goal during ads and then higher was the game, which is the algorithm.
+[07:43] So during that, you should be aiming to look at playtime and be like, OK, we want it to be over 15 minutes during ads.
+[07:51] And that you're only going to get that by having a good enough hook, good enough hook that hooks players in to play up to 15 minutes.
+[07:59] So PTR also needs to be in the green.
+[08:01] It's the stat that shows how many people transition from clicking into playing.
+[08:06] Right.
+[08:07] So PTR, basically someone clicks on your ad and doesn't click play that lowers your PTR.
+[08:13] If you have someone who goes in, reads the description, checks the video, checks the thumbnails and clicks, that's someone who clicked and your PTR goes up.
+[08:20] Right.
+[08:21] Playthrough rate.
+[08:22] That is how many people.
+[08:22] So CTR click through rate, PTR playthrough rate, stuff you need to know.
+[08:27] Average playtime is low.
+[08:28] Something is wrong with the onboarding.
+[08:30] So if your average playtime is low, something is wrong.
+[08:32] We are onboarding or you just aren't onboarding users.
+[08:35] Good enough.
+[08:35] Your tutorial isn't good or something like that.
+[08:37] PTR is low.
+[08:38] Check description, check thumbnails.
+[08:40] Video isn't good.
+[08:41] If you don't have a video on your page on your game, you need to make sure that is done.
+[08:44] Your PTR needs to be very high in order to get good recommendations.
+[08:49] Bounce rate is high.
+[08:50] Now, these should be low.
+[08:52] Bounce rate should be also low.
+[08:54] These should be high.
+[08:56] My bad.
+[08:57] These should be high.
+[08:57] So average playtime needs to be high.
+[08:59] PTR needs to be high.
+[09:00] Bounce rate needs to be low.
+[09:01] So if your bounce rate is high, something is wrong with your core mechanic.
+[09:05] People are leaving way too fast because they're not hooked enough.
+[09:08] This is probably one of the most important ones.
+[09:10] I'll talk in the video because bounce rate is really just everything.
+[09:14] Like literally everything.
+[09:16] Now in the first seven days, you should be analyzing these three
+[09:18] metrics and only improving these.
+[09:20] Right.
+[09:22] Also after the seventh day, you should be improving your day seven.
+[09:25] But that's for later.
+[09:27] I don't give a shit about what you say.
+[09:29] If monetization or like, I don't know, whatever the fuck you're talking about.
+[09:34] They they won or whatever.
+[09:36] These are the most important ads.
+[09:38] Yes, they won matters, but these are like what mattered the most.
+[09:40] PTR and bounce rate, I'd say are the most important ones.
+[09:44] Playtime is important, but not as much as these two.
+[09:46] So main focus, if no one ever told you PTR and bounce rate,
+[09:50] only focus on those.
+[09:52] If you can get those low, you're going to hit the algorithm.
+[09:53] Like every single game that I did that had these that had a low PTO
+[09:58] that had a high PTR and that had a low bounce rate did very good on the algorithm.
+[10:03] Managed to get several thousands of players.
+[10:04] So, yeah, hope you guys enjoy this video.
+[10:07] Hope you liked it.
+[10:08] Drop a comment on any sort of question you might have.
+[10:11] I'll be answering those down below.
+[10:14] And yeah, without further ado, make sure you check out for GUI.
+[10:18] It's going to be the first thing in the description.
+[10:20] And make sure you guys hit the subscribe button and I'll catch you
+[10:22] boys in the next one.
+[10:23] Peace.

@@ -1,0 +1,108 @@
+[00:00:00] Two small Roblox devs made games the exact same way.
+[00:00:04] About one month per game.
+[00:00:05] One of them made 23 million Robux in one year.
+[00:00:09] The other one made 459 Robux in a whole summer, which is like $1.60.
+[00:00:14] So it looks like one guy just got lucky, right?
+[00:00:17] And that's what most devs think.
+[00:00:19] So they keep dropping games and hoping one of them hits.
+[00:00:22] But here's the thing.
+[00:00:23] Roblox actually wrote down how it picks which games to push.
+[00:00:26] And when you read that next to what real devs went through,
+[00:00:29] Roblox stops looking so random.
+[00:00:30] It works in four levels, and most devs give up somewhere around level one.
+[00:00:35] Level one is about why you feel unlucky, even before anything has really happened.
+[00:00:40] Here's the first thing you need to get.
+[00:00:42] You can do everything right and still get totally different results.
+[00:00:46] Take Bruce, a dev who makes incremental games.
+[00:00:49] One of his games had the best stats he had ever seen.
+[00:00:52] Lots of players came back the next day, and people played for over three hours at a time.
+[00:00:57] And it still made less than half of another game of his that had worse stats.
+[00:01:01] So what he learned was simple.
+[00:01:03] Good stats get you into the algorithm, but they don't decide how high you go.
+[00:01:07] The second trap is that you only ever see the winners.
+[00:01:10] You see Grow a Garden with over 36 billion visits.
+[00:01:14] What you don't see are the games that never made it,
+[00:01:16] because nobody shows you the graveyard.
+[00:01:18] I pulled 87 random games straight from Roblox, and
+[00:01:22] not one of them had a single visit.
+[00:01:24] Most were probably empty base plates, but that's kind of the point.
+[00:01:28] On Roblox, failing is invisible, so everyone else looks like they always win,
+[00:01:32] and you look unlucky.
+[00:01:34] Another dev made three games in one summer and spent around $300.
+[00:01:38] Only a quarter of 1% of his players came back the next day.
+[00:01:42] He said he was done making games that nobody asked for.
+[00:01:45] And that's the exact moment most people quit way too early to know anything.
+[00:01:50] Level two is about why just staying in the game changes your chances.
+[00:01:54] Here's the deal, a few tries tell you almost nothing.
+[00:01:57] Three games aren't enough to learn anything, and neither are three weeks.
+[00:02:01] A dev called Zionic spent a month making a cops and robbers game.
+[00:02:05] He ran about $300 of ads, and it got around 50 players.
+[00:02:09] When the ad stopped, it dropped to 20, then 10, and on day three, it hit zero.
+[00:02:14] But he kept updating it anyway, with a bug fix or
+[00:02:17] a new feature every single day.
+[00:02:19] After his next round of ads ended, the players didn't drop this time.
+[00:02:23] They went up a little, and the next day, they went up a little more.
+[00:02:26] It climbed past 2,000 players at once, and today, it has over 5 million visits.
+[00:02:32] Another dev watched his game flatline right after his ads ended.
+[00:02:35] Four months later, he added a one versus one sudden death round and
+[00:02:39] a leaderboard.
+[00:02:40] Without spending a single Roblox on ads, it peaked at 2,100 players.
+[00:02:45] Some games actually get stronger every time they fail, and
+[00:02:48] yours can be one of them.
+[00:02:49] Every update that flops teaches you something, but
+[00:02:52] only if you're still around to use it.
+[00:02:54] Level three is about why just doing more isn't enough.
+[00:02:58] On Roblox, a few games take almost everything.
+[00:03:01] Reports say the 10 biggest games still get about a fifth of all the time
+[00:03:05] people spend on Roblox.
+[00:03:07] So the real question isn't if your game will work.
+[00:03:10] It's how big it can get if it does work.
+[00:03:13] A dev named Alex spent a month on a fighting game called Power Arena.
+[00:03:17] It was basically a copy of a way bigger game, so
+[00:03:20] it only got around 40 players at once.
+[00:03:22] Then, he did something smart.
+[00:03:24] He kept the same powers and the same main loop, but
+[00:03:27] he rebuilt it for a totally different group of players.
+[00:03:30] He went into other games servers and looked at the players' avatars to see
+[00:03:33] who was actually playing.
+[00:03:35] The new version hit 12,000 players at once in five days.
+[00:03:39] Bruce plays it differently.
+[00:03:40] He builds each game in about a month and spends zero Roblox until it's live.
+[00:03:45] If it fails, he loses a month.
+[00:03:47] But if it works, it can make 16 million Robux.
+[00:03:50] That's a small risk with a huge upside.
+[00:03:53] Straight copies die and so do ideas nobody wants.
+[00:03:56] The games that win steal the reason people play and change everything else.
+[00:04:01] Level four is the explosion and it's about why luck looks sudden when it's
+[00:04:05] actually been building for months.
+[00:04:07] Roblox's own docs say it works in two stages.
+[00:04:10] First, pretty much anything can get you noticed, like ads, search,
+[00:04:14] friends, or a TikTok clip.
+[00:04:15] Even a few players can show Roblox that your game is worth a look.
+[00:04:19] Then comes the part almost nobody reads.
+[00:04:21] How far your game goes only depends on players who found it through recommended for
+[00:04:26] you.
+[00:04:26] Players from your ads, your friends, and your discord don't count for that.
+[00:04:30] Roblox calls this explore and expand.
+[00:04:33] It shows your game to a small group and if they stay,
+[00:04:36] it shows it to more people like them.
+[00:04:38] Everything is measured per player, so a tiny game can beat a giant one.
+[00:04:42] That's why growth doesn't go up in a straight line.
+[00:04:45] It's nothing, then nothing, and then everything at once.
+[00:04:48] Alex was sitting at 73 players.
+[00:04:50] Then his game crossed the line and he went to 1,000, then 3,000,
+[00:04:55] then 12,000 in five days.
+[00:04:57] The jump came right after a few small updates to how new players start the
+[00:05:01] game.
+[00:05:02] They weren't huge changes, but they pushed his numbers over the line and
+[00:05:05] the algorithm finally had enough of the right players to trust his game.
+[00:05:10] So here's the whole thing.
+[00:05:11] Stop treating a bad start like a final answer.
+[00:05:14] Stay in the game long enough to see patterns.
+[00:05:16] Make bets where a win can actually be big and keep improving until the right
+[00:05:21] players find you and the algorithm notices.
+[00:05:23] Bruce says there's always a little luck and Alex says there's no luck at
+[00:05:27] all.
+[00:05:28] Honestly, they're both right because luck on Roblox is a test you take again
+[00:05:32] and again.
+[00:05:33] The devs who blow up are just the ones who are still taking it when they passed.

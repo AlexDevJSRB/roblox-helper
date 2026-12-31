@@ -1,0 +1,303 @@
+[00:00:00] This is Kalle, and he just paid me
+[00:00:01] 250,000
+[00:00:03] Robux to make him a brand new game. To
+[00:00:06] get this project done on time, I have
+[00:00:08] split it into 10 smaller tasks. Every
+[00:00:11] viral game starts with its idea. Luckily
+[00:00:14] for me, Kalle already knows exactly what
+[00:00:16] he wants, and our mission is to recreate
+[00:00:19] it.
+[00:00:22] This is Clean the Supermarket, a game
+[00:00:24] that recently blew up to over 50,000
+[00:00:27] players. The gameplay loop is very
+[00:00:29] simple. You pick up the grocery items,
+[00:00:32] and you place them on the correct
+[00:00:33] shelves. But if we don't do this right,
+[00:00:36] Kalle won't pay us a dime.
+[00:00:40] Now that we have our idea, we can move
+[00:00:42] to task number two. But you will want to
+[00:00:44] stick around until the end to see if I
+[00:00:47] actually secure 250,000
+[00:00:50] Robux, or I'll walk away with absolutely
+[00:00:53] nothing.
+[00:00:55] This game consists of having two places
+[00:00:58] under the same experience. [music]
+[00:01:00] We have a lobby and we have a
+[00:01:01] supermarket. Once the player joins the
+[00:01:04] game, he can teleport to the
+[00:01:05] supermarket. I built a quick teleporter
+[00:01:08] and I dropped in some AI code, but when
+[00:01:11] I tested it, it [music] didn't work.
+[00:01:15] Then I realized you can't [music]
+[00:01:16] actually test teleporters in Roblox
+[00:01:19] Studio. So, I had to put the game
+[00:01:20] online. After few restarts,
+[00:01:24] it finally worked.
+[00:01:27] Our first successful teleporter was
+[00:01:29] alive. I was hyped, but this alone isn't
+[00:01:32] worth the 250,000
+[00:01:35] Robux, so I had to keep working. Then I
+[00:01:38] ran into my first real problem. Some
+[00:01:40] players will want to play this game
+[00:01:42] solo, while others will want to team up
+[00:01:44] with friends. To fix this, I made four
+[00:01:46] copies of our working teleporter and I
+[00:01:49] gave them some fresh colors. Then I set
+[00:01:52] the player limit for each teleporter.
+[00:01:55] Now, you can play completely alone or
+[00:01:57] with your friends. Finish off task two,
+[00:01:59] I added a countdown timer to each
+[00:02:01] teleporter along with a cool floating
+[00:02:04] text that displays above the group
+[00:02:06] leader.
+[00:02:08] With that working perfectly, it is time
+[00:02:11] for task number three.
+[00:02:13] We have working teleporters, but nowhere
+[00:02:16] to put them. So, I started building our
+[00:02:18] main lobby. Since our mission is to
+[00:02:21] recreate the viral game, I used their
+[00:02:23] layout, but added my own style to it.
+[00:02:28] [music]
+[00:02:36] [music]
+[00:02:43] [music]
+[00:02:49] [music]
+[00:02:58] [music]
+[00:03:06] >> It might not be a masterpiece because
+[00:03:08] honestly, I'm not a great builder, but I
+[00:03:10] think it looks way better than original.
+[00:03:13] Let's just hope that Kolo agrees with
+[00:03:15] me, or I can kiss that 250,000
+[00:03:18] Robux goodbye. But you know who is an
+[00:03:20] excellent builder? It's MESHIE. I found
+[00:03:23] an amazing tool that will help you save
+[00:03:24] a ton of money and time. If you need a
+[00:03:27] 3D model and you can't model like me,
+[00:03:30] all you have to do is upload an image of
+[00:03:32] your model and MESHIE will generate you
+[00:03:34] a mesh in seconds. If you need a texture
+[00:03:37] for it, no problem, just generate one.
+[00:03:40] Once you're happy with how it looks, you
+[00:03:42] can export it to Roblox or Blender as
+[00:03:44] Meshy supports a ton of different
+[00:03:46] formats. This is a sponsored video, but
+[00:03:49] Meshy has genuinely helped me a ton with
+[00:03:51] this project. So, please get Meshy now
+[00:03:54] at 50% off via the link in the
+[00:03:56] description below.
+[00:03:59] Before we actually make anything work,
+[00:04:01] we need menus and buttons. I started at
+[00:04:03] the bottom, building the buttons that
+[00:04:05] will activate our power-ups.
+[00:04:09] Next, I added a display for our
+[00:04:11] currency, two progress bars, and some
+[00:04:14] side buttons. Shop and reset are on the
+[00:04:16] left, and upgrades are on the right.
+[00:04:19] With the buttons done, it was time to
+[00:04:21] build the actual shop menus. I split the
+[00:04:23] store into two sections, one for game
+[00:04:26] passes, and one for products. Believe it
+[00:04:28] or not, picking the colors for these
+[00:04:30] buttons took the longest out of
+[00:04:32] everything. Finally, I built the
+[00:04:34] upgrades menu. I put our currency
+[00:04:36] display right on top and separated the
+[00:04:38] screen into two halves. The left side
+[00:04:41] shows all your upgrade options and the
+[00:04:43] right side gives you all the details
+[00:04:45] about the upgrade you just clicked.
+[00:04:47] Honestly, this part of the process was
+[00:04:49] super boring and I delayed doing it for
+[00:04:52] as long as possible, but seeing this
+[00:04:54] user interface completely finished gave
+[00:04:56] me a massive boost of confidence. We
+[00:04:59] might actually get that 250,000
+[00:05:02] Robux from Allan. I really hope he likes
+[00:05:04] this.
+[00:05:09] We are already at the halfway point. It
+[00:05:11] feels like just a minute ago we were
+[00:05:13] just starting out. Since then, we added
+[00:05:15] teleporters, built the lobby, and
+[00:05:17] designed all the new menus. Now, we
+[00:05:20] finally get to build the actual playable
+[00:05:22] map. I approached this map the same way
+[00:05:24] I did the lobby, but with one massive
+[00:05:27] difference. This supermarket needs a
+[00:05:29] fully functioning interior and not just
+[00:05:32] an exterior build.
+[00:05:54] Right now, we have a massive problem.
+[00:05:56] All of our work up to this point is
+[00:05:58] basically useless. Hal can't do anything
+[00:06:01] with this game because the game isn't
+[00:06:03] actually playable. It is time to start
+[00:06:06] scripting. To make the game work, I
+[00:06:08] needed 3D items for the players to pick
+[00:06:10] up. I actually found the exact same
+[00:06:13] assets that Clean the Supermarket uses,
+[00:06:16] and they were only $8.99.
+[00:06:18] Can you believe a game with 50,000
+[00:06:22] players only spent nine bucks on their
+[00:06:25] items? I bought them, named them all,
+[00:06:27] and started coding the main system.
+[00:06:29] Shortly after I had a rough prototype
+[00:06:32] working, but there was a huge bug. It
+[00:06:34] was dropping every single item into one
+[00:06:36] massive pile. So, I went back to the
+[00:06:38] code. I tweaked a few things, and now
+[00:06:40] items spawn perfectly across the entire
+[00:06:43] map, exactly like we needed them to.
+[00:06:46] Next, we needed to lock the camera into
+[00:06:48] first-person view to match the original
+[00:06:50] game, but that created a new problem.
+[00:06:52] When you are locked in first person, you
+[00:06:54] can't actually move your mouse to click
+[00:06:57] buttons. To fix this, I programmed a
+[00:06:59] custom keybind. Now, whenever a player
+[00:07:01] presses Y on their keyboard, their mouse
+[00:07:04] unlocks so they can click around. Then,
+[00:07:07] I started working on the actual pickup
+[00:07:09] system. Honestly, this was my worst
+[00:07:11] nightmare of this entire project. And
+[00:07:13] with 250,000 Robux on the line, this is
+[00:07:16] the exact moment that I almost
+[00:07:19] completely broke.
+[00:07:22] The first issue was that the game was
+[00:07:24] making players walk up and press a
+[00:07:26] button to collect items, but it was
+[00:07:28] supposed to be a simple mouse click.
+[00:07:30] After I fixed that, the items completely
+[00:07:33] refused to stack nicely in the player's
+[00:07:34] hands. I was totally lost. To take my
+[00:07:37] mind off the panic, I shift to something
+[00:07:39] easier. I made a clean pop-up display,
+[00:07:41] so now whenever player hovers over an
+[00:07:43] item, they can read all the information
+[00:07:46] about it. After catching my breath, I
+[00:07:48] tackled the shelves. Players could pick
+[00:07:50] up the items, but they had nowhere to
+[00:07:52] put them. So, I built a shelf and
+[00:07:54] programmed it. The player can only place
+[00:07:56] the correct item on the correct shelf.
+[00:07:59] Even though it was barely functioning,
+[00:08:00] we finally had our first working
+[00:08:03] prototype. I still felt so defeated, so
+[00:08:05] I decided to speed run a bunch of small
+[00:08:07] tasks just to trick my brain into
+[00:08:10] feeling productive. First, I made all
+[00:08:12] the progress bars actually work. Next, I
+[00:08:14] added a ghost preview, so you can
+[00:08:16] instantly see if an item belongs on the
+[00:08:19] shelf. Then, I dropped in a few more
+[00:08:21] shelves and assigned different items to
+[00:08:22] them to finally simulate the real
+[00:08:24] gameplay loop. And to top it off, I
+[00:08:26] built an earning system. Now, every time
+[00:08:28] you place the correct item on the right
+[00:08:30] shelf, you earn three points. With that,
+[00:08:32] the main system was completed, and we
+[00:08:35] can move to task number seven.
+[00:08:39] We need to give players something to
+[00:08:40] spend their points on. To do this, we
+[00:08:42] are adding upgrades, exactly like the
+[00:08:45] viral game. First, I assigned fresh
+[00:08:47] names and custom images to all of our
+[00:08:49] upgrades. I also noticed our menus felt
+[00:08:51] a little stiff, so I quickly threw in
+[00:08:53] some button animations and keybind
+[00:08:56] shortcuts. Then, I tackled our first
+[00:08:58] upgrade, the price scanner. When
+[00:09:00] activated, it highlights all the
+[00:09:02] matching items on the floor, so you can
+[00:09:04] collect them in bulk, saving a tons of
+[00:09:07] time. To stop players from spamming it,
+[00:09:09] I added a cool-down timer and introduced
+[00:09:11] the upgrade levels. Next up was the
+[00:09:14] stock sweep. This one is awesome. It
+[00:09:16] instantly sucks up the closest items and
+[00:09:18] completely fills up your inventory.
+[00:09:20] After that, there was the planogram,
+[00:09:22] which highlights the exact correct shelf
+[00:09:25] for whatever item you're holding. To
+[00:09:26] keep things simple, I slapped a lock
+[00:09:29] icon on any power up that player hasn't
+[00:09:31] unlocked yet. And lastly, the auto
+[00:09:33] stocker. With just one click, this
+[00:09:35] instantly teleports every item you're
+[00:09:37] holding into its correct shelf. With
+[00:09:40] that, all of our upgrades are officially
+[00:09:42] done. After struggling for so long, I
+[00:09:44] was finally happy to be in the position
+[00:09:47] we are. I finally felt like I was on the
+[00:09:50] right track to secure the 250,000
+[00:09:53] Robux from Kalle. The only reason Kalle
+[00:09:56] is paying me so much is because he wants
+[00:09:58] to make an even bigger profit. That
+[00:10:01] means it's time for monetization. I
+[00:10:03] added two game passes that expand
+[00:10:05] players' inventory, one game pass that
+[00:10:07] doubles their earning, and finally a
+[00:10:09] game pass for infinite points. [music]
+[00:10:11] We also threw in couple of quick
+[00:10:13] developer products so players can buy
+[00:10:15] points directly. Let's move to test
+[00:10:17] number nine. We finally have everything.
+[00:10:20] We have monetization, upgrades, and main
+[00:10:23] system. It is time to configure all of
+[00:10:25] our assets into the store. I seriously
+[00:10:28] doubt you guys want to sit here and
+[00:10:30] listen to me explain how I clicked on a
+[00:10:32] single item, assigned it to a shelf, and
+[00:10:34] then repeated that exact process a
+[00:10:37] thousand times. So, enjoy this speed run
+[00:10:39] while I do all the tedious work. [music]
+[00:10:52] [music]
+[00:10:58] [music]
+[00:11:03] [music]
+[00:11:11] [music]
+[00:11:19] >> College just messaged me and I am in a
+[00:11:21] big trouble. We didn't actually complete
+[00:11:24] everything in the list. Strap in because
+[00:11:27] we're about to kick this into overdrive.
+[00:11:29] First, the viral game let players reset
+[00:11:32] their active cleaning session. So, I
+[00:11:34] quickly built a pop-up menu that asked
+[00:11:36] the players to confirm if they really
+[00:11:38] want to reset their session and I made
+[00:11:40] it for. But the biggest disaster, I
+[00:11:42] completely forgot to make the ending of
+[00:11:45] the game. I added a massive text and
+[00:11:47] programmed the timer to freeze the
+[00:11:49] second the player finishes cleaning.
+[00:11:51] Once the store is 100% clean, the player
+[00:11:54] walks through the exit gate and gets
+[00:11:56] teleported back to the lobby. We finally
+[00:11:59] had an actual complete gameplay loop,
+[00:12:02] but we are still not done. I sprinted
+[00:12:05] back to the lobby and I set up three
+[00:12:06] massive leaderboards to track most wins,
+[00:12:09] total play time, and best clean up time.
+[00:12:11] Now, we are finally ready to show this
+[00:12:13] to Kolo.
+[00:12:16] I invited Kolo into the VIP server and
+[00:12:19] my heart was pounding. He ran around the
+[00:12:22] lobby, tested the teleporters, and
+[00:12:25] jumped into the cleaning session. For
+[00:12:27] what felt like an eternity, he didn't
+[00:12:30] say a single word. I honestly thought I
+[00:12:33] was about to walk away with zero Robux.
+[00:12:36] I was sweating, waiting for him to tell
+[00:12:39] me he hated the map or the UI, but then
+[00:12:42] he finally dropped a message.
+[00:12:52] No way we actually did it. Kolo
+[00:12:54] immediately transferred me 250,000
+[00:12:58] Robux to my account. All of the time we
+[00:13:00] spent working on this project was
+[00:13:02] actually worth it. I must say this
+[00:13:05] wouldn't be possible without you guys.
+[00:13:07] It's because of you guys that buy packs
+[00:13:10] from Kolo that I get to do such big
+[00:13:12] projects. So, from bottom of my heart,
+[00:13:14] thank you so much for watching and if
+[00:13:16] you like this video, subscribe.
+[00:13:18] >> I'm all on my own.
+[00:13:20] Now you want me to go.
+[00:13:23] No matter what you do.

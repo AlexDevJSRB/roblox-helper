@@ -1,0 +1,11 @@
+[00:00:00] Making a game using only your comments day 10.
+[00:00:03] Today's comment.
+[00:00:04] When someone clicks a shop button they teleport to Squid Game.
+[00:00:07] Bet you can't make it.
+[00:00:09] Well, I bet otherwise.
+[00:00:10] First, I made a shop button.
+[00:00:11] I found a Squid Game lobby in Toolbox and added it below the baseplate.
+[00:00:15] Lastly, I added two teleport parts.
+[00:00:18] To make it work I added a local script inside the shop button and pasted it in the code.
+[00:00:22] Now when you click the button you get teleported to Squid Game.
+[00:00:25] What stupid feature should I add next?

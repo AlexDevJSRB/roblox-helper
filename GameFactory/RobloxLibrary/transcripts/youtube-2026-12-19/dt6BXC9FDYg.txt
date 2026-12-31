@@ -1,0 +1,214 @@
+[00:00:00] I'm going to make a game in seven days
+[00:00:01] [music] and sell it over and over again.
+[00:00:04] My goal is to make 200,000 Robux, but
+[00:00:07] how close to that can I actually get? To
+[00:00:10] get this game done in just seven days, I
+[00:00:12] have split this project into seven
+[00:00:14] smaller tasks. Once all tasks are
+[00:00:17] completed, we can put our game up for
+[00:00:19] sale.
+[00:00:22] First, I need a game idea. One thing I
+[00:00:25] already know is that I want pets that
+[00:00:27] you can ride. A lot of popular Roblox
+[00:00:29] games already have that feature. So I
+[00:00:31] found a game called Steal a Pet and Ride
+[00:00:34] It. This is [music] perfect for us. Not
+[00:00:36] only does it have pet riding, which I
+[00:00:38] really want, but it's also inspired by
+[00:00:41] Steal an Egg, a game template I have
+[00:00:43] already made in the past. Now that we
+[00:00:45] know what we're making, it is time to
+[00:00:48] actually start making it. So I opened my
+[00:00:51] old Steal an Egg game and I deleted the
+[00:00:53] old plot because I need to build a new
+[00:00:55] one. First, I built a little path up to
+[00:00:58] the barn. Then I marked out a spot where
+[00:01:00] the actual barn will sit and I started
+[00:01:02] building it. A gray base at the bottom
+[00:01:05] with the beams and classic red walls on
+[00:01:07] the top. I added white trim between the
+[00:01:10] walls and then we started building the
+[00:01:11] roof. A slanted piece on each side
+[00:01:14] joined at the top. And on the top of the
+[00:01:17] actual roof, we added a little weather
+[00:01:19] vane.
+[00:01:22] Inside the barn, I made four animal
+[00:01:24] spots on each side. And finally, we
+[00:01:26] fenced out the front. Now the whole plot
+[00:01:29] is one big model. But when I played the
+[00:01:31] game, I didn't spawn on my plot.
+[00:01:35] That's because we don't have a spawn
+[00:01:36] point. So I added one inside our plot
+[00:01:39] model and that fixed it. But we still
+[00:01:41] have ton of problems. First of all,
+[00:01:44] there is a treadmill floating in the
+[00:01:46] air.
+[00:01:46] >> Hello there.
+[00:01:47] >> And when you pick up an egg, there is
+[00:01:49] nowhere to put it. So we need to [music]
+[00:01:51] fix all of those. For the floating
+[00:01:53] treadmill, I just need a part telling it
+[00:01:56] where to spawn. I brought those over
+[00:01:58] from my old plot and when I the game, it
+[00:02:00] was fixed. Then I deleted the old doom
+[00:02:03] scrolling system completely from the
+[00:02:05] game. Now the treadmills appear where
+[00:02:07] they should and they just make you fast
+[00:02:10] like they were supposed to do. But there
+[00:02:12] is still one massive problem. You can't
+[00:02:14] put your eggs down on your plot. So I
+[00:02:17] added a part for each slot, gave each
+[00:02:20] one its own name and grouped them all
+[00:02:22] together. Now let's see if my script
+[00:02:25] works. When I joined the game, the
+[00:02:27] animals were sitting where they should
+[00:02:29] be, but can we actually place and hatch
+[00:02:32] eggs? So I grabbed an egg, ran back to
+[00:02:35] my plot and I placed it down. After few
+[00:02:38] seconds it got hatched. I even got this
+[00:02:41] cool lion out of it. With this we
+[00:02:44] completed our second task, which is one
+[00:02:47] step closer to 200,000 Robux. So let's
+[00:02:50] keep working. First we got this cool pet
+[00:02:53] riding animation made and we uploaded it
+[00:02:56] to Roblox. Now to make this work, the
+[00:02:59] [music] idea is very simple. We just
+[00:03:01] stick the player on top of every animal
+[00:03:04] model. So let's see if that idea will
+[00:03:06] work and it does. This was actually
+[00:03:09] ridiculously easy to set up, but if you
+[00:03:12] look closer, we have a problem. The
+[00:03:15] character doesn't sit nicely on the
+[00:03:17] animal. To fix this, I added a little
+[00:03:20] attachment inside every animal which
+[00:03:23] acts like a marker to see how high you
+[00:03:25] sit. [music] But this was extremely
+[00:03:27] annoying to do by hand. Every time I
+[00:03:29] change the position, I had to play the
+[00:03:31] game, check the result, [music] fix it
+[00:03:34] if it's broken and play the game again.
+[00:03:36] So I made myself a little plugin to help
+[00:03:39] me. It shows me live where the character
+[00:03:41] will sit right inside the workspace. Now
+[00:03:44] I just need to fix the sitting position
+[00:03:47] 60 times. So enjoy this little time
+[00:03:49] lapse.
+[00:03:50] >> I saw your face
+[00:03:52] in a big crowd
+[00:03:54] and now it's all [music]
+[00:03:56] I think about.
+[00:03:58] I've had some leads but nothing found.
+[00:04:01] [music]
+[00:04:02] A puzzle [singing] I
+[00:04:04] can't figure out.
+[00:04:06] [music]
+[00:04:13] [music]
+[00:04:16] >> Now look how good this is. No matter how
+[00:04:18] big the animal [music] is, the player
+[00:04:20] always sits perfectly on it. With that,
+[00:04:23] our third task is completed and we're
+[00:04:25] almost halfway [music] to putting this
+[00:04:27] game up for sale. Since I'm going to be
+[00:04:30] selling this game through our workshop,
+[00:04:32] the shop my brother and I run, I decided
+[00:04:34] to abuse my power a little bit. We have
+[00:04:37] these amazing treadmill models in our
+[00:04:39] shop, so I decided to delete our old
+[00:04:42] outdated ones and set up these new ones.
+[00:04:45] To set it up, I just need to align it to
+[00:04:47] this part 14 times. It is pretty boring,
+[00:04:50] but it was definitely [music] worth the
+[00:04:52] upgrade. I mean, just look how good
+[00:04:54] these treadmills look now. Next, I added
+[00:04:57] a cash collection button, just like the
+[00:04:59] original game.
+[00:05:06] Now the player has to touch the button
+[00:05:08] to collect the money your animals
+[00:05:09] [music] generate, or you can just buy
+[00:05:11] this game pass for Robux and it will
+[00:05:13] collect it automatically for you. I have
+[00:05:16] to say, this project is starting to look
+[00:05:18] insanely cool. I can't wait to see how
+[00:05:20] many copies we sell, but we still have
+[00:05:22] four tasks left to do, so let's get to
+[00:05:25] it. First, I need to redo our UI
+[00:05:27] buttons. Instead of two big UI buttons,
+[00:05:30] we now have [music] four smaller ones,
+[00:05:32] but they have a lot nicer vector icons.
+[00:05:35] This gives us space for more features.
+[00:05:38] Now we can finally make [music] the
+[00:05:39] rebirth menu. I chose the color pink as
+[00:05:42] the main color for the rebirths. At the
+[00:05:44] bottom [music] of the frame, I added two
+[00:05:46] buttons, one to rebirth with Robux and
+[00:05:48] one to rebirth with cash. Then a
+[00:05:50] progress bar that shows you how much
+[00:05:52] more cash you need to rebirth. [music]
+[00:05:53] We added a warning label so players know
+[00:05:56] what they will lose. And of course, we
+[00:05:58] added before and after boxes so you can
+[00:06:01] see exactly how your stats change. After
+[00:06:03] a long time of polishing, I joined the
+[00:06:06] game and when I clicked the rebirth
+[00:06:08] button, it actually worked. While
+[00:06:10] testing, I even hatched this huge
+[00:06:13] dinosaur, which I absolutely love. With
+[00:06:16] the rebirthing done, we completed our
+[00:06:18] fourth task. We are getting really close
+[00:06:20] to putting this game up for sale now,
+[00:06:22] but we still need to finish it up. We
+[00:06:24] want this game to be the best value for
+[00:06:27] [music] the money as possible. So let's
+[00:06:29] add one more feature, daily rewards.
+[00:06:31] They're pretty easy to make and they're
+[00:06:33] super useful. I started building the
+[00:06:36] menu [music] and once I had the layout
+[00:06:38] figured out, I made sure that every
+[00:06:40] reward has a day, a picture of the
+[00:06:43] reward, and a claim button. Now when you
+[00:06:45] join the game, you can either claim your
+[00:06:47] reward or you will see a timer for when
+[00:06:50] the next [music] reward is ready. The
+[00:06:51] game is looking insanely nice. Honestly,
+[00:06:54] I think we should be charging way more
+[00:06:56] for this. One copy of this game will
+[00:06:58] cost only $80, which is about 24,000
+[00:07:02] Robux. If that isn't good value for the
+[00:07:05] money, then I don't know what is. With
+[00:07:07] daily rewards completed, we have
+[00:07:09] completed our fifth task. And if I want
+[00:07:12] to make 200,000 Robux from this game, we
+[00:07:16] need to sell nine copies. I wonder if we
+[00:07:18] can do that. Our last task is to build
+[00:07:22] the map, but the map was actually
+[00:07:24] decorated by my brother, Kaleb. So I can
+[00:07:27] just show you the end result. And man,
+[00:07:29] does this look good. And not only do you
+[00:07:32] get the full game for 24,000 Robux, but
+[00:07:35] you also get some of the highest quality
+[00:07:38] assets from our workshop.
+[00:07:40] Honestly, I'm stressing. I know how good
+[00:07:43] this product is and I just hope people
+[00:07:46] actually want it. So the next day, my
+[00:07:48] brother made a promotional video. We
+[00:07:51] updated the website and we posted it
+[00:07:53] online and nothing happened. Usually a
+[00:07:57] ton of people jump on our stuff right
+[00:07:59] away, but this time
+[00:08:01] nothing. Then after five minutes, we got
+[00:08:05] our first sale and it didn' stop there.
+[00:08:08] A few minutes later we got another one.
+[00:08:11] But honestly, this still felt
+[00:08:14] disappointing. I felt defeated. I just
+[00:08:17] had to get some sleep. So I went to bed.
+[00:08:22] But when I woke up, we sold another nine
+[00:08:27] copies overnight. That is 11 copies in
+[00:08:31] total. We made 264,000 Robux or about
+[00:08:36] $880. Not only did we reach our goal,
+[00:08:41] but we surpassed it by a mile. And these
+[00:08:44] sales are going to keep stacking. Seven
+[00:08:47] days ago, this was just an idea. And
+[00:08:49] today, 11 people are making a game from
+[00:08:53] it. And that's good enough for me. Thank
+[00:08:55] you guys so much for watching, and I'll
+[00:08:56] see you guys in my next video.

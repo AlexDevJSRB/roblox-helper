@@ -1,0 +1,295 @@
+[00:00:00] The games you love keep getting copied
+[00:00:02] and everyone says the copies are making
+[00:00:03] money. Right now, there are 95 Roblox
+[00:00:06] games copying just one game. Same name,
+[00:00:08] same egg, same literally everything. And
+[00:00:10] honestly, it is way more common than you
+[00:00:13] think. Now, I'm a market analyst and my
+[00:00:14] whole job is tracking where the money
+[00:00:16] goes on Roblox, every single game, every
+[00:00:18] single day. So I needed to find out
+[00:00:20] personally how much are these copies
+[00:00:22] actually making because everyone in my
+[00:00:24] comments keeps asking, do the copies
+[00:00:26] actually make money or is it all slop
+[00:00:28] that dies in like two seconds? So I
+[00:00:31] investigated. I pulled the numbers on
+[00:00:33] the biggest game on Roblox right now,
+[00:00:35] every single copy of it and the games
+[00:00:37] where the copies actually won. And I'm
+[00:00:38] not guessing at all. Every number in
+[00:00:40] this video comes from a live player
+[00:00:42] count my tracker pulls every few hours
+[00:00:45] and public reports from devs and news
+[00:00:47] sites. And what I found completely
+[00:00:48] changed how I think about making a
+[00:00:50] Roblox game. So let's start with the OG
+[00:00:53] Steal an Egg. Everybody knows this game.
+[00:00:55] So my tracker picked it up when the game
+[00:00:57] first dropped and since then it has
+[00:00:59] pretty much never left the top of
+[00:01:01] Roblox. You steal eggs from other
+[00:01:02] people's bases, hatch them into pets and
+[00:01:04] then build up your money and that's it,
+[00:01:06] super simple. As I'm recording this
+[00:01:08] video, however, it has over 700,000
+[00:01:11] people playing it at the same time and
+[00:01:14] on Saturdays it gets even razier. My
+[00:01:16] tracker shows it jumping to around 6
+[00:01:18] million. So how much does a game like
+[00:01:19] this actually make? I typed it into the
+[00:01:21] earnings lookup on my site and it
+[00:01:23] estimates about almost $2 million a
+[00:01:25] month and that is an insane amount of
+[00:01:27] money for a game about eggs. And here is
+[00:01:29] where it gets weird because I searched
+[00:01:31] my data for every game with steal and
+[00:01:33] egg in the name and I found 95 of them.
+[00:01:36] Steal a Country Egg, Steal a Sanrio Egg,
+[00:01:38] I think that's how you say it, Melt and
+[00:01:40] Steal an Egg, Steal K-Pop Egg, Steal an
+[00:01:42] EXE Egg. Somebody even made Steal and
+[00:01:44] Fish an Egg. Some of them didn't even
+[00:01:45] change the name. They just added a word
+[00:01:47] in front and called it a brand new game
+[00:01:48] which like what even is that? So you
+[00:01:50] think with 95 copies out there they'd be
+[00:01:52] absolutely destroying the original, but
+[00:01:54] they're not. All 95 copies added
+[00:01:55] together have about 60,000 players. The
+[00:01:58] original alone has over 700,000. So the
+[00:02:00] OG is keeping about 92% of everyone
+[00:02:04] playing this kind of game. And more than
+[00:02:05] half of the copies, 51 of them, have
+[00:02:07] under 100 players. 25 of them have under
+[00:02:10] 10 10 players, bro. That's not even a
+[00:02:12] game. That's just like a little lobby.
+[00:02:13] And then these people who made these
+[00:02:15] games probably made it in a weekend
+[00:02:17] thinking that they're going to bump onto
+[00:02:18] the front page just like stealing an
+[00:02:20] egg, which obviously it didn't. And
+[00:02:22] that's exactly why I built this. There
+[00:02:23] are tools that show what one game makes.
+[00:02:25] Roblox shows who's making money off of
+[00:02:27] it, the original, every copy, and what
+[00:02:29] each one pulls in. Type your game and
+[00:02:31] see. It's completely free. Check it out
+[00:02:32] down below in the description. So for
+[00:02:34] most copies, the answer is pretty clear.
+[00:02:36] They make basically nothing. And
+[00:02:38] remember, those are the top five. The
+[00:02:40] other 90 copies are fighting for
+[00:02:42] whatever's left, whatever the scraps
+[00:02:43] are. Some copies will make nothing, some
+[00:02:45] make a lot. So let's look at the best
+[00:02:47] ones. So Break and Steal an Egg. It's
+[00:02:48] the same idea, but in this game you
+[00:02:50] break stuff to get to the eggs. And this
+[00:02:53] is like every small devs like wet dream
+[00:02:56] when it comes to copying a game. They
+[00:02:57] took a game that was already blowing up,
+[00:02:59] added one twist, and rode the wave. And
+[00:03:01] when my tracker first saw this game, it
+[00:03:02] had about 14,000 players. 2 weeks later,
+[00:03:05] it had about 135,000.
+[00:03:08] And on its best days, it had almost
+[00:03:10] 400,000 people. So you would assume that
+[00:03:12] the copy won, correct? Wrong. Today it
+[00:03:15] has about 22,000 players, which is down
+[00:03:17] around 84% from mid October. And that's
+[00:03:21] not one bad day. It actually went down
+[00:03:23] on almost every day of the week. That
+[00:03:25] wave is leaving and it still makes about
+[00:03:27] $43,000 a month, which is insane money,
+[00:03:30] but it's dropping almost every single
+[00:03:31] day while the original game is still
+[00:03:33] sitting at 700,000 players. So the copy
+[00:03:35] didn't steal the players from the OG
+[00:03:37] game. It just borrowed it for a few
+[00:03:38] weeks and then it went back home. Y'all
+[00:03:40] goodbye. And that's the thing about
+[00:03:41] riding a wave. You don't control it. The
+[00:03:43] moment that people get bored of your
+[00:03:44] little twists, they go back to the
+[00:03:45] original and play something completely
+[00:03:47] different. But this was a copy of a
+[00:03:49] Roblox game. When I looked at copies of
+[00:03:51] games from outside Roblox, it got a lot
+[00:03:53] worse. And then I found small devs who
+[00:03:55] got copied before their game was even
+[00:03:57] out and their stories are even scarier.
+[00:03:59] Mecha Chameleon, it's a hide and seek
+[00:04:01] game on Steam when you blend into the
+[00:04:02] room and it blew up a little while ago,
+[00:04:04] and I'm not going to lie, I had fun
+[00:04:05] playing it. A lot of my, me and my
+[00:04:06] friends played it a bunch. And then all
+[00:04:08] of a sudden, tons of copies showed up on
+[00:04:10] Roblox. In about three weeks, the Roblox
+[00:04:12] copies had more players than the OG
+[00:04:14] Steam game. And the reason why is
+[00:04:15] because the original costs money and it
+[00:04:18] lives on Steam, but the copies are free
+[00:04:20] on an app with millions of kids that are
+[00:04:22] being that are like playing the game
+[00:04:24] every single day. And the thing about
+[00:04:25] those players is that they don't care
+[00:04:26] who made it first. They care that it's
+[00:04:28] free and what's already in front of them
+[00:04:30] and what's being put onto the front
+[00:04:31] page. And the same thing happened to
+[00:04:32] Peak, which is a climbing game on Steam.
+[00:04:34] A Roblox copy called Cliff showed up and
+[00:04:36] it added loot cases that the original
+[00:04:38] game never had. And the devs behind
+[00:04:40] Peak, Agro Crab, were so mad they
+[00:04:42] posted, we would rather you pirate our
+[00:04:44] game, play this microtransaction riddled
+[00:04:46] Roblox slop rip-off. Oh my god, that
+[00:04:48] sound like a slur. And that's the
+[00:04:50] original developer of Peak telling
+[00:04:52] people to go pirate their own game.
+[00:04:54] They'd rather have $0
+[00:04:56] and have people play your game than
+[00:04:57] people go off and play the knockoff
+[00:04:59] cheap Roblox copy. That's how bad it
+[00:05:01] got. And then Cliff, the Roblox game,
+[00:05:03] shut down about six weeks later, but it
+[00:05:05] wasn't because of Roblox. The copy's own
+[00:05:07] dev pulled it after people got mad. They
+[00:05:09] listened to the like feedback. And then
+[00:05:12] there was another other copies out there
+[00:05:13] that just kept going. So here is the
+[00:05:15] pattern so far. If the OG is on Roblox
+[00:05:18] and keeps updating, then the copies
+[00:05:19] mostly die. And if the OG lives
+[00:05:21] somewhere else, the copies can win. And
+[00:05:23] it doesn't stop at one copy. Librarian,
+[00:05:25] which is a Steam game about fixing a
+[00:05:27] magic library, sold a million copies. A
+[00:05:30] Roblox version called Clean the Library
+[00:05:31] took off, too. And that dev who made the
+[00:05:33] game said that they were inspired by
+[00:05:35] Librarian, but then there were copies of
+[00:05:37] the copy. Clean the Supermarket, Clean
+[00:05:39] the Toy Store, Clean the Museum, Clean
+[00:05:41] the Bakery. It was just copies of copies
+[00:05:43] everywhere, and people were just trying
+[00:05:44] to catch the same wave. And here's the
+[00:05:47] part that actually scares me because a
+[00:05:49] small dev posted a tease for a game
+[00:05:51] about finding a needle in a haystack.
+[00:05:54] The game wasn't even out yet, and
+[00:05:55] another dev counted within 48 hours
+[00:05:58] there have been 14 copies made on
+[00:06:00] Roblox. So think about it. The copies
+[00:06:02] came out before the original. Imagine
+[00:06:04] working on a game for months, creating
+[00:06:06] the idea, coding it, everything with
+[00:06:08] Claude, and then finally releasing it,
+[00:06:10] and then people think that you are the
+[00:06:12] copy. And if you're making a game right
+[00:06:13] now, this is the part that should worry
+[00:06:15] you because the faster your game grows,
+[00:06:16] the faster it gets copied. And it
+[00:06:18] doesn't get better because on the Roblox
+[00:06:20] Dev Forum, a dev with an original Murder
+[00:06:22] Mystery game said Roblox cut their
+[00:06:24] exposure for being too similar to other
+[00:06:26] games because the genre was so full of
+[00:06:28] Murder Mystery 2 copies that the real
+[00:06:30] original got treated like one of them.
+[00:06:32] Another dev found hundreds of games
+[00:06:34] using his title, description, icon,
+[00:06:36] thumbnails, and he thinks that those
+[00:06:38] copies are pushing his own game down in
+[00:06:41] search. He did everything right. He
+[00:06:42] coded the game, made the idea, and he's
+[00:06:44] the one getting cooked. And these aren't
+[00:06:46] big studios. They are people like you
+[00:06:48] making one game, getting buried by
+[00:06:50] people who just press copy. And the
+[00:06:52] worst part is that most of them will
+[00:06:54] never know how much the copies made off
+[00:06:56] of their idea. And I'll tell now no one
+[00:06:58] could even look it up. So why does this
+[00:06:59] keep happening? From everything I looked
+[00:07:01] at, it pretty much comes down to three
+[00:07:03] things. So one, it's easy. Roblox's
+[00:07:05] tools and our AI like Claude or Roblox
+[00:07:08] Assistant make it super fast to rebuild
+[00:07:10] a game you saw blowing up literally
+[00:07:12] yesterday. And two, the search rewards
+[00:07:14] it. When a copy uses the same name and
+[00:07:16] description as the original, it shows up
+[00:07:18] right next to the original so it can get
+[00:07:19] some players. And the third part is the
+[00:07:21] money. Even a tiny game that was a hit
+[00:07:24] can become a crazy paycheck for everyone
+[00:07:26] and be life-changing money. The best
+[00:07:28] eight copies still making $40,000 a
+[00:07:30] month. Like isn't that crazy? So what
+[00:07:32] does Roblox actually do about it? You
+[00:07:34] can file a copyright complaint and
+[00:07:36] there's a tool called Rights Manager.
+[00:07:37] But apparently the copies use that
+[00:07:40] feature against the originals to get
+[00:07:41] them down. And then here's the twist
+[00:07:43] that no one talks about. Steal a Brain
+[00:07:45] Rot, one of the biggest games on Roblox
+[00:07:47] that has ever existed, came from an
+[00:07:49] older game called Steal a Character. The
+[00:07:51] developer said he bought the rights to
+[00:07:52] that game and made it better. And now
+[00:07:54] the Brain Rot dev is suing a Fortnite
+[00:07:56] creator for copying his game. So on
+[00:07:58] Roblox, the line between OG and copy is
+[00:08:01] not as clear as people think and
+[00:08:02] everyone's building on something. So
+[00:08:04] after all this, what actually protects
+[00:08:06] an original game? From the data, it
+[00:08:07] comes down to three things. So one, you
+[00:08:10] have to be first and be the biggest. The
+[00:08:11] OG, you get the name, you get the
+[00:08:13] search, and you get the habit and the
+[00:08:14] addiction of people enjoying your game.
+[00:08:16] That's why so many people still play
+[00:08:18] Steal an Egg even though those copies
+[00:08:20] come and go just as fast, if not faster
+[00:08:22] than the speed of light. The second
+[00:08:23] thing is keep updating. Steal an Egg is
+[00:08:25] always updating, always having events,
+[00:08:27] and it's pushed to millions and millions
+[00:08:29] of players and people feel like this
+[00:08:30] game is cared for, has tons of new
+[00:08:32] content, and is worth coming back to. A
+[00:08:34] lot of people just release their games
+[00:08:36] and never update it. And three, be where
+[00:08:38] the players already are. Mecca Chameleon
+[00:08:40] and Peak lost players to Roblox copies
+[00:08:42] because their games weren't on Roblox.
+[00:08:43] If their games were on Roblox, that
+[00:08:45] probably would have gave them a lot more
+[00:08:47] players or they could have made two
+[00:08:48] versions at once. So if you're the one
+[00:08:50] making a game right now, don't make copy
+[00:08:52] number 110. The copies of Steal an Egg
+[00:08:55] are making almost nothing, okay? You
+[00:08:56] have to be early. That's where all the
+[00:08:58] money is at. And so the real move here
+[00:09:00] is to find the game that's about to blow
+[00:09:02] up before 95 other people copy it. And
+[00:09:04] that's the whole reason why I track this
+[00:09:05] stuff. Not to tell you that a certain
+[00:09:07] game blew up last month, but what's
+[00:09:09] about to blow up. So if you guys want to
+[00:09:10] see what's about to blow up, check out
+[00:09:12] Roblox and tell me in the comments, have
+[00:09:13] you ever had your game copied or have
+[00:09:15] you ever copied a game? Don't be
+[00:09:16] ashamed. Everyone does it. Everyone
+[00:09:18] copies from each other. That's how the
+[00:09:19] internet works and it's okay. So if you
+[00:09:21] guys enjoyed this video, let me know.
+[00:09:22] Peace.

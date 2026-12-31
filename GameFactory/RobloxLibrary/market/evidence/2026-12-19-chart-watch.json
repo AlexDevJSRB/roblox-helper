@@ -1,0 +1,475 @@
+{
+  "timestamp": "2026-12-19T08:44:44+00:00",
+  "selection": [],
+  "games": {
+    "10781957975": {
+      "meta": {
+        "id": 10781957975,
+        "rootPlaceId": 132831063119847,
+        "name": "Be a teacher!",
+        "description": "🍎 Run your own classroom and work your way up to Principal! 🏫\n\n📋 Call the register and mark who's in\n✏️ Teach lessons and pick the right hands-up answers\n📝 Hand out tests, catch cheaters and set homework\n💯 Mark papers at the end of the day and get paid\n🏃 Stop students sneaking out of detention!\n🔔 Lead your class outside when the fire alarm goes off\n\n⭐ RANK UP TO UNLOCK MORE\n🪑 Teacher: make a seating plan and shout students back to their seats\n💼 Head of Department: your own office, covers and parent meetings\n📻 Vice Principal & Principal: run the whole school with radio calls, gate duty and assemblies\n\n🛍️ Spend your pay in the Staff Shop on outfits, posters, plants, an axolotl tank and more!\n\nEvery player gets their own class, so nobody gets in your way. 👩‍🏫👨‍🏫\n\n👍 Like and ⭐ favourite for updates!",
+        "sourceName": null,
+        "sourceDescription": null,
+        "creator": {
+          "id": 32969456,
+          "name": "Vast Studios!",
+          "type": "Group",
+          "isRNVAccount": false,
+          "hasVerifiedBadge": false
+        },
+        "price": null,
+        "allowedGearGenres": [
+          "All"
+        ],
+        "allowedGearCategories": [],
+        "isGenreEnforced": false,
+        "copyingAllowed": false,
+        "playing": 49334,
+        "visits": 9581176,
+        "maxPlayers": 3,
+        "created": "2026-12-06T21:57:03.833Z",
+        "updated": "2026-12-18T22:03:19.216Z",
+        "studioAccessToApisAllowed": false,
+        "createVipServersAllowed": false,
+        "universeAvatarType": "MorphToR15",
+        "genre": "All",
+        "genre_l1": "Simulation",
+        "genre_l2": "Incremental Simulator",
+        "untranslated_genre_l1": "simulation",
+        "isAllGenre": true,
+        "isFavoritedByUser": false,
+        "favoritedCount": 28472,
+        "canonicalUrlPath": "/games/132831063119847/Be-a-teacher",
+        "isContentRestricted": false,
+        "isOfficiallyLicensed": false,
+        "isCommunityLicensed": false
+      },
+      "votes": {
+        "id": 10781957975,
+        "upVotes": 4014,
+        "downVotes": 657
+      },
+      "history_retrieval": {
+        "at": "2026-12-19T08:44:46+00:00",
+        "error": null
+      }
+    },
+    "10781159079": {
+      "meta": {
+        "id": 10781159079,
+        "rootPlaceId": 100439867534934,
+        "name": "Siren Head: INVASION",
+        "description": "SIREN HEAD\n\nThree nights ago, something fell from the sky over the hills outside Ashford County.\n\nIt is taller than the buildings, it imitates what it hears, and it is listening for you. Survival depends on staying out of its sight.\n\nChoose your role:\n\nSurvivor: No weapons. Hide and move carefully.\n\nMilitary: Rifles, armoured vehicles and air support. Kill it.\n\nSiren Head: Take control of the thing everyone is running from.\n\nFeatures:\nEarn weapons from supply crates\nDeploy in the Humvee, JLTV, Hawkei and Terradyne Gurkha\nAdvance through ranks in every class\nIncreased XP during the night\nTrigger tornadoes, missile strikes and earthquakes\nDaily rewards and missions\nDeploy alongside your squad\n\nThis game is inspired by Siren Head, a monster created by Trevor Henderson.",
+        "sourceName": null,
+        "sourceDescription": null,
+        "creator": {
+          "id": 126535656,
+          "name": "Dark x Clofe",
+          "type": "Group",
+          "isRNVAccount": false,
+          "hasVerifiedBadge": false
+        },
+        "price": null,
+        "allowedGearGenres": [
+          "All"
+        ],
+        "allowedGearCategories": [],
+        "isGenreEnforced": false,
+        "copyingAllowed": false,
+        "playing": 44633,
+        "visits": 6395806,
+        "maxPlayers": 80,
+        "created": "2026-12-04T21:02:06.462Z",
+        "updated": "2026-12-19T08:33:13.299Z",
+        "studioAccessToApisAllowed": false,
+        "createVipServersAllowed": false,
+        "universeAvatarType": "MorphToR15",
+        "genre": "All",
+        "genre_l1": "Action",
+        "genre_l2": "Open World Action",
+        "untranslated_genre_l1": "action",
+        "isAllGenre": true,
+        "isFavoritedByUser": false,
+        "favoritedCount": 400067,
+        "canonicalUrlPath": "/games/100439867534934/Siren-Head-INVASION",
+        "isContentRestricted": false,
+        "isOfficiallyLicensed": false,
+        "isCommunityLicensed": false
+      },
+      "votes": {
+        "id": 10781159079,
+        "upVotes": 4681,
+        "downVotes": 907
+      },
+      "history_retrieval": {
+        "at": "2026-12-19T08:44:48+00:00",
+        "error": null
+      }
+    },
+    "10780237328": {
+      "meta": {
+        "id": 10780237328,
+        "rootPlaceId": 97517793711454,
+        "name": "[RELEASE] Reverse Tower Defense",
+        "description": "You've defended the base a thousand times. Now it's your turn to destroy it.\n\nIn Reverse TD, the towers are the enemy. Build your squad, send your units down the path and take down the Main Base before your energy runs out.\n\n⚔️ Collect and upgrade lots of unique units\n🗺️ Conquer maps with rising difficulty\n🌳 Unlock powerful upgrades in the Skill Tree\n🏆 Earn titles and climb the leaderboards\n🤝 Team up with friends and invade together\n🔍 Discover secrets hidden around the lobby\n\n💰 Join the ・Void Squad・ group for +20% Gold from completion rewards!\n\nThe towers have had it easy for too long. 💀",
+        "sourceName": null,
+        "sourceDescription": null,
+        "creator": {
+          "id": 14061029,
+          "name": "・Void Squad・",
+          "type": "Group",
+          "isRNVAccount": false,
+          "hasVerifiedBadge": false
+        },
+        "price": null,
+        "allowedGearGenres": [
+          "All"
+        ],
+        "allowedGearCategories": [],
+        "isGenreEnforced": false,
+        "copyingAllowed": false,
+        "playing": 31624,
+        "visits": 9658901,
+        "maxPlayers": 30,
+        "created": "2026-12-01T17:50:04.892Z",
+        "updated": "2026-12-19T06:26:17.954Z",
+        "studioAccessToApisAllowed": false,
+        "createVipServersAllowed": false,
+        "universeAvatarType": "MorphToR15",
+        "genre": "All",
+        "genre_l1": "Strategy",
+        "genre_l2": "",
+        "untranslated_genre_l1": "strategy",
+        "isAllGenre": true,
+        "isFavoritedByUser": false,
+        "favoritedCount": 33232,
+        "canonicalUrlPath": "/games/97517793711454/Reverse-Tower-Defense",
+        "isContentRestricted": false,
+        "isOfficiallyLicensed": false,
+        "isCommunityLicensed": false
+      },
+      "votes": {
+        "id": 10780237328,
+        "upVotes": 11081,
+        "downVotes": 1036
+      },
+      "history_retrieval": {
+        "at": "2026-12-19T08:44:50+00:00",
+        "error": null
+      }
+    },
+    "10778675848": {
+      "meta": {
+        "id": 10778675848,
+        "rootPlaceId": 135410206508285,
+        "name": "🚂 The Last Train [Anomaly]",
+        "description": "🚫 DO NOT stop the train!\n\n🚂 Build and upgrade your train with friends through the Wild West.\n👀 Check tickets, spot strange passengers, and decide who stays aboard.\n🔥 Keep the furnace burning and fight off the creatures hunting you.\n🌅 Can your crew make it to the last station?",
+        "sourceName": null,
+        "sourceDescription": null,
+        "creator": {
+          "id": 252627266,
+          "name": "TRAINWRECK COWBOYS",
+          "type": "Group",
+          "isRNVAccount": false,
+          "hasVerifiedBadge": false
+        },
+        "price": null,
+        "allowedGearGenres": [
+          "All"
+        ],
+        "allowedGearCategories": [],
+        "isGenreEnforced": false,
+        "copyingAllowed": false,
+        "playing": 27555,
+        "visits": 4144292,
+        "maxPlayers": 16,
+        "created": "2026-11-23T15:01:53.213Z",
+        "updated": "2026-12-19T08:00:44.804Z",
+        "studioAccessToApisAllowed": false,
+        "createVipServersAllowed": false,
+        "universeAvatarType": "MorphToR15",
+        "genre": "All",
+        "genre_l1": "Survival",
+        "genre_l2": "",
+        "untranslated_genre_l1": "survival",
+        "isAllGenre": true,
+        "isFavoritedByUser": false,
+        "favoritedCount": 96729,
+        "canonicalUrlPath": "/games/135410206508285/The-Last-Train",
+        "isContentRestricted": false,
+        "isOfficiallyLicensed": false,
+        "isCommunityLicensed": false
+      },
+      "votes": {
+        "id": 10778675848,
+        "upVotes": 849,
+        "downVotes": 303
+      },
+      "history_retrieval": {
+        "at": "2026-12-19T08:44:51+00:00",
+        "error": null
+      }
+    },
+    "10780320827": {
+      "meta": {
+        "id": 10780320827,
+        "rootPlaceId": 92528719214375,
+        "name": "[MULTIPLAYER] Ragdoll Prison",
+        "description": "Ragdoll Prison is a single-player, physics-driven prison sandbox. Every punch lands on a wobbly ragdoll that reacts to where it was hit: inmates stagger, see stars, nurse a sore arm and hobble off to the infirmary.\n\nLive the daily routine on Irongate Island: roll call, meals, yard time, work shifts and lights-out. Make friends, hold grudges, join a gang and trade at the commissary. Step out of line and the guards come for you. The alarm rises, solitary waits, and the judge can add days to your sentence.\n\nServe your time... or find a way over the wall.\n\n- Ragdoll brawls with knockouts, bruises and slings\n- Inmates and guards who remember what you did\n- Court, solitary, riots and escape routes\n- Cartoon purple blood (adjustable or off in Settings)\n- PC and mobile controls",
+        "sourceName": null,
+        "sourceDescription": null,
+        "creator": {
+          "id": 502476408,
+          "name": "Ragdoll Prison Game",
+          "type": "Group",
+          "isRNVAccount": false,
+          "hasVerifiedBadge": false
+        },
+        "price": null,
+        "allowedGearGenres": [
+          "All"
+        ],
+        "allowedGearCategories": [],
+        "isGenreEnforced": false,
+        "copyingAllowed": false,
+        "playing": 29380,
+        "visits": 13710753,
+        "maxPlayers": 1,
+        "created": "2026-12-02T00:26:05.406Z",
+        "updated": "2026-12-19T04:36:49.6Z",
+        "studioAccessToApisAllowed": false,
+        "createVipServersAllowed": false,
+        "universeAvatarType": "MorphToR15",
+        "genre": "All",
+        "genre_l1": "Simulation",
+        "genre_l2": "Physics Sim",
+        "untranslated_genre_l1": "simulation",
+        "isAllGenre": true,
+        "isFavoritedByUser": false,
+        "favoritedCount": 49317,
+        "canonicalUrlPath": "/games/92528719214375/Ragdoll-Prison",
+        "isContentRestricted": false,
+        "isOfficiallyLicensed": false,
+        "isCommunityLicensed": false
+      },
+      "votes": {
+        "id": 10780320827,
+        "upVotes": 11438,
+        "downVotes": 7613
+      },
+      "history_retrieval": {
+        "at": "2026-12-19T08:44:53+00:00",
+        "error": null
+      }
+    },
+    "10774761250": {
+      "meta": {
+        "id": 10774761250,
+        "rootPlaceId": 115015965869678,
+        "name": "911 operator simulator",
+        "description": "911 operator allow you to become a operator of emergency response\nAnswer calls, send police, firefighters, ambulance, wherever needed\nManage your units and your budget\n\nMost of voices are AI\nWe are hiring voice actors to replace some AI calls by real ones, join the community server",
+        "sourceName": null,
+        "sourceDescription": null,
+        "creator": {
+          "id": 209948163,
+          "name": "CineStars",
+          "type": "Group",
+          "isRNVAccount": false,
+          "hasVerifiedBadge": true
+        },
+        "price": null,
+        "allowedGearGenres": [
+          "All"
+        ],
+        "allowedGearCategories": [],
+        "isGenreEnforced": false,
+        "copyingAllowed": false,
+        "playing": 18358,
+        "visits": 6854547,
+        "maxPlayers": 6,
+        "created": "2026-11-05T05:11:21.415Z",
+        "updated": "2026-12-19T03:01:04.373Z",
+        "studioAccessToApisAllowed": false,
+        "createVipServersAllowed": false,
+        "universeAvatarType": "MorphToR15",
+        "genre": "All",
+        "genre_l1": "Simulation",
+        "genre_l2": "",
+        "untranslated_genre_l1": "simulation",
+        "isAllGenre": true,
+        "isFavoritedByUser": false,
+        "favoritedCount": 66103,
+        "canonicalUrlPath": "/games/115015965869678/911-operator-simulator",
+        "isContentRestricted": false,
+        "isOfficiallyLicensed": false,
+        "isCommunityLicensed": false
+      },
+      "votes": {
+        "id": 10774761250,
+        "upVotes": 19482,
+        "downVotes": 1349
+      },
+      "history_retrieval": {
+        "at": "2026-12-19T08:44:55+00:00",
+        "error": null
+      }
+    },
+    "10779094138": {
+      "meta": {
+        "id": 10779094138,
+        "rootPlaceId": 124397259633893,
+        "name": "[VEHICLES] Ragdoll Restaurant",
+        "description": "🚗 VEHICLES UPDATE! Cars, trucks, scooters, a motorcycle, a tank and a plane! Use code VEHICLES for a reward\n\nCause chaos in a fast-food restaurant with realistic ragdoll physics! 🍔💥\n\n🚗 VEHICLES: drive cars, trucks, scooters, bikes and a motorcycle. Pop wheelies, fly a plane or roll out in a tank. Fill up at the gas station!\n👥 MULTIPLAYER: up to 12 players. Punch, kick and launch your friends (knockback only).\n🧍 RAGDOLLS: Zombie customers stagger, slip on spills, tumble over tables and get back up to fight you.\n✋ GRAB ANYTHING: drag ragdolls by the arm, throw trays and kick chairs.\n🔫 WEAPONS: fists, pistols, an SMG, a shotgun, a bow, knives, a flamethrower, a taser and more.\n🎯 DUMMIES: spawn dummies, pick how tough they are and test your moves.\n🧰 SANDBOX (Solo): 90+ props, gravity, slow motion and more.\n\n🐶 Next week: ANIMALS and a new map!\n👍 Like and ⭐ favorite for updates!",
+        "sourceName": null,
+        "sourceDescription": null,
+        "creator": {
+          "id": 4491593,
+          "name": "Splitting Point Studios",
+          "type": "Group",
+          "isRNVAccount": false,
+          "hasVerifiedBadge": true
+        },
+        "price": null,
+        "allowedGearGenres": [
+          "All"
+        ],
+        "allowedGearCategories": [],
+        "isGenreEnforced": false,
+        "copyingAllowed": false,
+        "playing": 17187,
+        "visits": 10094898,
+        "maxPlayers": 1,
+        "created": "2026-11-26T01:10:01.688Z",
+        "updated": "2026-12-19T06:45:27.397Z",
+        "studioAccessToApisAllowed": false,
+        "createVipServersAllowed": false,
+        "universeAvatarType": "MorphToR15",
+        "genre": "All",
+        "genre_l1": "Simulation",
+        "genre_l2": "Physics Sim",
+        "untranslated_genre_l1": "simulation",
+        "isAllGenre": true,
+        "isFavoritedByUser": false,
+        "favoritedCount": 46473,
+        "canonicalUrlPath": "/games/124397259633893/Ragdoll-Restaurant",
+        "isContentRestricted": false,
+        "isOfficiallyLicensed": false,
+        "isCommunityLicensed": false
+      },
+      "votes": {
+        "id": 10779094138,
+        "upVotes": 8355,
+        "downVotes": 1316
+      },
+      "history_retrieval": {
+        "at": "2026-12-19T08:44:57+00:00",
+        "error": null
+      }
+    },
+    "10787667405": {
+      "meta": {
+        "id": 10787667405,
+        "rootPlaceId": 132335197074703,
+        "name": "Giftsplosion",
+        "description": "Give gifts. Get gifts. Open them all together.\n\nGiftsplosion is back! From December 17–31, Roblox HQ needs help sending out a mountain of end-of-year gifts. Pitch in by wrapping gifts for other players, and they’ll wrap gifts for you.\n\nHOW IT WORKS\n🎁 Once a day, pick up a mystery avatar item to wrap at Roblox HQ\n🎀 Decorate your gift with a unique choice of paper, ribbon and toppers\n📦 Send it off at the shipping chute and receive a gift from the gift stack every day\n🗺️ Explore the regions around HQ for wrapping materials and play featured games to earn special decor. Special decor you earn through partner games also grants bonus avatar items\n🗓️ Hang on to all of your gifts until the next Unwrapping Day\n\nUNWRAPPING DAYS\nEveryone opens all of their gifts together on Dec 21, Dec 26 and Dec 31. Every gift holds a free avatar item.\n\nCome back every day to give more gifts, get more gifts and grow your pile. See you at each Unwrapping Day!",
+        "sourceName": null,
+        "sourceDescription": null,
+        "creator": {
+          "id": 4111519,
+          "name": "Roblox Presents",
+          "type": "Group",
+          "isRNVAccount": false,
+          "hasVerifiedBadge": true
+        },
+        "price": null,
+        "allowedGearGenres": [
+          "All"
+        ],
+        "allowedGearCategories": [],
+        "isGenreEnforced": false,
+        "copyingAllowed": false,
+        "playing": 13508,
+        "visits": 26107018,
+        "maxPlayers": 30,
+        "created": "2026-12-14T21:07:46.163Z",
+        "updated": "2026-12-19T07:59:08.49Z",
+        "studioAccessToApisAllowed": false,
+        "createVipServersAllowed": false,
+        "universeAvatarType": "MorphToR15",
+        "genre": "All",
+        "genre_l1": "Entertainment",
+        "genre_l2": "Showcase & Hub",
+        "untranslated_genre_l1": "entertainment",
+        "isAllGenre": true,
+        "isFavoritedByUser": false,
+        "favoritedCount": 58868,
+        "canonicalUrlPath": "/games/132335197074703/Giftsplosion",
+        "isContentRestricted": false,
+        "isOfficiallyLicensed": false,
+        "isCommunityLicensed": false
+      },
+      "votes": {
+        "id": 10787667405,
+        "upVotes": 19886,
+        "downVotes": 7583
+      },
+      "history_retrieval": {
+        "at": "2026-12-19T08:44:58+00:00",
+        "error": null
+      }
+    },
+    "10777975337": {
+      "meta": {
+        "id": 10777975337,
+        "rootPlaceId": 89144409092527,
+        "name": "Cross Country 🚗 [Road Trip]",
+        "description": "Your town is gone. Mom's house is on the other side of the country.\n\nGet in the station wagon with up to three friends and drive west. Stop for gas, food and parts, patch up the car when it breaks down, and deal with the zombies that get in the way.\n\nGood luck. \n\nJoin our community for codes!",
+        "sourceName": null,
+        "sourceDescription": null,
+        "creator": {
+          "id": 5630835,
+          "name": "Albie's Arcade",
+          "type": "Group",
+          "isRNVAccount": false,
+          "hasVerifiedBadge": true
+        },
+        "price": null,
+        "allowedGearGenres": [
+          "All"
+        ],
+        "allowedGearCategories": [],
+        "isGenreEnforced": false,
+        "copyingAllowed": false,
+        "playing": 23031,
+        "visits": 24289953,
+        "maxPlayers": 16,
+        "created": "2026-11-20T08:36:24.416Z",
+        "updated": "2026-12-18T21:53:48.033Z",
+        "studioAccessToApisAllowed": false,
+        "createVipServersAllowed": false,
+        "universeAvatarType": "MorphToR15",
+        "genre": "All",
+        "genre_l1": "Adventure",
+        "genre_l2": "",
+        "untranslated_genre_l1": "adventure",
+        "isAllGenre": true,
+        "isFavoritedByUser": false,
+        "favoritedCount": 72709,
+        "canonicalUrlPath": "/games/89144409092527/Cross-Country",
+        "isContentRestricted": false,
+        "isOfficiallyLicensed": false,
+        "isCommunityLicensed": false
+      },
+      "votes": {
+        "id": 10777975337,
+        "upVotes": 5553,
+        "downVotes": 1172
+      },
+      "history_retrieval": {
+        "at": "2026-12-19T08:45:00+00:00",
+        "error": null
+      }
+    }
+  },
+  "errors": []
+}

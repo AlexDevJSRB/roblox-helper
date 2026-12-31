@@ -1,0 +1,8 @@
+[00:00:00] Making a game using only your comments day 11.
+[00:00:03] Today's comment, when somebody hops in a car, the car flies.
+[00:00:06] You got it, sir.
+[00:00:07] So, I found a Jeep model in toolbox.
+[00:00:09] Inside the Jeep model, I found a script.
+[00:00:11] So, I overwrote the script with my own script.
+[00:00:14] And now, when player enters the car, you can fly up and down.
+[00:00:18] What stupid feature should I add next?

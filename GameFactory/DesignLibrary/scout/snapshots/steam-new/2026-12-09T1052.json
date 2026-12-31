@@ -1,0 +1,2217 @@
+{
+"date": "2026-12-09",
+"taken": "2026-12-09T10:52",
+"source": "steam topsellers + newest popularnew, released ≤ 90 d, current players",
+"items": [
+{
+"appid": 4262460,
+"name": "ROB RUN",
+"tags": [
+493,
+3859,
+1199779,
+6378,
+3810,
+1662,
+1695
+],
+"release": "Nov 4, 2026",
+"released": "2026-11-04",
+"lists": [
+"topsellers"
+],
+"players": 132479
+},
+{
+"appid": 4150720,
+"name": "Drunken Goddess Reflux",
+"tags": [
+16250,
+4085,
+9541,
+1721,
+4342,
+9130,
+492
+],
+"release": "Dec 8, 2026",
+"released": "2026-12-08",
+"lists": [
+"topsellers",
+"popularnew"
+],
+"players": 66630
+},
+{
+"appid": 4115450,
+"name": "Phantom Blade Zero",
+"tags": [
+4231,
+25959,
+6915,
+19,
+1646,
+4182,
+29482
+],
+"release": "Oct 28, 2026",
+"released": "2026-10-28",
+"lists": [
+"topsellers",
+"popularnew"
+],
+"players": 30280
+},
+{
+"appid": 4348910,
+"name": "Probably Stolen - Cyberpunk Shopkeeper Sim",
+"tags": [
+91114,
+599,
+4202,
+4115,
+12472,
+6276,
+1702
+],
+"release": "Oct 28, 2026",
+"released": "2026-10-28",
+"lists": [
+"topsellers",
+"popularnew"
+],
+"players": 28101
+},
+{
+"appid": 4530370,
+"name": "Football Manager 27",
+"tags": [
+12472,
+1254546,
+599,
+701,
+5055,
+9,
+1708
+],
+"release": "Nov 10, 2026",
+"released": "2026-11-10",
+"lists": [
+"popularnew"
+],
+"players": 26670
+},
+{
+"appid": 3218350,
+"name": "Melvor Idle 2: A RuneScape Adventure",
+"tags": [
+493,
+615955,
+122,
+21,
+597,
+3871,
+4182
+],
+"release": "Nov 17, 2026",
+"released": "2026-11-17",
+"lists": [
+"popularnew"
+],
+"players": 20658
+},
+{
+"appid": 2272360,
+"name": "Warhammer 40,000: Dawn of War IV",
+"tags": [
+9,
+1676,
+1685,
+1723,
+3813,
+4191,
+4145
+],
+"release": "Dec 3, 2026",
+"released": "2026-12-03",
+"lists": [
+"popularnew"
+],
+"players": 18046
+},
+{
+"appid": 1867240,
+"name": "WARDOGS",
+"tags": [
+493,
+1663,
+4168,
+3859,
+19,
+1708,
+1775
+],
+"release": "Sep 10, 2026",
+"released": "2026-09-10",
+"lists": [
+"topsellers"
+],
+"players": 17657
+},
+{
+"appid": 4126040,
+"name": "Aniimo",
+"tags": [
+1695,
+916648,
+7926,
+3859,
+21,
+3834,
+122
+],
+"release": "Sep 15, 2026",
+"released": "2026-09-15",
+"lists": [
+"topsellers",
+"popularnew"
+],
+"players": 10290
+},
+{
+"appid": 4080220,
+"name": "EA SPORTS FC™ 27",
+"tags": [
+701,
+1254546,
+3859,
+4182,
+1695,
+3841,
+3843
+],
+"release": "Sep 24, 2026",
+"released": "2026-09-24",
+"lists": [
+"topsellers"
+],
+"players": 9065
+},
+{
+"appid": 1203620,
+"name": "Enshrouded",
+"tags": [
+1695,
+1662,
+7332,
+3859,
+3843,
+1702,
+122
+],
+"release": "Oct 15, 2026",
+"released": "2026-10-15",
+"lists": [
+"topsellers",
+"popularnew"
+],
+"players": 8652
+},
+{
+"appid": 4019220,
+"name": "Dressmaker",
+"tags": [
+1702,
+84,
+97376,
+35079,
+599,
+1654,
+4182
+],
+"release": "Sep 21, 2026",
+"released": "2026-09-21",
+"lists": [
+"topsellers",
+"popularnew"
+],
+"players": 8649
+},
+{
+"appid": 1752080,
+"name": "HUNGER",
+"tags": [
+493,
+3993,
+1775,
+1663,
+3859,
+353880,
+1659
+],
+"release": "Dec 3, 2026",
+"released": "2026-12-03",
+"lists": [
+"topsellers",
+"popularnew"
+],
+"players": 5720
+},
+{
+"appid": 5275590,
+"name": "Dirt Town",
+"tags": [
+599,
+3968,
+3810,
+3859,
+1644,
+7926,
+1100687
+],
+"release": "Dec 4, 2026",
+"released": "2026-12-04",
+"lists": [
+"topsellers",
+"popularnew"
+],
+"players": 5277
+},
+{
+"appid": 5335510,
+"name": "Moon Sweepers",
+"tags": [
+255534,
+560542,
+1685,
+7926,
+492,
+35079,
+599
+],
+"release": "Oct 23, 2026",
+"released": "2026-10-23",
+"lists": [
+"topsellers",
+"popularnew"
+],
+"players": 4966
+},
+{
+"appid": 3393110,
+"name": "AION 2",
+"tags": [
+113,
+12095,
+7926,
+1754,
+4747,
+1695,
+128
+],
+"release": "Oct 5, 2026",
+"released": "2026-10-05",
+"lists": [
+"topsellers",
+"popularnew"
+],
+"players": 4335
+},
+{
+"appid": 5427110,
+"name": "Lost Bitcoin",
+"tags": [
+599,
+7926,
+5981,
+255534,
+560542,
+3839,
+597
+],
+"release": "Dec 4, 2026",
+"released": "2026-12-04",
+"lists": [
+"popularnew"
+],
+"players": 4324
+},
+{
+"appid": 1799840,
+"name": "Queen's Domain",
+"tags": [
+3839,
+4604,
+3834,
+1720,
+4231,
+4191,
+122
+],
+"release": "Oct 30, 2026",
+"released": "2026-10-30",
+"lists": [
+"topsellers",
+"popularnew"
+],
+"players": 3789
+},
+{
+"appid": 5152560,
+"name": "Quadrillion Carrots",
+"tags": [
+560542,
+5652,
+3839,
+23491,
+1654,
+599,
+597
+],
+"release": "Dec 3, 2026",
+"released": "2026-12-03",
+"lists": [
+"topsellers",
+"popularnew"
+],
+"players": 3668
+},
+{
+"appid": 5037200,
+"name": "just volleyball",
+"tags": [
+701,
+19,
+3859,
+847164,
+1773,
+597,
+1775
+],
+"release": "Nov 16, 2026",
+"released": "2026-11-16",
+"lists": [
+"topsellers",
+"popularnew"
+],
+"players": 2960
+},
+{
+"appid": 5279840,
+"name": "SCRAPSCRAP",
+"tags": [
+599,
+560542,
+3834,
+4106,
+4191,
+3839,
+4295
+],
+"release": "Dec 1, 2026",
+"released": "2026-12-01",
+"lists": [
+"topsellers",
+"popularnew"
+],
+"players": 2759
+},
+{
+"appid": 5527800,
+"name": "No Asteroids",
+"tags": [
+560542,
+1685,
+5981,
+7926,
+5363,
+1755,
+35079
+],
+"release": "Nov 24, 2026",
+"released": "2026-11-24",
+"lists": [
+"topsellers",
+"popularnew"
+],
+"players": 2742
+},
+{
+"appid": 5099290,
+"name": "Dub Night Live",
+"tags": [
+7178,
+3859,
+4136,
+1621,
+1719,
+597,
+10397
+],
+"release": "Oct 13, 2026",
+"released": "2026-10-13",
+"lists": [
+"popularnew"
+],
+"players": 2624
+},
+{
+"appid": 2288340,
+"name": "ACE COMBAT 8: WINGS OF THEVE",
+"tags": [
+15045,
+19,
+1774,
+4168,
+1756,
+11104,
+1742
+],
+"release": "Oct 1, 2026",
+"released": "2026-10-01",
+"lists": [
+"topsellers",
+"popularnew"
+],
+"players": 2384
+},
+{
+"appid": 1374490,
+"name": "RuneScape: Dragonwilds",
+"tags": [
+1695,
+1662,
+3859,
+1100689,
+1685,
+3843,
+1702
+],
+"release": "Sep 15, 2026",
+"released": "2026-09-15",
+"lists": [
+"topsellers",
+"popularnew"
+],
+"players": 2248
+},
+{
+"appid": 2870790,
+"name": "Dumpster Gang",
+"tags": [
+3859,
+3843,
+4136,
+599,
+3968,
+1685,
+3834
+],
+"release": "Dec 3, 2026",
+"released": "2026-12-03",
+"lists": [
+"topsellers",
+"popularnew"
+],
+"players": 2193
+},
+{
+"appid": 3219030,
+"name": "Planet Zoo 2",
+"tags": [
+599,
+9,
+3810,
+46348,
+597,
+9626,
+4328
+],
+"release": "Oct 13, 2026",
+"released": "2026-10-13",
+"lists": [
+"topsellers"
+],
+"players": 2078
+},
+{
+"appid": 3259780,
+"name": "FINAL FANTASY RESONANCE",
+"tags": [
+122,
+3964,
+4325,
+4434,
+4975,
+4182,
+1742
+],
+"release": "Oct 22, 2026",
+"released": "2026-10-22",
+"lists": [
+"topsellers",
+"popularnew"
+],
+"players": 1642
+},
+{
+"appid": 4576490,
+"name": "Casualties: Unknown",
+"tags": [
+1662,
+1721,
+4026,
+3871,
+3964,
+4345,
+1759
+],
+"release": "Nov 9, 2026",
+"released": "2026-11-09",
+"lists": [
+"topsellers",
+"popularnew"
+],
+"players": 1575
+},
+{
+"appid": 5458210,
+"name": "How They Built the Pyramids",
+"tags": [
+3843,
+1643,
+255534,
+599,
+7332,
+560542,
+4136
+],
+"release": "Nov 13, 2026",
+"released": "2026-11-13",
+"lists": [
+"popularnew"
+],
+"players": 1545
+},
+{
+"appid": 5185890,
+"name": "Zombies Aren't Real",
+"tags": [
+9,
+1645,
+1100686,
+1659,
+4791,
+3871,
+4182
+],
+"release": "Nov 13, 2026",
+"released": "2026-11-13",
+"lists": [
+"topsellers",
+"popularnew"
+],
+"players": 1398
+},
+{
+"appid": 5228920,
+"name": "Brick by Brick: Tidy Up the Small Town!",
+"tags": [
+597,
+599,
+560542,
+3843,
+1239876,
+5652,
+1654
+],
+"release": "Oct 15, 2026",
+"released": "2026-10-15",
+"lists": [
+"popularnew"
+],
+"players": 1376
+},
+{
+"appid": 2124120,
+"name": "SULFUR",
+"tags": [
+5765,
+42804,
+1199779,
+1663,
+4182,
+1720,
+1774
+],
+"release": "Oct 28, 2026",
+"released": "2026-10-28",
+"lists": [
+"topsellers",
+"popularnew"
+],
+"players": 1164
+},
+{
+"appid": 5472080,
+"name": "SHRED A BILLION",
+"tags": [
+560542,
+597,
+615955,
+1685,
+3839,
+599,
+492
+],
+"release": "Nov 24, 2026",
+"released": "2026-11-24",
+"lists": [
+"topsellers",
+"popularnew"
+],
+"players": 1143
+},
+{
+"appid": 5138990,
+"name": "Unharvest",
+"tags": [
+560542,
+615955,
+597,
+3839,
+4191,
+87918,
+1773
+],
+"release": "Dec 7, 2026",
+"released": "2026-12-07",
+"lists": [
+"topsellers",
+"popularnew"
+],
+"players": 995
+},
+{
+"appid": 3010850,
+"name": "Gears of War: E-Day",
+"tags": [
+7208,
+19,
+4345,
+3814,
+1774,
+3859,
+4508
+],
+"release": "Oct 6, 2026",
+"released": "2026-10-06",
+"lists": [
+"popularnew"
+],
+"players": 934
+},
+{
+"appid": 2659460,
+"name": "Blood of Rome",
+"tags": [
+723991,
+42804,
+3959,
+1084988,
+9,
+3964,
+1708
+],
+"release": "Dec 8, 2026",
+"released": "2026-12-08",
+"lists": [
+"topsellers",
+"popularnew"
+],
+"players": 867
+},
+{
+"appid": 5037510,
+"name": "Playrooms",
+"tags": [
+23491,
+560542,
+1667,
+1710,
+1721,
+599,
+1239876
+],
+"release": "Nov 4, 2026",
+"released": "2026-11-04",
+"lists": [
+"topsellers",
+"popularnew"
+],
+"players": 821
+},
+{
+"appid": 5160800,
+"name": "Find The Needle",
+"tags": [
+493,
+599,
+255534,
+560542,
+3968,
+7332,
+12472
+],
+"release": "Nov 6, 2026",
+"released": "2026-11-06",
+"lists": [
+"popularnew"
+],
+"players": 784
+},
+{
+"appid": 3734220,
+"name": "Guns of Eschaton",
+"tags": [
+29482,
+1685,
+1647,
+1663,
+19,
+4598,
+4175
+],
+"release": "Dec 7, 2026",
+"released": "2026-12-07",
+"lists": [
+"topsellers",
+"popularnew"
+],
+"players": 730
+},
+{
+"appid": 4078430,
+"name": "STAR WARS: Galactic Racer™",
+"tags": [
+699,
+3859,
+1716,
+4182,
+21,
+4145,
+3878
+],
+"release": "Oct 6, 2026",
+"released": "2026-10-06",
+"lists": [
+"topsellers",
+"popularnew"
+],
+"players": 717
+},
+{
+"appid": 2887580,
+"name": "Active Matter",
+"tags": [
+1199779,
+1663,
+1667,
+1775,
+6730,
+4166,
+3843
+],
+"release": "Sep 15, 2026",
+"released": "2026-09-15",
+"lists": [
+"popularnew"
+],
+"players": 703
+},
+{
+"appid": 5575420,
+"name": "Put Out The Sun",
+"tags": [
+560542,
+255534,
+1685,
+35079,
+599,
+3843,
+492
+],
+"release": "Dec 2, 2026",
+"released": "2026-12-02",
+"lists": [
+"popularnew"
+],
+"players": 702
+},
+{
+"appid": 4139890,
+"name": "TROLLHEIM: GNOMES",
+"tags": [
+1662,
+3859,
+7332,
+1100689,
+21,
+493,
+1685
+],
+"release": "Dec 7, 2026",
+"released": "2026-12-07",
+"lists": [
+"topsellers",
+"popularnew"
+],
+"players": 698
+},
+{
+"appid": 3669870,
+"name": "CONTROL Resonant",
+"tags": [
+1646,
+4231,
+1742,
+10808,
+3854,
+4145,
+1697
+],
+"release": "Sep 24, 2026",
+"released": "2026-09-24",
+"lists": [
+"topsellers",
+"popularnew"
+],
+"players": 691
+},
+{
+"appid": 2333000,
+"name": "Silver Pines",
+"tags": [
+3834,
+1667,
+3978,
+1628,
+4975,
+3798,
+4106
+],
+"release": "Oct 8, 2026",
+"released": "2026-10-08",
+"lists": [
+"popularnew"
+],
+"players": 657
+},
+{
+"appid": 3883570,
+"name": "Invokyr",
+"tags": [
+493,
+1667,
+3843,
+1685,
+3978,
+3859,
+3839
+],
+"release": "Oct 8, 2026",
+"released": "2026-10-08",
+"lists": [
+"topsellers",
+"popularnew"
+],
+"players": 599
+},
+{
+"appid": 5266240,
+"name": "Potato Please",
+"tags": [
+599,
+560542,
+597,
+3839,
+1654,
+35079,
+3968
+],
+"release": "Nov 3, 2026",
+"released": "2026-11-03",
+"lists": [
+"popularnew"
+],
+"players": 592
+},
+{
+"appid": 4954910,
+"name": "Scam With Your Friends",
+"tags": [
+493,
+7926,
+3843,
+27758,
+35079,
+4136,
+1685
+],
+"release": "Oct 15, 2026",
+"released": "2026-10-15",
+"lists": [
+"topsellers"
+],
+"players": 565
+},
+{
+"appid": 4312190,
+"name": "CRACK",
+"tags": [
+21,
+1685,
+560542,
+1719,
+599,
+5030,
+5716
+],
+"release": "Oct 26, 2026",
+"released": "2026-10-26",
+"lists": [
+"popularnew"
+],
+"players": 560
+},
+{
+"appid": 4314170,
+"name": "Jibbers",
+"tags": [
+599,
+701,
+7309,
+3968,
+9803,
+7481,
+3810
+],
+"release": "Dec 6, 2026",
+"released": "2026-12-06",
+"lists": [
+"topsellers",
+"popularnew"
+],
+"players": 534
+},
+{
+"appid": 4084710,
+"name": "Rayman Legends Retold",
+"tags": [
+4106,
+1625,
+3798,
+3841,
+5379,
+1734,
+1685
+],
+"release": "Dec 3, 2026",
+"released": "2026-12-03",
+"lists": [
+"topsellers",
+"popularnew"
+],
+"players": 523
+},
+{
+"appid": 5133900,
+"name": "Can 'Em All",
+"tags": [
+560542,
+599,
+19,
+9,
+4345,
+1774,
+4191
+],
+"release": "Oct 30, 2026",
+"released": "2026-10-30",
+"lists": [
+"popularnew"
+],
+"players": 518
+},
+{
+"appid": 3224600,
+"name": "Am I Nima",
+"tags": [
+1721,
+3799,
+4486,
+6815,
+11014,
+7208,
+1664
+],
+"release": "Nov 27, 2026",
+"released": "2026-11-27",
+"lists": [
+"topsellers",
+"popularnew"
+],
+"players": 477
+},
+{
+"appid": 3687090,
+"name": "Dice Hoarder",
+"tags": [
+597,
+1239876,
+1654,
+5652,
+97376,
+1664,
+1738
+],
+"release": "Nov 13, 2026",
+"released": "2026-11-13",
+"lists": [
+"popularnew"
+],
+"players": 465
+},
+{
+"appid": 4618570,
+"name": "Booster Pack Heroes",
+"tags": [
+560542,
+1084988,
+1645,
+916648,
+9,
+16250,
+1773
+],
+"release": "Nov 10, 2026",
+"released": "2026-11-10",
+"lists": [
+"popularnew"
+],
+"players": 431
+},
+{
+"appid": 4984400,
+"name": "Towers of Babble",
+"tags": [
+1645,
+24003,
+9,
+5851,
+4252,
+7332,
+1708
+],
+"release": "Nov 10, 2026",
+"released": "2026-11-10",
+"lists": [
+"topsellers",
+"popularnew"
+],
+"players": 418
+},
+{
+"appid": 4493130,
+"name": "Ski-E-O! Ski Resort Tycoon",
+"tags": [
+493,
+12472,
+599,
+1643,
+4136,
+4182,
+9
+],
+"release": "Nov 12, 2026",
+"released": "2026-11-12",
+"lists": [
+"popularnew"
+],
+"players": 395
+},
+{
+"appid": 1677110,
+"name": "Lightyear Frontier",
+"tags": [
+87918,
+1100689,
+255534,
+7332,
+1702,
+3843,
+1643
+],
+"release": "Nov 4, 2026",
+"released": "2026-11-04",
+"lists": [
+"popularnew"
+],
+"players": 370
+},
+{
+"appid": 4429430,
+"name": "Origins Trading Card Game",
+"tags": [
+493,
+9271,
+791774,
+1666,
+1775,
+113,
+5652
+],
+"release": "Oct 27, 2026",
+"released": "2026-10-27",
+"lists": [
+"popularnew"
+],
+"players": 367
+},
+{
+"appid": 5165390,
+"name": "HOOD",
+"tags": [
+493,
+599,
+6378,
+1685,
+12472,
+3859,
+3839
+],
+"release": "Nov 27, 2026",
+"released": "2026-11-27",
+"lists": [
+"popularnew"
+],
+"players": 329
+},
+{
+"appid": 3271280,
+"name": "Shroom and Gloom",
+"tags": [
+32322,
+1666,
+6815,
+1716,
+4325,
+4166,
+4252
+],
+"release": "Sep 10, 2026",
+"released": "2026-09-10",
+"lists": [
+"topsellers",
+"popularnew"
+],
+"players": 300
+},
+{
+"appid": 2929250,
+"name": "over the hill",
+"tags": [
+1644,
+1685,
+21,
+3859,
+7622,
+1695,
+1654
+],
+"release": "Oct 14, 2026",
+"released": "2026-10-14",
+"lists": [
+"popularnew"
+],
+"players": 274
+},
+{
+"appid": 4231820,
+"name": "Castlevania: Belmont's Curse",
+"tags": [
+1628,
+19,
+7208,
+5379,
+1625,
+4231,
+4106
+],
+"release": "Oct 14, 2026",
+"released": "2026-10-14",
+"lists": [
+"popularnew"
+],
+"players": 265
+},
+{
+"appid": 3161310,
+"name": "Hela: of Mice & Magic",
+"tags": [
+21,
+1685,
+3834,
+1664,
+4726,
+1654,
+1695
+],
+"release": "Dec 1, 2026",
+"released": "2026-12-01",
+"lists": [
+"topsellers",
+"popularnew"
+],
+"players": 264
+},
+{
+"appid": 4990940,
+"name": "PC Store Together",
+"tags": [
+599,
+597,
+3810,
+10235,
+3859,
+9204,
+4191
+],
+"release": "Nov 24, 2026",
+"released": "2026-11-24",
+"lists": [
+"popularnew"
+],
+"players": 258
+},
+{
+"appid": 3419080,
+"name": "The Regreening",
+"tags": [
+599,
+87918,
+97376,
+30358,
+9626,
+552282,
+889937
+],
+"release": "Dec 5, 2026",
+"released": "2026-12-05",
+"lists": [
+"popularnew"
+],
+"players": 244
+},
+{
+"appid": 4200960,
+"name": "Thief: The Dark Project Remastered",
+"tags": [
+1687,
+4166,
+1742,
+1777,
+4172,
+21,
+9204
+],
+"release": "Dec 3, 2026",
+"released": "2026-12-03",
+"lists": [
+"popularnew"
+],
+"players": 240
+},
+{
+"appid": 5117550,
+"name": "Fart Together",
+"tags": [
+3843,
+3968,
+7178,
+4136,
+1685,
+3841,
+10816
+],
+"release": "Dec 7, 2026",
+"released": "2026-12-07",
+"lists": [
+"popularnew"
+],
+"players": 237
+},
+{
+"appid": 1737870,
+"name": "REKA",
+"tags": [
+1643,
+4747,
+492,
+3834,
+4182,
+4057,
+1702
+],
+"release": "Oct 26, 2026",
+"released": "2026-10-26",
+"lists": [
+"popularnew"
+],
+"players": 212
+},
+{
+"appid": 3645890,
+"name": "GONE Fishing",
+"tags": [
+19,
+1667,
+21,
+15564,
+3859,
+3843,
+1685
+],
+"release": "Oct 20, 2026",
+"released": "2026-10-20",
+"lists": [
+"popularnew"
+],
+"players": 210
+},
+{
+"appid": 1209970,
+"name": "Blind Descent",
+"tags": [
+3859,
+1662,
+1667,
+3834,
+16598,
+4106,
+9204
+],
+"release": "Dec 2, 2026",
+"released": "2026-12-02",
+"lists": [
+"popularnew"
+],
+"players": 185
+},
+{
+"appid": 3569420,
+"name": "Chained Beasts",
+"tags": [
+1685,
+42804,
+3859,
+1646,
+4791,
+6730,
+3959
+],
+"release": "Oct 15, 2026",
+"released": "2026-10-15",
+"lists": [
+"popularnew"
+],
+"players": 185
+},
+{
+"appid": 2849750,
+"name": "KILLDOZER SIMULATOR",
+"tags": [
+5363,
+19,
+4637,
+11104,
+599,
+1100687,
+1774
+],
+"release": "Dec 1, 2026",
+"released": "2026-12-01",
+"lists": [
+"popularnew"
+],
+"players": 181
+},
+{
+"appid": 2254990,
+"name": "Permafrost",
+"tags": [
+493,
+1662,
+1100689,
+3843,
+3859,
+1702,
+3834
+],
+"release": "Oct 9, 2026",
+"released": "2026-10-09",
+"lists": [
+"popularnew"
+],
+"players": 174
+},
+{
+"appid": 5378110,
+"name": "One More Lawn",
+"tags": [
+597,
+7926,
+599,
+1654,
+1220528,
+35079,
+1644
+],
+"release": "Nov 12, 2026",
+"released": "2026-11-12",
+"lists": [
+"popularnew"
+],
+"players": 164
+},
+{
+"appid": 4461460,
+"name": "Fantasy Blacksmith Simulator",
+"tags": [
+599,
+1654,
+97376,
+597,
+35079,
+91114,
+4172
+],
+"release": "Dec 3, 2026",
+"released": "2026-12-03",
+"lists": [
+"popularnew"
+],
+"players": 158
+},
+{
+"appid": 1764530,
+"name": "Sailwind",
+"tags": [
+13577,
+599,
+1695,
+1662,
+9204,
+1654,
+10383
+],
+"release": "Dec 5, 2026",
+"released": "2026-12-05",
+"lists": [
+"popularnew"
+],
+"players": 124
+},
+{
+"appid": 4739500,
+"name": "JOHN GLEEP",
+"tags": [
+9,
+597,
+1773,
+560542,
+8945,
+16250,
+1716
+],
+"release": "Nov 11, 2026",
+"released": "2026-11-11",
+"lists": [
+"popularnew"
+],
+"players": 123
+},
+{
+"appid": 2543830,
+"name": "Way of the Hunter 2",
+"tags": [
+21,
+599,
+9564,
+1774,
+1663,
+3834,
+3859
+],
+"release": "Sep 29, 2026",
+"released": "2026-09-29",
+"lists": [
+"popularnew"
+],
+"players": 123
+},
+{
+"appid": 3581230,
+"name": "Cozy Game Restoration",
+"tags": [
+23491,
+97376,
+6276,
+597,
+10235,
+1654,
+599
+],
+"release": "Nov 4, 2026",
+"released": "2026-11-04",
+"lists": [
+"popularnew"
+],
+"players": 115
+},
+{
+"appid": 3314580,
+"name": "Trash Day",
+"tags": [
+3859,
+1685,
+4136,
+3843,
+21,
+3968,
+19
+],
+"release": "Oct 13, 2026",
+"released": "2026-10-13",
+"lists": [
+"popularnew"
+],
+"players": 99
+},
+{
+"appid": 3284200,
+"name": "Muri: Wildwoods",
+"tags": [
+3834,
+23491,
+5395,
+21,
+599,
+4726,
+1684
+],
+"release": "Dec 7, 2026",
+"released": "2026-12-07",
+"lists": [
+"popularnew"
+],
+"players": 92
+},
+{
+"appid": 2547010,
+"name": "Mik",
+"tags": [
+4036,
+4342,
+21,
+3834,
+5395,
+1625,
+5900
+],
+"release": "Dec 7, 2026",
+"released": "2026-12-07",
+"lists": [
+"topsellers",
+"popularnew"
+],
+"players": 83
+},
+{
+"appid": 1635500,
+"name": "Elements Destiny",
+"tags": [
+122,
+1684,
+4004,
+1742,
+3964,
+7208,
+3871
+],
+"release": "Dec 8, 2026",
+"released": "2026-12-08",
+"lists": [
+"popularnew"
+],
+"players": 70
+},
+{
+"appid": 4251460,
+"name": "Godzilla: Destroy All Monsters Melee Remastered",
+"tags": [
+3859,
+5708,
+5363,
+14720,
+1743,
+5160,
+19
+],
+"release": "Nov 3, 2026",
+"released": "2026-11-03",
+"lists": [
+"popularnew"
+],
+"players": 68
+},
+{
+"appid": 4842990,
+"name": "Barnburners",
+"tags": [
+19,
+324176,
+701,
+1773,
+12472,
+1775,
+7368
+],
+"release": "Dec 8, 2026",
+"released": "2026-12-08",
+"lists": [
+"popularnew"
+],
+"players": 60
+},
+{
+"appid": 5112150,
+"name": "Steel Wolverines: Modern Armored Combat",
+"tags": [
+14139,
+4684,
+9,
+4168,
+1708,
+1741,
+3871
+],
+"release": "Dec 7, 2026",
+"released": "2026-12-07",
+"lists": [
+"popularnew"
+],
+"players": 58
+},
+{
+"appid": 4189120,
+"name": "Debauchery & Magic",
+"tags": [
+122,
+1720,
+15564,
+6730,
+4231,
+21,
+1697
+],
+"release": "Dec 3, 2026",
+"released": "2026-12-03",
+"lists": [
+"popularnew"
+],
+"players": 54
+},
+{
+"appid": 4544470,
+"name": "veadotube",
+"tags": [
+784,
+872,
+492,
+8013,
+27758,
+3871,
+87
+],
+"release": "Dec 4, 2026",
+"released": "2026-12-04",
+"lists": [
+"popularnew"
+],
+"players": 49
+},
+{
+"appid": 3788110,
+"name": "DungeonBox",
+"tags": [
+7178,
+597,
+3859,
+10695,
+1719,
+7368,
+4486
+],
+"release": "Dec 4, 2026",
+"released": "2026-12-04",
+"lists": [
+"topsellers",
+"popularnew"
+],
+"players": 44
+},
+{
+"appid": 4010050,
+"name": "Rule of Iron: Dark Age",
+"tags": [
+1741,
+3813,
+4172,
+9,
+1676,
+3810,
+6310
+],
+"release": "Dec 8, 2026",
+"released": "2026-12-08",
+"lists": [
+"popularnew"
+],
+"players": 37
+},
+{
+"appid": 2716830,
+"name": "Don't Fret",
+"tags": [
+1667,
+1721,
+3978,
+1664,
+1687,
+3839,
+1742
+],
+"release": "Dec 8, 2026",
+"released": "2026-12-08",
+"lists": [
+"topsellers",
+"popularnew"
+],
+"players": 36
+},
+{
+"appid": 3971340,
+"name": "Something is Wrong with the Library",
+"tags": [
+1239876,
+1654,
+599,
+597,
+5652,
+97376,
+1664
+],
+"release": "Dec 8, 2026",
+"released": "2026-12-08",
+"lists": [
+"popularnew"
+],
+"players": 20
+},
+{
+"appid": 4165910,
+"name": "Warhammer 40,000: Dawn of War IV",
+"tags": [
+9,
+1676,
+1685,
+1723,
+3813,
+4191,
+4145
+],
+"release": "Dec 3, 2026",
+"released": "2026-12-03",
+"lists": [
+"topsellers"
+],
+"players": 0
+},
+{
+"appid": 5354250,
+"name": "Jurassic World Evolution 3: Sanctuary Expansion",
+"tags": [
+599,
+5160,
+9,
+3810,
+4328,
+5230,
+12472
+],
+"release": "Dec 8, 2026",
+"released": "2026-12-08",
+"lists": [
+"topsellers",
+"popularnew"
+],
+"players": 0
+},
+{
+"appid": 2916700,
+"name": "Attack on Titan 3 / A.O.T. 3",
+"tags": [
+19,
+4085,
+4747,
+4191,
+4604,
+1678,
+4345
+],
+"release": "Dec 9, 2026",
+"released": "2026-12-09",
+"lists": [
+"topsellers"
+],
+"players": null
+},
+{
+"appid": 5164050,
+"name": "theHunter: Call of the Wild™ - Texas Hunting Reserve",
+"tags": [
+9564,
+1695,
+3859,
+30358,
+1654,
+1663,
+1687
+],
+"release": "Dec 8, 2026",
+"released": "2026-12-08",
+"lists": [
+"topsellers",
+"popularnew"
+],
+"players": null
+},
+{
+"appid": 5478920,
+"name": "The Planet Crafter - Magnetaris",
+"tags": [
+7332,
+1100689,
+1662,
+3843,
+1685,
+1643,
+1702
+],
+"release": "Dec 8, 2026",
+"released": "2026-12-08",
+"lists": [
+"topsellers",
+"popularnew"
+],
+"players": 0
+},
+{
+"appid": 5026140,
+"name": "Warhammer 40,000: Darktide - Sisters Novitiate Class",
+"tags": [
+1685,
+6730,
+1663,
+4155,
+4345,
+4667,
+3993
+],
+"release": "Dec 7, 2026",
+"released": "2026-12-07",
+"lists": [
+"topsellers",
+"popularnew"
+],
+"players": 0
+},
+{
+"appid": 5247570,
+"name": "Warhammer 40,000: Rogue Trader - Processional of the Damned",
+"tags": [
+122,
+6426,
+4474,
+1741,
+4747,
+9,
+4325
+],
+"release": "Dec 8, 2026",
+"released": "2026-12-08",
+"lists": [
+"topsellers",
+"popularnew"
+],
+"players": 0
+},
+{
+"appid": 4435490,
+"name": "Call of Duty®: Modern Warfare® 4",
+"tags": [
+1774,
+19,
+1663,
+3859,
+4182,
+3839,
+1742
+],
+"release": "Oct 22, 2026",
+"released": "2026-10-22",
+"lists": [
+"topsellers",
+"popularnew"
+],
+"players": 0
+},
+{
+"appid": 4918450,
+"name": "Marathon LUX Bundle – Fun Police [Destroyer]",
+"tags": [
+1199779,
+1775,
+3859,
+1663,
+3942,
+1774,
+19
+],
+"release": "Dec 8, 2026",
+"released": "2026-12-08",
+"lists": [
+"topsellers",
+"popularnew"
+],
+"players": 0
+},
+{
+"appid": 5590380,
+"name": "ARC Raiders - The Shepherd Set",
+"tags": [
+1199779,
+1775,
+3859,
+6730,
+3814,
+1774,
+3843
+],
+"release": "Dec 8, 2026",
+"released": "2026-12-08",
+"lists": [
+"topsellers"
+],
+"players": 0
+},
+{
+"appid": 5614680,
+"name": "Drunken Goddess Reflux - DIGITAL ARTWORKS",
+"tags": [
+492,
+21,
+597,
+4667
+],
+"release": "Dec 8, 2026",
+"released": "2026-12-08",
+"lists": [
+"topsellers"
+],
+"players": 0
+},
+{
+"appid": 5614660,
+"name": "Gunfire Reborn - Lunar Melody",
+"tags": [
+3959,
+1663,
+1716,
+3843,
+1685,
+3859,
+353880
+],
+"release": "Dec 7, 2026",
+"released": "2026-12-07",
+"lists": [
+"topsellers"
+],
+"players": 0
+},
+{
+"appid": 3384600,
+"name": "Professor Layton and the New World of Steam",
+"tags": [
+21,
+1664,
+5716,
+1684,
+5350,
+7926,
+4182
+],
+"release": "Dec 9, 2026",
+"released": "2026-12-09",
+"lists": [
+"topsellers"
+],
+"players": null
+},
+{
+"appid": 5354180,
+"name": "Ready or Not: The Fifth Gate",
+"tags": [
+1708,
+4175,
+1663,
+1774,
+3859,
+4182,
+1667
+],
+"release": "Dec 3, 2026",
+"released": "2026-12-03",
+"lists": [
+"topsellers"
+],
+"players": null
+},
+{
+"appid": 3714450,
+"name": "Barotrauma - Home & Harbor Expansion",
+"tags": [
+1685,
+3859,
+1662,
+19780,
+3978,
+3871,
+1667
+],
+"release": "Dec 2, 2026",
+"released": "2026-12-02",
+"lists": [
+"topsellers"
+],
+"players": 0
+},
+{
+"appid": 5515200,
+"name": "RuneScape: Dragonwilds - Timeless Treasures Collector’s Pack",
+"tags": [
+1695,
+1662,
+3859,
+1100689,
+1685,
+3843,
+1702
+],
+"release": "Dec 8, 2026",
+"released": "2026-12-08",
+"lists": [
+"topsellers"
+],
+"players": 0
+},
+{
+"appid": 5252360,
+"name": "Thomas & Friends™: Wonders of Sodor – Henry Add-On",
+"tags": [
+599,
+1616,
+3834,
+21,
+4191,
+1654,
+1742
+],
+"release": "Dec 8, 2026",
+"released": "2026-12-08",
+"lists": [
+"topsellers"
+],
+"players": 0
+},
+{
+"appid": 2593290,
+"name": "Dragon's Dogma 2: Dark Arisen Expansion",
+"tags": [
+122,
+1695,
+4231,
+19,
+1684,
+4182,
+21
+],
+"release": "Oct 8, 2026",
+"released": "2026-10-08",
+"lists": [
+"topsellers"
+],
+"players": 0
+},
+{
+"appid": 4253570,
+"name": "Reshine",
+"tags": [
+23491,
+1654,
+597,
+4166,
+97376,
+4004,
+492
+],
+"release": "Nov 26, 2026",
+"released": "2026-11-26",
+"lists": [
+"popularnew"
+],
+"players": null
+},
+{
+"appid": 4165890,
+"name": "TCG Card Shop Simulator",
+"tags": [
+599,
+12472,
+4695,
+4182,
+5652,
+9271,
+4845
+],
+"release": "Sep 14, 2026",
+"released": "2026-09-14",
+"lists": [
+"popularnew"
+],
+"players": 0
+}
+]
+}

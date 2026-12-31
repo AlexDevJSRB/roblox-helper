@@ -1,0 +1,843 @@
+{
+ "date": "2026-12-07",
+ "keywords": {
+  "dorm": {
+   "roblox": {
+    "found": 40,
+    "strong": 1,
+    "young_strong": 1,
+    "verdict": "лидер",
+    "direct": [
+     {
+      "name": "Decorate a Dorm Room",
+      "universe": 10777290967,
+      "place": 96757543389071,
+      "playing": 5123,
+      "votes": 4003,
+      "like": 79,
+      "age_d": 20,
+      "visits": 3709804,
+      "url": "https://www.roblox.com/games/96757543389071",
+      "fake": false
+     }
+    ],
+    "other": [
+     {
+      "name": "Brookhaven 🏡RP",
+      "universe": 1686885941,
+      "place": 4924922222,
+      "playing": 376026,
+      "votes": 10291332,
+      "like": 86,
+      "age_d": 2421,
+      "visits": 90173297883,
+      "url": "https://www.roblox.com/games/4924922222",
+      "fake": false
+     },
+     {
+      "name": "LifeTogether 🏠 RP",
+      "universe": 4839802560,
+      "place": 13967668166,
+      "playing": 25212,
+      "votes": 1089621,
+      "like": 90,
+      "age_d": 1251,
+      "visits": 4190422336,
+      "url": "https://www.roblox.com/games/13967668166",
+      "fake": false
+     },
+     {
+      "name": "Dubai 🏡 RP [WINTER! ❄️]",
+      "universe": 6774320049,
+      "place": 122485613019196,
+      "playing": 14850,
+      "votes": 145719,
+      "like": 90,
+      "age_d": 758,
+      "visits": 357855698,
+      "url": "https://www.roblox.com/games/122485613019196",
+      "fake": false
+     },
+     {
+      "name": "DOORS 👁️",
+      "universe": 2440500124,
+      "place": 6516141723,
+      "playing": 13067,
+      "votes": 5175142,
+      "like": 93,
+      "age_d": 2094,
+      "visits": 8084382422,
+      "url": "https://www.roblox.com/games/6516141723",
+      "fake": false
+     },
+     {
+      "name": "Dreamville 🏡 RP [Winter! ❄️]",
+      "universe": 6521100398,
+      "place": 74395953411817,
+      "playing": 12251,
+      "votes": 335110,
+      "like": 95,
+      "age_d": 821,
+      "visits": 432005102,
+      "url": "https://www.roblox.com/games/74395953411817",
+      "fake": false
+     },
+     {
+      "name": "Skip School!",
+      "universe": 10778616322,
+      "place": 80093199878276,
+      "playing": 7107,
+      "votes": 1283,
+      "like": 79,
+      "age_d": 14,
+      "visits": 2179303,
+      "url": "https://www.roblox.com/games/80093199878276",
+      "fake": false
+     },
+     {
+      "name": "Evermore High 🦢",
+      "universe": 10767537135,
+      "place": 138636753681976,
+      "playing": 5656,
+      "votes": 49641,
+      "like": 92,
+      "age_d": 77,
+      "visits": 35766232,
+      "url": "https://www.roblox.com/games/138636753681976",
+      "fake": false
+     }
+    ],
+    "top": [
+     {
+      "name": "Decorate a Dorm Room",
+      "universe": 10777290967,
+      "place": 96757543389071,
+      "playing": 5123,
+      "votes": 4003,
+      "like": 79,
+      "age_d": 20,
+      "visits": 3709804,
+      "url": "https://www.roblox.com/games/96757543389071",
+      "fake": false
+     }
+    ]
+   },
+   "steam": {
+    "found": 168,
+    "strong": 0,
+    "strong_recent": 0,
+    "upcoming": 9,
+    "verdict": "пусто",
+    "top": [
+     {
+      "name": "LOVEPICAL-POPPY!",
+      "reviews": 250,
+      "positive": 92,
+      "release": "Dec 19, 2025",
+      "released": true,
+      "recent": true,
+      "url": "https://store.steampowered.com/app/4041240/"
+     },
+     {
+      "name": "Ninki Seiyuu: How to Make a Pop Voice Actress",
+      "reviews": 214,
+      "positive": 91,
+      "release": "Oct 14, 2021",
+      "released": true,
+      "recent": false,
+      "url": "https://store.steampowered.com/app/1777750/"
+     },
+     {
+      "name": "The Sims™ 4 Discover University",
+      "reviews": 199,
+      "positive": 41,
+      "release": "Jun 18, 2020",
+      "released": true,
+      "recent": false,
+      "url": "https://store.steampowered.com/app/1235722/"
+     },
+     {
+      "name": "Peeping Dorm Manager Soundtrack",
+      "reviews": 52,
+      "positive": 34,
+      "release": "Dec 15, 2023",
+      "released": true,
+      "recent": false,
+      "url": "https://store.steampowered.com/app/2714790/"
+     },
+     {
+      "name": "University Architect",
+      "reviews": 25,
+      "positive": 84,
+      "release": "Dec 4, 2026",
+      "released": true,
+      "recent": true,
+      "url": "https://store.steampowered.com/app/5467360/"
+     },
+     {
+      "name": "Girls' Dorm -Managing an all-girls' dormitory-",
+      "reviews": 21,
+      "positive": 90,
+      "release": "May 18, 2026",
+      "released": true,
+      "recent": true,
+      "url": "https://store.steampowered.com/app/3690260/"
+     },
+     {
+      "name": "Cicada Communication",
+      "reviews": 20,
+      "positive": 90,
+      "release": "Sep 29, 2026",
+      "released": true,
+      "recent": true,
+      "url": "https://store.steampowered.com/app/3500590/"
+     },
+     {
+      "name": "VOSPETKA Simulator",
+      "reviews": 18,
+      "positive": 94,
+      "release": "May 22, 2026",
+      "released": true,
+      "recent": true,
+      "url": "https://store.steampowered.com/app/4162110/"
+     }
+    ]
+   },
+   "crazygames": {
+    "found": 31,
+    "matching": 1,
+    "strong": 0,
+    "verdict": "пусто",
+    "top": [
+     {
+      "name": "Ghost Dorm",
+      "rating": 8.5,
+      "votes": 3083,
+      "mobile": true,
+      "url": "https://www.crazygames.com/game/ghost-dorm",
+      "match": true
+     },
+     {
+      "name": "Domino Battle",
+      "rating": 8.3,
+      "votes": 9346,
+      "mobile": true,
+      "url": "https://www.crazygames.com/game/domino-battle",
+      "match": false
+     },
+     {
+      "name": "Domino Duel",
+      "rating": 8.6,
+      "votes": 8224,
+      "mobile": true,
+      "url": "https://www.crazygames.com/game/domino-duel-uit",
+      "match": false
+     },
+     {
+      "name": "Human Dominoes",
+      "rating": 9.2,
+      "votes": 4472,
+      "mobile": true,
+      "url": "https://www.crazygames.com/game/human-dominoes",
+      "match": false
+     },
+     {
+      "name": "Social Solitaire",
+      "rating": 8.5,
+      "votes": 2673,
+      "mobile": true,
+      "url": "https://www.crazygames.com/game/social-solitaire",
+      "match": false
+     },
+     {
+      "name": "Solitaire Reverse",
+      "rating": 7.2,
+      "votes": 1888,
+      "mobile": true,
+      "url": "https://www.crazygames.com/game/solitaire-reverse",
+      "match": false
+     },
+     {
+      "name": "Doorman Story",
+      "rating": 8.6,
+      "votes": 835,
+      "mobile": true,
+      "url": "https://www.crazygames.com/game/doorman-story",
+      "match": false
+     },
+     {
+      "name": "HEX Dominion",
+      "rating": 8.4,
+      "votes": 527,
+      "mobile": true,
+      "url": "https://www.crazygames.com/game/hex-dominion",
+      "match": false
+     }
+    ]
+   },
+   "playgama": {
+    "found": 0,
+    "verdict": "пусто",
+    "top": []
+   }
+  },
+  "decorate room": {
+   "roblox": {
+    "found": 0,
+    "strong": 0,
+    "young_strong": 0,
+    "verdict": "нет данных",
+    "direct": [],
+    "other": [],
+    "top": []
+   },
+   "steam": {
+    "found": 1412,
+    "strong": 2,
+    "strong_recent": 0,
+    "upcoming": 3,
+    "verdict": "пусто (+старые хиты)",
+    "top": [
+     {
+      "name": "The House of Da Vinci",
+      "reviews": 2810,
+      "positive": 81,
+      "release": "Nov 24, 2017",
+      "released": true,
+      "recent": false,
+      "url": "https://store.steampowered.com/app/522470/"
+     },
+     {
+      "name": "Honey, I Joined a Cult",
+      "reviews": 1400,
+      "positive": 73,
+      "release": "Nov 3, 2022",
+      "released": true,
+      "recent": false,
+      "url": "https://store.steampowered.com/app/841190/"
+     },
+     {
+      "name": "PC Store Together",
+      "reviews": 548,
+      "positive": 87,
+      "release": "Nov 24, 2026",
+      "released": true,
+      "recent": true,
+      "url": "https://store.steampowered.com/app/4990940/"
+     },
+     {
+      "name": "NoSlack Pets: Lo-Fi Paws",
+      "reviews": 436,
+      "positive": 96,
+      "release": "Nov 3, 2025",
+      "released": true,
+      "recent": true,
+      "url": "https://store.steampowered.com/app/3714370/"
+     },
+     {
+      "name": "Dearbnb",
+      "reviews": 212,
+      "positive": 80,
+      "release": "Oct 21, 2026",
+      "released": true,
+      "recent": true,
+      "url": "https://store.steampowered.com/app/4338180/"
+     },
+     {
+      "name": "The Sims™ 4 Realm of Magic",
+      "reviews": 168,
+      "positive": 68,
+      "release": "Jun 18, 2020",
+      "released": true,
+      "recent": false,
+      "url": "https://store.steampowered.com/app/1235746/"
+     },
+     {
+      "name": "My Hotel Simulator",
+      "reviews": 53,
+      "positive": 45,
+      "release": "Nov 7, 2025",
+      "released": true,
+      "recent": true,
+      "url": "https://store.steampowered.com/app/3969010/"
+     },
+     {
+      "name": "Oomi’s Nook",
+      "reviews": 52,
+      "positive": 100,
+      "release": "Dec 5, 2026",
+      "released": true,
+      "recent": true,
+      "url": "https://store.steampowered.com/app/4164330/"
+     }
+    ]
+   },
+   "crazygames": {
+    "found": 62,
+    "matching": 0,
+    "strong": 0,
+    "verdict": "пусто",
+    "top": [
+     {
+      "name": "Paint Room Escape",
+      "rating": 8.6,
+      "votes": 103549,
+      "mobile": true,
+      "url": "https://www.crazygames.com/game/paint-room-escape",
+      "match": false
+     },
+     {
+      "name": "Daily Room Escape",
+      "rating": 8.7,
+      "votes": 70239,
+      "mobile": true,
+      "url": "https://www.crazygames.com/game/daily-room-escape",
+      "match": false
+     },
+     {
+      "name": "Room Escape: Strange Case",
+      "rating": 9.1,
+      "votes": 50211,
+      "mobile": true,
+      "url": "https://www.crazygames.com/game/room-escape-strange-case",
+      "match": false
+     },
+     {
+      "name": "Home Design: Decorate House",
+      "rating": 8.3,
+      "votes": 41316,
+      "mobile": true,
+      "url": "https://www.crazygames.com/game/home-design---decorate-house",
+      "match": false
+     },
+     {
+      "name": "Escape Room: Strange Case 2",
+      "rating": 8.7,
+      "votes": 38955,
+      "mobile": true,
+      "url": "https://www.crazygames.com/game/escape-room-strange-case-2",
+      "match": false
+     },
+     {
+      "name": "Decorate My BMW M5",
+      "rating": 8.3,
+      "votes": 15366,
+      "mobile": true,
+      "url": "https://www.crazygames.com/game/pimp-my-bmw-m5",
+      "match": false
+     },
+     {
+      "name": "Unpacking Room - Dream Decor",
+      "rating": 9.2,
+      "votes": 3057,
+      "mobile": true,
+      "url": "https://www.crazygames.com/game/unpacking-room---dream-decor",
+      "match": false
+     },
+     {
+      "name": "Ricochet Room",
+      "rating": 9.1,
+      "votes": 1045,
+      "mobile": true,
+      "url": "https://www.crazygames.com/game/ricochet-room-cjg",
+      "match": false
+     }
+    ]
+   },
+   "playgama": {
+    "found": 0,
+    "verdict": "пусто",
+    "top": []
+   }
+  },
+  "room design": {
+   "roblox": {
+    "found": 40,
+    "strong": 0,
+    "young_strong": 0,
+    "verdict": "пусто",
+    "direct": [
+     {
+      "name": "Tiny Rooms: Design And Decorate",
+      "universe": 10773045202,
+      "place": 78052435188846,
+      "playing": 871,
+      "votes": 7401,
+      "like": 93,
+      "age_d": 42,
+      "visits": 2237197,
+      "url": "https://www.roblox.com/games/78052435188846",
+      "fake": false
+     }
+    ],
+    "other": [
+     {
+      "name": "🌳 Build Outdoor Houses!",
+      "universe": 10777339959,
+      "place": 132267442422228,
+      "playing": 16173,
+      "votes": 5982,
+      "like": 74,
+      "age_d": 20,
+      "visits": 28217141,
+      "url": "https://www.roblox.com/games/132267442422228",
+      "fake": false
+     },
+     {
+      "name": "Dubai 🏡 RP [WINTER! ❄️]",
+      "universe": 6774320049,
+      "place": 122485613019196,
+      "playing": 14755,
+      "votes": 145720,
+      "like": 90,
+      "age_d": 758,
+      "visits": 357856639,
+      "url": "https://www.roblox.com/games/122485613019196",
+      "fake": false
+     },
+     {
+      "name": " [🔨] Block Building Sandbox [PLOTS]",
+      "universe": 10776404377,
+      "place": 80185241599008,
+      "playing": 12183,
+      "votes": 2022,
+      "like": 67,
+      "age_d": 24,
+      "visits": 10883169,
+      "url": "https://www.roblox.com/games/80185241599008",
+      "fake": false
+     },
+     {
+      "name": "Decorate a Dorm Room",
+      "universe": 10777290967,
+      "place": 96757543389071,
+      "playing": 5092,
+      "votes": 4003,
+      "like": 79,
+      "age_d": 20,
+      "visits": 3709738,
+      "url": "https://www.roblox.com/games/96757543389071",
+      "fake": false
+     }
+    ],
+    "top": [
+     {
+      "name": "Tiny Rooms: Design And Decorate",
+      "universe": 10773045202,
+      "place": 78052435188846,
+      "playing": 871,
+      "votes": 7401,
+      "like": 93,
+      "age_d": 42,
+      "visits": 2237197,
+      "url": "https://www.roblox.com/games/78052435188846",
+      "fake": false
+     }
+    ]
+   },
+   "steam": {
+    "found": 3689,
+    "strong": 7,
+    "strong_recent": 2,
+    "upcoming": 3,
+    "verdict": "лидер (+старые хиты)",
+    "top": [
+     {
+      "name": "The Binding of Isaac: Repentance",
+      "reviews": 6842,
+      "positive": 82,
+      "release": "Mar 30, 2021",
+      "released": true,
+      "recent": false,
+      "url": "https://store.steampowered.com/app/1426300/"
+     },
+     {
+      "name": "Dead Estate",
+      "reviews": 4086,
+      "positive": 94,
+      "release": "Oct 19, 2021",
+      "released": true,
+      "recent": false,
+      "url": "https://store.steampowered.com/app/1484720/"
+     },
+     {
+      "name": "The Binding of Isaac: Afterbirth",
+      "reviews": 3765,
+      "positive": 91,
+      "release": "Oct 30, 2015",
+      "released": true,
+      "recent": false,
+      "url": "https://store.steampowered.com/app/401920/"
+     },
+     {
+      "name": "Escape Simulator 2",
+      "reviews": 2122,
+      "positive": 92,
+      "release": "Oct 27, 2025",
+      "released": true,
+      "recent": true,
+      "url": "https://store.steampowered.com/app/2879840/"
+     },
+     {
+      "name": "Never Split the Party",
+      "reviews": 1885,
+      "positive": 72,
+      "release": "May 3, 2019",
+      "released": true,
+      "recent": false,
+      "url": "https://store.steampowered.com/app/711810/"
+     },
+     {
+      "name": "Escape Academy",
+      "reviews": 1181,
+      "positive": 86,
+      "release": "Jul 13, 2022",
+      "released": true,
+      "recent": false,
+      "url": "https://store.steampowered.com/app/1812090/"
+     },
+     {
+      "name": "Hotel Architect",
+      "reviews": 1019,
+      "positive": 95,
+      "release": "May 14, 2026",
+      "released": true,
+      "recent": true,
+      "url": "https://store.steampowered.com/app/1602000/"
+     },
+     {
+      "name": "Hotel Galactic",
+      "reviews": 620,
+      "positive": 74,
+      "release": "Jul 24, 2025",
+      "released": true,
+      "recent": true,
+      "url": "https://store.steampowered.com/app/2183670/"
+     }
+    ]
+   },
+   "crazygames": {
+    "found": 1,
+    "matching": 1,
+    "strong": 0,
+    "verdict": "пусто",
+    "top": [
+     {
+      "name": "Soo Match: Room Design",
+      "rating": 9,
+      "votes": 512,
+      "mobile": true,
+      "url": "https://www.crazygames.com/game/soo-match-room-design",
+      "match": true
+     }
+    ]
+   },
+   "playgama": {
+    "found": 0,
+    "verdict": "пусто",
+    "top": []
+   }
+  },
+  "design my room": {
+   "roblox": {
+    "found": 40,
+    "strong": 0,
+    "young_strong": 0,
+    "verdict": "пусто",
+    "direct": [
+     {
+      "name": "Tiny Rooms: Design And Decorate",
+      "universe": 10773045202,
+      "place": 78052435188846,
+      "playing": 868,
+      "votes": 7401,
+      "like": 93,
+      "age_d": 42,
+      "visits": 2237466,
+      "url": "https://www.roblox.com/games/78052435188846",
+      "fake": false
+     }
+    ],
+    "other": [
+     {
+      "name": "🌳 Build Outdoor Houses!",
+      "universe": 10777339959,
+      "place": 132267442422228,
+      "playing": 16163,
+      "votes": 5980,
+      "like": 74,
+      "age_d": 20,
+      "visits": 28226561,
+      "url": "https://www.roblox.com/games/132267442422228",
+      "fake": false
+     },
+     {
+      "name": " [🔨] Block Building Sandbox [PLOTS]",
+      "universe": 10776404377,
+      "place": 80185241599008,
+      "playing": 12236,
+      "votes": 2022,
+      "like": 67,
+      "age_d": 24,
+      "visits": 10886025,
+      "url": "https://www.roblox.com/games/80185241599008",
+      "fake": false
+     },
+     {
+      "name": "[🎨] Draw My Avatar",
+      "universe": 10778913594,
+      "place": 140124868611082,
+      "playing": 5255,
+      "votes": 5354,
+      "like": 76,
+      "age_d": 13,
+      "visits": 5005823,
+      "url": "https://www.roblox.com/games/140124868611082",
+      "fake": false
+     },
+     {
+      "name": "Decorate a Dorm Room",
+      "universe": 10777290967,
+      "place": 96757543389071,
+      "playing": 5092,
+      "votes": 4003,
+      "like": 79,
+      "age_d": 20,
+      "visits": 3711270,
+      "url": "https://www.roblox.com/games/96757543389071",
+      "fake": false
+     }
+    ],
+    "top": [
+     {
+      "name": "Tiny Rooms: Design And Decorate",
+      "universe": 10773045202,
+      "place": 78052435188846,
+      "playing": 868,
+      "votes": 7401,
+      "like": 93,
+      "age_d": 42,
+      "visits": 2237466,
+      "url": "https://www.roblox.com/games/78052435188846",
+      "fake": false
+     }
+    ]
+   },
+   "steam": {
+    "found": 6188,
+    "strong": 2,
+    "strong_recent": 1,
+    "upcoming": 4,
+    "verdict": "лидер (+старые хиты)",
+    "top": [
+     {
+      "name": "My Dream Setup",
+      "reviews": 3150,
+      "positive": 89,
+      "release": "Feb 20, 2023",
+      "released": true,
+      "recent": false,
+      "url": "https://store.steampowered.com/app/2200780/"
+     },
+     {
+      "name": "Hotel Architect",
+      "reviews": 1019,
+      "positive": 95,
+      "release": "May 14, 2026",
+      "released": true,
+      "recent": true,
+      "url": "https://store.steampowered.com/app/1602000/"
+     },
+     {
+      "name": "Home Planner - Design Room 3D - Pro",
+      "reviews": 410,
+      "positive": 59,
+      "release": "May 30, 2019",
+      "released": true,
+      "recent": false,
+      "url": "https://store.steampowered.com/app/1066110/"
+     },
+     {
+      "name": "SEVEN DAYS: Strange Locked-Room Life",
+      "reviews": 199,
+      "positive": 94,
+      "release": "Dec 2, 2026",
+      "released": true,
+      "recent": true,
+      "url": "https://store.steampowered.com/app/4996610/"
+     },
+     {
+      "name": "A Hole In My Room",
+      "reviews": 68,
+      "positive": 82,
+      "release": "Aug 12, 2026",
+      "released": true,
+      "recent": true,
+      "url": "https://store.steampowered.com/app/3331450/"
+     },
+     {
+      "name": "Flip My Room: Makeover",
+      "reviews": 28,
+      "positive": 67,
+      "release": "May 5, 2026",
+      "released": true,
+      "recent": true,
+      "url": "https://store.steampowered.com/app/4599650/"
+     },
+     {
+      "name": "PLEASE KNOCK -before entering my room-",
+      "reviews": 28,
+      "positive": 96,
+      "release": "Jul 12, 2024",
+      "released": true,
+      "recent": false,
+      "url": "https://store.steampowered.com/app/2827240/"
+     },
+     {
+      "name": "Design My Drink! Demo",
+      "reviews": 15,
+      "positive": 93,
+      "release": "May 31, 2026",
+      "released": true,
+      "recent": true,
+      "url": "https://store.steampowered.com/app/4728080/"
+     }
+    ]
+   },
+   "crazygames": {
+    "found": 2,
+    "matching": 2,
+    "strong": 0,
+    "verdict": "пусто",
+    "top": [
+     {
+      "name": "Roombox Design",
+      "rating": 9.3,
+      "votes": 11750,
+      "mobile": true,
+      "url": "https://www.crazygames.com/game/roombox-design",
+      "match": true
+     },
+     {
+      "name": "Soo Match: Room Design",
+      "rating": 9,
+      "votes": 512,
+      "mobile": true,
+      "url": "https://www.crazygames.com/game/soo-match-room-design",
+      "match": true
+     }
+    ]
+   },
+   "playgama": {
+    "found": 0,
+    "verdict": "пусто",
+    "top": []
+   }
+  }
+ },
+ "diagnosis": {
+  "code": "лидер",
+  "gap": 2,
+  "text": "спрос доказан, нужен заметный твист: Decorate a Dorm Room 5123 онлайн, 79%, 3.7M визитов, 20 д"
+ }
+}

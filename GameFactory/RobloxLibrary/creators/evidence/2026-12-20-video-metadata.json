@@ -1,0 +1,68 @@
+{
+  "checked_at": "2026-12-20T09:46:15+02:00",
+  "videos": [
+    {
+      "id": "asUkHrXfzeY",
+      "title": "I Launched a Roblox Game. Here's What Happened.",
+      "published": "2026-12-20T08:26:05+02:00",
+      "url": "https://www.youtube.com/watch?v=asUkHrXfzeY",
+      "transcript_in_cache": false,
+      "name": "RapstrikeDev",
+      "channel": "UCRxymGLB2pYoN4_l04ULnAQ",
+      "duration_seconds": 364,
+      "chapters": [
+        "0:00 Intro",
+        "0:23 How the game works",
+        "1:02 Day 1: buying the ads",
+        "1:47 Making the thumbnails with ForgeGUI",
+        "2:22 5 hours later",
+        "2:49 Day 2",
+        "3:18 Day 3",
+        "4:04 2 weeks later",
+        "4:43 Day 30: the result",
+        "5:13 What I learned"
+      ],
+      "description_summary": "I spent $160 on Roblox ads for my new game Make a Cartoon and recorded everything: buying the ads, the first day, and every check-in for a whole month. Did it blow up or flop?",
+      "mentions_forgegui": true
+    },
+    {
+      "id": "9sg5l0dxXGw",
+      "title": "How to Make a F*ck Ton of Money on Roblox With Pixel Games (NO BS)",
+      "age": "13 hours ago",
+      "name": "ItsTaptify",
+      "channel": "UCNb_ad3Qpo1uKZp2ZwfPIrw",
+      "url": "https://www.youtube.com/watch?v=9sg5l0dxXGw",
+      "published": "2026-12-19T19:51:13+02:00",
+      "duration_seconds": 542,
+      "chapters": [
+
+      ],
+      "description_summary": "Pixel games might be one of the easiest ways to make a f*ck ton of money on Roblox right now.",
+      "mentions_forgegui": true
+    },
+    {
+      "id": "HneArLUBiwI",
+      "title": "Roblox Showed My Game to 1.4M People. Then Stopped.",
+      "age": "8 hours ago",
+      "name": "CuliRBLX",
+      "channel": "UCNwC0v4N-9JyAMXmFk1rRVA",
+      "url": "https://www.youtube.com/watch?v=HneArLUBiwI",
+      "published": "2026-12-20T01:28:44+02:00",
+      "duration_seconds": 429,
+      "chapters": [
+        "0:00 1.4 million in one day",
+        "0:11 Where this data comes from",
+        "0:36 How the home page picks games",
+        "1:27 Explore: the first week",
+        "2:03 Expand: the spike",
+        "2:44 The 4 signals Roblox watches",
+        "4:13 Why the traffic stopped",
+        "4:52 Your game page (sponsored by ForgeGUI)",
+        "5:51 What I'd do differently",
+        "6:43 Final thoughts"
+      ],
+      "description_summary": "Try ForgeGUI here! https://forgegui.com",
+      "mentions_forgegui": true
+    }
+  ]
+}

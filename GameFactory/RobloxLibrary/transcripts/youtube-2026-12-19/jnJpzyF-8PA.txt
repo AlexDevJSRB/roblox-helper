@@ -1,0 +1,266 @@
+[00:00:00] On Halloween, Roblox games make twice as
+[00:00:02] much money as any other holiday, but
+[00:00:05] there's a problem. Halloween is in 1
+[00:00:07] month and I don't have a game.
+[00:00:11] I opened Roblox Studio and started
+[00:00:13] resizing some sword models. I gave each
+[00:00:16] sword a handle and turned it into a
+[00:00:18] tool, so now players can actually hold
+[00:00:20] them.
+[00:00:21] Next, I added all the scripts this game
+[00:00:24] needs to work, but then our first
+[00:00:26] problem showed up. We were stuck in
+[00:00:28] first-person mode and that's not what I
+[00:00:31] want. So, we deleted it. Now, I can join
+[00:00:34] the game normally, but there's still a
+[00:00:36] lot of errors to fix. Hello, future
+[00:00:38] Meadow here. While old Meadow is fixing
+[00:00:40] the errors, let me explain the game
+[00:00:42] idea. There's a giant pumpkin in the
+[00:00:45] middle of the map. Zombies attack it
+[00:00:47] from every direction and your job is to
+[00:00:50] protect the pumpkin for all 100 days.
+[00:00:55] And now that errors are gone and we have
+[00:00:57] a plan, it is time to work on the
+[00:00:59] swords. I found an animation pack, but
+[00:01:02] none of those things felt right. So, I
+[00:01:04] ordered custom animations. While my
+[00:01:07] friend was working on them, I coded how
+[00:01:09] the sword actually works. Then, I just
+[00:01:12] added my friend's animations and when we
+[00:01:14] played the game, the swords work and
+[00:01:16] they hurt zombies. But then, I noticed a
+[00:01:19] big problem with the zombies. I was
+[00:01:21] building them with something called
+[00:01:23] humanoids. They work fine for one or two
+[00:01:25] zombies, but with hundreds, the game
+[00:01:27] will get super laggy. So, I switched to
+[00:01:30] something called animation controller.
+[00:01:33] The zombies can still move [music] and
+[00:01:34] animate, but the game runs much, much
+[00:01:37] smoother. Then, I struck gold. I found a
+[00:01:39] zombie animation pack for only 20 bucks
+[00:01:42] and it made our zombies look like a
+[00:01:44] million bucks. I added two different
+[00:01:46] types of zombies and each with their own
+[00:01:49] moves. Later on, we'll add a lot more. I
+[00:01:51] spent the rest of the day polishing
+[00:01:53] everything and then went to bed.
+[00:01:59] When I woke up on day two, I was in
+[00:02:00] panic. I realized how huge this project
+[00:02:03] was and how little time I had. So, I had
+[00:02:06] to call my friend Off Wire. I sent him
+[00:02:08] all my ideas for the map and he got to
+[00:02:10] work right away. While he's building the
+[00:02:13] map, I started on zombie death
+[00:02:15] animations. And after a lot of tries, I
+[00:02:17] decided we're better off with no death
+[00:02:20] animations than with the ones I made.
+[00:02:22] So, I just moved to the weapon shop.
+[00:02:24] Players can buy weapons while defending
+[00:02:26] the pumpkin or while chilling in the
+[00:02:28] lobby.
+[00:02:35] >> [music]
+[00:02:36] >> Once the menu was done, I made it pop up
+[00:02:39] whenever a player steps on this part.
+[00:02:41] Now, we just need to set up all the
+[00:02:43] swords.
+[00:02:51] Holy sword, that took forever. But,
+[00:02:53] finally, every sword in the shop has its
+[00:02:56] own picture. Let's check how Off Wire is
+[00:02:59] doing. Why is he dressed like that?
+[00:03:01] Anyway, our swords and zombies are
+[00:03:03] looking great, but there is no way for
+[00:03:05] players to make money. So, I made
+[00:03:08] zombies drop candy when they die, but
+[00:03:10] the candy made the game laggy and it
+[00:03:12] fell apart when it dropped. So, I
+[00:03:15] optimized the candy models and welded
+[00:03:17] their pieces together, and that fixed
+[00:03:19] it. It still felt a bit boring, so I
+[00:03:21] added a little pop-up whenever you pick
+[00:03:23] up candy. And just as I finished, Off
+[00:03:25] Wire messaged me saying the map was
+[00:03:27] done. And then the aliens took him. What
+[00:03:29] the f-
+[00:03:50] >> game after all. Then I added a pumpkin
+[00:03:52] model and put an invisible box around
+[00:03:54] it, so the game knows when zombies are
+[00:03:56] hitting it. Now, I just need the zombies
+[00:03:58] to attack the pumpkin like this. Oh,
+[00:04:01] wait. Wait. Wait. That's not right.
+[00:04:03] Maybe like this. Oh, yeah, like this.
+[00:04:05] Now, zombies go for the pumpkin and they
+[00:04:07] only attack you if you get close enough.
+[00:04:10] Now, it's a good time to build a map for
+[00:04:12] the actual game. Off wire did an amazing
+[00:04:14] job on the lobby, so that gives me a
+[00:04:16] great example to follow. So, enjoy this
+[00:04:19] little time lapse while I try to build
+[00:04:21] something half decent.
+[00:04:24] >> [music]
+[00:04:29] [music]
+[00:04:38] >> Once I finish with the actual map, I
+[00:04:41] made some changes to the lobby, so both
+[00:04:42] maps match in style a bit more. And that
+[00:04:45] means that we are officially done
+[00:04:48] building, which also means it is time
+[00:04:50] for a cool build review.
+[00:04:54] >> [music]
+[00:05:01] >> Okay. Okay. Okay. Back to work. First, I
+[00:05:03] added a candy counter on the screen, so
+[00:05:05] you can always see how much candy you
+[00:05:06] have.
+[00:05:08] Next, I changed the [music] font of the
+[00:05:10] whole game to something a bit more
+[00:05:12] spookier. Then, I set up 10 zombies,
+[00:05:15] each with three of its own animations,
+[00:05:17] which was pain of my existence, but I
+[00:05:19] happily did it anyway. With all of that
+[00:05:21] done, the game was looking pretty good,
+[00:05:23] but we are still missing a lot of
+[00:05:25] important stuff, like teleporting from
+[00:05:27] the lobby to the actual game, some ways
+[00:05:30] to make Robux, and maybe even some more
+[00:05:32] alien I mean power-ups.
+[00:05:36] If you are scared of aliens, then visit
+[00:05:38] my shop. We just added a ton of
+[00:05:40] Halloween exclusive packs, and you can
+[00:05:42] use my code metal25 for 25% off your
+[00:05:46] entire purchase. The link is in [music]
+[00:05:48] the description.
+[00:05:49] I have to be honest with you guys. I
+[00:05:51] have been ignoring the alien in the
+[00:05:53] room. I've only made the lobby
+[00:05:54] teleporting once before and I have no
+[00:05:57] clue what I'm doing. First, I stole the
+[00:05:59] menu for the teleporters. Then I brought
+[00:06:02] in my old scripts and tried to make them
+[00:06:04] work with this game. And honestly, it
+[00:06:06] worked. So, I redesigned the menu in our
+[00:06:09] Halloween style and it was time to test
+[00:06:12] it. But that's when I realized I made a
+[00:06:14] terrible mistake. When you join the
+[00:06:16] game, you skip the lobby and go straight
+[00:06:18] into the match. This is a big problem,
+[00:06:21] but I came up with an odd solution. You
+[00:06:23] just need to swap them. Put the lobby
+[00:06:25] where the match was and the match where
+[00:06:27] the lobby was. I know it sounds
+[00:06:28] confusing, but if I did it right, it
+[00:06:30] should work.
+[00:06:32] And I just got teleported back to the
+[00:06:35] lobby. Where is my match place? Did I
+[00:06:37] delete it? What's happening? Oh, no, I
+[00:06:39] just forgot to update the place ID.
+[00:06:43] Man, this was such a roller coaster, but
+[00:06:46] we are not done yet. Next, I added a
+[00:06:48] limited stock sword. First, I made the
+[00:06:51] sword, then the display stand and a
+[00:06:53] button on the screen. If I may say so,
+[00:06:55] it looks amazing. Once it was all coded,
+[00:06:58] it was time to test, but when I bought
+[00:07:00] it, I got the wrong sword. Honestly, I
+[00:07:03] was so done chasing random errors by
+[00:07:06] this point, so I just reconfigured all
+[00:07:08] the swords from scratch again and that
+[00:07:10] fixed it. It is fair to say that they
+[00:07:12] fought kicked my butt, but hey, it could
+[00:07:14] have been could have been kidnapped by
+[00:07:16] aliens or something, you know? Just take
+[00:07:17] a moment to appreciate what we've done
+[00:07:20] so far.
+[00:07:26] >> [music]
+[00:07:32] [groaning]
+[00:07:39] >> Yo, yo, yo, yo. We're trying to hit
+[00:07:41] 50,000 subscribers by the end of the
+[00:07:43] year. So, please smash that subscribe
+[00:07:46] button for me.
+[00:07:48] Do you guys know what packages are?
+[00:07:50] Yeah, neither do I. But, I spent few
+[00:07:52] hours working with them. After that, I
+[00:07:54] started on power-ups. They are buttons
+[00:07:57] on the screen just like this. Now, in
+[00:07:59] the middle of the match, you can heal
+[00:08:00] yourself
+[00:08:02] or the pumpkin.
+[00:08:05] But, we still had a massive problem. Our
+[00:08:07] game is made out of matches, but matches
+[00:08:10] never end. So, I started working on the
+[00:08:13] end screen right away. It shows up when
+[00:08:15] you die, when the pumpkin is destroyed,
+[00:08:18] or when you win. It also shows some cool
+[00:08:20] stats about your match. And after 10
+[00:08:22] seconds, you get teleported back to the
+[00:08:25] lobby. I also noticed it's impossible to
+[00:08:28] visit the weapon shop with so many
+[00:08:30] zombies everywhere. So, I added a little
+[00:08:32] shortcut. As soon as you can afford the
+[00:08:35] next weapon, the game offers it to you
+[00:08:38] right here. No weapon shop needed.
+[00:08:40] Hopefully, this makes the gameplay a lot
+[00:08:42] easier. With all that done, there was
+[00:08:45] one thing left, making Robux. I didn't
+[00:08:48] want to go overboard with this. So, I
+[00:08:50] just added two game passes, double
+[00:08:53] damage and double candy. I added some
+[00:08:55] polish, and we had this. Now, the easy
+[00:08:58] part is over. Next, we have to make this
+[00:09:01] game go viral. And here is my
+[00:09:03] step-by-step plan. First, we need to get
+[00:09:05] a trailer and some thumbnails. Second,
+[00:09:08] we need to test the game. Third, we need
+[00:09:11] to run ads. And then, fourth, we
+[00:09:14] hopefully go viral. First, I asked my
+[00:09:16] friend to make me a game trailer, and he
+[00:09:19] finished it right away. It looks
+[00:09:21] amazing.
+[00:09:24] But, when I tried to upload it, I got
+[00:09:26] this error. The file was too big. So, I
+[00:09:29] exported again, and it went from 150 MB
+[00:09:33] down to only 80 MB. Then, we had to wait
+[00:09:37] 24 hours for Roblox to approve the
+[00:09:40] thumbnail. That's just insane, but it
+[00:09:42] actually worked out in our favor because
+[00:09:44] it gave us time to order thumbnails. We
+[00:09:46] made some AI ones, and we have a
+[00:09:49] handmade one as well. So, there's
+[00:09:51] something for everyone.
+[00:09:55] Once all art was done, we uploaded to
+[00:09:58] Roblox, but then I got stuck. I had no
+[00:10:01] way to test the game. Nobody was active.
+[00:10:04] So, I shared it in my Discord server and
+[00:10:07] let you guys test the game. And wow, you
+[00:10:10] found bugs fast. The biggest bug was
+[00:10:13] players not getting sent back to the
+[00:10:15] lobby after the match. And huge
+[00:10:18] shout-out to Fresh in my Discord server
+[00:10:20] for helping me fix this. Once everything
+[00:10:22] was fixed, it was time to run ads. And
+[00:10:26] then, we waited.
+[00:10:29] I can't believe 7 days ago I didn't even
+[00:10:32] have a game. And now, look at it. The
+[00:10:36] ads have been running for less than a
+[00:10:38] day, and 140 people have already played
+[00:10:41] the game. And the game has made 70
+[00:10:43] Robux. That might not sound like much,
+[00:10:45] but remember, Halloween hasn't even
+[00:10:48] started yet. But it was not all perfect.
+[00:10:50] Our click-through rate on handmade
+[00:10:52] thumbnail was awful. So, to fix it, I
+[00:10:55] also added AI ones. Hopefully, this will
+[00:10:58] be better. But here's the thing.
+[00:11:00] Halloween is still 3 weeks away. That's
+[00:11:02] when Roblox games make twice as much
+[00:11:04] money as on any other time of the year.
+[00:11:07] And now, for the first time, I actually
+[00:11:09] have a game ready for it. So, will this
+[00:11:12] pumpkin survive Halloween? I guess we
+[00:11:14] will have to find out. If you want to
+[00:11:16] help grow the game, link is in the
+[00:11:18] description. Go protect that pumpkin.
+[00:11:22] Off what? Where have you been?
+[00:11:24] >> You wouldn't want to know.
+[00:11:26] >> We have reached 10 channel members. That
+[00:11:28] is crazy. Thank you so much for joining
+[00:11:30] and making these videos possible.

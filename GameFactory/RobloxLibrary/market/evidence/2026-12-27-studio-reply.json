@@ -1,0 +1,16 @@
+{
+  "checked_at": "2026-12-27T09:49:13+02:00",
+  "source": "https://devforum.roblox.com/t/5035671/36.json",
+  "topic_id": 5035671,
+  "title": "Studio Updates: Better Studio Performance and New MCP Capabilities",
+  "post": {
+    "id": 15178693,
+    "post_number": 36,
+    "created_at": "2026-12-25T22:59:02.307Z",
+    "updated_at": "2026-12-25T22:59:02.307Z",
+    "username": "DevOdysseus",
+    "staff": true,
+    "post_url": "/t/studio-updates-better-studio-performance-and-new-mcp-capabilities/5035671/36",
+    "text": "Hi all – For creators looking to publish an existing Team Create place through MCP, you can ask your agent to use execute_luau in the Edit datamodel and run: game:GetService(“AssetService”):SavePlaceAsync({SaveWithoutPublish = false}) Ensure your agent has the appropriate permissions and confirm the destination place before publishing. We’re working on making publishing more seamless and discoverable for agents in the upcoming releases."
+  }
+}

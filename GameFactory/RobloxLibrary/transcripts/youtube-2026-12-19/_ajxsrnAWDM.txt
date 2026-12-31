@@ -1,0 +1,4 @@
+[00:00:00] Making a game using only your comments day 7, day's comment, add an obi.
+[00:00:04] So I opened an obi template from Roblox Studio and I copied it to our place.
+[00:00:10] I adjusted the size of the baseplate and now when you join the game you can play an obi.
+[00:00:14] What stupid feature should I add next?

@@ -1,0 +1,269 @@
+[00:00] I made four viral roblox games in a row and here is the truth that nobody fucking tells you man guys
+[00:08] I've been gone for a minute. It's been about a month. I just had a kid
+[00:12] You can see i've been shaved kind of fucking disheveled. It's just been a long ass month, man
+[00:16] But I want to take the time today to
+[00:19] Catch you guys up to speed
+[00:20] On a recent game we launched
+[00:23] And this video is actually not going to be another victory lap. Whoa. Look at what fucking tizzy
+[00:28] Did I made another game? It's actually going to be a deep dive
+[00:32] into why one of my biggest projects yet actually
+[00:37] Flopped and the lessons learned from it
+[00:39] So here's boats go boom if you want go check it out on roblox six months in dev time peaked at 6k ccu
+[00:45] You'll see currently ccu is currently cooked. What the fuck happened with this game because I truly believe that it's more important
+[00:52] I just tweeted this recently
+[00:53] It's more important to understand why a game failed rather than understand why a game succeeded
+[00:58] So this video is going to be a lot of yap on
+[01:00] Why I ultimately think this game failed
+[01:03] How you can save yourself from a lot of fucking wasted money effort constant iteration basically
+[01:11] here's a video of me just yapping about why I think this game flopped and how you can
+[01:19] Basically prevent yourself from experiencing the same thing because yeah
+[01:22] We put probably like 20 grand into this game six months of dev time this this one fucking hurt man
+[01:27] Not gonna lie. Okay. This was one of my first like actual passion projects before I get into it though
+[01:33] I do want to give a huge shout out to the team
+[01:35] Okay
+[01:35] The current state of where the game is at has nothing to do with their capability
+[01:40] Like this team is fucking goaded man. Okay. The reason this game doesn't have
+[01:45] high ccu right now is because I
+[01:48] failed as
+[01:49] A game designer
+[01:51] I'll come out publicly. I fucked up on this game
+[01:53] Has nothing to do with this team the team still deserves all of their flowers if you guys see my discord
+[01:57] Maybe say what's up?
+[01:58] You know, we got world cast the lead dev eli lead dev fall to deep builder raised to the ui
+[02:03] Commissar animator lead modeler and then if you go in the actual game, there's credits the game in my opinion
+[02:09] It's it's beautiful. We put a lot of love into the game, but ultimately it flops
+[02:12] Okay, and here is fucking why all right? Here's the harsh reality
+[02:17] Okay
+[02:18] I mean look at this game man. What a fall from grace. It goes up up up team's hyped
+[02:22] bam
+[02:23] Took a shit. Why here's my theory and here's again how
+[02:28] You can prevent yourself from doing the same. Okay, and ultimately comes down to this a game for everyone
+[02:34] Is a game for no one
+[02:36] Okay, making a game for everyone is a game
+[02:39] For no one some guy from some game studios said that
+[02:43] At some point somewhere. Okay
+[02:44] What does this mean instead of watering down mechanics to please everyone focus on building a distinct high quality experience for a specific audience
+[02:52] Some of my expert game designers are watching this like yo tizzy. No fucking shit. This is obvious. Well, hey, bro
+[02:58] I don't know if you guys forgot but i've only been doing this shit for a year
+[03:00] Okay, i'm still learning bro. All right, so
+[03:03] Ultimately this game simply tried to please too many different audiences at once ultimately retained
+[03:07] No one taking on the chin like a fucking man. Let's get into it. Okay mistake number one
+[03:12] What happened with this game?
+[03:14] Took way too long to ship
+[03:16] Okay, people talk about things like mvp minimal viable products, you know get feedback quickly
+[03:21] We started debbing this game in may. All right went through probably five to six different versions of the game
+[03:26] I mean tons of different builders. You can see the credits just like a lot went into this game
+[03:30] So what went wrong?
+[03:31] All right. First things first is feedback in an echo chamber
+[03:34] Okay, my community praised it friends praised it. We had fun playing with my community, but ultimately actual live
+[03:43] players
+[03:44] Churned like crazy the d7 is cooked on this game
+[03:47] All right d1 started off great and then you know started going down we'll get into all of it
+[03:51] ultimately we implemented too many features diluting the core gameplay and it's
+[03:57] Just enough fun for tons of people but not super fun for one specific type of person
+[04:02] That's going to be the recurring theme throughout this video. There's just too
+[04:06] Much going on this game. You can steal boats. You can build boats. The boats have a motor
+[04:10] It's kind of like floating bed wars. There's also fps systems melee weapons have abilities. There's a grappling hook
+[04:15] There's weather events, etc, etc. This is just a lot of feature bloat
+[04:19] Okay, and sometimes you can't see the fucking label when you're inside the pickle jar, bro
+[04:24] And you know working day in and day out in this game. We just could not see this and this is ultimately
+[04:30] My fault. Okay, not the team's fault
+[04:33] It's my fault and again a little fun for just about anyone but not insanely fun for one type of player
+[04:39] Okay, let's dive deeper into this man. This is what this is why I think it flops if you guys have different like
+[04:43] Theories, I mean let me know in the comments below but what we found interesting
+[04:48] It's because when I first launched this game, I thought okay
+[04:51] I'm getting this weird audience because I put the wrong genre right we were targeting an fps genre with this game
+[04:56] Okay, I made the mistake. I put the wrong genre algo started sending us these types of players
+[05:00] But ultimately the algo will send you players that deeply engage the game
+[05:04] So i'm looking at the people also joined in our game and i'm seeing like vehicle warfare games
+[05:08] I'm seeing like physics games ragdoll sandbox for some reason our players also play ragdoll sandbox
+[05:14] Like why I don't see a single fps game
+[05:17] Here on people also joined so our target audience was not taking this game
+[05:22] Okay, I did some more digging and check this out. I'm in the game chat saying hey guys have a question
+[05:27] Do you play fps games this kid says?
+[05:30] This kid says I don't know what that is first person shooter games. No, okay
+[05:34] Okay, so a large portion of our player base didn't even play fps games. Let's let's chunk this down
+[05:40] This is what I realized there was three types of players in our game. Okay, and again
+[05:45] Just fun enough for all three of them, but not super fun for one specific person
+[05:50] So let's let's look at the fps sweat and if you play the game
+[05:52] You'll kind of get a feel for what the fuck i'm talking about here. Okay, what does the fps sweat want?
+[05:57] This is my understanding as of today. Okay devs that make fps games. You obviously know more they want
+[06:03] Competition and they seek out experiences that offer mechanical mastery
+[06:08] Okay, if you look at rivals clips, I mean these kids are hitting trick shots jumping off the walls fucking rocket jumping bomb jumping all this shit
+[06:14] There's movement. Okay mechanical mastery via movement aim and chaining inputs
+[06:19] What I mean by that like you fucking bomb jump and then all of a sudden you're using the katana to deflect bullets
+[06:24] And then bam you kill someone you're chaining those inputs
+[06:27] Okay, why did they churn from our game because this was our target audience. This is my theory
+[06:32] There's a limited movement in our game. Okay, our game is pretty static
+[06:35] You stand on your boat and you shoot people now
+[06:37] We did add the grappling hook to help solve for this
+[06:39] But it just wasn't enough and also the fps audience when I actually talked these players
+[06:44] They didn't give a shit about building and our theory was
+[06:47] We'll make a building secondary
+[06:49] Okay, we have even
+[06:52] The ability to generate a random boat players don't necessarily have to build a boat to engage in our game
+[06:57] All right
+[06:57] But you know conversely on the flip side most of players that did engage with our game
+[07:03] Were the fucking boat building kids. Okay, so the fps sweats they found the game to be too easy
+[07:08] Game was interesting for maybe a session or two and I would see these kids come in right they would they would come in
+[07:12] Wreck everyone in the server dip game is born, right? I would see the feedback
+[07:18] in our creator dashboard
+[07:20] These kids saying game is too easy at ranked. Okay, and I know that's my fps sweats player archetype number two
+[07:26] the creative builder, okay, this was I would guess probably
+[07:31] 20 maybe 30 percent of our
+[07:34] Players, so what are they like? They love building creative expression. Okay, they're playing build a boat for treasure
+[07:39] They'll spend hours making cool looking boats. I just they love fucking building. I mean you've seen it
+[07:44] You've seen it right huge audience for this on roblox. Why did they churn?
+[07:47] Well, there's a mechanic in our game where you build the boat. Okay, let's say you're a creative builder type kid spend
+[07:54] Three hours, okay
+[07:55] This is a hyperbole but three hours building a fucking cool looking boat
+[07:59] Just to have some kid come in and shoot your boat's motor and your entire creation explodes instantly
+[08:04] But you're not being rewarded for your creativity. Okay, and this type of player is not necessarily looking for competition
+[08:10] Okay, this is more of like a sandbox very casual type of player. All right. Look at build a boat for treasure
+[08:15] I mean
+[08:16] That's a casual game this type of player prefers to test their creation in a more casual setting whether it's like vehicle to vehicle combat
+[08:22] Which is more niche or testing against the environment
+[08:25] I mean you guys have seen all these types of games where you build something then you test it against you know
+[08:28] The level of the environment build a boat for treasure is a perfect example
+[08:31] So that's why I believe they churned like they weren't asking for competition. We tried to cram
+[08:37] Too much shit in this game. This game became
+[08:40] over-engineered and this is just like
+[08:43] a warning to my devs out there that are working on passion projects and
+[08:47] Obsessing about adding this feature and this feature and this feature and not launching bro
+[08:52] I'm telling you right now
+[08:54] Keep it stupid simple
+[08:56] That's what I wish we did with this game
+[08:59] We loved working on this game and we just kept adding feature after feature after feature and just diluting the shit out of
+[09:06] all of these audiences
+[09:08] Now the physics destruction kid the third this was majority of our player base
+[09:12] I mean look at this guys. Look at this ragdoll sandbox. Why the fuck
+[09:15] Look
+[09:16] We're this was pissing me off bro when we first starting into algo impressions
+[09:21] I was so frustrated
+[09:22] Like why are ragdoll kids playing our game and then I look at our packaging and i'm like dude
+[09:28] It's called boats go boom. They just want to make
+[09:31] boat
+[09:32] Go boom. Okay. This is probably your eight-year-old ipad kid that just wants to make boat go boom
+[09:37] I mean look at this. This is some field research, right? Do you guys play fps games often? Not really
+[09:43] What made you interest in this game curious, it's fun blowing up boats
+[09:47] I guess that's it. Okay, that's all this kid cares about is making boat go boom, bro
+[09:54] All right. I was trying to like understand this. Okay, then i'm still learning
+[09:58] Why do they turn this my theory? Okay, once the novelty wore off
+[10:01] There was nothing
+[10:03] Left for them. Okay
+[10:04] And guys i'm going to explain like how all these lessons are going to be tied into what you can do differently
+[10:10] And what i'm doing differently for my next game once we get to mistake number five
+[10:14] I mean so this physics destruction kid, right? He comes in he just wants to make boat go boom
+[10:18] He makes boat go boom all of a sudden
+[10:20] He's getting destroyed by the fps sweats, right just like dying constantly and then you could argue
+[10:25] Okay tizzy make skill-based matchmaking we did at a certain time for our onboarding
+[10:30] We had just straight bot matches and it did help with retention
+[10:33] It helped a lot with d1 in the beginning
+[10:35] but these for d7 these kids like they just didn't come back because
+[10:39] Even when they were only playing against bots super easy bots at a certain point the boat going boom that whole
+[10:45] Novelty wore off for them. And of course our packaging attracted this type of player. That was a big mistake boats go boom
+[10:51] I mean we had great ptr. That was a w in this game
+[10:54] There was there was a few w's like we were able to get bounce rate down from 20 to 10
+[10:58] But i'm just focused on mainly learning lessons from this right mistake number three quick on muddy wind condition
+[11:03] Okay, what do I mean by this basically like how do you win the game?
+[11:07] Okay, I would talk to some of the testers dude. I talked to this one kid
+[11:10] He's like, yeah, I didn't understand how to win the game until 15 minutes in like that's
+[11:14] Terrible. That's really bad. The win condition should be readable immediately without a long tutorial slash onboarding our game
+[11:20] It is too complex bro
+[11:21] That's just straight up what it is
+[11:22] Like you have total score getting boat kills and getting player kills contributes to that score and ultimately this
+[11:29] Destruction kid type of player they didn't ask for a win condition. They just want to come and explode boat. That's it bro. Okay
+[11:36] All right, and this is a classic case of
+[11:39] Us kind of loving our own game too much. I think it's fun just for us
+[11:43] But it's not super fun for one specific type of person now
+[11:47] This is a huge one and I should have seen this one coming but too complex for mobile
+[11:52] I would see this feedback a lot game is too hard on mobile now
+[11:56] we had
+[11:58] Huge huge optimization improvements and I should include peter here this kid right here
+[12:03] Incredible at optimizations the shit he did for our game to get it running like literally three to four x the frames
+[12:10] Okay, the frame rate. Okay, so make sure you guys go follow this guy. He's awesome
+[12:14] Helped us a ton with our optimization now too complex for mobile
+[12:18] Let's let's just wrap this up and let's get into what i'm going to be doing different for the next game
+[12:21] And what you guys can also look out for okay
+[12:23] So I mean just look at our game bro if you played on mobile like there's building your boat
+[12:26] There's repairing the boat there shooting aiming reloading using special abilities managing your motor hp getting back on your boat
+[12:32] Teleporting your boat accessing weapons making loadouts overall just a ux nightmare just too much
+[12:39] Too much cognitive load
+[12:41] For our typical player which 80% of our players were on mobile and they were physics
+[12:47] sandbox kids
+[12:50] They didn't ask for all this this is just too much for them
+[12:53] I should have seen it coming, but hey man you live and learn
+[12:56] So mistake number five and what are we going to do differently next time?
+[13:00] Not clearly defining the ideal player persona
+[13:06] And here's what we're going to do differently. This is actually something I learned
+[13:09] Back in ecom when I used to do a lot of copywriting
+[13:12] This is something called the rule of one and I think it can apply to just about any business or any
+[13:19] Thing that you're marketing and it dictates that a marketing piece should center on one big idea
+[13:24] One core emotion and one captivating story. So how does that translate one ideal player?
+[13:30] Okay
+[13:31] One novel core mechanic and one core emotion that drives them to keep playing
+[13:36] Let's take a look at the different player archetypes here. Okay, there's the competitor
+[13:41] Where their primary motivation is outperforming other players. There's the achiever they like progression achievements accomplishments explorer
+[13:48] Okay, so there's all these different types of player archetypes and there will be cross-pollination in your games and that's okay, but
+[13:54] Ultimately trying to satisfy everyone equally can result in a game that nobody particularly loves
+[14:01] Okay, and i'm sure you've probably sound like a broken record, but ultimately spending so much time
+[14:06] Building this game. We implemented too many features from too many different player archetypes
+[14:11] We had one guy say hey you should add melee abilities one guy's like a grappling hook one guy's like
+[14:16] I want more stuff to build these are all different player archetypes
+[14:19] So how can you prevent yourself from doing this? Here's my working theory
+[14:23] Okay, and this is just the reality everyone when they make a game
+[14:26] They have a reference game a game that is inspired inspiring their current dev game
+[14:31] maybe it's several reference games, but I think it's important to pick one specific reference game and
+[14:36] choose one specific
+[14:38] Player type within that reference game and understand why they deeply engage with that reference game now
+[14:45] Perfect example here is doom spire brick battles
+[14:48] this game
+[14:50] If you go play it you guys are probably played this is a famous roblox game, right?
+[14:53] Seems like a super casual game shoot tower blow up tower simple anyone can play it
+[14:57] But why is there almost half a million views on a video?
+[15:02] explaining complex
+[15:05] movement
+[15:06] In doom spire brick battle. These are sweaty kids, bro. You watch this video
+[15:10] I mean, it's like how to bomb jump how to rocket jump how to do all this crazy stuff
+[15:14] So when you're designing a game, this is what i'm going to do different for our next game
+[15:17] And what i'm learning when you're looking at your reference game understand one specific player type and understand why that player type
+[15:23] Deeply engages this game seems so simple on the surface
+[15:26] But there's a lot of mechanical depth and mastery under the hood in this game and whoever designed this game
+[15:31] I mean go to bro a billion visits. I mean results speak for themselves, right?
+[15:35] You got to learn from the great so answers the question for you. Who is this game for?
+[15:39] All right design your game
+[15:42] For one specific fucking player type man. I mean, whew
+[15:46] What an expensive lesson for me to learn bro, and then of course there's going to be
+[15:50] Surrounding people that have different motivations, but you have your core player here, right?
+[15:54] And then some people will be motivated by status and then just socialization collection progression, right?
+[15:59] And there's a broader addressable audience and then there's casual accessibility and it expands from there
+[16:03] But you need to focus on this bullseye first and every design decision
+[16:09] Should more often than not be filtered through
+[16:13] This one specific player type if we had done that for boats go boom
+[16:18] We probably would have never added building to our game
+[16:21] Okay
+[16:22] Building would have never been a thing. All right, it probably wouldn't even have been a boat game
+[16:27] Because do fps players care about a boat game. It really limits their movement
+[16:30] That's something they really care about when you watch this video this type of player cares about mechanical mastery and movement once you've identified who
+[16:38] The core player is within your reference game understand what other games they play and why and this will help you answer the question
+[16:45] How can I uniquely position my game to this audience? This game's been blown up. Okay
+[16:51] Grapple sniper arena this game took a look at the fps audience where they like movement mechanical mastery, okay
+[17:00] And they just amplified that and now boom there's amplified movement you can freaking grapple across the map
+[17:06] One simple core mechanic that feels novel to the audience and amplifies
+[17:11] The reason they play the game to begin with
+[17:14] Okay, and then you want to filter your design decisions through the lens of that player and you can simulate these
+[17:20] Conversations with your core player
+[17:22] You can ask chat bt to deeply research this target audience and simulate a conversation with them and say hey
+[17:28] Should I add this to the game? Yes or no?
+[17:30] Okay, this is just a thought experiment you can do and this will help you answer the question
+[17:34] When you're debating with your team should we include this feature or system you want to filter that design decision through
+[17:39] This ideal player and ultimately guys to wrap this up there will of course be audience overlap
+[17:44] But the goal is to make a game that at least one player
+[17:47] Type absolutely loves okay. You want that core
+[17:51] Fan base that a specific player type absolutely loves. Hey man, we out here still learning
+[17:58] Appreciate you guys patience. I know I haven't uploaded in a while. It's just been irl stuff's been crazy
+[18:03] You know just started a family and yeah, dude
+[18:05] I mean we're still out here building games thought this video would be kind of a fresh take because you know
+[18:11] Most of my videos i'm yapping about successes
+[18:14] First one yapping about a failure and much love to y'all guys. Hope you all got value from this video
+[18:19] Seeing the next one. Peace

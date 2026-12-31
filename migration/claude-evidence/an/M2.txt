@@ -1,0 +1,69 @@
+  ! https://apis.roblox.com/search-api/omni-search?searchQuery=natural%20disaster%20: HTTP Error 429: Too Many Requests
+  ! https://apis.roblox.com/search-api/omni-search?searchQuery=spawn%20anything&sess: HTTP Error 429: Too Many Requests
+
+## «type a word»
+Roblox: пусто · найдено 40, по названию 0, сильных (≥5k онлайн) 0, из них моложе 90 д 0
+   другие названия (открой, нет ли прямого аналога): [📝] Cheat During The Test 16593; +1 Speed Keyboard Escape | Can 13102
+Steam: лидер (+старые хиты) · найдено 1239, сильных (≥1000 отзывов) 4, из них за 2 года 2, не вышли 4
+     11001 отз  95%   Oct 1, 2019  NGU IDLE  https://store.steampowered.com/app/1147690/
+      1552 отз  92%  May 22, 2025  Warhammer 40,000: Boltgun - Words of Ven  https://store.steampowered.com/app/3533730/
+      1271 отз  92%   Oct 9, 2024  Glyphica: Typing Survival  https://store.steampowered.com/app/2400160/
+      1063 отз  84%  Dec 12, 2025  Anomalous Coffee Machine 2  https://store.steampowered.com/app/3797340/
+       101 отз  64%  Mar 24, 2026  RoadCraft – Invictus Type A Scout  https://store.steampowered.com/app/3470710/
+CrazyGames: пусто · найдено 2, по названию 0, сильных (≥50k голосов) 0
+      24806 гол  9.5  (не по теме?) Death Note Type  https://www.crazygames.com/game/death-note-type
+       3247 гол  8.5  (не по теме?) Battle Typer  https://www.crazygames.com/game/battle-typer
+Playgama: пусто · совпадений по названию 0: 
+
+## «word becomes real»
+Roblox: пусто · найдено 40, по названию 0, сильных (≥5k онлайн) 0, из них моложе 90 д 0
+   другие названия (открой, нет ли прямого аналога): [📝] Cheat During The Test 16593; 🌎 In This World 13959; +1 Speed Keyboard Escape | Can 13075; 🎄 Survive Your Ideas 9648
+Steam: забито (+старые хиты) · найдено 10148, сильных (≥1000 отзывов) 6, из них за 2 года 3, не вышли 4
+     62139 отз  96%  Aug 11, 2022  Cult of the Lamb  https://store.steampowered.com/app/1313140/
+     58810 отз  92%  Oct 15, 2019  Disco Elysium - The Final Cut  https://store.steampowered.com/app/632470/
+     17046 отз  73%  Sep 15, 2026  Aniimo  https://store.steampowered.com/app/4126040/
+      1754 отз  64%  Sep 19, 2018  Sniper 3D Assassin: Free to Play  https://store.steampowered.com/app/922320/
+      1710 отз  98%  Aug 13, 2025  Wagotabi: A Japanese Journey  https://store.steampowered.com/app/2701720/
+CrazyGames: пусто · найдено 117, по названию 0, сильных (≥50k голосов) 0
+     512811 гол  8.7  (не по теме?) Words of Wonders  https://www.crazygames.com/game/words-of-wonders
+      54091 гол  7.3  (не по теме?) Word Wipe  https://www.crazygames.com/game/word-wipe
+      22873 гол  7.7  (не по теме?) Wordmeister  https://www.crazygames.com/game/wordmeister
+      19504 гол  8.9  (не по теме?) Word Search  https://www.crazygames.com/game/word-search-lyg
+       4949 гол  8.1  (не по теме?) Word Finder  https://www.crazygames.com/game/word-finder-wyn
+Playgama: пусто · совпадений по названию 0: 
+
+## «natural disaster survival»
+Roblox: нет данных · найдено 0, по названию 0, сильных (≥5k онлайн) 0, из них моложе 90 д 0
+Steam: забито (+старые хиты) · найдено 3931, сильных (≥1000 отзывов) 10, из них за 2 года 6, не вышли 6
+     75148 отз  96%  Jan 24, 2019  Resident Evil 4  https://store.steampowered.com/app/2050650/
+     59027 отз  96%  Feb 26, 2026  Resident Evil Requiem  https://store.steampowered.com/app/3764200/
+     11801 отз  91%  Jun 16, 2026  Zenless Zone Zero  https://store.steampowered.com/app/4162040/
+      7058 отз  71%  May 20, 2025  RoadCraft  https://store.steampowered.com/app/2104890/
+      5024 отз  91%   Sep 1, 2011  Tropico 4  https://store.steampowered.com/app/57690/
+CrazyGames: пусто · найдено 60, по названию 0, сильных (≥50k голосов) 0
+     125718 гол  8.3  (не по теме?) Survive the Disasters: Obby  https://www.crazygames.com/game/survive-the-disasters-obby
+      62419 гол  8.4  (не по теме?) Real War: Not Fake  https://www.crazygames.com/game/real-war-not-fake-sno
+      58136 гол  8.7  (не по теме?) Dead Land: Survival  https://www.crazygames.com/game/dead-land-survival
+      13860 гол  9  (не по теме?) Gun Hero: Cat Survival  https://www.crazygames.com/game/gun-hero-cat-survival
+       5884 гол  8.8  (не по теме?) Real Survival: Not Fake  https://www.crazygames.com/game/real-survival-not-fake
+Playgama: пусто · совпадений по названию 0: 
+
+## «spawn anything»
+Roblox: нет данных · найдено 0, по названию 0, сильных (≥5k онлайн) 0, из них моложе 90 д 0
+Steam: лидер (+старые хиты) · найдено 241, сильных (≥1000 отзывов) 7, из них за 2 года 1, не вышли 5
+    545139 отз  97%  Nov 29, 2006  Garry's Mod  https://store.steampowered.com/app/4000/
+    267114 отз  79%  Jun 14, 2016  Dead by Daylight  https://store.steampowered.com/app/381210/
+     77502 отз  95%  Apr 21, 2022  Teardown  https://store.steampowered.com/app/1167630/
+     40122 отз  79%   May 8, 2018  Conan Exiles Enhanced  https://store.steampowered.com/app/440900/
+      8744 отз  88%  Jul 21, 2023  GoreBox  https://store.steampowered.com/app/2027330/
+CrazyGames: пусто · найдено 4, по названию 0, сильных (≥50k голосов) 0
+       6313 гол  9.4  (не по теме?) Forest Nothing  https://www.crazygames.com/game/forest-nothing
+       1943 гол  8.8  (не по теме?) Pawn to Don  https://www.crazygames.com/game/pawn-to-don-qbi
+       1276 гол  9.4  (не по теме?) Nothing2Lose  https://www.crazygames.com/game/nothing2lose
+        688 гол  9.1  (не по теме?) Real or Fake: Pawn Shop  https://www.crazygames.com/game/real-or-fake-pawn-shop
+Playgama: пусто · совпадений по названию 0: 
+
+## Диагноз Roblox: прямых нет (пробел +4)
+по этим словам пусто; проверь другие названия и спрос рядом (тот же цикл ≥ 10k онлайн под другой темой или Steam ≥ 3k), без него пробел = 0
+
+→ /private/tmp/claude-501/s/379788167572/scratchpad/an/M2.json

@@ -1,0 +1,297 @@
+[00:00:00] This is Murder Mystery 2, one of the
+[00:00:02] biggest games on the Roblox, and today
+[00:00:04] I'm making my own version in just 24
+[00:00:08] hours. When time is up, my friends will
+[00:00:11] compete for 10,000 Robux inside the game
+[00:00:14] that I make.
+[00:00:18] As soon as I opened Studio, I started on
+[00:00:20] the intermission countdown. I added some
+[00:00:23] folders to keep things organized, then I
+[00:00:26] added a text so you can see the
+[00:00:27] countdown on your screen. But when I
+[00:00:29] tested it, nothing happened because you
+[00:00:32] need at least two players. So, I tried
+[00:00:35] again with two accounts, and when timer
+[00:00:37] hit zero, we got teleported into our
+[00:00:40] first match. Oh, and here's the deal.
+[00:00:43] Before the competition can start, we
+[00:00:45] have to collect six knives. Every big
+[00:00:48] feature earns one. And with the
+[00:00:50] countdown down, that's our first knife.
+[00:00:53] >> [music]
+[00:00:53] >> Next, every player needs a role. The
+[00:00:55] sheriff gets a gun, the murderer gets a
+[00:00:57] knife, and [music] innocent get nothing.
+[00:01:00] I made a little menu that shows your
+[00:01:02] role, and now when you join a match, you
+[00:01:04] get a random one.
+[00:01:06] But nobody's actually getting their
+[00:01:08] weapons yet. So, let's fix that. First,
+[00:01:10] I started on the murderer's knife. I
+[00:01:13] found a free knife tool inside the
+[00:01:15] toolbox that already had some basic
+[00:01:17] moves built into it, but it also came
+[00:01:20] with a lot of extra stuff that I don't
+[00:01:22] need. So, I deleted it. To make the
+[00:01:24] knife work, it first needs animations.
+[00:01:27] And yes, I admit they're not the best
+[00:01:29] looking, but we are on the time crunch
+[00:01:31] here. Then, I changed about a billion
+[00:01:33] scripts, but now finally, when you get
+[00:01:36] the murderer role, you get a knife. And
+[00:01:39] just like that, players can hold the
+[00:01:40] knife, swing it, and throw it. But then
+[00:01:44] I noticed a big problem. The knife does
+[00:01:46] no damage.
+[00:01:49] So, I fixed the script, I joined the
+[00:01:52] game, and I hoped for the best. Okay,
+[00:01:55] the knife should do damage [music] now.
+[00:01:58] Let's try.
+[00:02:01] Bam! Yeah, it works. We even collected
+[00:02:04] our second knife. But, the sheriff still
+[00:02:07] has nothing. So, let's give them a
+[00:02:09] revolver. I found an old free revolver
+[00:02:12] model, tested it, and it was good
+[00:02:15] enough. First, I made sure that sheriff
+[00:02:17] gets it at the start of every match.
+[00:02:20] Then, I made it kill you in one shot.
+[00:02:23] There we go, it works. Look at that.
+[00:02:25] With revolver being done, we collected
+[00:02:28] our third knife, which means we're
+[00:02:30] officially halfway to the competition.
+[00:02:34] >> no more finally murderer.
+[00:02:35] >> Now, I don't want to just copy Murder
+[00:02:37] Mystery 2. So, our game has a little
+[00:02:41] twist. You see, every 30 seconds,
+[00:02:43] everyone gets a new role. Damn, look at
+[00:02:46] that. We are innocent, and a reroll is
+[00:02:49] happening in 25 seconds.
+[00:02:51] >> A few moments later.
+[00:02:53] >> 3 2 1
+[00:02:56] Da da da da da.
+[00:02:58] And now, I'm a sheriff, which means that
+[00:03:00] the roles work.
+[00:03:01] >> With that done, I made the end screen
+[00:03:04] that shows up when the match is over.
+[00:03:10] I kept it very simple. The murderer is
+[00:03:12] on the left, the sheriff is on the
+[00:03:14] right. But, then I had another problem.
+[00:03:17] Every time I tested something, I had to
+[00:03:19] run two players on my computer at once,
+[00:03:23] and my computer was really struggling.
+[00:03:26] So, I grabbed my laptop and signed in
+[00:03:28] with my second account. Now, if you look
+[00:03:31] in studio, you can see another player in
+[00:03:34] there. That's me on the laptop. This
+[00:03:36] makes testing so much easier, but
+[00:03:38] [music] setting it up costed me another
+[00:03:40] 45 minutes. It is time to get knife
+[00:03:44] number four. With spectating, if you get
+[00:03:47] knocked out early, you can still watch
+[00:03:49] the rest of the match. As always, I
+[00:03:51] started with the menu. There's a button
+[00:03:53] on the left that opens the spectate
+[00:03:55] window in the middle. Now, we just need
+[00:03:57] to test it. But, as soon as I joined, I
+[00:03:59] realized to test spectating, I actually
+[00:04:02] need three players.
+[00:04:04] I think we need three people [music] to
+[00:04:06] test this.
+[00:04:08] Okay. So, I'm hoping my PC won't explode
+[00:04:11] cuz I ran three clients at once.
+[00:04:16] Before we continue, please check out our
+[00:04:18] workshop, a company I founded with my
+[00:04:20] brother where you can buy the cheapest
+[00:04:22] and most high-quality asset packs. Use
+[00:04:25] my code Medal25 for 25% off your first
+[00:04:29] purchase.
+[00:04:31] So, it says match in progress, and I can
+[00:04:33] spectate.
+[00:04:35] Perfect. Luckily, my PC survived. And
+[00:04:38] while two players fought in the match,
+[00:04:41] the third one could spectate them. Look
+[00:04:43] at that. I was on top of the world. And
+[00:04:46] to make it even better, we got our
+[00:04:48] fourth knife. But there is still a big
+[00:04:51] problem. We have no way to decide who
+[00:04:54] wins the competition. So, I added
+[00:04:57] points. You can earn points just by
+[00:04:59] playing. For example, you get [music]
+[00:05:01] two points every time the roles change,
+[00:05:03] and you get 15 points if you stop the
+[00:05:05] murderer as a sheriff. I also added
+[00:05:08] points counter on the end screen, so
+[00:05:11] everyone can see how many points they
+[00:05:13] got. And with that, our point system is
+[00:05:16] officially completed. The game is
+[00:05:18] looking insanely good, but we still
+[00:05:20] don't have a lobby or a map, so we
+[00:05:23] better get to it. I started by building
+[00:05:25] the lobby by hand. That was probably the
+[00:05:28] biggest mistake of the whole project,
+[00:05:30] but once I started it, it was too late
+[00:05:33] to stop. It's inspired by Murder Mystery
+[00:05:36] 2, but I didn't copy every detail.
+[00:05:38] >> [music]
+[00:05:38] >> So, a lot of it was made up as I went.
+[00:05:56] After 2 intense hours, [music]
+[00:05:58] the lobby was finally built. I'm not
+[00:06:01] super happy with it, but it does the
+[00:06:03] job. And it gave us our fifth knife. We
+[00:06:07] are getting seriously close to the
+[00:06:08] competition now. But there's still a
+[00:06:10] whole map we need to build. You might
+[00:06:13] know a builder called Asimo. He shares a
+[00:06:16] lot of his maps for free. But you
+[00:06:18] probably know him because he made the
+[00:06:20] jailbreak. And I did what I do best. I
+[00:06:23] used what was already made. I didn't
+[00:06:26] need all that detailed land around it,
+[00:06:28] so I deleted it and [music] added a
+[00:06:31] small simpler desert instead. Instead of
+[00:06:34] 2 hours, this took only 30 minutes.
+[00:06:37] Honestly, I thought this will be a
+[00:06:39] challenge, but I still have 15 hours
+[00:06:42] left. I managed to do all of this in one
+[00:06:44] sitting and that is actually crazy. But
+[00:06:48] rules are rules and with that we have
+[00:06:50] earned our final knife. And [music] now
+[00:06:53] it is finally time for the competition.
+[00:07:00] I got five friends together to play my
+[00:07:03] game for five matches. Whoever has the
+[00:07:05] most points at the end wins 10,000
+[00:07:08] Robux. But I'm playing too and if I win,
+[00:07:12] they get nothing.
+[00:07:13] >> Boy, I got so humbled.
+[00:07:15] >> I'm going to do everything in my power
+[00:07:16] to win this 10,000 Robux.
+[00:07:19] >> Oh, we got everybody out here.
+[00:07:21] >> Ooh, a murderer.
+[00:07:23] >> Why are you following me?
+[00:07:25] >> Come here. Come here. Come here, boy.
+[00:07:26] >> No, he He's the killer. I knew it.
+[00:07:28] >> Going to get you.
+[00:07:29] >> Come on. No.
+[00:07:30] >> Damn, I'm bad at this, dude.
+[00:07:33] >> Oh, what's up, Metal? Come back. How are
+[00:07:34] you?
+[00:07:35] >> Oh my god. Oh my god.
+[00:07:37] >> Oh, no, bro. Look at that.
+[00:07:41] Oh, no.
+[00:07:41] >> [laughter]
+[00:07:42] >> Come on. Come on. Please, don't.
+[00:07:44] >> Just die. Die. No. No.
+[00:07:46] >> Okay, wait. I'm the sheriff. I'm the
+[00:07:48] sheriff.
+[00:07:49] Let's go save the day. Let's go.
+[00:07:52] >> And he just killed me. Okay, well, fair
+[00:07:54] play.
+[00:07:54] >> Hey, and I'm the murderer again. Levi,
+[00:07:56] you're mine. Come here.
+[00:07:58] >> No. No. No.
+[00:08:00] >> The whole video will be me just
+[00:08:01] complaining and all the throw.
+[00:08:03] >> Purge, [music] I'm killing you, Levi.
+[00:08:05] You're done, buddy.
+[00:08:07] He killed me.
+[00:08:08] >> With our first match over, Levi is in
+[00:08:10] the lead with 89 points.
+[00:08:13] >> That was a rough start, but we will
+[00:08:14] catch up.
+[00:08:15] >> But bro, why am I always innocent, bro?
+[00:08:18] >> Okay, I'm sheriff. I'm sheriff.
+[00:08:19] >> I am the murderer.
+[00:08:21] >> No!
+[00:08:22] >> I shot Metal.
+[00:08:23] >> Okay, wait. I'm the murderer. Let's go.
+[00:08:25] >> I'm sheriff, okay?
+[00:08:27] >> No!
+[00:08:28] >> There we go.
+[00:08:30] >> Oh, I'm finally murderer.
+[00:08:32] >> Is he the only one alive? Oh, he sure
+[00:08:34] is.
+[00:08:34] >> What's this? What's this?
+[00:08:37] She got no aim. She got no aim. I'm
+[00:08:39] going to go I'm going to go over there.
+[00:08:41] >> [laughter]
+[00:08:42] >> After match two, Laza takes the lead
+[00:08:45] with 102 points.
+[00:08:47] >> Okay, this next match is mine. I swear.
+[00:08:50] >> Oh my god, I don't trust Levi.
+[00:08:51] >> Nope.
+[00:08:52] >> Stop using fire armor.
+[00:08:55] >> Not this again. Not this trap.
+[00:08:57] >> Come on, man.
+[00:08:58] >> Metal's dead. Okay, I'm the sheriff. I'm
+[00:09:00] the Oh, oh, oh.
+[00:09:01] Oh, yes!
+[00:09:02] >> I got shot.
+[00:09:03] >> Okay, I'm the murderer.
+[00:09:05] >> No, no, no, no, no, no, no.
+[00:09:07] >> This is No!
+[00:09:08] >> Yes! Come here.
+[00:09:12] >> Nice.
+[00:09:13] >> Match three is over and Levi is back on
+[00:09:16] top.
+[00:09:16] >> Oh yeah, I haven't I haven't won a
+[00:09:17] single round.
+[00:09:18] >> Okay, I am innocent.
+[00:09:20] >> I feel like Metal's the murderer. I see
+[00:09:21] him. I see him.
+[00:09:23] Move.
+[00:09:24] Boom, bro. Yo, that was clean. Nobody
+[00:09:28] will know that I'm the murderer. I will
+[00:09:30] go get Metal. Yes.
+[00:09:32] >> No! Oh my god, Janis is attacking me.
+[00:09:34] Janis, Janis, Janis. [music]
+[00:09:35] >> Man, don't don't don't don't kill me.
+[00:09:37] >> Okay, I got him. I got him. I got him.
+[00:09:39] Okay, sheriff, sheriff. Easy win.
+[00:09:43] >> How it went through. It went through.
+[00:09:46] >> Come here. Come here, Janis. Come here.
+[00:09:49] Yes, yes, yes, yes, yes, yes, yes.
+[00:09:52] >> Match four, Janis wins the round. He's
+[00:09:54] only 36 points behind. One match is
+[00:09:57] left. Who's walking away with 10,000
+[00:10:00] Robux?
+[00:10:06] >> It's the last round, let's go. Last
+[00:10:08] match, yes. And I start off as murder. I
+[00:10:10] start off as murder. Janice is coming
+[00:10:13] awfully close to me. Nobody will suspect
+[00:10:16] a thing except for metal.
+[00:10:20] Oh my god, Janice was just shot.
+[00:10:23] Okay, let's do this.
+[00:10:27] >> [laughter]
+[00:10:28] >> I will never touch this knife ever
+[00:10:30] again, bro. I I retire. Oh, I can barely
+[00:10:33] clearly see you betrayed. [music]
+[00:10:34] Betrayed is right there.
+[00:10:41] Oh,
+[00:10:41] >> [snorts]
+[00:10:41] >> okay. I'm sheriff and he's getting close
+[00:10:44] to me, man. Oh, no, no, no, no. I'm not
+[00:10:46] the murder. You want to do it this way?
+[00:10:47] I knew it. I knew it. Come on. Oh my
+[00:10:49] god. Oh my god. Oh my god. Oh my god. Oh
+[00:10:51] my god.
+[00:10:54] And he just shot me. [music] And the
+[00:10:56] standoff is between Plaza and Levi.
+[00:10:59] Who's going to win 10,000 Robux? Oh,
+[00:11:02] yeah, I'm cooked. I'm beyond cooked. Oh,
+[00:11:04] they're both murders now. Who's going to
+[00:11:06] win?
+[00:11:09] He shot me.
+[00:11:10] He shot me. And just like that, Levi
+[00:11:13] wins 10,000 Robux with a whopping 267
+[00:11:18] points. But then something unexpected
+[00:11:22] happened.
+[00:11:24] Can we rather double it and give to the
+[00:11:25] next person? Honestly, I did not see
+[00:11:28] this coming. Levi wants to double the
+[00:11:30] price to 20,000 Robux and give it to the
+[00:11:33] next person on the leaderboard, which is
+[00:11:36] Plaza. I'm going to do everything in my
+[00:11:38] power to win this 10,000 Robux. She
+[00:11:40] didn't win 10,000 Robux. She won 20,000.
+[00:11:44] And a game that I only made in 24 hours
+[00:11:48] somehow ended to this.

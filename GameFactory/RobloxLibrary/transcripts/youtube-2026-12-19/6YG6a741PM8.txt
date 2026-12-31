@@ -1,0 +1,15 @@
+[00:00:00] Day 5 of scripting your funniest Roblox ideas.
+[00:00:02] Much, oh my god.
+[00:00:04] If player eats too much, make his belly bigger and explode.
+[00:00:09] First I need to find some type of food too.
+[00:00:11] So let's find a pizza.
+[00:00:13] Let's see if this pizza tool works.
+[00:00:15] Okay, it works.
+[00:00:16] Now we just need to make it so when you eat your character gets bigger.
+[00:00:20] Let's give this a play now.
+[00:00:22] If I eat this pizza I should get bigger.
+[00:00:26] Oh my god, I do get bigger.
+[00:00:27] But what happens if I eat too much?
+[00:00:30] Oh my god, we explode.
+[00:00:32] Look at that.
+[00:00:32] Comment your idea down below.

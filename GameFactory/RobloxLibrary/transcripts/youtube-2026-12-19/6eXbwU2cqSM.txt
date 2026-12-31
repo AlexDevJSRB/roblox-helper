@@ -1,0 +1,218 @@
+[00:00:00] This is Steal an Egg, and it's been the
+[00:00:01] number one game on Roblox for many, many
+[00:00:04] weeks. So today, I am remaking it in
+[00:00:07] Roblox in 2006. Here's the deal. If I am
+[00:00:11] unable to make this game successfully,
+[00:00:14] then I'm going to have to go to Steal an
+[00:00:15] Egg and spend my real life money, which
+[00:00:16] I've never done. And if I'm able to make
+[00:00:18] this successfully, then I'm booking a
+[00:00:20] trip to Miami and I'm going crazy.
+[00:00:23] All right, so the first problem is that
+[00:00:25] old Roblox doesn't just run on a PC from
+[00:00:28] 2026. You actually have to do a couple
+[00:00:30] of things first. So the first thing I
+[00:00:32] did was install a Microsoft program from
+[00:00:34] 2005 just to open it. And then I had to
+[00:00:37] go look for an old 2007 Roblox build on
+[00:00:41] GitHub. I downloaded it and then I
+[00:00:43] clicked open. And oh my god, bro, this
+[00:00:46] is like the oldest thing I think I've
+[00:00:48] ever used in my life. Holy moly. It's
+[00:00:52] terrible. I have never seen anything
+[00:00:55] this old. If you want to make a number
+[00:00:56] one game like Steal an Egg, check out
+[00:00:58] Reblocks. It shows you what's about to
+[00:00:59] blow up before everyone else jumps it.
+[00:01:00] Then it builds the game for you, makes
+[00:01:02] the plan for you, makes your thumbnail
+[00:01:04] for you, everything. So next time it's
+[00:01:06] your game on the front page, link is in
+[00:01:08] the description. It looked super duper
+[00:01:10] ultra prehistoric. I mean, the mouse was
+[00:01:13] huge. The whole thing felt frame locked
+[00:01:15] like at like 30 FPS. Like I couldn't
+[00:01:17] believe people played on this. It's been
+[00:01:18] so long. And then the studio itself was
+[00:01:21] like absolutely bare bones. No toolbox,
+[00:01:24] no plugins, no nothing. It was literally
+[00:01:25] just a sky that looked terrible and an
+[00:01:27] empty world. So that means every single
+[00:01:29] part had to come from code. So the first
+[00:01:31] step was a green base plate. Just look
+[00:01:33] at the studs, guys. Every single one of
+[00:01:35] this is it just looks so old, bro. And
+[00:01:38] then I built the walls and then the
+[00:01:39] nests and then the eggs. But building
+[00:01:42] here was a fight because every time I
+[00:01:45] moved my mouse down to the console, it
+[00:01:48] teleported back to the top like two,
+[00:01:50] three times in a row. Bro, it was
+[00:01:52] actually rage baiting me. Like I don't
+[00:01:53] even know what to do at this point. But
+[00:01:55] I was chilling, right? I'm thinking
+[00:01:56] like, oh, like this is going to be easy.
+[00:01:58] Whatever, whatever, whatever. Boom. Then
+[00:02:00] hit play to test it. And then guess
+[00:02:02] what, bro? My mouse died. Like, guys, I
+[00:02:05] literally can't even use my PC right
+[00:02:06] now. Nothing works. Like, I'm stuck in
+[00:02:09] here forever. I can't tab out. Can't do
+[00:02:11] nothing. What is going on, bro? I'm
+[00:02:14] actually stuck here. I can't tab out.
+[00:02:15] Like, yeah, it's over with. It's
+[00:02:16] nothing. I have to restart. It wouldn't
+[00:02:18] I couldn't even click nothing, bro. I
+[00:02:20] couldn't even move over to a new
+[00:02:21] monitor, cuz I have three monitors. You
+[00:02:23] understand? I couldn't move over to the
+[00:02:24] left monitor, to the right monitor. I
+[00:02:26] couldn't do nothing, bro. I was
+[00:02:28] literally stuck in Roblox Studio. I
+[00:02:30] didn't know what to do. Well, luckily
+[00:02:31] though, I found a solution. But before I
+[00:02:33] found a solution, guys, I forgot to say
+[00:02:35] this. Bro, I thought I was hacked. Like,
+[00:02:37] I thought some person sitting across the
+[00:02:39] universe had access to my computer. I
+[00:02:41] thought I was cooked. I thought they
+[00:02:42] were siphoning all everything I ever
+[00:02:45] owned in my life, like Broski. I'm not
+[00:02:47] going to lie. I thought I was cooked. Oh
+[00:02:48] yeah, if you just do control alt and
+[00:02:50] escape, then you're going to be
+[00:02:51] chilling. Like All right, guys, we we're
+[00:02:53] finally back. Oh my god. It took control
+[00:02:56] like over my whole PC and everything.
+[00:02:59] Like, bro, it's starting to piss me off.
+[00:03:00] All I'm going to say is that this game
+[00:03:01] from 2007 held my whole computer
+[00:03:04] hostage. Like I I actually couldn't
+[00:03:06] believe it. So boom, you're thinking
+[00:03:08] like that's just the start to like
+[00:03:09] everything's going to be all right. And
+[00:03:11] that's when everything breaks because,
+[00:03:12] bro, tell me why the grass was
+[00:03:13] teleporting randomly. It was pissing me
+[00:03:15] off. Like it teleported like five
+[00:03:17] different times and I'm thinking like,
+[00:03:18] bro, just like sit still, bro. Like why
+[00:03:20] are you growing legs and moving? So I
+[00:03:22] had to boom, I had to lock that thing.
+[00:03:24] And then um my nest started floating off
+[00:03:26] the map. I'm like, bro, how did you even
+[00:03:28] get there? Bro, I made a test dummy,
+[00:03:30] which was like a blue box just to like
+[00:03:32] steal the egg for me and it was falling
+[00:03:33] straight through the world. I'm I'm
+[00:03:34] sitting here thinking like, bro, there's
+[00:03:36] a whole ground. Like what are you doing,
+[00:03:38] gang? Um I moved the egg by accident and
+[00:03:40] it just absolutely disappeared off the
+[00:03:42] game. Like I didn't even press delete or
+[00:03:43] nothing. Like it was fully, fully gone.
+[00:03:45] And then um like I was just running into
+[00:03:47] mad problems. And then finally, after
+[00:03:49] everything, the egg finally landed on
+[00:03:51] top of the dummy's head. So the pickup
+[00:03:52] finally worked. And then I can drop it
+[00:03:54] off at the base. I can wait and then it
+[00:03:56] can hatch into a pet. And the money bar
+[00:03:58] actually worked the first try, which
+[00:03:59] was, you know, absolutely insane. Now,
+[00:04:01] here's the part that makes stealing an
+[00:04:02] Egg what it really is, and that is the
+[00:04:04] Guardian. You see, in Steal an Egg, if
+[00:04:05] you're going to go steal an egg, there's
+[00:04:07] going to be a guy sitting right there
+[00:04:08] that you're stealing the egg from. And
+[00:04:09] unfortunately for you, once you steal
+[00:04:11] their egg, they're going to chase you,
+[00:04:12] bro. That's how the world works. You
+[00:04:13] steal my eggs, I'm going to chase you
+[00:04:15] down. So I had to make that same thing
+[00:04:17] in 2007 Roblox. So, boom, right? I'm
+[00:04:20] thinking like, oh, this about to be
+[00:04:21] easy, peasy, lemon, squeezy. The thing
+[00:04:23] is, you got to make your own chicken.
+[00:04:25] There is no model library in 2007. So I
+[00:04:27] built my chicken brick by brick, and now
+[00:04:31] it chases you. Borosky, what are you
+[00:04:33] talking about? But now I'm thinking,
+[00:04:34] yeah, I needed to add a little bit of
+[00:04:36] risk. So I added the golden egg, Habibi.
+[00:04:39] And it's a little further away, and it
+[00:04:40] hatches a big pet that makes five times
+[00:04:43] more money than the regular pet. So this
+[00:04:45] is when things started bugging out,
+[00:04:46] right? Everything's going good, and then
+[00:04:47] the dummy landed on the egg, and the egg
+[00:04:50] just teleported. Look how crazy. Look,
+[00:04:51] it just went crazy. Look at the screen,
+[00:04:53] bro. What is it doing? And the chicken
+[00:04:54] keeps walking by itself. I'm like, bro.
+[00:04:57] And it's not like you can just pause the
+[00:04:58] Roblox Studio and then it just like
+[00:05:00] resets the play. No, you got to put
+[00:05:03] everything back via code. You got to do
+[00:05:04] it yourself. I'm like, bro, this is just
+[00:05:06] ridiculous. Habibi. So I have to go get
+[00:05:08] it again. I have to put it all back. And
+[00:05:10] finally, after the chicken was running
+[00:05:12] for a while, I was able to fix it myself
+[00:05:14] because I'm a G like that. You don't
+[00:05:15] know me like that. Anyways, final run.
+[00:05:17] Fresh start. Everything was done,
+[00:05:18] flawless. So we're going to try it.
+[00:05:20] Fresh start, zero dollars. It's your boy
+[00:05:23] in old Roblox, you feel me? If this
+[00:05:25] breaks and this game doesn't work, like
+[00:05:26] I'm it's like it's been an hour. It's
+[00:05:28] been one whole hour. If this breaks, I'm
+[00:05:30] going to have to go into the real game
+[00:05:32] and pay up, right? These guys are going
+[00:05:33] to be seeing some cash for me. And mind
+[00:05:34] you, I'm dead broke. I'm dead fresh.
+[00:05:37] Carlton. What am I talking about? So
+[00:05:39] boom, I'm running. I'm running. I'm
+[00:05:40] running. I'm running. I'm rolling. I'm
+[00:05:42] rolling. I'm rolling. I get the egg.
+[00:05:43] Boom. Stop playing with me. The chicken
+[00:05:45] starts coming for me. I'm running. Step,
+[00:05:47] step, step, step, step. Boom. It can't
+[00:05:49] catch me. I'm faster than him. Boy, stop
+[00:05:50] playing with me. So boom, I get that
+[00:05:51] first egg. That's how we made it, boy.
+[00:05:53] And I'm like, boom, let me go back for
+[00:05:55] that big egg. You feel me? I need that
+[00:05:56] big pet. I go all the way across. I'm
+[00:05:58] grabbing the grabbing the big egg. And
+[00:06:00] now I'm sitting here thinking like, bro,
+[00:06:01] do I let him catch me to see what
+[00:06:03] happens? I let him catch me and I just
+[00:06:06] teleported back. Actually, nothing kind
+[00:06:07] of happened. But my money's still going
+[00:06:08] up though, which is pretty cool. But
+[00:06:10] honestly, I'm going to be real though.
+[00:06:11] It was not fun. I was so glad to be done
+[00:06:13] with this video. Um I don't even like
+[00:06:15] the real stealing egg that much or at
+[00:06:16] all really. Um but yay, if you wanted to
+[00:06:19] make it in 2007 Roblox, it works. Which
+[00:06:21] means that I beat the challenge. I'm
+[00:06:22] going to Miami, baby. So, would stealing
+[00:06:25] egg have blown up in 2007? I think it
+[00:06:27] would have, to be honest. Stealing,
+[00:06:28] hatching, your money going up, it's kind
+[00:06:30] of an addicting loop that I feel like
+[00:06:32] would just blow up in any single year.
+[00:06:34] But here is what I didn't expect is that
+[00:06:35] devs back then had way less to work
+[00:06:37] with, unfortunately. They had no models,
+[00:06:39] everything by hand, which is why Roblox
+[00:06:41] was buttons, right? But they had to be
+[00:06:42] way more creative back in a day. And you
+[00:06:44] want to spot the next number one game
+[00:06:46] before anyone else does? Check out
+[00:06:47] roblox.com, baby, and subscribe to stay
+[00:06:49] ahead of the curve.

@@ -1,0 +1,388 @@
+[00:00:00] Okay, this is the psychology behind
+[00:00:02] Nintendo games and how to actually apply
+[00:00:04] it to your Roblox game, okay? Nintendo
+[00:00:07] is one of the biggest gaming company, if
+[00:00:09] not the biggest gaming company out there
+[00:00:11] in the world. Everybody watching this
+[00:00:14] video knows exactly what and who
+[00:00:16] Nintendo is and what type of games they
+[00:00:18] have made. And in my last video,
+[00:00:20] somebody said my videos looked really
+[00:00:23] unedited, so I got kind of pissed. So
+[00:00:25] this time I'm going to actually try to
+[00:00:27] show you guys exactly what I mean so you
+[00:00:29] can apply this to your own Roblox game
+[00:00:31] and you understand exactly what I'm
+[00:00:33] trying to say. Okay, let's start with
+[00:00:35] this. 99% of Roblox games look like
+[00:00:38] complete dog [ __ ] okay? It doesn't feel
+[00:00:41] smooth, it doesn't feel satisfying when
+[00:00:43] you complete something, and that is
+[00:00:46] exactly what a lot of Roblox games are
+[00:00:48] lacking. One thing Nintendo does really
+[00:00:50] well is sound effects, you know, sound
+[00:00:53] design, all that, VFX, and visual
+[00:00:56] feedback. And all these metrics really
+[00:00:59] do matter when you're trying to make a
+[00:01:01] Roblox game or any game in general. One
+[00:01:04] thing that nobody talks about, and I'm
+[00:01:06] [ __ ] pissed that nobody talks about
+[00:01:08] this, is the visual feedback in your
+[00:01:10] game. I need to If I'm a player, right,
+[00:01:13] I need to visually see that I'm getting
+[00:01:16] better at the game or I'm progressing in
+[00:01:18] the game or I got something rare, I did
+[00:01:20] something good in the game. You have to
+[00:01:22] give visual feedback. If players can't
+[00:01:25] see that, your game is going to be dog
+[00:01:27] [ __ ] Cuz why would somebody play a game
+[00:01:30] with no visual feedback and they did
+[00:01:32] something good in the game and they
+[00:01:33] don't even know they did something good
+[00:01:35] in the game? And that's when you start
+[00:01:36] to use sound effects and visual feedback
+[00:01:39] to show players that, oh, you did this,
+[00:01:42] you did that. And you know, that makes
+[00:01:44] your game 100 times better, instantly
+[00:01:47] 100 times better. I promise you,
+[00:01:48] instantly your game's going to be 100
+[00:01:50] times better. Okay, read this real
+[00:01:52] quick. Fun is getting better at
+[00:01:54] something. I'm going to let you sit for
+[00:01:56] 5 seconds and think about that. Fun is
+[00:01:59] getting better at something. What does
+[00:02:00] that mean? Whether it's progressing
+[00:02:02] through your game that is fun or getting
+[00:02:04] better at your game, let's say you're
+[00:02:06] making a FPS game or like Splatoon, you
+[00:02:08] got to get better at the time, you got
+[00:02:10] to get better at your aim, whatever.
+[00:02:12] This is the main thing that attracts
+[00:02:15] players, okay? And when a player gets
+[00:02:17] visual feedback that they're getting
+[00:02:19] better at your game, let's say you you
+[00:02:21] got a good hit, right? You you put nice
+[00:02:24] hit big ass nice hit text on your game
+[00:02:27] that shows players that they did a nice
+[00:02:30] hit in your game. Or let's say you're
+[00:02:32] making a timing game and somebody timed
+[00:02:34] it perfectly, you should have visual
+[00:02:36] feedback to show players that they timed
+[00:02:38] it perfectly. This matters so much and
+[00:02:41] nobody is talking about it. And here's
+[00:02:43] another thing, right? Games feel good
+[00:02:45] when they show you that you mattered in
+[00:02:47] the game, that you did something for the
+[00:02:48] game, that you belonged in the game. And
+[00:02:50] then Nintendo does that with almost
+[00:02:52] everything. And here's what I mean when
+[00:02:54] I say show the players that they
+[00:02:56] mattered in your game, right? Splatoon,
+[00:02:58] a very popular Nintendo game. I used to
+[00:03:00] play this [ __ ] back in the days. It's
+[00:03:01] the [ __ ] best FPS game ever. You
+[00:03:04] shoot the floor and it turns your color,
+[00:03:06] stays that way. You can literally see
+[00:03:08] your work. I actually have a video here
+[00:03:10] I can show you guys some um Splatoon
+[00:03:12] gameplay.
+[00:03:19] Okay, I'm going to stop there. In that 5
+[00:03:22] seconds of that video I just played,
+[00:03:24] there is a lot of things happening.
+[00:03:26] Sounds are coming through your
+[00:03:27] headphones, visual effects, you're
+[00:03:29] literally seeing ink and [ __ ] explode
+[00:03:31] everywhere. And it's not overwhelming to
+[00:03:34] the point where players are like [ __ ]
+[00:03:35] there's so much [ __ ] going on because
+[00:03:37] they process it. They're able to process
+[00:03:39] what is going on. And this is what I
+[00:03:41] mean when I say make your players feel
+[00:03:43] like they matter in your game. Splatoon,
+[00:03:46] you see this. Like this purple guy is
+[00:03:48] painting the entire map purple. They
+[00:03:50] matter in the game because they're
+[00:03:51] making progress for their team. But
+[00:03:53] yeah, Splatoon was a very successful
+[00:03:56] game. You guys should really study how
+[00:03:58] they actually give visual feedback and
+[00:04:00] how they sound design their game to
+[00:04:02] where it's really satisfying and you can
+[00:04:04] play for hours and hours. Okay, here's
+[00:04:07] another example. We have rock A and rock
+[00:04:09] B. Notice the difference.
+[00:04:13] There's no difference, you [ __ ]
+[00:04:14] idiot. Okay, rock A and rock B, right?
+[00:04:17] The same [ __ ] rock. If I hit rock B
+[00:04:19] with a pickaxe and nothing happens,
+[00:04:21] right? And I hit rock A with a pickaxe
+[00:04:24] and boom, explosion, effects, sound
+[00:04:26] effects. Which one is going to be better
+[00:04:28] for your game? Obviously rock A, okay?
+[00:04:31] Obviously rock A. If I hit this rock
+[00:04:33] with my [ __ ] pickaxe and effects
+[00:04:35] start popping up, sound effects start
+[00:04:37] boom boom boom boom boom, instantly rock
+[00:04:41] A game is going to be better than rock B
+[00:04:42] game. All right, let's move on. This is
+[00:04:44] the do re mi method. Do re mi do re mi
+[00:04:49] fa so, okay? This method works for any
+[00:04:53] sort of game. And this is how you
+[00:04:55] actually apply the do re mi method to
+[00:04:57] your game, okay? This is actually not a
+[00:04:59] method. I made this [ __ ] up, but it
+[00:05:01] works. It works. That's all you guys
+[00:05:03] need to know. So let's say somebody is
+[00:05:05] collecting coins in your game, okay?
+[00:05:07] Let's say this is a murder mystery 2
+[00:05:09] game where you got to collect coins,
+[00:05:10] okay? If you make the coins go do re mi,
+[00:05:15] okay? I'm not really good at singing,
+[00:05:16] but you know what I mean, right? If you
+[00:05:18] pitch up the tone of the sound effect
+[00:05:21] every single time you collect the coin,
+[00:05:23] it would sound 100 times better. And
+[00:05:25] this is not just for coins. You can
+[00:05:27] apply this method to when you're doing
+[00:05:29] something big, when you're doing
+[00:05:30] something in in a massive volume. Like
+[00:05:33] collecting coins is one of the best
+[00:05:34] examples I can give you guys. So if
+[00:05:36] you're still not understanding what I'm
+[00:05:37] talking about, let's say you collect
+[00:05:39] this coin. It goes do. And you collect
+[00:05:41] this coin, it goes re. And then mi.
+[00:05:44] Obviously it would sound better in my
+[00:05:45] [ __ ] voice, but you know what I mean,
+[00:05:47] right? You pitch it up every single time
+[00:05:49] you collect the [ __ ] coin, it will
+[00:05:51] sound 100 times better, make your game
+[00:05:53] 100 times better. Okay, let's talk about
+[00:05:55] suspense, okay? Suspense matters so
+[00:05:58] much. Holy [ __ ] A lot of people make
+[00:06:01] Stella Net copies, Stella Brain Rock
+[00:06:03] copies, but they don't understand how to
+[00:06:05] show players suspense, okay? What I mean
+[00:06:08] by that? Okay, let say you're making a
+[00:06:10] still an egg game, right? You grab the
+[00:06:11] egg and you go back to your plot and you
+[00:06:13] plot it down. When that timer goes off
+[00:06:16] and you can open that egg and there's no
+[00:06:18] suspense, it just pops instantly and
+[00:06:20] shows the the item you get inside the
+[00:06:23] egg or the animal you get inside the
+[00:06:24] egg. That is visually boring. That is
+[00:06:27] [ __ ] boring. And how you can apply
+[00:06:29] suspense to your game is let say you're
+[00:06:30] making a still an egg copy, right? When
+[00:06:32] you open the [ __ ] egg, let say it
+[00:06:35] shakes a bit, you know, maybe three
+[00:06:36] times, then it cracks, then it cracks,
+[00:06:38] then it cracks, and then it builds up
+[00:06:41] and then players are like [ __ ] show
+[00:06:43] me what is inside the egg. That is how
+[00:06:45] you put suspense in your games. Let's
+[00:06:48] just call this the egging
+[00:06:51] system cuz you're really trying to edge
+[00:06:53] your players, okay? You're trying to
+[00:06:54] edge your players. You don't want to
+[00:06:56] show them what they got until they're on
+[00:06:58] their knees and begging you to show them
+[00:07:01] what they got, okay? That's how you
+[00:07:02] build suspense. That's how you keep
+[00:07:04] players playing your [ __ ] game.
+[00:07:06] Here's another Nintendo game, Legend of
+[00:07:08] Zelda, really popular, probably one of
+[00:07:09] the most famous games on the internet,
+[00:07:12] okay?
+[00:07:23] Boom, instantly feel the suspense, the
+[00:07:25] chest opening up slowly, slowly, slowly,
+[00:07:27] and the music just makes the suspense
+[00:07:30] really really good. This is what players
+[00:07:33] want to see. This is what players stay
+[00:07:36] for, okay? So if you're actually trying
+[00:07:38] to get into Roblox development, you need
+[00:07:41] to really perfect your sound design.
+[00:07:44] Every single sound in your game matters.
+[00:07:47] You can't use AI for sound effect. AI
+[00:07:49] cannot help you with sound effects. It's
+[00:07:52] going to sound like [ __ ] dog [ __ ]
+[00:07:54] You really have to do this by yourself.
+[00:07:57] Sound effects matters so much. If you
+[00:07:59] can perfect sound effects, visual
+[00:08:02] feedback, and suspense, your game is
+[00:08:05] going to be a hundred times better. And
+[00:08:07] I promise you the top five Roblox games
+[00:08:10] on Roblox right now has already
+[00:08:11] perfected all three metrics. And that's
+[00:08:15] why their game is so popular. That's why
+[00:08:17] players can play for hours and hours and
+[00:08:19] hours and hours because they perfect the
+[00:08:21] sound effects, they perfect the visual
+[00:08:23] feedback, they show the players what
+[00:08:25] they got, they show the players that
+[00:08:26] they're getting better at the game, and
+[00:08:28] they have suspense in the game. They
+[00:08:30] don't instantly show the players the
+[00:08:31] reward, they build up the suspense, make
+[00:08:34] players really really want to piss their
+[00:08:36] pants and then show them what they got,
+[00:08:38] okay? If you're expecting your game to
+[00:08:40] go viral with the shittiest sound
+[00:08:42] effects, the shittiest visual feedback,
+[00:08:44] and no suspense, you might as well just
+[00:08:46] apply for a job at McDonald's cuz really
+[00:08:49] if you if you're skipping past these
+[00:08:51] three steps right here, go apply for a
+[00:08:53] job at McDonald's, okay? Roblox is not
+[00:08:55] for you. And I'm going to go off script
+[00:08:56] here cuz this has nothing to do with
+[00:08:58] Nintendo, but somebody in my Discord
+[00:09:00] asked me, right, how do you force
+[00:09:02] players to buy your game passes without
+[00:09:05] making the progression extremely
+[00:09:06] pay-to-win, okay? This is exactly how
+[00:09:09] you do it. First of all, you need to
+[00:09:10] hook your players to the game, whether
+[00:09:12] that's with onboarding, tutorials,
+[00:09:14] right? You got to show players how to
+[00:09:15] play your game. And after their
+[00:09:17] onboarding, this is a really really good
+[00:09:19] method. Give players maybe like a
+[00:09:21] 15-minute boost. Give new players a
+[00:09:24] 15-minute boost, a 30-minute boost. And
+[00:09:26] when you give new players a 15 30-minute
+[00:09:29] boost, maybe like two times luck if
+[00:09:31] you're making an RNG game or two times
+[00:09:33] coins, two times gems, whatever it is,
+[00:09:35] when you give players this boost, it's
+[00:09:37] going to help them progress faster. And
+[00:09:39] I always say this, make the early game
+[00:09:41] progression extremely fast, but when
+[00:09:44] you're going to mid game and late game,
+[00:09:46] make the progression harder. That's when
+[00:09:48] players realize like [ __ ] maybe I got
+[00:09:50] to buy a game pass. I'm not progressing
+[00:09:52] as fast as this guy. I'm not progressing
+[00:09:55] as fast as I was when I had this two
+[00:09:58] times boost, when I had this [ __ ]
+[00:10:00] early game boost, right? That's when
+[00:10:02] they realize that they have to buy game
+[00:10:04] passes or buy dev products. Let's say
+[00:10:07] you have potions, boost potions in your
+[00:10:09] game. So if you make early progression
+[00:10:11] extremely easy and you give them a
+[00:10:13] boost, it's going to make progression
+[00:10:15] extremely fast in the early game, right?
+[00:10:18] And when you make mid game and late game
+[00:10:20] extremely hard, players feel like
+[00:10:22] they're stuck in this wall, okay? It's
+[00:10:24] like a hard stuck wall. They they're not
+[00:10:26] progressing as fast as they were when
+[00:10:29] they first started the game. It's going
+[00:10:30] to make them [ __ ] mad. This is
+[00:10:32] psychology, okay? You make the game
+[00:10:34] easy, then you make the game harder,
+[00:10:36] then they're going to make a decision
+[00:10:38] whether to buy your game passes or your
+[00:10:39] dev products. Let's say you have
+[00:10:41] potions, right? They're going to buy
+[00:10:42] your dev products. And no one talks
+[00:10:44] about this because it's so gate kept,
+[00:10:46] but Roblox is a game of psychology.
+[00:10:48] You're trying to attract players. You're
+[00:10:50] trying to convince players to buy your
+[00:10:52] products, to play your games, to stay
+[00:10:53] longer in your games. And you really
+[00:10:55] need to study every single metric to
+[00:10:59] make a good Roblox game, for the Roblox
+[00:11:01] algorithm to even push out your game,
+[00:11:03] okay? And another thing about Roblox
+[00:11:05] monetization, player conversion rate,
+[00:11:07] one of the most important stats. Roblox
+[00:11:09] only cares if your game makes people
+[00:11:11] play your game and stay for a long time
+[00:11:13] and if they're spending money in your
+[00:11:14] game. So player conversion rate is one
+[00:11:16] of the stats Roblox look for, okay? How
+[00:11:18] you want to improve your player
+[00:11:19] conversion rate is through starter
+[00:11:21] packs, cheap rebuyable developer
+[00:11:24] products. So let's say you have a two
+[00:11:25] times luck potion, right? You make it
+[00:11:27] nine Robux. More players are going to
+[00:11:29] buy it. That's going to up your player
+[00:11:31] conversion rate. Or you can do a
+[00:11:33] time limited. This I like to do this for
+[00:11:35] my game. A limited time starter pack.
+[00:11:37] Let say you only have 72 hours to buy
+[00:11:39] the starter pack and it's 27 Robux. More
+[00:11:42] people are going to be attracted to that
+[00:11:44] game pass or to that bundle starter pack
+[00:11:46] than, you know, a 200 Robux game pass
+[00:11:49] because it's only 27 Robux. So more
+[00:11:51] people are going to buy it, which boosts
+[00:11:54] your player conversion rate and it's one
+[00:11:56] of the most important stats that Roblox
+[00:11:58] look for. So next time you make a Roblox
+[00:12:00] game, really attract players to these
+[00:12:03] cheap products, to these cheap bundles
+[00:12:05] so they're going to buy it. When they
+[00:12:07] buy the [ __ ] product in your game,
+[00:12:10] your player conversion rate is going to
+[00:12:11] go up. If people buy your [ __ ]
+[00:12:14] product, your play conversion rate is
+[00:12:16] going to be extremely good. This is why
+[00:12:18] you make cheap bundles and cheap
+[00:12:20] developer products that are rebuable cuz
+[00:12:22] if they can re-buy it multiple times,
+[00:12:24] this also increases your stats and your
+[00:12:26] metrics, okay?
+[00:12:28] Okay, another thing that people don't
+[00:12:30] tell you is to price your game passes
+[00:12:33] and developer products based on these
+[00:12:35] Roblox packages, okay? Let's say you
+[00:12:38] have a game pass, right? For $3.99 and
+[00:12:41] somebody has to buy this pack to buy
+[00:12:44] your [ __ ] game pass, right? They they
+[00:12:46] will have 100 Robux leftover, okay? 100
+[00:12:50] Robux in your [ __ ] account is
+[00:12:52] useless. You're not going to do [ __ ]
+[00:12:53] with 100 Robux. So why not price it to
+[00:12:56] $4.99 and make you more money cuz
+[00:12:58] players will literally spend the extra
+[00:13:01] 100 Robux just for that one game pass if
+[00:13:03] your game pass is good, right? Make sure
+[00:13:05] your pricing can make you the maximum
+[00:13:07] amount of Robux you can get. Milk the
+[00:13:10] [ __ ] out of these Roblox players, okay?
+[00:13:12] And here's a very good example on
+[00:13:14] pricing your bundles and game passes
+[00:13:17] based on the Roblox packages, right? You
+[00:13:19] see how all the game passes are pretty
+[00:13:22] around the same range as the Roblox
+[00:13:24] bundles. Let's say you want to buy the
+[00:13:26] all game passes bundle, right? If you
+[00:13:28] want to buy this, you have to buy this
+[00:13:30] pack which is just the right amount and
+[00:13:33] when players see that it's just the
+[00:13:34] right amount, they're going to buy this.
+[00:13:36] You're going to get so much more Robux
+[00:13:37] than pricing this at 1,700, let's say
+[00:13:40] cuz they're going to have 300 Robux
+[00:13:42] remaining when you could have got 300
+[00:13:44] Robux. All right, that's all I want to
+[00:13:46] talk about in this video, guys.
+[00:13:47] Hopefully you take what I say and you
+[00:13:49] actually apply to your games. Also, I'm
+[00:13:51] going to be linking my Discord in the
+[00:13:53] description. I have a Discord community.
+[00:13:55] I'm going to be helping people out with
+[00:13:56] their games and you can find connections
+[00:13:58] um with investors and other developers.
+[00:14:01] You know, it's just good to be in a
+[00:14:02] community where people think like you,
+[00:14:05] they're like-minded and they're all
+[00:14:07] trying to do the same thing as you which
+[00:14:08] is Roblox development. So yeah, join my
+[00:14:10] Discord, guys. I'll see you guys.

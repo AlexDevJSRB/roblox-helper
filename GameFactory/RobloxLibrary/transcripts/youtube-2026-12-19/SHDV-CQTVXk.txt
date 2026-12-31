@@ -1,0 +1,439 @@
+[00:00:00] This is Janis, [music] and he's about to
+[00:00:02] make a massive mistake.
+[00:00:04] >> Wait, what?
+[00:00:05] >> He went on vacation and gave me full
+[00:00:08] control of his viral Roblox game. If I
+[00:00:11] pull this off, he's going to give me 20%
+[00:00:15] of his game.
+[00:00:18] A month ago, Janis created a brand new
+[00:00:20] game called Stop the Box for his YouTube
+[00:00:23] video.
+[00:00:23] >> So, I really want to see if you can
+[00:00:25] reuse the same formula and go viral
+[00:00:27] every single time.
+[00:00:29] >> The gameplay is very simple. You defend
+[00:00:31] your base against the box with turrets.
+[00:00:34] With cash you earn, you can buy better
+[00:00:36] turrets, better swords, and better
+[00:00:38] upgrades. Janis didn't think much of it,
+[00:00:41] but then it completely blew up, racking
+[00:00:44] up thousands of active players
+[00:00:46] overnight. So, he gave me one of his
+[00:00:48] games, and now we need to make two
+[00:00:51] updates while he's on vacation. [music]
+[00:00:53] >> Oh, man. This is very stressful. I'm I
+[00:00:56] just don't want
+[00:01:01] >> To make this easier, I split this update
+[00:01:04] into five smaller tasks. Task number
+[00:01:07] one, I had Grook generate me some cool
+[00:01:09] sketches to use as blueprints [music]
+[00:01:12] in Blender. My first bug idea was a
+[00:01:14] scorpion. It was scary, cool, and a good
+[00:01:17] test for my modeling skills. You might
+[00:01:19] know that I hate modeling, but I wanted
+[00:01:22] to give it another shot. I started
+[00:01:24] modeling the scorpion's body, which took
+[00:01:26] some time to figure out. Next, I
+[00:01:29] outlined the head, connected it to the
+[00:01:31] body, and cut out [music] a small piece
+[00:01:33] for the eyes. With the head done, I
+[00:01:35] moved to the tail. I dropped in a
+[00:01:37] cylinder, followed the blueprint, and
+[00:01:39] added the sharp stinger at the top. I
+[00:01:42] modeled a leg and duplicated it six
+[00:01:44] times. After that, it was time for arms.
+[00:01:47] I attached two cylinders to the body for
+[00:01:50] the joints. [music] I traced the claws
+[00:01:52] straight off the blueprint, and mirrored
+[00:01:54] them to the other side. I felt like it
+[00:01:56] wasn't quite terrifying enough, so I
+[00:01:58] added horns on [music] top of its head.
+[00:02:01] Now, first bug is completed and it only
+[00:02:03] took 45 [music] minutes. Okay, maybe I
+[00:02:06] should still just pay someone else to do
+[00:02:08] this for me. But, Jenny said that 50 new
+[00:02:11] waves are mandatory, which means [music]
+[00:02:13] we still need four new bugs. So, even
+[00:02:16] though I hated modeling, I had to jump
+[00:02:18] right into the next bug. The next bug
+[00:02:21] was a centipede. I stretched out a long
+[00:02:23] cylinder for the body and pulled the
+[00:02:26] head straight from the same mesh. Then,
+[00:02:28] I split the body into seven segments to
+[00:02:30] attach all the legs. To finish it off, I
+[00:02:33] added tail horns, attached some nasty
+[00:02:36] claws to the head, and cut out the eyes.
+[00:02:38] This one only took 20 minutes, but
+[00:02:41] honestly, I still hated it. So, I gave
+[00:02:43] up and hired my friend to model the
+[00:02:45] remaining three bugs. While my friend
+[00:02:47] worked on the bugs, I had to schedule an
+[00:02:49] event to start building up the hype for
+[00:02:51] the update. I opened Photoshop and made
+[00:02:54] a quick, simple thumbnail. Once that was
+[00:02:56] done, I headed to Creator Hub to set up
+[00:02:58] the event for Saturday, which meant we
+[00:03:00] had exactly four days to finish this
+[00:03:03] whole update. But now, we still have a
+[00:03:05] big problem. I opened Studio to update
+[00:03:08] the in-game event prompt. I updated the
+[00:03:10] colors and added [music] preview of the
+[00:03:13] new turret that is coming to the update.
+[00:03:15] Lastly, I had to find an [music] event
+[00:03:17] ID to hook up our scheduled event. Right
+[00:03:20] as I published the changes,
+[00:03:22] >> [music]
+[00:03:22] >> my friend delivered the bug models and
+[00:03:24] they turned out incredible. But, at this
+[00:03:26] point, you might be asking, is [music]
+[00:03:28] this even worth it? I'm paying people
+[00:03:30] for bugs, I'm paying people for turrets,
+[00:03:33] and doing almost zero modeling myself.
+[00:03:35] So far, we are down 10,000 Robux for the
+[00:03:38] bugs and 14,000 [music] Robux for two
+[00:03:41] custom turrets. The game currently sits
+[00:03:44] at only [music] about 300 active
+[00:03:46] players, which isn't making us
+[00:03:48] profitable, but I believe in in game and
+[00:03:50] I am positive that we can turn a profit
+[00:03:53] at the end.
+[00:03:57] Task number two. Since we already had
+[00:03:59] turret models done, all we needed to do
+[00:04:01] was set them up. Janis actually used one
+[00:04:04] of my custom templates to make this
+[00:04:06] game, which you can grab right now at
+[00:04:08] shop.metastudio.com.
+[00:04:10] Configuring these new turrets was super
+[00:04:12] easy. I opened the configuration script,
+[00:04:14] typed in the names of the new turrets,
+[00:04:16] and adjusted their stats.
+[00:04:19] I hopped into the game to test them out,
+[00:04:21] and both turrets worked perfectly right
+[00:04:23] out of the box. Then, something totally
+[00:04:26] unexpected happens. Janis is not here
+[00:04:29] right now, but his game just blew up
+[00:04:32] again. Yep, that's right. The game blew
+[00:04:34] up, which meant this update suddenly
+[00:04:36] became the single most important update
+[00:04:39] in this game's history. [music] It
+[00:04:40] didn't just need to work perfectly, it
+[00:04:42] had to be good enough to keep over a
+[00:04:45] thousand active players entertained.
+[00:04:47] Meanwhile, I wonder how Janis is doing.
+[00:04:50] >> It could be better.
+[00:04:51] I'm in the middle of nowhere.
+[00:04:54] >> The bugs came back from the animator
+[00:04:56] with awesome walking animations, but
+[00:04:58] right away we ran into an issue. The
+[00:05:00] clip editor wouldn't preview them. To
+[00:05:03] fix that, we had to shove a humanoid
+[00:05:05] inside each custom model, and boom, it
+[00:05:08] fixed it.
+[00:05:10] Next, every bug needed a name. So, say
+[00:05:12] hello to the Galaxy Bed Bug,
+[00:05:16] Galaxy Hornet,
+[00:05:18] Galaxy Millipede,
+[00:05:20] Galaxy Scorpion,
+[00:05:22] and Galaxy Spider.
+[00:05:28] We dropped all of the models into the
+[00:05:29] enemies folder and started drafting the
+[00:05:32] new wave configurations.
+[00:05:34] We were expanding the max wave count
+[00:05:36] from 200 up to 250. To save time, I had
+[00:05:40] AI generate all 50 new waves, because no
+[00:05:43] way I was writing all of that by hand.
+[00:05:46] Then, it was time to test and right away
+[00:05:48] we got hit with another problem. As you
+[00:05:50] guys can see, I'm only at wave 116.
+[00:05:54] So, we still have a lot of gameplay to
+[00:05:56] do, but luckily we're in studio and I
+[00:05:58] can cheat a bit. I was only at wave 116,
+[00:06:02] meaning I had to beat 84 waves just to
+[00:06:05] see our new content. So, I started
+[00:06:07] buying any turret I can and I played the
+[00:06:09] game inside the studio until I got to
+[00:06:12] 200 wave.
+[00:06:17] I finally reached wave 200, but then I
+[00:06:20] looked at the output bar and saw
+[00:06:22] something extremely bad. The game didn't
+[00:06:25] recognize our new bugs at all. We added
+[00:06:28] them to the wave script, so it made no
+[00:06:31] sense. Then, it hit me. I forgot to
+[00:06:33] configure the health and damage stats
+[00:06:36] for each new bug. I handed the balance
+[00:06:39] script over to AI, which auto adjusted
+[00:06:42] all the stats based on the game's
+[00:06:44] progression.
+[00:06:50] That fixed it. The new bugs were finally
+[00:06:53] spawning, walking, and taking damage
+[00:06:55] correctly. That was a huge progress, but
+[00:06:58] it didn't last long. I realized the
+[00:07:00] animations [music] were playing inside
+[00:07:02] the clip editor, but they weren't
+[00:07:04] working in the actual game. That's when
+[00:07:07] I remembered. We had to manually publish
+[00:07:09] every single bug animation to Roblox and
+[00:07:12] assign the new animation IDs into the
+[00:07:15] code. Luckily, that was a quick fix.
+[00:07:17] Now, all bugs are fully modeled,
+[00:07:19] animated, and configured with new waves.
+[00:07:22] [music] It is time for task number four.
+[00:07:27] Inside the shop frame, the game had a
+[00:07:29] super pack, which is a one-time
+[00:07:31] discounted deal with two of the
+[00:07:33] strongest turrets in the game. But,
+[00:07:35] since we added brand new turrets,
+[00:07:37] [music] we had to update it. I created a
+[00:07:39] new offer called Galaxy Pack. I updated
+[00:07:43] all the IDs and gave it a new visual
+[00:07:45] makeover. But then, I noticed a small
+[00:07:47] problem. Since I had already bought the
+[00:07:50] pack once while testing, it wouldn't
+[00:07:53] show up in studio anymore. So, I just
+[00:07:54] had to pray that it worked. Next, we
+[00:07:57] needed a limited stock turret. That
+[00:07:59] meant I had to order another turret for
+[00:08:01] 7,000 Robux, bringing our total Robux
+[00:08:05] spent to 31,000 Robux. I rendered a new
+[00:08:09] image for the limited turret, configured
+[00:08:11] its shooting mechanics, so it was
+[00:08:13] up-to-date with the new turret. But
+[00:08:15] then, I had an idea. If I wanted to
+[00:08:17] guarantee the permanent 20% revenue
+[00:08:20] share from Janis, I needed to prove I
+[00:08:23] was truly worth it. So, I bought yet
+[00:08:25] another turret model, pushing my Robux
+[00:08:28] spent to 38,000 Robux. But why did I do
+[00:08:31] that? Well, I remembered an old game of
+[00:08:34] mine called Grow a Car. In the game, an
+[00:08:36] exclusive pack made me
+[00:08:38] >> [music]
+[00:08:38] >> an insane amount of money, and I wanted
+[00:08:40] to recreate that success here. Janis had
+[00:08:43] no idea I was doing this, but a
+[00:08:45] permanent 20% revenue of a viral game
+[00:08:49] would be worth way more than 38,000
+[00:08:51] Robux I just spent. Inside the shop UI,
+[00:08:54] I started building the new exclusive
+[00:08:56] [music] pack. The concept was simple.
+[00:08:58] Players pay for a chance to hatch one of
+[00:09:00] the three strongest turrets in the game.
+[00:09:02] You could hatch it one time or 10 times
+[00:09:05] at [music] once. Even the lowest tier
+[00:09:07] reward was super powerful for new
+[00:09:09] players, which makes these packs
+[00:09:12] extremely addictive. Once the visuals
+[00:09:14] were set, I configured the final turret
+[00:09:17] and used the AI to quickly write the
+[00:09:19] script. Since I already understood how
+[00:09:22] the code should work, AI just helped me
+[00:09:24] type the code out. So, we got it running
+[00:09:27] in no time.
+[00:09:29] And while I was working on this, the
+[00:09:32] game blew up to over 2,000 active
+[00:09:35] players. But that meant the pressure was
+[00:09:37] higher than ever. But, we did it. The
+[00:09:39] update was finished. The shop had three
+[00:09:42] new turrets. We added 50 new waves, and
+[00:09:45] we even added a money printing machine,
+[00:09:47] which is the exclusive pack.
+[00:09:50] It was finally time for the final task,
+[00:09:52] task number five. The time has come to
+[00:09:55] release our first update. When we
+[00:09:57] started working on this update, the game
+[00:09:59] only had 300 players. Yesterday, it
+[00:10:03] broke 2,000. This game was now way
+[00:10:05] bigger than I originally up for, and we
+[00:10:08] cannot afford to mess this up. 10
+[00:10:11] minutes before launch, I hopped into
+[00:10:13] server to hype up the players. Along
+[00:10:16] with launching the new update, I
+[00:10:17] promised to host an admin abuse event.
+[00:10:20] Keep in mind, I never hosted an admin
+[00:10:23] abuse event in my life, and my first
+[00:10:25] time doing it was on a game with over
+[00:10:27] 1,000 players that I didn't even own. I
+[00:10:30] made few more announcements as the clock
+[00:10:32] ticked on. We already have few people
+[00:10:35] excited in the chat as well. At 5
+[00:10:37] minutes before the scheduled update, I
+[00:10:39] opened studio and published the update
+[00:10:41] to the main place. I changed the game
+[00:10:43] icon to notify everyone, and then I
+[00:10:46] reset all the servers. At the exact
+[00:10:49] moment I shut down the servers, the game
+[00:10:51] had over 1,300 active players. At that
+[00:10:55] moment, all I could think was if we mess
+[00:10:57] this up, 1,300 people are going to be
+[00:11:00] heartbroken. But, the servers have been
+[00:11:03] restarted.
+[00:11:05] The first thing I checked was player
+[00:11:07] data, and thank god everything was safe.
+[00:11:10] Everything we added was working
+[00:11:11] perfectly. So, it was time to start the
+[00:11:14] admin abuse event. But, that's exactly
+[00:11:17] when my brain completely froze. Start
+[00:11:20] event
+[00:11:21] double cash. This should work, but I'm
+[00:11:24] not sure if it did. I forgot every
+[00:11:26] single thing Janis told me about the
+[00:11:28] running admin commands. I don't even
+[00:11:30] know how to trigger the first event.
+[00:11:32] Luckily, he was active on Discord and
+[00:11:34] quickly reminded me, but with over 1,000
+[00:11:37] players watching, I was panicking.
+[00:11:39] What's happening? Okay, I'm not sure if
+[00:11:42] double [snorts] event is coming and
+[00:11:43] Genesis texts me. No matter what command
+[00:11:46] I typed in, the events were just not
+[00:11:48] working. I'm not sure how to stop an
+[00:11:51] event. This is a disaster. Okay, I have
+[00:11:54] a feeling that
+[00:11:55] the events are not working. Until I
+[00:11:57] realized something so embarrassing.
+[00:12:00] I don't think it's really working and
+[00:12:02] but I'll just give it another try. But
+[00:12:04] again, nothing happened. Should I just
+[00:12:07] write like
+[00:12:08] the actual name and not the attribute?
+[00:12:11] That might be the thing, man. Okay,
+[00:12:13] let's do double cash now.
+[00:12:16] double
+[00:12:17] cash
+[00:12:19] Oh, there we go.
+[00:12:21] Oh my god, Genesis is going to kill me
+[00:12:24] when he watches this video. I was
+[00:12:26] spelling all the event names wrong the
+[00:12:29] entire time. But 1,000 players were
+[00:12:31] waiting on me just because I couldn't
+[00:12:34] type. I quickly fixed my typos and
+[00:12:36] pretended that nothing happened. I just
+[00:12:38] really hope Genesis never finds out
+[00:12:40] about this.
+[00:12:48] And with that, admin abuse event came to
+[00:12:50] an end. It started out super rocky, but
+[00:12:52] not a single player reported a
+[00:12:54] game-breaking bug. I took the W and went
+[00:12:57] straight to bed. As soon as I woke up,
+[00:12:59] Genesis pulled out his calculator and
+[00:13:02] from the first update alone, the game
+[00:13:04] pulled in
+[00:13:04] >> [music]
+[00:13:04] >> 57,000 Robux for me. After subtracting
+[00:13:08] the 38,000 Robux I spent on models, we
+[00:13:10] made a clean profit of 19,000 Robux in
+[00:13:13] just 1 week. And I remember, Genesis is
+[00:13:16] still on vacation, which means we still
+[00:13:18] have a whole second update to drop. So,
+[00:13:21] I didn't waste any time and I started
+[00:13:23] working on the new update. The first
+[00:13:25] thing I ordered for the two was a new
+[00:13:28] royal themed limited turret. I decided
+[00:13:30] to spice up the existing limited shop
+[00:13:32] frame with a matching royal theme. If I
+[00:13:34] do say so myself, it looked amazing. We
+[00:13:37] configured the new shooting logic for
+[00:13:39] the new turret, so it actually blasted
+[00:13:41] the bugs. The model costed us another
+[00:13:43] 7,000 Robux, bringing our grand total
+[00:13:46] spent across both updates to 45,000
+[00:13:51] Robux. All of our new bug models were
+[00:13:53] delivered. I spent about 30 minutes
+[00:13:55] coloring them in studio. The theme for
+[00:13:57] this update was candy, so all the bugs
+[00:14:00] got a sweet bright [music] pink paint
+[00:14:01] job. But, those five bug models costed
+[00:14:04] another 10,000 Robux, pushing our total
+[00:14:07] spent to 55,000
+[00:14:09] Robux so far. As soon as I finished
+[00:14:11] coloring them, I sent them right over to
+[00:14:14] our animator.
+[00:14:15] Once the animator [music] sent back the
+[00:14:17] rigged files, we added humanoids inside
+[00:14:20] each model and published the new
+[00:14:21] animation IDs to Roblox. This whole
+[00:14:24] process was way faster this time around
+[00:14:26] because we already knew how to do
+[00:14:27] everything. Plus, Janis was nice enough
+[00:14:30] to cover all the animator fees himself,
+[00:14:32] so we had zero out of pocket costs here.
+[00:14:34] It was time for new candy turrets, and
+[00:14:37] they looked stunning. But, that beauty
+[00:14:39] came with a price tag, another 14,000
+[00:14:42] Robux, bringing our total balance to
+[00:14:44] 69,000 Robux spent. We set up the
+[00:14:47] turrets, we configured them, and got
+[00:14:49] them working inside the turret shop.
+[00:14:51] Lastly, I had to swap out the galaxy
+[00:14:53] pack in the shop for a brand new candy
+[00:14:56] pack. We replaced all the galaxy turrets
+[00:14:58] with the new candy turrets.
+[00:15:01] Right throughout then, Janis texted me
+[00:15:03] saying he just [music] added a new event
+[00:15:05] into his other game, which gave me an
+[00:15:07] idea. Admin Abuse is all about making
+[00:15:10] players' lives easier and giving them
+[00:15:12] crazy boosts for an hour. So, I decided
+[00:15:15] to create a new triple cash event.
+[00:15:17] Coding it was super easy. We just
+[00:15:19] duplicated the double cash event, bumped
+[00:15:22] up the earnings multiplier, we made a
+[00:15:24] fresh icon, and changed the skybox color
+[00:15:26] so players wouldn't confuse the two
+[00:15:28] events. Everything worked seamlessly.
+[00:15:30] Janis loved all the new content, and
+[00:15:33] before we knew it, the second weekend
+[00:15:34] had arrived, meaning it was time for our
+[00:15:37] final admin abuse event.
+[00:15:50] This was such a unique experience. Even
+[00:15:52] though I've made popular games before,
+[00:15:54] which gave me the strength to handle all
+[00:15:56] of this, I never imagined how hard it
+[00:15:59] would actually be. I completely forgot
+[00:16:01] how much pressure you feel when you're
+[00:16:03] managing a game this big. I have to say
+[00:16:05] a huge thank you to Janis for trusting
+[00:16:08] me with this game. All of the pressure
+[00:16:10] was so worth it, because one of my best
+[00:16:12] friends on Roblox finally got a chance
+[00:16:14] to take a well-deserved break. You see,
+[00:16:16] what I struggled through for just 2
+[00:16:18] weeks is what Janis has been doing
+[00:16:20] [music] every single day for the past 27
+[00:16:23] weeks straight. His main game is on the
+[00:16:25] 27th update, all while he continues
+[00:16:28] posting for you guys every other week.
+[00:16:31] That level of dedication is insane, and
+[00:16:33] I'm truly grateful to have friends like
+[00:16:35] him around me. But, I know what you're
+[00:16:38] all waiting for. How much money did we
+[00:16:40] actually make in those 2 weeks? And did
+[00:16:43] I get the permanent 20% revenue share?
+[00:16:46] Let's look at the numbers. Over the 2
+[00:16:48] weeks, I spent 69,000 Robux, which is
+[00:16:51] about 240 US dollars. We're using the
+[00:16:54] developer exchange rate. In those same 2
+[00:16:56] weeks, the game earned me 160,000
+[00:17:00] Robux, or about 560 US dollars. That
+[00:17:03] left us with a clean profit of 91,000
+[00:17:06] Robux, which comes out to just around
+[00:17:09] 318 US dollars in pure profit. Now,
+[00:17:13] sure, if I did all the modeling myself,
+[00:17:15] I could have kept all the profit, but I
+[00:17:17] have other projects I need to work on as
+[00:17:19] well. And being able to pay my friends
+[00:17:21] to help me meant that I got to support
+[00:17:24] them. So, I don't regret spending a
+[00:17:26] single Robux because it all went to
+[00:17:28] [music] people I care. But, am I going
+[00:17:30] to keep updating the game? Did I earn
+[00:17:32] the 20% revenue share? The answer is
+[00:17:35] yes. Janis agreed to give me a permanent
+[00:17:38] 20% share of the game as long as I keep
+[00:17:41] dropping new updates. And with over $300
+[00:17:44] in profit in just 2 weeks, of course I'm
+[00:17:47] sticking around for that. If you want to
+[00:17:48] be a part of our next admin abuse event,
+[00:17:51] you can play the game right now. The
+[00:17:53] link is in the description.
+[00:17:54] Also, subscribe.

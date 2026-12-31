@@ -1,0 +1,7735 @@
+{
+ "lost luggage": {
+  "category": "thrift",
+  "at": "2026-12-29T20:16:08+00:00",
+  "url": "https://apis.roblox.com/search-api/omni-search?searchQuery=lost%20luggage",
+  "rows": [
+   {
+    "universeId": 10771257121,
+    "name": "Open all Luggages [🧳]",
+    "description": "",
+    "playerCount": 18,
+    "creatorName": "",
+    "rootPlaceId": 74616808425188,
+    "totalUpVotes": 9191,
+    "totalDownVotes": 589
+   },
+   {
+    "universeId": 10771343655,
+    "name": "Lost Luggage",
+    "description": "",
+    "playerCount": 0,
+    "creatorName": "",
+    "rootPlaceId": 120551097690466,
+    "totalUpVotes": 16,
+    "totalDownVotes": 20
+   },
+   {
+    "universeId": 10774324700,
+    "name": " Open All Packages [📦]",
+    "description": "",
+    "playerCount": 123,
+    "creatorName": "",
+    "rootPlaceId": 94744475990218,
+    "totalUpVotes": 603,
+    "totalDownVotes": 213
+   },
+   {
+    "universeId": 10775686930,
+    "name": "Lost Package Simulator📦",
+    "description": "",
+    "playerCount": 1354,
+    "creatorName": "",
+    "rootPlaceId": 123619022182574,
+    "totalUpVotes": 3226,
+    "totalDownVotes": 784
+   },
+   {
+    "universeId": 10764254198,
+    "name": "Open Mystery Luggages",
+    "description": "",
+    "playerCount": 0,
+    "creatorName": "",
+    "rootPlaceId": 103014449263815,
+    "totalUpVotes": 126,
+    "totalDownVotes": 21
+   },
+   {
+    "universeId": 10768686263,
+    "name": "WHERE IS MY PACKAGE?! 📦",
+    "description": "",
+    "playerCount": 0,
+    "creatorName": "",
+    "rootPlaceId": 100677856587168,
+    "totalUpVotes": 112,
+    "totalDownVotes": 31
+   },
+   {
+    "universeId": 10781540150,
+    "name": "Deliver Luggage To Planes",
+    "description": "",
+    "playerCount": 1,
+    "creatorName": "",
+    "rootPlaceId": 75619363466540,
+    "totalUpVotes": 7,
+    "totalDownVotes": 3
+   },
+   {
+    "universeId": 10783287308,
+    "name": "Buy Mystery Container",
+    "description": "",
+    "playerCount": 0,
+    "creatorName": "",
+    "rootPlaceId": 135554577441022,
+    "totalUpVotes": 18,
+    "totalDownVotes": 6
+   },
+   {
+    "universeId": 10548893667,
+    "name": "Lost Mail ",
+    "description": "",
+    "playerCount": 18,
+    "creatorName": "",
+    "rootPlaceId": 88400883434032,
+    "totalUpVotes": 8998,
+    "totalDownVotes": 1028
+   },
+   {
+    "universeId": 10769917297,
+    "name": "Catch Your Flight!✈️",
+    "description": "",
+    "playerCount": 127,
+    "creatorName": "",
+    "rootPlaceId": 78814374331956,
+    "totalUpVotes": 220,
+    "totalDownVotes": 181
+   },
+   {
+    "universeId": 10776117493,
+    "name": "[NEW📦] Sort the Packages!",
+    "description": "",
+    "playerCount": 0,
+    "creatorName": "",
+    "rootPlaceId": 106893663604983,
+    "totalUpVotes": 13,
+    "totalDownVotes": 7
+   },
+   {
+    "universeId": 10380356689,
+    "name": "Security vs Smugglers",
+    "description": "",
+    "playerCount": 0,
+    "creatorName": "",
+    "rootPlaceId": 124958519777692,
+    "totalUpVotes": 2407,
+    "totalDownVotes": 1946
+   },
+   {
+    "universeId": 9912025777,
+    "name": "Secure the Airport",
+    "description": "",
+    "playerCount": 1413,
+    "creatorName": "",
+    "rootPlaceId": 102054284786904,
+    "totalUpVotes": 183466,
+    "totalDownVotes": 13621
+   },
+   {
+    "universeId": 10781839422,
+    "name": "Open the Locks🗝️",
+    "description": "",
+    "playerCount": 957,
+    "creatorName": "",
+    "rootPlaceId": 96958082976264,
+    "totalUpVotes": 882,
+    "totalDownVotes": 131
+   },
+   {
+    "universeId": 10769869378,
+    "name": "Don’t Miss Your Flight! ✈️",
+    "description": "",
+    "playerCount": 3212,
+    "creatorName": "",
+    "rootPlaceId": 117097415191933,
+    "totalUpVotes": 8382,
+    "totalDownVotes": 6008
+   },
+   {
+    "universeId": 10778528776,
+    "name": "Pack Presents!",
+    "description": "",
+    "playerCount": 149,
+    "creatorName": "",
+    "rootPlaceId": 94402382721212,
+    "totalUpVotes": 711,
+    "totalDownVotes": 77
+   },
+   {
+    "universeId": 10774386423,
+    "name": "Lost Property",
+    "description": "",
+    "playerCount": 0,
+    "creatorName": "",
+    "rootPlaceId": 77842737900717,
+    "totalUpVotes": 216,
+    "totalDownVotes": 98
+   },
+   {
+    "universeId": 10770903648,
+    "name": "Buy a Container",
+    "description": "",
+    "playerCount": 3161,
+    "creatorName": "",
+    "rootPlaceId": 99352490684477,
+    "totalUpVotes": 3050,
+    "totalDownVotes": 922
+   },
+   {
+    "universeId": 10733287670,
+    "name": "🚛 Deliver Containers",
+    "description": "",
+    "playerCount": 2,
+    "creatorName": "",
+    "rootPlaceId": 113455751997886,
+    "totalUpVotes": 1726,
+    "totalDownVotes": 335
+   },
+   {
+    "universeId": 5157735000,
+    "name": "✈️ Work at an Airport Flight Simulator RP",
+    "description": "",
+    "playerCount": 53,
+    "creatorName": "",
+    "rootPlaceId": 14973253793,
+    "totalUpVotes": 44848,
+    "totalDownVotes": 11002
+   },
+   {
+    "universeId": 10769735087,
+    "name": "[UPD] Ship The Cargo 🚢",
+    "description": "",
+    "playerCount": 74,
+    "creatorName": "",
+    "rootPlaceId": 75356998324697,
+    "totalUpVotes": 26794,
+    "totalDownVotes": 1268
+   },
+   {
+    "universeId": 10787204686,
+    "name": "📦OPEN THE BOX!📦",
+    "description": "",
+    "playerCount": 6,
+    "creatorName": "",
+    "rootPlaceId": 104418156611229,
+    "totalUpVotes": 22,
+    "totalDownVotes": 11
+   },
+   {
+    "universeId": 8888610095,
+    "name": "[✈️]Airport Simulator",
+    "description": "",
+    "playerCount": 517,
+    "creatorName": "",
+    "rootPlaceId": 96895507707354,
+    "totalUpVotes": 60629,
+    "totalDownVotes": 4224
+   },
+   {
+    "universeId": 10781007062,
+    "name": "[🎄UPD] Open Presents, Don't Get Caught!",
+    "description": "",
+    "playerCount": 33,
+    "creatorName": "",
+    "rootPlaceId": 87309237490240,
+    "totalUpVotes": 46,
+    "totalDownVotes": 46
+   },
+   {
+    "universeId": 1802741133,
+    "name": "[🎄] Cabin Crew Simulator ",
+    "description": "",
+    "playerCount": 2276,
+    "creatorName": "",
+    "rootPlaceId": 5171347293,
+    "totalUpVotes": 410877,
+    "totalDownVotes": 31204
+   },
+   {
+    "universeId": 10766772615,
+    "name": "Find The Lost Bitcoin",
+    "description": "",
+    "playerCount": 0,
+    "creatorName": "",
+    "rootPlaceId": 94572303633878,
+    "totalUpVotes": 265,
+    "totalDownVotes": 29
+   },
+   {
+    "universeId": 10776490091,
+    "name": "[🎄] Open Containers for Pets",
+    "description": "",
+    "playerCount": 1417,
+    "creatorName": "",
+    "rootPlaceId": 107838686525037,
+    "totalUpVotes": 512,
+    "totalDownVotes": 49
+   },
+   {
+    "universeId": 10261267004,
+    "name": "[🎄] Storage Hunters: Open World",
+    "description": "",
+    "playerCount": 4736,
+    "creatorName": "",
+    "rootPlaceId": 98800969324557,
+    "totalUpVotes": 148404,
+    "totalDownVotes": 8646
+   },
+   {
+    "universeId": 10779376313,
+    "name": "[RNG] Buy a lucky container",
+    "description": "",
+    "playerCount": 8,
+    "creatorName": "",
+    "rootPlaceId": 82412783946779,
+    "totalUpVotes": 14,
+    "totalDownVotes": 12
+   },
+   {
+    "universeId": 2012508359,
+    "name": "Airplane 4 [Story] ✈️",
+    "description": "",
+    "playerCount": 121,
+    "creatorName": "",
+    "rootPlaceId": 5693152742,
+    "totalUpVotes": 68143,
+    "totalDownVotes": 24256
+   },
+   {
+    "universeId": 10769120509,
+    "name": "Package Express [Update !]",
+    "description": "",
+    "playerCount": 0,
+    "creatorName": "",
+    "rootPlaceId": 82233115577805,
+    "totalUpVotes": 97,
+    "totalDownVotes": 31
+   },
+   {
+    "universeId": 10764373847,
+    "name": "Steal a Delivery",
+    "description": "",
+    "playerCount": 1,
+    "creatorName": "",
+    "rootPlaceId": 105498597758316,
+    "totalUpVotes": 842,
+    "totalDownVotes": 330
+   },
+   {
+    "universeId": 10769929808,
+    "name": "Don't Miss Your Flight! ✈️",
+    "description": "",
+    "playerCount": 0,
+    "creatorName": "",
+    "rootPlaceId": 112594215527119,
+    "totalUpVotes": 10,
+    "totalDownVotes": 14
+   },
+   {
+    "universeId": 4865583775,
+    "name": "Deliver a Package: Reimagined",
+    "description": "",
+    "playerCount": 12,
+    "creatorName": "",
+    "rootPlaceId": 14049179414,
+    "totalUpVotes": 6465,
+    "totalDownVotes": 1099
+   },
+   {
+    "universeId": 10766413188,
+    "name": "Pack for Vacation! [🚢 CRUISE SHIP]",
+    "description": "",
+    "playerCount": 0,
+    "creatorName": "",
+    "rootPlaceId": 120283589148023,
+    "totalUpVotes": 714,
+    "totalDownVotes": 112
+   },
+   {
+    "universeId": 6473847106,
+    "name": "[NEW!] 🛫 Work at an Airport RP!",
+    "description": "",
+    "playerCount": 32,
+    "creatorName": "",
+    "rootPlaceId": 85038661542406,
+    "totalUpVotes": 6780,
+    "totalDownVotes": 1396
+   },
+   {
+    "universeId": 10768785226,
+    "name": "A Long Flight [SANDBOX 2.0]",
+    "description": "",
+    "playerCount": 1606,
+    "creatorName": "",
+    "rootPlaceId": 129631837832236,
+    "totalUpVotes": 23420,
+    "totalDownVotes": 7208
+   },
+   {
+    "universeId": 10779619731,
+    "name": "Run an Airport! ✈️ ",
+    "description": "",
+    "playerCount": 985,
+    "creatorName": "",
+    "rootPlaceId": 88320496644501,
+    "totalUpVotes": 144,
+    "totalDownVotes": 49
+   },
+   {
+    "universeId": 5922509932,
+    "name": "Find Your Lost Cat  😼",
+    "description": "",
+    "playerCount": 16,
+    "creatorName": "",
+    "rootPlaceId": 17310309835,
+    "totalUpVotes": 5596,
+    "totalDownVotes": 319
+   },
+   {
+    "universeId": 10768550253,
+    "name": " Run an Airline✈️",
+    "description": "",
+    "playerCount": 712,
+    "creatorName": "",
+    "rootPlaceId": 89967070535099,
+    "totalUpVotes": 12997,
+    "totalDownVotes": 1274
+   }
+  ]
+ },
+ "suitcase auction": {
+  "category": "thrift",
+  "at": "2026-12-29T20:16:09+00:00",
+  "url": "https://apis.roblox.com/search-api/omni-search?searchQuery=suitcase%20auction",
+  "rows": [
+   {
+    "universeId": 10789777822,
+    "name": "🎥 Start A Live Auction",
+    "description": "",
+    "playerCount": 137,
+    "creatorName": "",
+    "rootPlaceId": 89119016309694,
+    "totalUpVotes": 22,
+    "totalDownVotes": 7
+   },
+   {
+    "universeId": 10782241142,
+    "name": "Clean & Auction Squishies! 🧽 [ASMR]",
+    "description": "",
+    "playerCount": 69,
+    "creatorName": "",
+    "rootPlaceId": 135788842108000,
+    "totalUpVotes": 20,
+    "totalDownVotes": 4
+   },
+   {
+    "universeId": 10793212560,
+    "name": "[🛞] Mystery Car Auction",
+    "description": "",
+    "playerCount": 504,
+    "creatorName": "",
+    "rootPlaceId": 103421912188315,
+    "totalUpVotes": 52,
+    "totalDownVotes": 13
+   },
+   {
+    "universeId": 10782901662,
+    "name": "Clean 1,000,000 Suitcases",
+    "description": "",
+    "playerCount": 35,
+    "creatorName": "",
+    "rootPlaceId": 82464520308821,
+    "totalUpVotes": 10,
+    "totalDownVotes": 9
+   },
+   {
+    "universeId": 10589881655,
+    "name": "SELL YOUR OUTFIT",
+    "description": "",
+    "playerCount": 1472,
+    "creatorName": "",
+    "rootPlaceId": 124239460312806,
+    "totalUpVotes": 27747,
+    "totalDownVotes": 1604
+   },
+   {
+    "universeId": 10787667405,
+    "name": "Giftsplosion",
+    "description": "",
+    "playerCount": 3785,
+    "creatorName": "",
+    "rootPlaceId": 132335197074703,
+    "totalUpVotes": 53645,
+    "totalDownVotes": 14430
+   },
+   {
+    "universeId": 5254920366,
+    "name": "Secret Staycation",
+    "description": "",
+    "playerCount": 6289,
+    "creatorName": "",
+    "rootPlaceId": 15240723287,
+    "totalUpVotes": 311047,
+    "totalDownVotes": 53797
+   },
+   {
+    "universeId": 10772295226,
+    "name": "[🌙 MOON] Container Bid",
+    "description": "",
+    "playerCount": 1,
+    "creatorName": "",
+    "rootPlaceId": 122812899895172,
+    "totalUpVotes": 45,
+    "totalDownVotes": 30
+   },
+   {
+    "universeId": 3573098848,
+    "name": "💰 Bid Battles!",
+    "description": "",
+    "playerCount": 248,
+    "creatorName": "",
+    "rootPlaceId": 9603033881,
+    "totalUpVotes": 164066,
+    "totalDownVotes": 18141
+   },
+   {
+    "universeId": 10643363053,
+    "name": "Black Market Auction",
+    "description": "",
+    "playerCount": 0,
+    "creatorName": "",
+    "rootPlaceId": 138975809897105,
+    "totalUpVotes": 339,
+    "totalDownVotes": 43
+   },
+   {
+    "universeId": 10779376313,
+    "name": "[RNG] Buy a lucky container",
+    "description": "",
+    "playerCount": 8,
+    "creatorName": "",
+    "rootPlaceId": 82412783946779,
+    "totalUpVotes": 14,
+    "totalDownVotes": 12
+   },
+   {
+    "universeId": 10767758332,
+    "name": "Bid For It",
+    "description": "",
+    "playerCount": 46,
+    "creatorName": "",
+    "rootPlaceId": 126480887814615,
+    "totalUpVotes": 136,
+    "totalDownVotes": 42
+   },
+   {
+    "universeId": 10774324700,
+    "name": " Open All Packages [📦]",
+    "description": "",
+    "playerCount": 123,
+    "creatorName": "",
+    "rootPlaceId": 94744475990218,
+    "totalUpVotes": 603,
+    "totalDownVotes": 213
+   },
+   {
+    "universeId": 10781566947,
+    "name": "Auction a Pet",
+    "description": "",
+    "playerCount": 3,
+    "creatorName": "",
+    "rootPlaceId": 76220118659564,
+    "totalUpVotes": 9,
+    "totalDownVotes": 4
+   },
+   {
+    "universeId": 10754356208,
+    "name": "OUTFITS 👔",
+    "description": "",
+    "playerCount": 1694,
+    "creatorName": "",
+    "rootPlaceId": 94909971919932,
+    "totalUpVotes": 11466,
+    "totalDownVotes": 2910
+   },
+   {
+    "universeId": 10779859122,
+    "name": "Thrift Off!",
+    "description": "",
+    "playerCount": 174678,
+    "creatorName": "",
+    "rootPlaceId": 111608858745844,
+    "totalUpVotes": 88505,
+    "totalDownVotes": 4839
+   },
+   {
+    "universeId": 10787572686,
+    "name": "[UPD] Pick A Pocket",
+    "description": "",
+    "playerCount": 274,
+    "creatorName": "",
+    "rootPlaceId": 120809260256081,
+    "totalUpVotes": 362,
+    "totalDownVotes": 42
+   },
+   {
+    "universeId": 10771728230,
+    "name": "Junk & Jewels: Storage Auctions",
+    "description": "",
+    "playerCount": 0,
+    "creatorName": "",
+    "rootPlaceId": 117822189351674,
+    "totalUpVotes": 26,
+    "totalDownVotes": 28
+   },
+   {
+    "universeId": 7554410614,
+    "name": "Yard Sale 🏠",
+    "description": "",
+    "playerCount": 7,
+    "creatorName": "",
+    "rootPlaceId": 129731133589031,
+    "totalUpVotes": 244869,
+    "totalDownVotes": 9521
+   },
+   {
+    "universeId": 10776117493,
+    "name": "[NEW📦] Sort the Packages!",
+    "description": "",
+    "playerCount": 0,
+    "creatorName": "",
+    "rootPlaceId": 106893663604983,
+    "totalUpVotes": 13,
+    "totalDownVotes": 7
+   },
+   {
+    "universeId": 10770903648,
+    "name": "Buy a Container",
+    "description": "",
+    "playerCount": 3161,
+    "creatorName": "",
+    "rootPlaceId": 99352490684477,
+    "totalUpVotes": 3050,
+    "totalDownVotes": 922
+   },
+   {
+    "universeId": 10782164943,
+    "name": "Coded Fashion Show",
+    "description": "",
+    "playerCount": 12712,
+    "creatorName": "",
+    "rootPlaceId": 70631759698187,
+    "totalUpVotes": 680,
+    "totalDownVotes": 214
+   },
+   {
+    "universeId": 10783287308,
+    "name": "Buy Mystery Container",
+    "description": "",
+    "playerCount": 0,
+    "creatorName": "",
+    "rootPlaceId": 135554577441022,
+    "totalUpVotes": 18,
+    "totalDownVotes": 6
+   },
+   {
+    "universeId": 10782403173,
+    "name": "[CO-HOSTS] Live Stream Auctions",
+    "description": "",
+    "playerCount": 43,
+    "creatorName": "",
+    "rootPlaceId": 111928519503944,
+    "totalUpVotes": 542,
+    "totalDownVotes": 41
+   },
+   {
+    "universeId": 10771257121,
+    "name": "Open all Luggages [🧳]",
+    "description": "",
+    "playerCount": 18,
+    "creatorName": "",
+    "rootPlaceId": 74616808425188,
+    "totalUpVotes": 9191,
+    "totalDownVotes": 589
+   },
+   {
+    "universeId": 4722365108,
+    "name": "Lucky Lockups ",
+    "description": "",
+    "playerCount": 2,
+    "creatorName": "",
+    "rootPlaceId": 13595116199,
+    "totalUpVotes": 18008,
+    "totalDownVotes": 7261
+   },
+   {
+    "universeId": 10778051662,
+    "name": "Flip for Profit [Auctions 🎩]",
+    "description": "",
+    "playerCount": 19115,
+    "creatorName": "",
+    "rootPlaceId": 85908534123135,
+    "totalUpVotes": 18482,
+    "totalDownVotes": 3151
+   },
+   {
+    "universeId": 10778090527,
+    "name": "🎀 Fashion Runway Show ",
+    "description": "",
+    "playerCount": 4916,
+    "creatorName": "",
+    "rootPlaceId": 117735101066262,
+    "totalUpVotes": 6417,
+    "totalDownVotes": 991
+   },
+   {
+    "universeId": 10778528776,
+    "name": "Pack Presents!",
+    "description": "",
+    "playerCount": 149,
+    "creatorName": "",
+    "rootPlaceId": 94402382721212,
+    "totalUpVotes": 711,
+    "totalDownVotes": 77
+   },
+   {
+    "universeId": 10205184118,
+    "name": "[UPDATE] SELL YOUR AVATAR",
+    "description": "",
+    "playerCount": 93,
+    "creatorName": "",
+    "rootPlaceId": 102612844247090,
+    "totalUpVotes": 52023,
+    "totalDownVotes": 3292
+   },
+   {
+    "universeId": 10733287670,
+    "name": "🚛 Deliver Containers",
+    "description": "",
+    "playerCount": 2,
+    "creatorName": "",
+    "rootPlaceId": 113455751997886,
+    "totalUpVotes": 1726,
+    "totalDownVotes": 335
+   },
+   {
+    "universeId": 10261267004,
+    "name": "[🎄] Storage Hunters: Open World",
+    "description": "",
+    "playerCount": 4744,
+    "creatorName": "",
+    "rootPlaceId": 98800969324557,
+    "totalUpVotes": 148404,
+    "totalDownVotes": 8646
+   },
+   {
+    "universeId": 10563114921,
+    "name": "Steal An Egg",
+    "description": "",
+    "playerCount": 386639,
+    "creatorName": "",
+    "rootPlaceId": 107778070777162,
+    "totalUpVotes": 4559866,
+    "totalDownVotes": 444206
+   },
+   {
+    "universeId": 10777545272,
+    "name": "Bid on Mystery Cars!",
+    "description": "",
+    "playerCount": 2671,
+    "creatorName": "",
+    "rootPlaceId": 125707632366118,
+    "totalUpVotes": 1681,
+    "totalDownVotes": 1009
+   },
+   {
+    "universeId": 10774067646,
+    "name": "Sell a Million Phones📱",
+    "description": "",
+    "playerCount": 59,
+    "creatorName": "",
+    "rootPlaceId": 128589094054674,
+    "totalUpVotes": 62,
+    "totalDownVotes": 39
+   },
+   {
+    "universeId": 10779847363,
+    "name": "[🦜] Steal an exotic item",
+    "description": "",
+    "playerCount": 101,
+    "creatorName": "",
+    "rootPlaceId": 139058223405045,
+    "totalUpVotes": 391,
+    "totalDownVotes": 73
+   },
+   {
+    "universeId": 10742246265,
+    "name": "Bid Draft",
+    "description": "",
+    "playerCount": 117,
+    "creatorName": "",
+    "rootPlaceId": 97214109533819,
+    "totalUpVotes": 11245,
+    "totalDownVotes": 939
+   },
+   {
+    "universeId": 10781540150,
+    "name": "Deliver Luggage To Planes",
+    "description": "",
+    "playerCount": 1,
+    "creatorName": "",
+    "rootPlaceId": 75619363466540,
+    "totalUpVotes": 7,
+    "totalDownVotes": 3
+   },
+   {
+    "universeId": 10399413858,
+    "name": "[🎄] Bid For Soccer Cards!",
+    "description": "",
+    "playerCount": 452,
+    "creatorName": "",
+    "rootPlaceId": 73578698401320,
+    "totalUpVotes": 21918,
+    "totalDownVotes": 1245
+   },
+   {
+    "universeId": 10770599202,
+    "name": "✈️Pack Everything! ",
+    "description": "",
+    "playerCount": 1,
+    "creatorName": "",
+    "rootPlaceId": 103363128308987,
+    "totalUpVotes": 28,
+    "totalDownVotes": 40
+   }
+  ]
+ },
+ "fake or real clothes": {
+  "category": "thrift",
+  "at": "2026-12-29T20:16:10+00:00",
+  "url": "https://apis.roblox.com/search-api/omni-search?searchQuery=fake%20or%20real%20clothes",
+  "rows": [
+   {
+    "universeId": 10754356208,
+    "name": "OUTFITS 👔",
+    "description": "",
+    "playerCount": 1694,
+    "creatorName": "",
+    "rootPlaceId": 94909971919932,
+    "totalUpVotes": 11466,
+    "totalDownVotes": 2910
+   },
+   {
+    "universeId": 10769324921,
+    "name": "MAKEUP ALL STARS  [🎁]",
+    "description": "",
+    "playerCount": 5771,
+    "creatorName": "",
+    "rootPlaceId": 137225606423272,
+    "totalUpVotes": 9167,
+    "totalDownVotes": 2070
+   },
+   {
+    "universeId": 10782164943,
+    "name": "Coded Fashion Show",
+    "description": "",
+    "playerCount": 12712,
+    "creatorName": "",
+    "rootPlaceId": 70631759698187,
+    "totalUpVotes": 680,
+    "totalDownVotes": 214
+   },
+   {
+    "universeId": 10778090527,
+    "name": "🎀 Fashion Runway Show ",
+    "description": "",
+    "playerCount": 4916,
+    "creatorName": "",
+    "rootPlaceId": 117735101066262,
+    "totalUpVotes": 6417,
+    "totalDownVotes": 991
+   },
+   {
+    "universeId": 2711375305,
+    "name": "Catalog Avatar Creator",
+    "description": "",
+    "playerCount": 96331,
+    "creatorName": "",
+    "rootPlaceId": 7041939546,
+    "totalUpVotes": 3200630,
+    "totalDownVotes": 217979
+   },
+   {
+    "universeId": 10589881655,
+    "name": "SELL YOUR OUTFIT",
+    "description": "",
+    "playerCount": 1465,
+    "creatorName": "",
+    "rootPlaceId": 124239460312806,
+    "totalUpVotes": 27745,
+    "totalDownVotes": 1604
+   },
+   {
+    "universeId": 10772471673,
+    "name": "Slay or Nay 💅",
+    "description": "",
+    "playerCount": 16612,
+    "creatorName": "",
+    "rootPlaceId": 91422368408587,
+    "totalUpVotes": 17352,
+    "totalDownVotes": 4206
+   },
+   {
+    "universeId": 7554119808,
+    "name": "🛍️ My Avatar!",
+    "description": "",
+    "playerCount": 27891,
+    "creatorName": "",
+    "rootPlaceId": 75387700043737,
+    "totalUpVotes": 208442,
+    "totalDownVotes": 19835
+   },
+   {
+    "universeId": 10766726279,
+    "name": "[R6] Matching Fits / Clothing Outfits",
+    "description": "",
+    "playerCount": 20,
+    "creatorName": "",
+    "rootPlaceId": 140576625424476,
+    "totalUpVotes": 224,
+    "totalDownVotes": 32
+   },
+   {
+    "universeId": 5451143054,
+    "name": "[DAY 7🎁] IT GIRL 🎄",
+    "description": "",
+    "playerCount": 6361,
+    "creatorName": "",
+    "rootPlaceId": 15768329004,
+    "totalUpVotes": 272244,
+    "totalDownVotes": 56895
+   },
+   {
+    "universeId": 10188861194,
+    "name": "🛍️ Catalog Avatar Outfits ",
+    "description": "",
+    "playerCount": 1489,
+    "creatorName": "",
+    "rootPlaceId": 86145498709536,
+    "totalUpVotes": 13611,
+    "totalDownVotes": 872
+   },
+   {
+    "universeId": 10772287037,
+    "name": "[❄️] Facecard: Makeup Showdown (Junior)",
+    "description": "",
+    "playerCount": 7189,
+    "creatorName": "",
+    "rootPlaceId": 80310402465538,
+    "totalUpVotes": 125300,
+    "totalDownVotes": 3489
+   },
+   {
+    "universeId": 7088784977,
+    "name": "Clothing Store Simulator",
+    "description": "",
+    "playerCount": 88,
+    "creatorName": "",
+    "rootPlaceId": 89878475550536,
+    "totalUpVotes": 53637,
+    "totalDownVotes": 4762
+   },
+   {
+    "universeId": 10512287705,
+    "name": "FitCheck",
+    "description": "",
+    "playerCount": 1190,
+    "creatorName": "",
+    "rootPlaceId": 70906113455141,
+    "totalUpVotes": 5524,
+    "totalDownVotes": 1684
+   },
+   {
+    "universeId": 2065706268,
+    "name": "Outfit Loader Testing Place",
+    "description": "",
+    "playerCount": 716,
+    "creatorName": "",
+    "rootPlaceId": 5814304937,
+    "totalUpVotes": 81242,
+    "totalDownVotes": 19212
+   },
+   {
+    "universeId": 10127797448,
+    "name": "Would You Rather: Boys & Girls Outfit Tower!",
+    "description": "",
+    "playerCount": 7395,
+    "creatorName": "",
+    "rootPlaceId": 84525826229916,
+    "totalUpVotes": 60686,
+    "totalDownVotes": 10579
+   },
+   {
+    "universeId": 10322311722,
+    "name": "Rate Avatars 👕",
+    "description": "",
+    "playerCount": 315,
+    "creatorName": "",
+    "rootPlaceId": 127602547458411,
+    "totalUpVotes": 14031,
+    "totalDownVotes": 2409
+   },
+   {
+    "universeId": 10222476236,
+    "name": "🎀 Catalog Avatar Runway",
+    "description": "",
+    "playerCount": 14099,
+    "creatorName": "",
+    "rootPlaceId": 97577741629233,
+    "totalUpVotes": 131628,
+    "totalDownVotes": 12000
+   },
+   {
+    "universeId": 5359468080,
+    "name": "🛍️ Fashion Show",
+    "description": "",
+    "playerCount": 644,
+    "creatorName": "",
+    "rootPlaceId": 15529194484,
+    "totalUpVotes": 21669,
+    "totalDownVotes": 5720
+   },
+   {
+    "universeId": 5203828273,
+    "name": "[SALE 🎁] Dress To Impress",
+    "description": "",
+    "playerCount": 80403,
+    "creatorName": "",
+    "rootPlaceId": 15101393044,
+    "totalUpVotes": 4131146,
+    "totalDownVotes": 432020
+   },
+   {
+    "universeId": 7000924848,
+    "name": "Free Items",
+    "description": "",
+    "playerCount": 327,
+    "creatorName": "",
+    "rootPlaceId": 109751495795601,
+    "totalUpVotes": 44749,
+    "totalDownVotes": 3295
+   },
+   {
+    "universeId": 10731315338,
+    "name": "Matching Avatar Runway",
+    "description": "",
+    "playerCount": 290,
+    "creatorName": "",
+    "rootPlaceId": 96398450360519,
+    "totalUpVotes": 964,
+    "totalDownVotes": 283
+   },
+   {
+    "universeId": 10406596746,
+    "name": "[NEW⭐] Realistic Hood Outfit Ideas ",
+    "description": "",
+    "playerCount": 3,
+    "creatorName": "",
+    "rootPlaceId": 115110220349722,
+    "totalUpVotes": 199,
+    "totalDownVotes": 53
+   },
+   {
+    "universeId": 10771770508,
+    "name": "FREE OUTFIT IDEAS",
+    "description": "",
+    "playerCount": 98,
+    "creatorName": "",
+    "rootPlaceId": 84497911278101,
+    "totalUpVotes": 4933,
+    "totalDownVotes": 317
+   },
+   {
+    "universeId": 225431369,
+    "name": "Fashion Famous 2",
+    "description": "",
+    "playerCount": 89,
+    "creatorName": "",
+    "rootPlaceId": 568350650,
+    "totalUpVotes": 579465,
+    "totalDownVotes": 105794
+   },
+   {
+    "universeId": 6872940611,
+    "name": "🦸SuperHero OUTFITS",
+    "description": "",
+    "playerCount": 2,
+    "creatorName": "",
+    "rootPlaceId": 101774674705584,
+    "totalUpVotes": 850,
+    "totalDownVotes": 394
+   },
+   {
+    "universeId": 10769821637,
+    "name": "[✨UPD] Sew Off!",
+    "description": "",
+    "playerCount": 108,
+    "creatorName": "",
+    "rootPlaceId": 85503095103700,
+    "totalUpVotes": 1697,
+    "totalDownVotes": 316
+   },
+   {
+    "universeId": 10766066961,
+    "name": "🎀 Catalog Fashion Runway",
+    "description": "",
+    "playerCount": 1585,
+    "creatorName": "",
+    "rootPlaceId": 82587812501868,
+    "totalUpVotes": 1232,
+    "totalDownVotes": 561
+   },
+   {
+    "universeId": 10772921876,
+    "name": "[☃️] Manifest Outfit",
+    "description": "",
+    "playerCount": 46,
+    "creatorName": "",
+    "rootPlaceId": 72108264442613,
+    "totalUpVotes": 1038,
+    "totalDownVotes": 70
+   },
+   {
+    "universeId": 6802580758,
+    "name": "[⭐ NEW] Y2K Boy Outfit Ideas",
+    "description": "",
+    "playerCount": 2,
+    "creatorName": "",
+    "rootPlaceId": 102288777322750,
+    "totalUpVotes": 2772,
+    "totalDownVotes": 694
+   },
+   {
+    "universeId": 10768195820,
+    "name": "🎀 Catalog Avatar Fashion",
+    "description": "",
+    "playerCount": 689,
+    "creatorName": "",
+    "rootPlaceId": 122074769953704,
+    "totalUpVotes": 640,
+    "totalDownVotes": 98
+   },
+   {
+    "universeId": 6342638149,
+    "name": "¡Flex your avatar value!",
+    "description": "",
+    "playerCount": 147,
+    "creatorName": "",
+    "rootPlaceId": 18718912059,
+    "totalUpVotes": 15611,
+    "totalDownVotes": 5045
+   },
+   {
+    "universeId": 10769384180,
+    "name": "[NIGHT] Fake an Egg",
+    "description": "",
+    "playerCount": 2510,
+    "creatorName": "",
+    "rootPlaceId": 97289366402005,
+    "totalUpVotes": 106014,
+    "totalDownVotes": 14560
+   },
+   {
+    "universeId": 9334477386,
+    "name": "[💵 NEW] Boy Drip Outfit Ideas",
+    "description": "",
+    "playerCount": 0,
+    "creatorName": "",
+    "rootPlaceId": 140475150263994,
+    "totalUpVotes": 360,
+    "totalDownVotes": 98
+   },
+   {
+    "universeId": 10776320993,
+    "name": "Clean The Clothes 🧦",
+    "description": "",
+    "playerCount": 49,
+    "creatorName": "",
+    "rootPlaceId": 115319877437659,
+    "totalUpVotes": 216,
+    "totalDownVotes": 33
+   },
+   {
+    "universeId": 10421302586,
+    "name": "[999+👕] Niche Korone Fits 🛒🛍️ (pekora outfits)",
+    "description": "",
+    "playerCount": 6,
+    "creatorName": "",
+    "rootPlaceId": 73989168863895,
+    "totalUpVotes": 210,
+    "totalDownVotes": 26
+   },
+   {
+    "universeId": 10777820644,
+    "name": "[🌾] Golden Field",
+    "description": "",
+    "playerCount": 141,
+    "creatorName": "",
+    "rootPlaceId": 121125289048909,
+    "totalUpVotes": 1393,
+    "totalDownVotes": 101
+   },
+   {
+    "universeId": 8245165728,
+    "name": "Retro OG Outfits 🛍️",
+    "description": "",
+    "playerCount": 7,
+    "creatorName": "",
+    "rootPlaceId": 112643270955725,
+    "totalUpVotes": 1331,
+    "totalDownVotes": 282
+   },
+   {
+    "universeId": 10768202113,
+    "name": "🎀 Make Dresses",
+    "description": "",
+    "playerCount": 171,
+    "creatorName": "",
+    "rootPlaceId": 114138789448181,
+    "totalUpVotes": 12580,
+    "totalDownVotes": 2760
+   },
+   {
+    "universeId": 7710315452,
+    "name": "[Huge Update!] xx3t Outfit Shop",
+    "description": "",
+    "playerCount": 30,
+    "creatorName": "",
+    "rootPlaceId": 130138893815924,
+    "totalUpVotes": 358,
+    "totalDownVotes": 65
+   }
+  ]
+ },
+ "outfit auction": {
+  "category": "thrift",
+  "at": "2026-12-29T20:16:12+00:00",
+  "url": "https://apis.roblox.com/search-api/omni-search?searchQuery=outfit%20auction",
+  "rows": [
+   {
+    "universeId": 10754356208,
+    "name": "OUTFITS 👔",
+    "description": "",
+    "playerCount": 1685,
+    "creatorName": "",
+    "rootPlaceId": 94909971919932,
+    "totalUpVotes": 11467,
+    "totalDownVotes": 2910
+   },
+   {
+    "universeId": 8232903155,
+    "name": "[💃] Spanish Pilchero Outfits",
+    "description": "",
+    "playerCount": 1464,
+    "creatorName": "",
+    "rootPlaceId": 134520636267553,
+    "totalUpVotes": 1685,
+    "totalDownVotes": 793
+   },
+   {
+    "universeId": 10589881655,
+    "name": "SELL YOUR OUTFIT",
+    "description": "",
+    "playerCount": 1465,
+    "creatorName": "",
+    "rootPlaceId": 124239460312806,
+    "totalUpVotes": 27745,
+    "totalDownVotes": 1604
+   },
+   {
+    "universeId": 10094421066,
+    "name": "Pilchero Outfits",
+    "description": "",
+    "playerCount": 265,
+    "creatorName": "",
+    "rootPlaceId": 77475786286625,
+    "totalUpVotes": 1687,
+    "totalDownVotes": 992
+   },
+   {
+    "universeId": 10782164943,
+    "name": "Coded Fashion Show",
+    "description": "",
+    "playerCount": 12712,
+    "creatorName": "",
+    "rootPlaceId": 70631759698187,
+    "totalUpVotes": 680,
+    "totalDownVotes": 214
+   },
+   {
+    "universeId": 10769324921,
+    "name": "MAKEUP ALL STARS  [🎁]",
+    "description": "",
+    "playerCount": 5771,
+    "creatorName": "",
+    "rootPlaceId": 137225606423272,
+    "totalUpVotes": 9166,
+    "totalDownVotes": 2070
+   },
+   {
+    "universeId": 10778090527,
+    "name": "🎀 Fashion Runway Show ",
+    "description": "",
+    "playerCount": 4916,
+    "creatorName": "",
+    "rootPlaceId": 117735101066262,
+    "totalUpVotes": 6413,
+    "totalDownVotes": 991
+   },
+   {
+    "universeId": 10188861194,
+    "name": "🛍️ Catalog Avatar Outfits ",
+    "description": "",
+    "playerCount": 1489,
+    "creatorName": "",
+    "rootPlaceId": 86145498709536,
+    "totalUpVotes": 13611,
+    "totalDownVotes": 872
+   },
+   {
+    "universeId": 10774086451,
+    "name": "✨ Byteonix Avatar Editor",
+    "description": "",
+    "playerCount": 7118,
+    "creatorName": "",
+    "rootPlaceId": 80837916134789,
+    "totalUpVotes": 1818,
+    "totalDownVotes": 430
+   },
+   {
+    "universeId": 10512287705,
+    "name": "FitCheck",
+    "description": "",
+    "playerCount": 1190,
+    "creatorName": "",
+    "rootPlaceId": 70906113455141,
+    "totalUpVotes": 5521,
+    "totalDownVotes": 1684
+   },
+   {
+    "universeId": 10205184118,
+    "name": "[UPDATE] SELL YOUR AVATAR",
+    "description": "",
+    "playerCount": 93,
+    "creatorName": "",
+    "rootPlaceId": 102612844247090,
+    "totalUpVotes": 52023,
+    "totalDownVotes": 3292
+   },
+   {
+    "universeId": 5451143054,
+    "name": "[DAY 7🎁] IT GIRL 🎄",
+    "description": "",
+    "playerCount": 6361,
+    "creatorName": "",
+    "rootPlaceId": 15768329004,
+    "totalUpVotes": 272244,
+    "totalDownVotes": 56895
+   },
+   {
+    "universeId": 6830004940,
+    "name": "🐾Therian OUTFITS",
+    "description": "",
+    "playerCount": 11,
+    "creatorName": "",
+    "rootPlaceId": 132755633120312,
+    "totalUpVotes": 2917,
+    "totalDownVotes": 1210
+   },
+   {
+    "universeId": 7622160124,
+    "name": "⭐ Pilchero Outfits",
+    "description": "",
+    "playerCount": 149,
+    "creatorName": "",
+    "rootPlaceId": 72818248112684,
+    "totalUpVotes": 842,
+    "totalDownVotes": 277
+   },
+   {
+    "universeId": 10127797448,
+    "name": "Would You Rather: Boys & Girls Outfit Tower!",
+    "description": "",
+    "playerCount": 7395,
+    "creatorName": "",
+    "rootPlaceId": 84525826229916,
+    "totalUpVotes": 60686,
+    "totalDownVotes": 10579
+   },
+   {
+    "universeId": 10789777822,
+    "name": "🎥 Start A Live Auction",
+    "description": "",
+    "playerCount": 137,
+    "creatorName": "",
+    "rootPlaceId": 89119016309694,
+    "totalUpVotes": 22,
+    "totalDownVotes": 7
+   },
+   {
+    "universeId": 10766726279,
+    "name": "[R6] Matching Fits / Clothing Outfits",
+    "description": "",
+    "playerCount": 20,
+    "creatorName": "",
+    "rootPlaceId": 140576625424476,
+    "totalUpVotes": 224,
+    "totalDownVotes": 32
+   },
+   {
+    "universeId": 10066618669,
+    "name": "Catalog Avatar Builder",
+    "description": "",
+    "playerCount": 2504,
+    "creatorName": "",
+    "rootPlaceId": 96707166754980,
+    "totalUpVotes": 5985,
+    "totalDownVotes": 2317
+   },
+   {
+    "universeId": 10772921876,
+    "name": "[☃️] Manifest Outfit",
+    "description": "",
+    "playerCount": 46,
+    "creatorName": "",
+    "rootPlaceId": 72108264442613,
+    "totalUpVotes": 1038,
+    "totalDownVotes": 70
+   },
+   {
+    "universeId": 10792822943,
+    "name": "Outfit Clash",
+    "description": "",
+    "playerCount": 279,
+    "creatorName": "",
+    "rootPlaceId": 84092698888222,
+    "totalUpVotes": 131,
+    "totalDownVotes": 15
+   },
+   {
+    "universeId": 7088784977,
+    "name": "Clothing Store Simulator",
+    "description": "",
+    "playerCount": 83,
+    "creatorName": "",
+    "rootPlaceId": 89878475550536,
+    "totalUpVotes": 53637,
+    "totalDownVotes": 4762
+   },
+   {
+    "universeId": 9903482381,
+    "name": "🕺 Catalog Emote Tester",
+    "description": "",
+    "playerCount": 9984,
+    "creatorName": "",
+    "rootPlaceId": 78028206594931,
+    "totalUpVotes": 25837,
+    "totalDownVotes": 6409
+   },
+   {
+    "universeId": 5842783160,
+    "name": "[Matching] Y2K Outfit Avatar Ideas",
+    "description": "",
+    "playerCount": 62,
+    "creatorName": "",
+    "rootPlaceId": 17039495516,
+    "totalUpVotes": 3062,
+    "totalDownVotes": 584
+   },
+   {
+    "universeId": 10787083571,
+    "name": "[💵NEW] Hood Outfit Ideas",
+    "description": "",
+    "playerCount": 249,
+    "creatorName": "",
+    "rootPlaceId": 89380116297700,
+    "totalUpVotes": 115,
+    "totalDownVotes": 20
+   },
+   {
+    "universeId": 10267638347,
+    "name": "🛍️ Avatar Catalog",
+    "description": "",
+    "playerCount": 1550,
+    "creatorName": "",
+    "rootPlaceId": 94292962063277,
+    "totalUpVotes": 4629,
+    "totalDownVotes": 1257
+   },
+   {
+    "universeId": 7554119808,
+    "name": "🛍️ My Avatar!",
+    "description": "",
+    "playerCount": 27786,
+    "creatorName": "",
+    "rootPlaceId": 75387700043737,
+    "totalUpVotes": 208442,
+    "totalDownVotes": 19835
+   },
+   {
+    "universeId": 2065706268,
+    "name": "Outfit Loader Testing Place",
+    "description": "",
+    "playerCount": 705,
+    "creatorName": "",
+    "rootPlaceId": 5814304937,
+    "totalUpVotes": 81242,
+    "totalDownVotes": 19212
+   },
+   {
+    "universeId": 10771096738,
+    "name": "Would You Rather: Christmas Outfit Tower 🎄",
+    "description": "",
+    "playerCount": 594,
+    "creatorName": "",
+    "rootPlaceId": 99296600207055,
+    "totalUpVotes": 1361,
+    "totalDownVotes": 397
+   },
+   {
+    "universeId": 10731315338,
+    "name": "Matching Avatar Runway",
+    "description": "",
+    "playerCount": 290,
+    "creatorName": "",
+    "rootPlaceId": 96398450360519,
+    "totalUpVotes": 964,
+    "totalDownVotes": 283
+   },
+   {
+    "universeId": 2652888345,
+    "name": "Avatar Simulator",
+    "description": "",
+    "playerCount": 2169,
+    "creatorName": "",
+    "rootPlaceId": 6934310111,
+    "totalUpVotes": 24270,
+    "totalDownVotes": 6679
+   },
+   {
+    "universeId": 3317679266,
+    "name": "PLS DONATE 💸",
+    "description": "",
+    "playerCount": 3663,
+    "creatorName": "",
+    "rootPlaceId": 8737602449,
+    "totalUpVotes": 3722502,
+    "totalDownVotes": 283414
+   },
+   {
+    "universeId": 10519463907,
+    "name": "[🍬] MM2 Outfits",
+    "description": "",
+    "playerCount": 31,
+    "creatorName": "",
+    "rootPlaceId": 77165854451329,
+    "totalUpVotes": 964,
+    "totalDownVotes": 197
+   },
+   {
+    "universeId": 10118072927,
+    "name": "Cheap Outfit Ideas by Noviq",
+    "description": "",
+    "playerCount": 10,
+    "creatorName": "",
+    "rootPlaceId": 108978449646748,
+    "totalUpVotes": 961,
+    "totalDownVotes": 61
+   },
+   {
+    "universeId": 10791629273,
+    "name": "My Fashion Factory",
+    "description": "",
+    "playerCount": 2720,
+    "creatorName": "",
+    "rootPlaceId": 90107996905707,
+    "totalUpVotes": 62,
+    "totalDownVotes": 11
+   },
+   {
+    "universeId": 10222476236,
+    "name": "🎀 Catalog Avatar Runway",
+    "description": "",
+    "playerCount": 14099,
+    "creatorName": "",
+    "rootPlaceId": 97577741629233,
+    "totalUpVotes": 131628,
+    "totalDownVotes": 12000
+   },
+   {
+    "universeId": 10770195930,
+    "name": "[❄️] Midnight Shopping",
+    "description": "",
+    "playerCount": 2646,
+    "creatorName": "",
+    "rootPlaceId": 81874565347370,
+    "totalUpVotes": 4308,
+    "totalDownVotes": 465
+   },
+   {
+    "universeId": 10773448603,
+    "name": "OutfitStoreUGC [✅]",
+    "description": "",
+    "playerCount": 40,
+    "creatorName": "",
+    "rootPlaceId": 94227950506748,
+    "totalUpVotes": 3955,
+    "totalDownVotes": 1954
+   },
+   {
+    "universeId": 9981600427,
+    "name": "[NEW] Jujutsu Outfits",
+    "description": "",
+    "playerCount": 34,
+    "creatorName": "",
+    "rootPlaceId": 101986241528633,
+    "totalUpVotes": 2634,
+    "totalDownVotes": 266
+   },
+   {
+    "universeId": 10195587380,
+    "name": "[🎄] IDEAS DE OUTFITS ALUCINES",
+    "description": "",
+    "playerCount": 217,
+    "creatorName": "",
+    "rootPlaceId": 76047219619654,
+    "totalUpVotes": 1467,
+    "totalDownVotes": 211
+   },
+   {
+    "universeId": 6132561342,
+    "name": "Dress Trading",
+    "description": "",
+    "playerCount": 28,
+    "creatorName": "",
+    "rootPlaceId": 17893531862,
+    "totalUpVotes": 10829,
+    "totalDownVotes": 2015
+   }
+  ]
+ },
+ "repair paint": {
+  "category": "color",
+  "at": "2026-12-29T20:16:13+00:00",
+  "url": "https://apis.roblox.com/search-api/omni-search?searchQuery=repair%20paint",
+  "rows": [
+   {
+    "universeId": 10785632158,
+    "name": "Peel The Paint!",
+    "description": "",
+    "playerCount": 65,
+    "creatorName": "",
+    "rootPlaceId": 86100717593925,
+    "totalUpVotes": 9,
+    "totalDownVotes": 4
+   },
+   {
+    "universeId": 10769012138,
+    "name": "🎨 Street Painter",
+    "description": "",
+    "playerCount": 151,
+    "creatorName": "",
+    "rootPlaceId": 119704100960473,
+    "totalUpVotes": 397,
+    "totalDownVotes": 409
+   },
+   {
+    "universeId": 10777203824,
+    "name": "Flag Painter 🎨 [🎄 CHRISTMAS]",
+    "description": "",
+    "playerCount": 3686,
+    "creatorName": "",
+    "rootPlaceId": 112351005467718,
+    "totalUpVotes": 506,
+    "totalDownVotes": 343
+   },
+   {
+    "universeId": 10669384399,
+    "name": "Paint the Face",
+    "description": "",
+    "playerCount": 1367,
+    "creatorName": "",
+    "rootPlaceId": 86384689799187,
+    "totalUpVotes": 2116,
+    "totalDownVotes": 1098
+   },
+   {
+    "universeId": 10769442729,
+    "name": " Repair for Profit [🏍️BIKES]",
+    "description": "",
+    "playerCount": 51,
+    "creatorName": "",
+    "rootPlaceId": 111254093756897,
+    "totalUpVotes": 39,
+    "totalDownVotes": 20
+   },
+   {
+    "universeId": 10772950432,
+    "name": "Blox Art Studio [CHRISTMAS🎄]",
+    "description": "",
+    "playerCount": 1313,
+    "creatorName": "",
+    "rootPlaceId": 77084834185224,
+    "totalUpVotes": 2324,
+    "totalDownVotes": 302
+   },
+   {
+    "universeId": 10242984742,
+    "name": "🎨 Urban Graffiti (Spray Paint Draw)",
+    "description": "",
+    "playerCount": 817,
+    "creatorName": "",
+    "rootPlaceId": 124675142564227,
+    "totalUpVotes": 2901,
+    "totalDownVotes": 1333
+   },
+   {
+    "universeId": 10794372272,
+    "name": "[🎄] Restore a Painting ",
+    "description": "",
+    "playerCount": 44,
+    "creatorName": "",
+    "rootPlaceId": 127991440977158,
+    "totalUpVotes": 16,
+    "totalDownVotes": 10
+   },
+   {
+    "universeId": 10779907085,
+    "name": "[🎨] Paint a Town",
+    "description": "",
+    "playerCount": 1096,
+    "creatorName": "",
+    "rootPlaceId": 102829504052364,
+    "totalUpVotes": 559,
+    "totalDownVotes": 140
+   },
+   {
+    "universeId": 10766044605,
+    "name": "Paint and Hide! 🎨",
+    "description": "",
+    "playerCount": 2941,
+    "creatorName": "",
+    "rootPlaceId": 79439717806206,
+    "totalUpVotes": 9535,
+    "totalDownVotes": 3556
+   },
+   {
+    "universeId": 7378539446,
+    "name": "Spray Simulator! ",
+    "description": "",
+    "playerCount": 58,
+    "creatorName": "",
+    "rootPlaceId": 136209127405072,
+    "totalUpVotes": 1351,
+    "totalDownVotes": 617
+   },
+   {
+    "universeId": 10767774668,
+    "name": "[🥞] Paint a Pancake",
+    "description": "",
+    "playerCount": 64,
+    "creatorName": "",
+    "rootPlaceId": 97606215092194,
+    "totalUpVotes": 6521,
+    "totalDownVotes": 2122
+   },
+   {
+    "universeId": 10769835310,
+    "name": "[🎁] Clean a Painting",
+    "description": "",
+    "playerCount": 461,
+    "creatorName": "",
+    "rootPlaceId": 111695660104985,
+    "totalUpVotes": 207702,
+    "totalDownVotes": 2867
+   },
+   {
+    "universeId": 10785770622,
+    "name": "Clean the Driveway! 💦",
+    "description": "",
+    "playerCount": 12795,
+    "creatorName": "",
+    "rootPlaceId": 94630599769845,
+    "totalUpVotes": 1372,
+    "totalDownVotes": 267
+   },
+   {
+    "universeId": 8846862806,
+    "name": "🎄 Paint Wars 🎨",
+    "description": "",
+    "playerCount": 457,
+    "creatorName": "",
+    "rootPlaceId": 73752365891859,
+    "totalUpVotes": 11816,
+    "totalDownVotes": 2477
+   },
+   {
+    "universeId": 10779741483,
+    "name": "Decorate Rooms",
+    "description": "",
+    "playerCount": 2918,
+    "creatorName": "",
+    "rootPlaceId": 125207366640886,
+    "totalUpVotes": 1618,
+    "totalDownVotes": 828
+   },
+   {
+    "universeId": 10744310825,
+    "name": "Paint to Get Rich! 🎨",
+    "description": "",
+    "playerCount": 1490,
+    "creatorName": "",
+    "rootPlaceId": 104320321984431,
+    "totalUpVotes": 22187,
+    "totalDownVotes": 7573
+   },
+   {
+    "universeId": 10329489265,
+    "name": "Paint to Hide and Seek!",
+    "description": "",
+    "playerCount": 352,
+    "creatorName": "",
+    "rootPlaceId": 138205182571367,
+    "totalUpVotes": 6047,
+    "totalDownVotes": 1279
+   },
+   {
+    "universeId": 10770062977,
+    "name": "🎁 Decorate Me!",
+    "description": "",
+    "playerCount": 3170,
+    "creatorName": "",
+    "rootPlaceId": 130498840648873,
+    "totalUpVotes": 13037,
+    "totalDownVotes": 1020
+   },
+   {
+    "universeId": 10772961996,
+    "name": "Repair My Car!",
+    "description": "",
+    "playerCount": 66,
+    "creatorName": "",
+    "rootPlaceId": 116140055517834,
+    "totalUpVotes": 3901,
+    "totalDownVotes": 206
+   },
+   {
+    "universeId": 10768279815,
+    "name": "[🎄XMAS🥞] Paint a Flag Pancake!",
+    "description": "",
+    "playerCount": 916,
+    "creatorName": "",
+    "rootPlaceId": 89003207075157,
+    "totalUpVotes": 560,
+    "totalDownVotes": 370
+   },
+   {
+    "universeId": 10783387073,
+    "name": "Ruin a Wedding",
+    "description": "",
+    "playerCount": 1712,
+    "creatorName": "",
+    "rootPlaceId": 112117564809961,
+    "totalUpVotes": 409,
+    "totalDownVotes": 193
+   },
+   {
+    "universeId": 10769892805,
+    "name": "Hide In Drawings 🎨",
+    "description": "",
+    "playerCount": 4888,
+    "creatorName": "",
+    "rootPlaceId": 113133870727762,
+    "totalUpVotes": 37672,
+    "totalDownVotes": 5554
+   },
+   {
+    "universeId": 10778673343,
+    "name": "Paint an Avatar",
+    "description": "",
+    "playerCount": 763,
+    "creatorName": "",
+    "rootPlaceId": 117086487700717,
+    "totalUpVotes": 228,
+    "totalDownVotes": 80
+   },
+   {
+    "universeId": 10769345301,
+    "name": "Paint Me 🎨 Makeup Showdown",
+    "description": "",
+    "playerCount": 328,
+    "creatorName": "",
+    "rootPlaceId": 96044186988317,
+    "totalUpVotes": 7084,
+    "totalDownVotes": 922
+   },
+   {
+    "universeId": 10791288019,
+    "name": "Mix The Paint! 🍭 Color Matching",
+    "description": "",
+    "playerCount": 62,
+    "creatorName": "",
+    "rootPlaceId": 78379203569940,
+    "totalUpVotes": 52,
+    "totalDownVotes": 17
+   },
+   {
+    "universeId": 10768498555,
+    "name": "Paint the Anime",
+    "description": "",
+    "playerCount": 530,
+    "creatorName": "",
+    "rootPlaceId": 93611144988641,
+    "totalUpVotes": 829,
+    "totalDownVotes": 233
+   },
+   {
+    "universeId": 10775427181,
+    "name": "Crash and Fix Cars! 🔧",
+    "description": "",
+    "playerCount": 1055,
+    "creatorName": "",
+    "rootPlaceId": 131658167756687,
+    "totalUpVotes": 471,
+    "totalDownVotes": 190
+   },
+   {
+    "universeId": 10504272916,
+    "name": "Find and Paint!",
+    "description": "",
+    "playerCount": 18,
+    "creatorName": "",
+    "rootPlaceId": 89150686181211,
+    "totalUpVotes": 359,
+    "totalDownVotes": 233
+   },
+   {
+    "universeId": 10780039942,
+    "name": "Paint The World!🎨",
+    "description": "",
+    "playerCount": 448,
+    "creatorName": "",
+    "rootPlaceId": 117280955150978,
+    "totalUpVotes": 638,
+    "totalDownVotes": 123
+   },
+   {
+    "universeId": 10572135491,
+    "name": "[🎅] Paint a Freddy!",
+    "description": "",
+    "playerCount": 30,
+    "creatorName": "",
+    "rootPlaceId": 126090029950112,
+    "totalUpVotes": 1103,
+    "totalDownVotes": 287
+   },
+   {
+    "universeId": 10781454618,
+    "name": "[RANKED + MAPS] Paintball League",
+    "description": "",
+    "playerCount": 2170,
+    "creatorName": "",
+    "rootPlaceId": 96726234096931,
+    "totalUpVotes": 1194,
+    "totalDownVotes": 452
+   },
+   {
+    "universeId": 10779851905,
+    "name": "Paint a World! ❄️",
+    "description": "",
+    "playerCount": 47,
+    "creatorName": "",
+    "rootPlaceId": 107695764490033,
+    "totalUpVotes": 81,
+    "totalDownVotes": 19
+   },
+   {
+    "universeId": 10769765300,
+    "name": "Paint the Flag",
+    "description": "",
+    "playerCount": 778,
+    "creatorName": "",
+    "rootPlaceId": 89580201927321,
+    "totalUpVotes": 877,
+    "totalDownVotes": 437
+   },
+   {
+    "universeId": 10451652821,
+    "name": "[Variants!] Paint Movies! 🎨",
+    "description": "",
+    "playerCount": 22,
+    "creatorName": "",
+    "rootPlaceId": 105069339519973,
+    "totalUpVotes": 1052,
+    "totalDownVotes": 345
+   },
+   {
+    "universeId": 10232643663,
+    "name": "Paint My Keyboard! 🎨",
+    "description": "",
+    "playerCount": 23,
+    "creatorName": "",
+    "rootPlaceId": 75738770295234,
+    "totalUpVotes": 251304,
+    "totalDownVotes": 5411
+   },
+   {
+    "universeId": 10775510108,
+    "name": "Make The Color!",
+    "description": "",
+    "playerCount": 1027,
+    "creatorName": "",
+    "rootPlaceId": 117243257133528,
+    "totalUpVotes": 200,
+    "totalDownVotes": 160
+   },
+   {
+    "universeId": 10777294923,
+    "name": "Fix Anything! 🚀 Galactic Repair [update]",
+    "description": "",
+    "playerCount": 15,
+    "creatorName": "",
+    "rootPlaceId": 139724840805422,
+    "totalUpVotes": 42,
+    "totalDownVotes": 14
+   },
+   {
+    "universeId": 10779056377,
+    "name": "[LEVEL 3] Clean The Foampit!",
+    "description": "",
+    "playerCount": 1233,
+    "creatorName": "",
+    "rootPlaceId": 81709798968403,
+    "totalUpVotes": 9123,
+    "totalDownVotes": 303
+   },
+   {
+    "universeId": 10778523188,
+    "name": "🔥 Paint the Other Half!",
+    "description": "",
+    "playerCount": 38,
+    "creatorName": "",
+    "rootPlaceId": 95346620281750,
+    "totalUpVotes": 31,
+    "totalDownVotes": 86
+   }
+  ]
+ },
+ "paint repair": {
+  "category": "color",
+  "at": "2026-12-29T20:16:14+00:00",
+  "url": "https://apis.roblox.com/search-api/omni-search?searchQuery=paint%20repair",
+  "rows": [
+   {
+    "universeId": 10769012138,
+    "name": "🎨 Street Painter",
+    "description": "",
+    "playerCount": 157,
+    "creatorName": "",
+    "rootPlaceId": 119704100960473,
+    "totalUpVotes": 397,
+    "totalDownVotes": 409
+   },
+   {
+    "universeId": 10669384399,
+    "name": "Paint the Face",
+    "description": "",
+    "playerCount": 1367,
+    "creatorName": "",
+    "rootPlaceId": 86384689799187,
+    "totalUpVotes": 2116,
+    "totalDownVotes": 1098
+   },
+   {
+    "universeId": 10775574993,
+    "name": "Realistic Painting 🎨",
+    "description": "",
+    "playerCount": 82,
+    "creatorName": "",
+    "rootPlaceId": 87302828156150,
+    "totalUpVotes": 26,
+    "totalDownVotes": 29
+   },
+   {
+    "universeId": 10785632158,
+    "name": "Peel The Paint!",
+    "description": "",
+    "playerCount": 65,
+    "creatorName": "",
+    "rootPlaceId": 86100717593925,
+    "totalUpVotes": 9,
+    "totalDownVotes": 4
+   },
+   {
+    "universeId": 10779907085,
+    "name": "[🎨] Paint a Town",
+    "description": "",
+    "playerCount": 1096,
+    "creatorName": "",
+    "rootPlaceId": 102829504052364,
+    "totalUpVotes": 559,
+    "totalDownVotes": 140
+   },
+   {
+    "universeId": 10772950432,
+    "name": "Blox Art Studio [CHRISTMAS🎄]",
+    "description": "",
+    "playerCount": 1313,
+    "creatorName": "",
+    "rootPlaceId": 77084834185224,
+    "totalUpVotes": 2326,
+    "totalDownVotes": 302
+   },
+   {
+    "universeId": 7378539446,
+    "name": "Spray Simulator! ",
+    "description": "",
+    "playerCount": 58,
+    "creatorName": "",
+    "rootPlaceId": 136209127405072,
+    "totalUpVotes": 1351,
+    "totalDownVotes": 617
+   },
+   {
+    "universeId": 10766044605,
+    "name": "Paint and Hide! 🎨",
+    "description": "",
+    "playerCount": 2941,
+    "creatorName": "",
+    "rootPlaceId": 79439717806206,
+    "totalUpVotes": 9535,
+    "totalDownVotes": 3556
+   },
+   {
+    "universeId": 10744310825,
+    "name": "Paint to Get Rich! 🎨",
+    "description": "",
+    "playerCount": 1490,
+    "creatorName": "",
+    "rootPlaceId": 104320321984431,
+    "totalUpVotes": 22187,
+    "totalDownVotes": 7573
+   },
+   {
+    "universeId": 8846862806,
+    "name": "🎄 Paint Wars 🎨",
+    "description": "",
+    "playerCount": 459,
+    "creatorName": "",
+    "rootPlaceId": 73752365891859,
+    "totalUpVotes": 11816,
+    "totalDownVotes": 2477
+   },
+   {
+    "universeId": 10242984742,
+    "name": "🎨 Urban Graffiti (Spray Paint Draw)",
+    "description": "",
+    "playerCount": 817,
+    "creatorName": "",
+    "rootPlaceId": 124675142564227,
+    "totalUpVotes": 2901,
+    "totalDownVotes": 1333
+   },
+   {
+    "universeId": 10794372272,
+    "name": "[🎄] Restore a Painting ",
+    "description": "",
+    "playerCount": 44,
+    "creatorName": "",
+    "rootPlaceId": 127991440977158,
+    "totalUpVotes": 16,
+    "totalDownVotes": 10
+   },
+   {
+    "universeId": 10779741483,
+    "name": "Decorate Rooms",
+    "description": "",
+    "playerCount": 2918,
+    "creatorName": "",
+    "rootPlaceId": 125207366640886,
+    "totalUpVotes": 1618,
+    "totalDownVotes": 828
+   },
+   {
+    "universeId": 10329489265,
+    "name": "Paint to Hide and Seek!",
+    "description": "",
+    "playerCount": 352,
+    "creatorName": "",
+    "rootPlaceId": 138205182571367,
+    "totalUpVotes": 6047,
+    "totalDownVotes": 1279
+   },
+   {
+    "universeId": 10767774668,
+    "name": "[🥞] Paint a Pancake",
+    "description": "",
+    "playerCount": 64,
+    "creatorName": "",
+    "rootPlaceId": 97606215092194,
+    "totalUpVotes": 6521,
+    "totalDownVotes": 2122
+   },
+   {
+    "universeId": 10786774867,
+    "name": "Restore It! 🧽",
+    "description": "",
+    "playerCount": 2438,
+    "creatorName": "",
+    "rootPlaceId": 73625285194875,
+    "totalUpVotes": 682,
+    "totalDownVotes": 229
+   },
+   {
+    "universeId": 10770062977,
+    "name": "🎁 Decorate Me!",
+    "description": "",
+    "playerCount": 3134,
+    "creatorName": "",
+    "rootPlaceId": 130498840648873,
+    "totalUpVotes": 13037,
+    "totalDownVotes": 1020
+   },
+   {
+    "universeId": 10769835310,
+    "name": "[🎁] Clean a Painting",
+    "description": "",
+    "playerCount": 457,
+    "creatorName": "",
+    "rootPlaceId": 111695660104985,
+    "totalUpVotes": 207702,
+    "totalDownVotes": 2867
+   },
+   {
+    "universeId": 10572135491,
+    "name": "[🎅] Paint a Freddy!",
+    "description": "",
+    "playerCount": 30,
+    "creatorName": "",
+    "rootPlaceId": 126090029950112,
+    "totalUpVotes": 1103,
+    "totalDownVotes": 287
+   },
+   {
+    "universeId": 10768498555,
+    "name": "Paint the Anime",
+    "description": "",
+    "playerCount": 526,
+    "creatorName": "",
+    "rootPlaceId": 93611144988641,
+    "totalUpVotes": 829,
+    "totalDownVotes": 233
+   },
+   {
+    "universeId": 10789189884,
+    "name": "Paint A Character",
+    "description": "",
+    "playerCount": 81,
+    "creatorName": "",
+    "rootPlaceId": 125940281805466,
+    "totalUpVotes": 11,
+    "totalDownVotes": 4
+   },
+   {
+    "universeId": 10778673343,
+    "name": "Paint an Avatar",
+    "description": "",
+    "playerCount": 763,
+    "creatorName": "",
+    "rootPlaceId": 117086487700717,
+    "totalUpVotes": 228,
+    "totalDownVotes": 80
+   },
+   {
+    "universeId": 10780039942,
+    "name": "Paint The World!🎨",
+    "description": "",
+    "playerCount": 448,
+    "creatorName": "",
+    "rootPlaceId": 117280955150978,
+    "totalUpVotes": 638,
+    "totalDownVotes": 123
+   },
+   {
+    "universeId": 10769765300,
+    "name": "Paint the Flag",
+    "description": "",
+    "playerCount": 778,
+    "creatorName": "",
+    "rootPlaceId": 89580201927321,
+    "totalUpVotes": 877,
+    "totalDownVotes": 437
+   },
+   {
+    "universeId": 10779851905,
+    "name": "Paint a World! ❄️",
+    "description": "",
+    "playerCount": 47,
+    "creatorName": "",
+    "rootPlaceId": 107695764490033,
+    "totalUpVotes": 81,
+    "totalDownVotes": 19
+   },
+   {
+    "universeId": 10769324921,
+    "name": "MAKEUP ALL STARS  [🎁]",
+    "description": "",
+    "playerCount": 5771,
+    "creatorName": "",
+    "rootPlaceId": 137225606423272,
+    "totalUpVotes": 9167,
+    "totalDownVotes": 2070
+   },
+   {
+    "universeId": 10769892805,
+    "name": "Hide In Drawings 🎨",
+    "description": "",
+    "playerCount": 4839,
+    "creatorName": "",
+    "rootPlaceId": 113133870727762,
+    "totalUpVotes": 37679,
+    "totalDownVotes": 5554
+   },
+   {
+    "universeId": 10775540065,
+    "name": "Everything you Draw Spawns",
+    "description": "",
+    "playerCount": 160,
+    "creatorName": "",
+    "rootPlaceId": 123955233657565,
+    "totalUpVotes": 1020,
+    "totalDownVotes": 1466
+   },
+   {
+    "universeId": 10768279815,
+    "name": "[🎄XMAS🥞] Paint a Flag Pancake!",
+    "description": "",
+    "playerCount": 916,
+    "creatorName": "",
+    "rootPlaceId": 89003207075157,
+    "totalUpVotes": 560,
+    "totalDownVotes": 370
+   },
+   {
+    "universeId": 10771063505,
+    "name": "Match or DIE!!!",
+    "description": "",
+    "playerCount": 4333,
+    "creatorName": "",
+    "rootPlaceId": 96872998242075,
+    "totalUpVotes": 2126,
+    "totalDownVotes": 1852
+   },
+   {
+    "universeId": 10232643663,
+    "name": "Paint My Keyboard! 🎨",
+    "description": "",
+    "playerCount": 23,
+    "creatorName": "",
+    "rootPlaceId": 75738770295234,
+    "totalUpVotes": 251304,
+    "totalDownVotes": 5411
+   },
+   {
+    "universeId": 10769345301,
+    "name": "Paint Me 🎨 Makeup Showdown",
+    "description": "",
+    "playerCount": 335,
+    "creatorName": "",
+    "rootPlaceId": 96044186988317,
+    "totalUpVotes": 7084,
+    "totalDownVotes": 922
+   },
+   {
+    "universeId": 10773823843,
+    "name": "Paint a Manga! 🎨",
+    "description": "",
+    "playerCount": 62,
+    "creatorName": "",
+    "rootPlaceId": 75249247118067,
+    "totalUpVotes": 294,
+    "totalDownVotes": 18
+   },
+   {
+    "universeId": 10013279162,
+    "name": "Draw It Better! 🎨",
+    "description": "",
+    "playerCount": 153,
+    "creatorName": "",
+    "rootPlaceId": 119168493101362,
+    "totalUpVotes": 12399,
+    "totalDownVotes": 15493
+   },
+   {
+    "universeId": 10451652821,
+    "name": "[Variants!] Paint Movies! 🎨",
+    "description": "",
+    "playerCount": 22,
+    "creatorName": "",
+    "rootPlaceId": 105069339519973,
+    "totalUpVotes": 1052,
+    "totalDownVotes": 345
+   },
+   {
+    "universeId": 10778523188,
+    "name": "🔥 Paint the Other Half!",
+    "description": "",
+    "playerCount": 38,
+    "creatorName": "",
+    "rootPlaceId": 95346620281750,
+    "totalUpVotes": 31,
+    "totalDownVotes": 86
+   },
+   {
+    "universeId": 10772961996,
+    "name": "Repair My Car!",
+    "description": "",
+    "playerCount": 63,
+    "creatorName": "",
+    "rootPlaceId": 116140055517834,
+    "totalUpVotes": 3901,
+    "totalDownVotes": 206
+   },
+   {
+    "universeId": 10771484710,
+    "name": "Repair on the Run",
+    "description": "",
+    "playerCount": 170,
+    "creatorName": "",
+    "rootPlaceId": 132637865067924,
+    "totalUpVotes": 713,
+    "totalDownVotes": 576
+   },
+   {
+    "universeId": 10774134889,
+    "name": "🎨 Decorate a Home",
+    "description": "",
+    "playerCount": 1146,
+    "creatorName": "",
+    "rootPlaceId": 85289048349570,
+    "totalUpVotes": 8469,
+    "totalDownVotes": 1028
+   },
+   {
+    "universeId": 10504272916,
+    "name": "Find and Paint!",
+    "description": "",
+    "playerCount": 18,
+    "creatorName": "",
+    "rootPlaceId": 89150686181211,
+    "totalUpVotes": 359,
+    "totalDownVotes": 233
+   }
+  ]
+ },
+ "fix it before mom": {
+  "category": "color",
+  "at": "2026-12-29T20:16:15+00:00",
+  "url": "https://apis.roblox.com/search-api/omni-search?searchQuery=fix%20it%20before%20mom",
+  "rows": [
+   {
+    "universeId": 10792911893,
+    "name": "Clean Before Mom's Home",
+    "description": "",
+    "playerCount": 43,
+    "creatorName": "",
+    "rootPlaceId": 79340516157298,
+    "totalUpVotes": 9,
+    "totalDownVotes": 5
+   },
+   {
+    "universeId": 10769646710,
+    "name": "Fix The Flag!  [❄️]",
+    "description": "",
+    "playerCount": 2898,
+    "creatorName": "",
+    "rootPlaceId": 76228541562875,
+    "totalUpVotes": 515,
+    "totalDownVotes": 1202
+   },
+   {
+    "universeId": 10771125166,
+    "name": "[FIX] Redfield Elementary School 2 🐦 [BETA]",
+    "description": "",
+    "playerCount": 1327,
+    "creatorName": "",
+    "rootPlaceId": 88344535982272,
+    "totalUpVotes": 1494,
+    "totalDownVotes": 218
+   },
+   {
+    "universeId": 10784710138,
+    "name": "[🗒️] Fix The Report Card ",
+    "description": "",
+    "playerCount": 52,
+    "creatorName": "",
+    "rootPlaceId": 131112063001396,
+    "totalUpVotes": 90,
+    "totalDownVotes": 63
+   },
+   {
+    "universeId": 10790076094,
+    "name": "[UPD🎄] Fix & Flip",
+    "description": "",
+    "playerCount": 151,
+    "creatorName": "",
+    "rootPlaceId": 128387694239305,
+    "totalUpVotes": 76,
+    "totalDownVotes": 19
+   },
+   {
+    "universeId": 9494883981,
+    "name": "Fixie-alace [The Fixies RP]",
+    "description": "",
+    "playerCount": 14,
+    "creatorName": "",
+    "rootPlaceId": 119198538498865,
+    "totalUpVotes": 551,
+    "totalDownVotes": 101
+   },
+   {
+    "universeId": 10768302381,
+    "name": "📱 Fix a Phone!",
+    "description": "",
+    "playerCount": 302,
+    "creatorName": "",
+    "rootPlaceId": 73357222910561,
+    "totalUpVotes": 4213,
+    "totalDownVotes": 877
+   },
+   {
+    "universeId": 10775646875,
+    "name": "Adopt and Raise a Baby!",
+    "description": "",
+    "playerCount": 3206,
+    "creatorName": "",
+    "rootPlaceId": 90874561084515,
+    "totalUpVotes": 20950,
+    "totalDownVotes": 3162
+   },
+   {
+    "universeId": 10465748871,
+    "name": "CLEAN THE HOUSE BEFORE MOM GETS HOME!",
+    "description": "",
+    "playerCount": 0,
+    "creatorName": "",
+    "rootPlaceId": 113870880992777,
+    "totalUpVotes": 17,
+    "totalDownVotes": 13
+   },
+   {
+    "universeId": 10784740297,
+    "name": "Don't Die Before the Hospital!",
+    "description": "",
+    "playerCount": 520,
+    "creatorName": "",
+    "rootPlaceId": 137143269868336,
+    "totalUpVotes": 142,
+    "totalDownVotes": 142
+   },
+   {
+    "universeId": 6651302260,
+    "name": "[🎄XMAS] Destroy Grandma",
+    "description": "",
+    "playerCount": 1271,
+    "creatorName": "",
+    "rootPlaceId": 114861592677288,
+    "totalUpVotes": 256915,
+    "totalDownVotes": 21298
+   },
+   {
+    "universeId": 10787507857,
+    "name": "Dont Wake Mom and Dad 🎄",
+    "description": "",
+    "playerCount": 1080,
+    "creatorName": "",
+    "rootPlaceId": 117487145954454,
+    "totalUpVotes": 95,
+    "totalDownVotes": 39
+   },
+   {
+    "universeId": 5693963765,
+    "name": "oops, i failed my math test",
+    "description": "",
+    "playerCount": 92,
+    "creatorName": "",
+    "rootPlaceId": 16538170757,
+    "totalUpVotes": 18342,
+    "totalDownVotes": 5216
+   },
+   {
+    "universeId": 10454823955,
+    "name": "Clean Your Room before Mom Comes Home",
+    "description": "",
+    "playerCount": 2,
+    "creatorName": "",
+    "rootPlaceId": 85081695804302,
+    "totalUpVotes": 2215,
+    "totalDownVotes": 402
+   },
+   {
+    "universeId": 10775427181,
+    "name": "Crash and Fix Cars! 🔧",
+    "description": "",
+    "playerCount": 1065,
+    "creatorName": "",
+    "rootPlaceId": 131658167756687,
+    "totalUpVotes": 473,
+    "totalDownVotes": 190
+   },
+   {
+    "universeId": 3782980403,
+    "name": "Don't burn the house down!",
+    "description": "",
+    "playerCount": 10,
+    "creatorName": "",
+    "rootPlaceId": 10358743169,
+    "totalUpVotes": 19574,
+    "totalDownVotes": 3743
+   },
+   {
+    "universeId": 7673659635,
+    "name": "[REVAMP] Fix It Up!",
+    "description": "",
+    "playerCount": 1802,
+    "creatorName": "",
+    "rootPlaceId": 72712036210947,
+    "totalUpVotes": 183944,
+    "totalDownVotes": 31604
+   },
+   {
+    "universeId": 10772558005,
+    "name": "[CHAP 2] Don't Wake Up Mom (Horror)",
+    "description": "",
+    "playerCount": 386,
+    "creatorName": "",
+    "rootPlaceId": 112917254866455,
+    "totalUpVotes": 441,
+    "totalDownVotes": 128
+   },
+   {
+    "universeId": 10006323745,
+    "name": "Escape the Momster [YAEY]",
+    "description": "",
+    "playerCount": 3,
+    "creatorName": "",
+    "rootPlaceId": 125239152177933,
+    "totalUpVotes": 12514,
+    "totalDownVotes": 1044
+   },
+   {
+    "universeId": 10786137038,
+    "name": "Make Your Mama Proud!",
+    "description": "",
+    "playerCount": 815,
+    "creatorName": "",
+    "rootPlaceId": 101603994084789,
+    "totalUpVotes": 198,
+    "totalDownVotes": 58
+   },
+   {
+    "universeId": 10778092400,
+    "name": "🤒 Fake Sick or Be the MOM!",
+    "description": "",
+    "playerCount": 437,
+    "creatorName": "",
+    "rootPlaceId": 128851091293157,
+    "totalUpVotes": 167,
+    "totalDownVotes": 98
+   },
+   {
+    "universeId": 10769917361,
+    "name": "Deliver My Baby!👶",
+    "description": "",
+    "playerCount": 717,
+    "creatorName": "",
+    "rootPlaceId": 71721474409014,
+    "totalUpVotes": 10165,
+    "totalDownVotes": 3640
+   },
+   {
+    "universeId": 10780679865,
+    "name": "🔊 Fix the Character Voice!",
+    "description": "",
+    "playerCount": 68,
+    "creatorName": "",
+    "rootPlaceId": 96111974928820,
+    "totalUpVotes": 40,
+    "totalDownVotes": 95
+   },
+   {
+    "universeId": 10785303928,
+    "name": "Fix my Car 🔧",
+    "description": "",
+    "playerCount": 108,
+    "creatorName": "",
+    "rootPlaceId": 140699095270595,
+    "totalUpVotes": 27,
+    "totalDownVotes": 25
+   },
+   {
+    "universeId": 10769548496,
+    "name": "Fix My Phone! [🦃TABLETS]",
+    "description": "",
+    "playerCount": 38,
+    "creatorName": "",
+    "rootPlaceId": 139165770588984,
+    "totalUpVotes": 16141,
+    "totalDownVotes": 1658
+   },
+   {
+    "universeId": 10780380109,
+    "name": "🤫 Don't Tell Mom",
+    "description": "",
+    "playerCount": 437,
+    "creatorName": "",
+    "rootPlaceId": 97077638850618,
+    "totalUpVotes": 187,
+    "totalDownVotes": 75
+   },
+   {
+    "universeId": 9322514199,
+    "name": "Hide From Mom! 🤫",
+    "description": "",
+    "playerCount": 79,
+    "creatorName": "",
+    "rootPlaceId": 105099067392972,
+    "totalUpVotes": 5512,
+    "totalDownVotes": 1640
+   },
+   {
+    "universeId": 2165551367,
+    "name": "Granny",
+    "description": "",
+    "playerCount": 577,
+    "creatorName": "",
+    "rootPlaceId": 6000468131,
+    "totalUpVotes": 133367,
+    "totalDownVotes": 22933
+   },
+   {
+    "universeId": 10773752277,
+    "name": "Raise Your Family!👶",
+    "description": "",
+    "playerCount": 1775,
+    "creatorName": "",
+    "rootPlaceId": 107293158947727,
+    "totalUpVotes": 4081,
+    "totalDownVotes": 1696
+   },
+   {
+    "universeId": 10774112978,
+    "name": "[🎄 CHRISTMAS] Raise a Baby 🍼 Family RP",
+    "description": "",
+    "playerCount": 60168,
+    "creatorName": "",
+    "rootPlaceId": 107890611652175,
+    "totalUpVotes": 34061,
+    "totalDownVotes": 6240
+   },
+   {
+    "universeId": 10772597814,
+    "name": "Distract IT [Dont Splash]",
+    "description": "",
+    "playerCount": 27,
+    "creatorName": "",
+    "rootPlaceId": 111864504402649,
+    "totalUpVotes": 87,
+    "totalDownVotes": 46
+   },
+   {
+    "universeId": 10772596949,
+    "name": "[WEATHER❄️] Move the House! 🏠",
+    "description": "",
+    "playerCount": 9,
+    "creatorName": "",
+    "rootPlaceId": 130295390600770,
+    "totalUpVotes": 212,
+    "totalDownVotes": 66
+   },
+   {
+    "universeId": 9033457457,
+    "name": "Mother's Care [HORROR]",
+    "description": "",
+    "playerCount": 42,
+    "creatorName": "",
+    "rootPlaceId": 118368952028843,
+    "totalUpVotes": 25944,
+    "totalDownVotes": 2006
+   },
+   {
+    "universeId": 10779430610,
+    "name": "Retire Your Parents!",
+    "description": "",
+    "playerCount": 1241,
+    "creatorName": "",
+    "rootPlaceId": 86077187084995,
+    "totalUpVotes": 1018,
+    "totalDownVotes": 253
+   },
+   {
+    "universeId": 10791285758,
+    "name": "THATS NOT MOM [CHAPTER 2]",
+    "description": "",
+    "playerCount": 194,
+    "creatorName": "",
+    "rootPlaceId": 137497912542464,
+    "totalUpVotes": 41,
+    "totalDownVotes": 10
+   },
+   {
+    "universeId": 10785688230,
+    "name": "Fix The Internet",
+    "description": "",
+    "playerCount": 336,
+    "creatorName": "",
+    "rootPlaceId": 88749747050270,
+    "totalUpVotes": 130,
+    "totalDownVotes": 75
+   },
+   {
+    "universeId": 4839802560,
+    "name": "LifeTogether 🏠 RP",
+    "description": "",
+    "playerCount": 66105,
+    "creatorName": "",
+    "rootPlaceId": 13967668166,
+    "totalUpVotes": 997011,
+    "totalDownVotes": 108617
+   },
+   {
+    "universeId": 10773059991,
+    "name": "Clean The Bugs 🐜",
+    "description": "",
+    "playerCount": 1829,
+    "creatorName": "",
+    "rootPlaceId": 126810262789538,
+    "totalUpVotes": 16262,
+    "totalDownVotes": 1991
+   },
+   {
+    "universeId": 10774057165,
+    "name": "Make Your Grandparents Young Again! 👵👶🎄",
+    "description": "",
+    "playerCount": 3,
+    "creatorName": "",
+    "rootPlaceId": 140129235661549,
+    "totalUpVotes": 224,
+    "totalDownVotes": 346
+   },
+   {
+    "universeId": 10778276190,
+    "name": "🏠 Move Out Your Parents House!",
+    "description": "",
+    "playerCount": 45,
+    "creatorName": "",
+    "rootPlaceId": 131666660101932,
+    "totalUpVotes": 362,
+    "totalDownVotes": 86
+   }
+  ]
+ },
+ "paint a car": {
+  "category": "color",
+  "at": "2026-12-29T20:16:16+00:00",
+  "url": "https://apis.roblox.com/search-api/omni-search?searchQuery=paint%20a%20car",
+  "rows": [
+   {
+    "universeId": 10779907085,
+    "name": "[🎨] Paint a Town",
+    "description": "",
+    "playerCount": 1121,
+    "creatorName": "",
+    "rootPlaceId": 102829504052364,
+    "totalUpVotes": 559,
+    "totalDownVotes": 140
+   },
+   {
+    "universeId": 10772861098,
+    "name": "Paint The Car!🎨",
+    "description": "",
+    "playerCount": 0,
+    "creatorName": "",
+    "rootPlaceId": 113722185799609,
+    "totalUpVotes": 5,
+    "totalDownVotes": 3
+   },
+   {
+    "universeId": 10768498555,
+    "name": "Paint the Anime",
+    "description": "",
+    "playerCount": 530,
+    "creatorName": "",
+    "rootPlaceId": 93611144988641,
+    "totalUpVotes": 829,
+    "totalDownVotes": 233
+   },
+   {
+    "universeId": 10775599302,
+    "name": "Draw Your Cart!",
+    "description": "",
+    "playerCount": 3425,
+    "creatorName": "",
+    "rootPlaceId": 96040168895349,
+    "totalUpVotes": 7922,
+    "totalDownVotes": 10163
+   },
+   {
+    "universeId": 10768673239,
+    "name": "Draw a Car!",
+    "description": "",
+    "playerCount": 28,
+    "creatorName": "",
+    "rootPlaceId": 129333075256958,
+    "totalUpVotes": 120,
+    "totalDownVotes": 312
+   },
+   {
+    "universeId": 9872734936,
+    "name": "[🎄XMAS] Junk Mechanics",
+    "description": "",
+    "playerCount": 1635,
+    "creatorName": "",
+    "rootPlaceId": 70435795041539,
+    "totalUpVotes": 65616,
+    "totalDownVotes": 9401
+   },
+   {
+    "universeId": 10779854828,
+    "name": "🧽 Run a Car Wash!",
+    "description": "",
+    "playerCount": 518,
+    "creatorName": "",
+    "rootPlaceId": 107195867831145,
+    "totalUpVotes": 203,
+    "totalDownVotes": 36
+   },
+   {
+    "universeId": 10766044605,
+    "name": "Paint and Hide! 🎨",
+    "description": "",
+    "playerCount": 2941,
+    "creatorName": "",
+    "rootPlaceId": 79439717806206,
+    "totalUpVotes": 9535,
+    "totalDownVotes": 3556
+   },
+   {
+    "universeId": 10779918786,
+    "name": "[🎄] Clean a Supercar",
+    "description": "",
+    "playerCount": 70,
+    "creatorName": "",
+    "rootPlaceId": 129815120580934,
+    "totalUpVotes": 284,
+    "totalDownVotes": 94
+   },
+   {
+    "universeId": 10669384399,
+    "name": "Paint the Face",
+    "description": "",
+    "playerCount": 1367,
+    "creatorName": "",
+    "rootPlaceId": 86384689799187,
+    "totalUpVotes": 2116,
+    "totalDownVotes": 1098
+   },
+   {
+    "universeId": 10768279815,
+    "name": "[🎄XMAS🥞] Paint a Flag Pancake!",
+    "description": "",
+    "playerCount": 916,
+    "creatorName": "",
+    "rootPlaceId": 89003207075157,
+    "totalUpVotes": 560,
+    "totalDownVotes": 370
+   },
+   {
+    "universeId": 10780039942,
+    "name": "Paint The World!🎨",
+    "description": "",
+    "playerCount": 448,
+    "creatorName": "",
+    "rootPlaceId": 117280955150978,
+    "totalUpVotes": 638,
+    "totalDownVotes": 123
+   },
+   {
+    "universeId": 10775540065,
+    "name": "Everything you Draw Spawns",
+    "description": "",
+    "playerCount": 160,
+    "creatorName": "",
+    "rootPlaceId": 123955233657565,
+    "totalUpVotes": 1020,
+    "totalDownVotes": 1466
+   },
+   {
+    "universeId": 10779297029,
+    "name": "Make The Car Logo!",
+    "description": "",
+    "playerCount": 477,
+    "creatorName": "",
+    "rootPlaceId": 125504701818965,
+    "totalUpVotes": 43,
+    "totalDownVotes": 111
+   },
+   {
+    "universeId": 10329489265,
+    "name": "Paint to Hide and Seek!",
+    "description": "",
+    "playerCount": 352,
+    "creatorName": "",
+    "rootPlaceId": 138205182571367,
+    "totalUpVotes": 6047,
+    "totalDownVotes": 1279
+   },
+   {
+    "universeId": 10774510871,
+    "name": "[🌍] Paint a Flag",
+    "description": "",
+    "playerCount": 91,
+    "creatorName": "",
+    "rootPlaceId": 118621660977485,
+    "totalUpVotes": 136,
+    "totalDownVotes": 98
+   },
+   {
+    "universeId": 10767774668,
+    "name": "[🥞] Paint a Pancake",
+    "description": "",
+    "playerCount": 63,
+    "creatorName": "",
+    "rootPlaceId": 97606215092194,
+    "totalUpVotes": 6521,
+    "totalDownVotes": 2122
+   },
+   {
+    "universeId": 10778673343,
+    "name": "Paint an Avatar",
+    "description": "",
+    "playerCount": 763,
+    "creatorName": "",
+    "rootPlaceId": 117086487700717,
+    "totalUpVotes": 228,
+    "totalDownVotes": 80
+   },
+   {
+    "universeId": 10242984742,
+    "name": "🎨 Urban Graffiti (Spray Paint Draw)",
+    "description": "",
+    "playerCount": 817,
+    "creatorName": "",
+    "rootPlaceId": 124675142564227,
+    "totalUpVotes": 2901,
+    "totalDownVotes": 1333
+   },
+   {
+    "universeId": 10769765300,
+    "name": "Paint the Flag",
+    "description": "",
+    "playerCount": 753,
+    "creatorName": "",
+    "rootPlaceId": 89580201927321,
+    "totalUpVotes": 877,
+    "totalDownVotes": 437
+   },
+   {
+    "universeId": 3986508457,
+    "name": "[NEW UPDATE] Car Driving Ultimate",
+    "description": "",
+    "playerCount": 1699,
+    "creatorName": "",
+    "rootPlaceId": 11145865512,
+    "totalUpVotes": 34109,
+    "totalDownVotes": 8875
+   },
+   {
+    "universeId": 10748831708,
+    "name": "Wash a Car! 🧼",
+    "description": "",
+    "playerCount": 1,
+    "creatorName": "",
+    "rootPlaceId": 78371531149587,
+    "totalUpVotes": 58,
+    "totalDownVotes": 30
+   },
+   {
+    "universeId": 10774973108,
+    "name": "Paint a Logo",
+    "description": "",
+    "playerCount": 330,
+    "creatorName": "",
+    "rootPlaceId": 110175660082542,
+    "totalUpVotes": 372,
+    "totalDownVotes": 101
+   },
+   {
+    "universeId": 10774642479,
+    "name": "Car Edit",
+    "description": "",
+    "playerCount": 117,
+    "creatorName": "",
+    "rootPlaceId": 128256747937463,
+    "totalUpVotes": 982,
+    "totalDownVotes": 550
+   },
+   {
+    "universeId": 10772950432,
+    "name": "Blox Art Studio [CHRISTMAS🎄]",
+    "description": "",
+    "playerCount": 1276,
+    "creatorName": "",
+    "rootPlaceId": 77084834185224,
+    "totalUpVotes": 2324,
+    "totalDownVotes": 302
+   },
+   {
+    "universeId": 8846862806,
+    "name": "🎄 Paint Wars 🎨",
+    "description": "",
+    "playerCount": 457,
+    "creatorName": "",
+    "rootPlaceId": 73752365891859,
+    "totalUpVotes": 11816,
+    "totalDownVotes": 2477
+   },
+   {
+    "universeId": 10632793321,
+    "name": "[🎨] +1 Paint Per Step!",
+    "description": "",
+    "playerCount": 24,
+    "creatorName": "",
+    "rootPlaceId": 93152850794753,
+    "totalUpVotes": 1223,
+    "totalDownVotes": 171
+   },
+   {
+    "universeId": 10778733030,
+    "name": "Get Your First Car! 🚗",
+    "description": "",
+    "playerCount": 2062,
+    "creatorName": "",
+    "rootPlaceId": 95302039802071,
+    "totalUpVotes": 2921,
+    "totalDownVotes": 1793
+   },
+   {
+    "universeId": 10744310825,
+    "name": "Paint to Get Rich! 🎨",
+    "description": "",
+    "playerCount": 1490,
+    "creatorName": "",
+    "rootPlaceId": 104320321984431,
+    "totalUpVotes": 22187,
+    "totalDownVotes": 7573
+   },
+   {
+    "universeId": 10771972641,
+    "name": "[🎨] Paint a Rug",
+    "description": "",
+    "playerCount": 176,
+    "creatorName": "",
+    "rootPlaceId": 125411119339236,
+    "totalUpVotes": 575,
+    "totalDownVotes": 268
+   },
+   {
+    "universeId": 10770382905,
+    "name": "Teach Your Granny How To Drive! 🎙️",
+    "description": "",
+    "playerCount": 659,
+    "creatorName": "",
+    "rootPlaceId": 93799361852148,
+    "totalUpVotes": 11883,
+    "totalDownVotes": 8395
+   },
+   {
+    "universeId": 10769892805,
+    "name": "Hide In Drawings 🎨",
+    "description": "",
+    "playerCount": 4839,
+    "creatorName": "",
+    "rootPlaceId": 113133870727762,
+    "totalUpVotes": 37672,
+    "totalDownVotes": 5554
+   },
+   {
+    "universeId": 10262174996,
+    "name": "Draw The Road 🚗 ",
+    "description": "",
+    "playerCount": 56,
+    "creatorName": "",
+    "rootPlaceId": 106677628998160,
+    "totalUpVotes": 241,
+    "totalDownVotes": 480
+   },
+   {
+    "universeId": 9648966375,
+    "name": "[UPD] OverDrive",
+    "description": "",
+    "playerCount": 956,
+    "creatorName": "",
+    "rootPlaceId": 96127053354886,
+    "totalUpVotes": 8244,
+    "totalDownVotes": 1286
+   },
+   {
+    "universeId": 10779281857,
+    "name": "Draw Battle Cars",
+    "description": "",
+    "playerCount": 0,
+    "creatorName": "",
+    "rootPlaceId": 73538013329742,
+    "totalUpVotes": 35,
+    "totalDownVotes": 37
+   },
+   {
+    "universeId": 1202096104,
+    "name": "Driving Empire [🎁WINTERFEST EVENT🎄]",
+    "description": "",
+    "playerCount": 33642,
+    "creatorName": "",
+    "rootPlaceId": 3351674303,
+    "totalUpVotes": 2617566,
+    "totalDownVotes": 198873
+   },
+   {
+    "universeId": 10779899004,
+    "name": "[🎨]Paint It All!",
+    "description": "",
+    "playerCount": 51,
+    "creatorName": "",
+    "rootPlaceId": 106194953475349,
+    "totalUpVotes": 104,
+    "totalDownVotes": 138
+   },
+   {
+    "universeId": 10767638972,
+    "name": "[NEW] Draw & Drive ✏️🚗",
+    "description": "",
+    "playerCount": 4,
+    "creatorName": "",
+    "rootPlaceId": 71439146656185,
+    "totalUpVotes": 95,
+    "totalDownVotes": 70
+   },
+   {
+    "universeId": 6751447237,
+    "name": "[EVENT]Car Zone 🏎️ Racing & Drifting",
+    "description": "",
+    "playerCount": 1215,
+    "creatorName": "",
+    "rootPlaceId": 80200604311136,
+    "totalUpVotes": 282249,
+    "totalDownVotes": 10066
+   },
+   {
+    "universeId": 10608856704,
+    "name": "[W3] +1 Paint Keyboard Adventure",
+    "description": "",
+    "playerCount": 787,
+    "creatorName": "",
+    "rootPlaceId": 103429966174263,
+    "totalUpVotes": 190933,
+    "totalDownVotes": 3219
+   }
+  ]
+ },
+ "cover the mess": {
+  "category": "color",
+  "at": "2026-12-29T20:16:18+00:00",
+  "url": "https://apis.roblox.com/search-api/omni-search?searchQuery=cover%20the%20mess",
+  "rows": [
+   {
+    "universeId": 10767580970,
+    "name": "Sort the Mess!",
+    "description": "",
+    "playerCount": 1031,
+    "creatorName": "",
+    "rootPlaceId": 127491674504559,
+    "totalUpVotes": 1206,
+    "totalDownVotes": 171
+   },
+   {
+    "universeId": 10785770622,
+    "name": "Clean the Driveway! 💦",
+    "description": "",
+    "playerCount": 12795,
+    "creatorName": "",
+    "rootPlaceId": 94630599769845,
+    "totalUpVotes": 1374,
+    "totalDownVotes": 267
+   },
+   {
+    "universeId": 10777690850,
+    "name": "Clean the Backyard 🌿",
+    "description": "",
+    "playerCount": 5503,
+    "creatorName": "",
+    "rootPlaceId": 76107602060937,
+    "totalUpVotes": 446,
+    "totalDownVotes": 50
+   },
+   {
+    "universeId": 10783493602,
+    "name": "Clean The World",
+    "description": "",
+    "playerCount": 3188,
+    "creatorName": "",
+    "rootPlaceId": 119986853508448,
+    "totalUpVotes": 166,
+    "totalDownVotes": 54
+   },
+   {
+    "universeId": 10774051115,
+    "name": "Clean The Ballpit! ",
+    "description": "",
+    "playerCount": 11244,
+    "creatorName": "",
+    "rootPlaceId": 126221718321318,
+    "totalUpVotes": 32259,
+    "totalDownVotes": 2901
+   },
+   {
+    "universeId": 10775922014,
+    "name": "Clear the Mess",
+    "description": "",
+    "playerCount": 8,
+    "creatorName": "",
+    "rootPlaceId": 72744726694830,
+    "totalUpVotes": 36,
+    "totalDownVotes": 22
+   },
+   {
+    "universeId": 10779658844,
+    "name": "Clean The SCP Facility!",
+    "description": "",
+    "playerCount": 4172,
+    "creatorName": "",
+    "rootPlaceId": 93792412166187,
+    "totalUpVotes": 407,
+    "totalDownVotes": 139
+   },
+   {
+    "universeId": 10778892979,
+    "name": "[UPD 2] Toilet Uprising",
+    "description": "",
+    "playerCount": 676,
+    "creatorName": "",
+    "rootPlaceId": 75485436803221,
+    "totalUpVotes": 2867,
+    "totalDownVotes": 127
+   },
+   {
+    "universeId": 10405010493,
+    "name": "Wash The House 🧼",
+    "description": "",
+    "playerCount": 198,
+    "creatorName": "",
+    "rootPlaceId": 130960835358983,
+    "totalUpVotes": 178434,
+    "totalDownVotes": 13471
+   },
+   {
+    "universeId": 10418117926,
+    "name": "[🎄] Clean The Superstore!",
+    "description": "",
+    "playerCount": 2106,
+    "creatorName": "",
+    "rootPlaceId": 80000420704526,
+    "totalUpVotes": 57215,
+    "totalDownVotes": 2874
+   },
+   {
+    "universeId": 10500510693,
+    "name": "🧸 Sort the Plushies!",
+    "description": "",
+    "playerCount": 249,
+    "creatorName": "",
+    "rootPlaceId": 97454457604178,
+    "totalUpVotes": 9582,
+    "totalDownVotes": 815
+   },
+   {
+    "universeId": 10473977908,
+    "name": "Clean the Kitchen!",
+    "description": "",
+    "playerCount": 703,
+    "creatorName": "",
+    "rootPlaceId": 139983569383683,
+    "totalUpVotes": 3686,
+    "totalDownVotes": 691
+   },
+   {
+    "universeId": 10773059991,
+    "name": "Clean The Bugs 🐜",
+    "description": "",
+    "playerCount": 1829,
+    "creatorName": "",
+    "rootPlaceId": 126810262789538,
+    "totalUpVotes": 16262,
+    "totalDownVotes": 1991
+   },
+   {
+    "universeId": 10768863572,
+    "name": "Cover the Ground!",
+    "description": "",
+    "playerCount": 0,
+    "creatorName": "",
+    "rootPlaceId": 93928560911637,
+    "totalUpVotes": 16,
+    "totalDownVotes": 6
+   },
+   {
+    "universeId": 10772404461,
+    "name": "[UPDATE] Clean Rugs! [Anomaly] 🧽",
+    "description": "",
+    "playerCount": 2337,
+    "creatorName": "",
+    "rootPlaceId": 131341193056164,
+    "totalUpVotes": 206,
+    "totalDownVotes": 120
+   },
+   {
+    "universeId": 10770466814,
+    "name": "[🎄] Clean the Moon!",
+    "description": "",
+    "playerCount": 446,
+    "creatorName": "",
+    "rootPlaceId": 76678170614451,
+    "totalUpVotes": 49099,
+    "totalDownVotes": 2546
+   },
+   {
+    "universeId": 10539411000,
+    "name": "🍂[❄️] Clean all the Leaves",
+    "description": "",
+    "playerCount": 1060,
+    "creatorName": "",
+    "rootPlaceId": 92637789841354,
+    "totalUpVotes": 142537,
+    "totalDownVotes": 22886
+   },
+   {
+    "universeId": 10779315289,
+    "name": "Clean a Desert!",
+    "description": "",
+    "playerCount": 57,
+    "creatorName": "",
+    "rootPlaceId": 106805615225153,
+    "totalUpVotes": 71,
+    "totalDownVotes": 33
+   },
+   {
+    "universeId": 10778744920,
+    "name": "Christmas Cleanup",
+    "description": "",
+    "playerCount": 5,
+    "creatorName": "",
+    "rootPlaceId": 130575660840906,
+    "totalUpVotes": 9,
+    "totalDownVotes": 6
+   },
+   {
+    "universeId": 10779056377,
+    "name": "[LEVEL 3] Clean The Foampit!",
+    "description": "",
+    "playerCount": 1194,
+    "creatorName": "",
+    "rootPlaceId": 81709798968403,
+    "totalUpVotes": 9123,
+    "totalDownVotes": 303
+   },
+   {
+    "universeId": 10774538332,
+    "name": "Clean a Pool!💦",
+    "description": "",
+    "playerCount": 21390,
+    "creatorName": "",
+    "rootPlaceId": 105806886567421,
+    "totalUpVotes": 28290,
+    "totalDownVotes": 4816
+   },
+   {
+    "universeId": 4778845442,
+    "name": "[⏪REWIND] Toilet Tower Defense",
+    "description": "",
+    "playerCount": 48560,
+    "creatorName": "",
+    "rootPlaceId": 13775256536,
+    "totalUpVotes": 1523627,
+    "totalDownVotes": 224933
+   },
+   {
+    "universeId": 10776895318,
+    "name": "[⚽] Clean The Stadium",
+    "description": "",
+    "playerCount": 3074,
+    "creatorName": "",
+    "rootPlaceId": 132638777097541,
+    "totalUpVotes": 4017,
+    "totalDownVotes": 683
+   },
+   {
+    "universeId": 10334731049,
+    "name": "Clean the Supermarket!",
+    "description": "",
+    "playerCount": 567,
+    "creatorName": "",
+    "rootPlaceId": 120450743769548,
+    "totalUpVotes": 82251,
+    "totalDownVotes": 6280
+   },
+   {
+    "universeId": 10780896220,
+    "name": "[❄️ Winter Season] Clean It All!",
+    "description": "",
+    "playerCount": 1320,
+    "creatorName": "",
+    "rootPlaceId": 137195173289503,
+    "totalUpVotes": 669,
+    "totalDownVotes": 105
+   },
+   {
+    "universeId": 10584047390,
+    "name": "Clean the House!",
+    "description": "",
+    "playerCount": 100,
+    "creatorName": "",
+    "rootPlaceId": 79085853083381,
+    "totalUpVotes": 2198,
+    "totalDownVotes": 489
+   },
+   {
+    "universeId": 10778706496,
+    "name": "[⛄] Clean The Ice",
+    "description": "",
+    "playerCount": 6696,
+    "creatorName": "",
+    "rootPlaceId": 71731359089772,
+    "totalUpVotes": 3175,
+    "totalDownVotes": 870
+   },
+   {
+    "universeId": 10775983676,
+    "name": "Clean up the mess! ",
+    "description": "",
+    "playerCount": 0,
+    "creatorName": "",
+    "rootPlaceId": 123378666375135,
+    "totalUpVotes": 29,
+    "totalDownVotes": 10
+   },
+   {
+    "universeId": 10696242060,
+    "name": "Clean a House 🫧",
+    "description": "",
+    "playerCount": 18,
+    "creatorName": "",
+    "rootPlaceId": 78721259494994,
+    "totalUpVotes": 298,
+    "totalDownVotes": 109
+   },
+   {
+    "universeId": 7154362777,
+    "name": "Mega Toilet Battles",
+    "description": "",
+    "playerCount": 862,
+    "creatorName": "",
+    "rootPlaceId": 107661860595558,
+    "totalUpVotes": 7860,
+    "totalDownVotes": 1605
+   },
+   {
+    "universeId": 10765051383,
+    "name": "🍿 Clean all the Popcorn! ",
+    "description": "",
+    "playerCount": 148,
+    "creatorName": "",
+    "rootPlaceId": 110328539470626,
+    "totalUpVotes": 3304,
+    "totalDownVotes": 733
+   },
+   {
+    "universeId": 10780136550,
+    "name": "[🎄] Clean The Sewer",
+    "description": "",
+    "playerCount": 317,
+    "creatorName": "",
+    "rootPlaceId": 92339388256328,
+    "totalUpVotes": 353,
+    "totalDownVotes": 222
+   },
+   {
+    "universeId": 10772996733,
+    "name": "Clean The Desert!",
+    "description": "",
+    "playerCount": 48,
+    "creatorName": "",
+    "rootPlaceId": 99444840811415,
+    "totalUpVotes": 1058,
+    "totalDownVotes": 125
+   },
+   {
+    "universeId": 7791104322,
+    "name": "Disaster Janitor 🧽",
+    "description": "",
+    "playerCount": 48,
+    "creatorName": "",
+    "rootPlaceId": 89597299598186,
+    "totalUpVotes": 37530,
+    "totalDownVotes": 3520
+   },
+   {
+    "universeId": 10779953908,
+    "name": "Clean The Sticky Notes",
+    "description": "",
+    "playerCount": 3231,
+    "creatorName": "",
+    "rootPlaceId": 138446202643163,
+    "totalUpVotes": 4328,
+    "totalDownVotes": 417
+   },
+   {
+    "universeId": 10777436016,
+    "name": "Popcorn Cleanup 🍿 [ANOMALY]",
+    "description": "",
+    "playerCount": 156,
+    "creatorName": "",
+    "rootPlaceId": 87718131028619,
+    "totalUpVotes": 1870,
+    "totalDownVotes": 271
+   },
+   {
+    "universeId": 7274244096,
+    "name": "[UPDATE!] Toilet World Roleplay 2",
+    "description": "",
+    "playerCount": 6293,
+    "creatorName": "",
+    "rootPlaceId": 135717153770519,
+    "totalUpVotes": 105431,
+    "totalDownVotes": 9880
+   },
+   {
+    "universeId": 10777408328,
+    "name": "🧹 Clean the Restaurant! [NEW]",
+    "description": "",
+    "playerCount": 36,
+    "creatorName": "",
+    "rootPlaceId": 106835109743768,
+    "totalUpVotes": 369,
+    "totalDownVotes": 98
+   },
+   {
+    "universeId": 10768641743,
+    "name": "🏫[HIGH SCHOOL] Clean the Mess!",
+    "description": "",
+    "playerCount": 0,
+    "creatorName": "",
+    "rootPlaceId": 101272225045985,
+    "totalUpVotes": 140,
+    "totalDownVotes": 61
+   },
+   {
+    "universeId": 10773738399,
+    "name": "Be a Cleaning Robot!",
+    "description": "",
+    "playerCount": 844,
+    "creatorName": "",
+    "rootPlaceId": 117945363758077,
+    "totalUpVotes": 4982,
+    "totalDownVotes": 960
+   }
+  ]
+ },
+ "stack apartments": {
+  "category": "rent",
+  "at": "2026-12-29T20:16:19+00:00",
+  "url": "https://apis.roblox.com/search-api/omni-search?searchQuery=stack%20apartments",
+  "rows": [
+   {
+    "universeId": 10779740667,
+    "name": "Grow an Apartment [BETA]",
+    "description": "",
+    "playerCount": 9163,
+    "creatorName": "",
+    "rootPlaceId": 120936826455871,
+    "totalUpVotes": 4790,
+    "totalDownVotes": 416
+   },
+   {
+    "universeId": 10780250463,
+    "name": "Build a Penthouse!🏙️",
+    "description": "",
+    "playerCount": 1131,
+    "creatorName": "",
+    "rootPlaceId": 71650155887373,
+    "totalUpVotes": 50,
+    "totalDownVotes": 18
+   },
+   {
+    "universeId": 6143593872,
+    "name": "Elevators in apartments!",
+    "description": "",
+    "playerCount": 29,
+    "creatorName": "",
+    "rootPlaceId": 18122347188,
+    "totalUpVotes": 420,
+    "totalDownVotes": 203
+   },
+   {
+    "universeId": 10771020388,
+    "name": "Stack an Egg",
+    "description": "",
+    "playerCount": 4,
+    "creatorName": "",
+    "rootPlaceId": 81850065974968,
+    "totalUpVotes": 106,
+    "totalDownVotes": 32
+   },
+   {
+    "universeId": 1686885941,
+    "name": "Brookhaven 🎁RP",
+    "description": "",
+    "playerCount": 581795,
+    "creatorName": "",
+    "rootPlaceId": 4924922222,
+    "totalUpVotes": 8933541,
+    "totalDownVotes": 1462737
+   },
+   {
+    "universeId": 4540138978,
+    "name": "Metro Life 🎄 City RP",
+    "description": "",
+    "playerCount": 9681,
+    "creatorName": "",
+    "rootPlaceId": 12985361032,
+    "totalUpVotes": 337216,
+    "totalDownVotes": 51690
+   },
+   {
+    "universeId": 4727281805,
+    "name": "AI Apartment ✨",
+    "description": "",
+    "playerCount": 7,
+    "creatorName": "",
+    "rootPlaceId": 13612031101,
+    "totalUpVotes": 31043,
+    "totalDownVotes": 19187
+   },
+   {
+    "universeId": 9746621957,
+    "name": "Build an Apartment [🛠️]",
+    "description": "",
+    "playerCount": 50,
+    "creatorName": "",
+    "rootPlaceId": 87135475486316,
+    "totalUpVotes": 1305,
+    "totalDownVotes": 585
+   },
+   {
+    "universeId": 10779741483,
+    "name": "Decorate Rooms",
+    "description": "",
+    "playerCount": 2918,
+    "creatorName": "",
+    "rootPlaceId": 125207366640886,
+    "totalUpVotes": 1618,
+    "totalDownVotes": 827
+   },
+   {
+    "universeId": 9893653327,
+    "name": "Build Your Apartment 🏙️",
+    "description": "",
+    "playerCount": 55,
+    "creatorName": "",
+    "rootPlaceId": 80892555915137,
+    "totalUpVotes": 4056,
+    "totalDownVotes": 2317
+   },
+   {
+    "universeId": 10776404377,
+    "name": " [🔨] Block Building Sandbox [PLOTS]",
+    "description": "",
+    "playerCount": 18911,
+    "creatorName": "",
+    "rootPlaceId": 80185241599008,
+    "totalUpVotes": 4553,
+    "totalDownVotes": 2062
+   },
+   {
+    "universeId": 4818073383,
+    "name": "Residential Apartment",
+    "description": "",
+    "playerCount": 8,
+    "creatorName": "",
+    "rootPlaceId": 13898834559,
+    "totalUpVotes": 1073,
+    "totalDownVotes": 575
+   },
+   {
+    "universeId": 10778469535,
+    "name": "Build Your House! 🔨",
+    "description": "",
+    "playerCount": 17626,
+    "creatorName": "",
+    "rootPlaceId": 103334120494551,
+    "totalUpVotes": 1424,
+    "totalDownVotes": 806
+   },
+   {
+    "universeId": 5720553711,
+    "name": "NewSmith 🏡 RP",
+    "description": "",
+    "playerCount": 12414,
+    "creatorName": "",
+    "rootPlaceId": 16625391970,
+    "totalUpVotes": 257752,
+    "totalDownVotes": 25535
+   },
+   {
+    "universeId": 3476047055,
+    "name": "Apartment Tycoon 💸",
+    "description": "",
+    "playerCount": 12,
+    "creatorName": "",
+    "rootPlaceId": 9284097280,
+    "totalUpVotes": 63608,
+    "totalDownVotes": 8017
+   },
+   {
+    "universeId": 10764429630,
+    "name": "[🚧NEW STREET] 30 Floors Up",
+    "description": "",
+    "playerCount": 3351,
+    "creatorName": "",
+    "rootPlaceId": 90718837359584,
+    "totalUpVotes": 5958,
+    "totalDownVotes": 1542
+   },
+   {
+    "universeId": 6961334611,
+    "name": "Penthouse Tycoon 🗽",
+    "description": "",
+    "playerCount": 495,
+    "creatorName": "",
+    "rootPlaceId": 124943244212764,
+    "totalUpVotes": 165259,
+    "totalDownVotes": 4714
+   },
+   {
+    "universeId": 10508810110,
+    "name": "Build a Skyscraper",
+    "description": "",
+    "playerCount": 5,
+    "creatorName": "",
+    "rootPlaceId": 75366713088079,
+    "totalUpVotes": 5978,
+    "totalDownVotes": 471
+   },
+   {
+    "universeId": 10784823267,
+    "name": "Luxury Apartment Simulator",
+    "description": "",
+    "playerCount": 9,
+    "creatorName": "",
+    "rootPlaceId": 125985424562385,
+    "totalUpVotes": 136,
+    "totalDownVotes": 34
+   },
+   {
+    "universeId": 10782341289,
+    "name": "Build a Cozy House",
+    "description": "",
+    "playerCount": 670,
+    "creatorName": "",
+    "rootPlaceId": 119925401170461,
+    "totalUpVotes": 107,
+    "totalDownVotes": 44
+   },
+   {
+    "universeId": 10784799685,
+    "name": "Build a Treehouse 🌳",
+    "description": "",
+    "playerCount": 3844,
+    "creatorName": "",
+    "rootPlaceId": 83672975130679,
+    "totalUpVotes": 87,
+    "totalDownVotes": 49
+   },
+   {
+    "universeId": 10781188539,
+    "name": "Decorate an Apartment🧸",
+    "description": "",
+    "playerCount": 121,
+    "creatorName": "",
+    "rootPlaceId": 89575791311297,
+    "totalUpVotes": 321,
+    "totalDownVotes": 119
+   },
+   {
+    "universeId": 10778556389,
+    "name": "Build Your Dreams!  🔨",
+    "description": "",
+    "playerCount": 8253,
+    "creatorName": "",
+    "rootPlaceId": 89435993101348,
+    "totalUpVotes": 8480,
+    "totalDownVotes": 2698
+   },
+   {
+    "universeId": 8844304942,
+    "name": "Apartment Building But It's Storming",
+    "description": "",
+    "playerCount": 4,
+    "creatorName": "",
+    "rootPlaceId": 138894985018361,
+    "totalUpVotes": 2015,
+    "totalDownVotes": 495
+   },
+   {
+    "universeId": 6621384161,
+    "name": "Just Build!",
+    "description": "",
+    "playerCount": 617,
+    "creatorName": "",
+    "rootPlaceId": 103684196891735,
+    "totalUpVotes": 80158,
+    "totalDownVotes": 4231
+   },
+   {
+    "universeId": 88070565,
+    "name": "[💆‍♀️] Welcome to Bloxburg ",
+    "description": "",
+    "playerCount": 17466,
+    "creatorName": "",
+    "rootPlaceId": 185655149,
+    "totalUpVotes": 5661622,
+    "totalDownVotes": 742796
+   },
+   {
+    "universeId": 10779549999,
+    "name": "Voxel Building Sandbox 🔨",
+    "description": "",
+    "playerCount": 25481,
+    "creatorName": "",
+    "rootPlaceId": 79136950459012,
+    "totalUpVotes": 1538,
+    "totalDownVotes": 770
+   },
+   {
+    "universeId": 10769662388,
+    "name": " Build Your Cozy House",
+    "description": "",
+    "playerCount": 151,
+    "creatorName": "",
+    "rootPlaceId": 72643825599622,
+    "totalUpVotes": 741,
+    "totalDownVotes": 444
+   },
+   {
+    "universeId": 9257800423,
+    "name": "STAY INSIDE! [🎄CHRISTMAS]",
+    "description": "",
+    "playerCount": 3557,
+    "creatorName": "",
+    "rootPlaceId": 94495283121683,
+    "totalUpVotes": 184429,
+    "totalDownVotes": 11485
+   },
+   {
+    "universeId": 6521100398,
+    "name": "Dreamville 🏡 RP [Winter! ❄️]",
+    "description": "",
+    "playerCount": 21576,
+    "creatorName": "",
+    "rootPlaceId": 74395953411817,
+    "totalUpVotes": 332028,
+    "totalDownVotes": 18298
+   },
+   {
+    "universeId": 7958863101,
+    "name": "Hair Physics: Apartments 🌸",
+    "description": "",
+    "playerCount": 38,
+    "creatorName": "",
+    "rootPlaceId": 88540508340338,
+    "totalUpVotes": 530,
+    "totalDownVotes": 99
+   },
+   {
+    "universeId": 10782732780,
+    "name": "[🎅UPD] Build a House!",
+    "description": "",
+    "playerCount": 2,
+    "creatorName": "",
+    "rootPlaceId": 136975323432075,
+    "totalUpVotes": 14,
+    "totalDownVotes": 6
+   },
+   {
+    "universeId": 9913288302,
+    "name": "[V4.5] Cliff Mansion Tycoon",
+    "description": "",
+    "playerCount": 2867,
+    "creatorName": "",
+    "rootPlaceId": 88015023779741,
+    "totalUpVotes": 28416,
+    "totalDownVotes": 3825
+   },
+   {
+    "universeId": 10776278763,
+    "name": "Build and Lease Apartments",
+    "description": "",
+    "playerCount": 0,
+    "creatorName": "",
+    "rootPlaceId": 92058982237960,
+    "totalUpVotes": 29,
+    "totalDownVotes": 5
+   },
+   {
+    "universeId": 8724785394,
+    "name": "Mega Mansion Tycoon 2 🌴",
+    "description": "",
+    "playerCount": 3163,
+    "creatorName": "",
+    "rootPlaceId": 71394819414417,
+    "totalUpVotes": 21203,
+    "totalDownVotes": 1375
+   },
+   {
+    "universeId": 10771362432,
+    "name": "Build and Sell Houses! 🏠",
+    "description": "",
+    "playerCount": 3311,
+    "creatorName": "",
+    "rootPlaceId": 121814240505325,
+    "totalUpVotes": 11634,
+    "totalDownVotes": 2689
+   },
+   {
+    "universeId": 7274540627,
+    "name": "Luxury Apartment Tycoon",
+    "description": "",
+    "playerCount": 1,
+    "creatorName": "",
+    "rootPlaceId": 131780094460722,
+    "totalUpVotes": 7142,
+    "totalDownVotes": 461
+   },
+   {
+    "universeId": 6774320049,
+    "name": "Dubai 🏡 RP [ADOPT A BABY! 👶]",
+    "description": "",
+    "playerCount": 31488,
+    "creatorName": "",
+    "rootPlaceId": 122485613019196,
+    "totalUpVotes": 143253,
+    "totalDownVotes": 16230
+   },
+   {
+    "universeId": 10779628291,
+    "name": "Building Sandbox 🔨",
+    "description": "",
+    "playerCount": 841,
+    "creatorName": "",
+    "rootPlaceId": 94438978795562,
+    "totalUpVotes": 69,
+    "totalDownVotes": 46
+   },
+   {
+    "universeId": 10099404775,
+    "name": "[🏗️] Build A Skyscraper",
+    "description": "",
+    "playerCount": 5,
+    "creatorName": "",
+    "rootPlaceId": 89798397953399,
+    "totalUpVotes": 29628,
+    "totalDownVotes": 2417
+   }
+  ]
+ },
+ "build an apartment": {
+  "category": "rent",
+  "at": "2026-12-29T20:16:20+00:00",
+  "url": "https://apis.roblox.com/search-api/omni-search?searchQuery=build%20an%20apartment",
+  "rows": [
+   {
+    "universeId": 10779740667,
+    "name": "Grow an Apartment [BETA]",
+    "description": "",
+    "playerCount": 9127,
+    "creatorName": "",
+    "rootPlaceId": 120936826455871,
+    "totalUpVotes": 4777,
+    "totalDownVotes": 413
+   },
+   {
+    "universeId": 9746621957,
+    "name": "Build an Apartment [🛠️]",
+    "description": "",
+    "playerCount": 50,
+    "creatorName": "",
+    "rootPlaceId": 87135475486316,
+    "totalUpVotes": 1305,
+    "totalDownVotes": 585
+   },
+   {
+    "universeId": 9893653327,
+    "name": "Build Your Apartment 🏙️",
+    "description": "",
+    "playerCount": 55,
+    "creatorName": "",
+    "rootPlaceId": 80892555915137,
+    "totalUpVotes": 4056,
+    "totalDownVotes": 2317
+   },
+   {
+    "universeId": 9257800423,
+    "name": "STAY INSIDE! [🎄CHRISTMAS]",
+    "description": "",
+    "playerCount": 3557,
+    "creatorName": "",
+    "rootPlaceId": 94495283121683,
+    "totalUpVotes": 184429,
+    "totalDownVotes": 11485
+   },
+   {
+    "universeId": 10780245162,
+    "name": "Build a house and RP [FREE BUILDING]",
+    "description": "",
+    "playerCount": 1599,
+    "creatorName": "",
+    "rootPlaceId": 133008298282774,
+    "totalUpVotes": 447,
+    "totalDownVotes": 158
+   },
+   {
+    "universeId": 10778469535,
+    "name": "Build Your House! 🔨",
+    "description": "",
+    "playerCount": 17559,
+    "creatorName": "",
+    "rootPlaceId": 103334120494551,
+    "totalUpVotes": 1424,
+    "totalDownVotes": 806
+   },
+   {
+    "universeId": 10777290967,
+    "name": "Decorate a Dorm Room",
+    "description": "",
+    "playerCount": 5384,
+    "creatorName": "",
+    "rootPlaceId": 96757543389071,
+    "totalUpVotes": 11736,
+    "totalDownVotes": 2764
+   },
+   {
+    "universeId": 10776404377,
+    "name": " [🔨] Block Building Sandbox [PLOTS]",
+    "description": "",
+    "playerCount": 18911,
+    "creatorName": "",
+    "rootPlaceId": 80185241599008,
+    "totalUpVotes": 4553,
+    "totalDownVotes": 2062
+   },
+   {
+    "universeId": 9785048253,
+    "name": "[🔨] Home Creator",
+    "description": "",
+    "playerCount": 528,
+    "creatorName": "",
+    "rootPlaceId": 116058355775210,
+    "totalUpVotes": 31435,
+    "totalDownVotes": 4917
+   },
+   {
+    "universeId": 10784799685,
+    "name": "Build a Treehouse 🌳",
+    "description": "",
+    "playerCount": 3954,
+    "creatorName": "",
+    "rootPlaceId": 83672975130679,
+    "totalUpVotes": 87,
+    "totalDownVotes": 49
+   },
+   {
+    "universeId": 3476047055,
+    "name": "Apartment Tycoon 💸",
+    "description": "",
+    "playerCount": 12,
+    "creatorName": "",
+    "rootPlaceId": 9284097280,
+    "totalUpVotes": 63608,
+    "totalDownVotes": 8017
+   },
+   {
+    "universeId": 10779549999,
+    "name": "Voxel Building Sandbox 🔨",
+    "description": "",
+    "playerCount": 25611,
+    "creatorName": "",
+    "rootPlaceId": 79136950459012,
+    "totalUpVotes": 1538,
+    "totalDownVotes": 770
+   },
+   {
+    "universeId": 10783624764,
+    "name": "!Build a pool!💦",
+    "description": "",
+    "playerCount": 5666,
+    "creatorName": "",
+    "rootPlaceId": 99192841321676,
+    "totalUpVotes": 173,
+    "totalDownVotes": 117
+   },
+   {
+    "universeId": 1686885941,
+    "name": "Brookhaven 🎁RP",
+    "description": "",
+    "playerCount": 581795,
+    "creatorName": "",
+    "rootPlaceId": 4924922222,
+    "totalUpVotes": 8933492,
+    "totalDownVotes": 1462732
+   },
+   {
+    "universeId": 10777339959,
+    "name": "🌳 Build Outdoor Houses!",
+    "description": "",
+    "playerCount": 4220,
+    "creatorName": "",
+    "rootPlaceId": 132267442422228,
+    "totalUpVotes": 12746,
+    "totalDownVotes": 3812
+   },
+   {
+    "universeId": 10779214099,
+    "name": "Build It! 🔨",
+    "description": "",
+    "playerCount": 1875,
+    "creatorName": "",
+    "rootPlaceId": 92782330192817,
+    "totalUpVotes": 851,
+    "totalDownVotes": 174
+   },
+   {
+    "universeId": 10769481119,
+    "name": "Dream Home (Builder)",
+    "description": "",
+    "playerCount": 113,
+    "creatorName": "",
+    "rootPlaceId": 78116751573551,
+    "totalUpVotes": 375,
+    "totalDownVotes": 181
+   },
+   {
+    "universeId": 10782060405,
+    "name": "🔨 Build Your Universe!",
+    "description": "",
+    "playerCount": 423,
+    "creatorName": "",
+    "rootPlaceId": 89756167466265,
+    "totalUpVotes": 73,
+    "totalDownVotes": 81
+   },
+   {
+    "universeId": 10780250463,
+    "name": "Build a Penthouse!🏙️",
+    "description": "",
+    "playerCount": 1131,
+    "creatorName": "",
+    "rootPlaceId": 71650155887373,
+    "totalUpVotes": 50,
+    "totalDownVotes": 18
+   },
+   {
+    "universeId": 1257593254,
+    "name": "🏠 House Tycoon",
+    "description": "",
+    "playerCount": 835,
+    "creatorName": "",
+    "rootPlaceId": 3571215756,
+    "totalUpVotes": 217551,
+    "totalDownVotes": 18105
+   },
+   {
+    "universeId": 10778556389,
+    "name": "Build Your Dreams!  🔨",
+    "description": "",
+    "playerCount": 8253,
+    "creatorName": "",
+    "rootPlaceId": 89435993101348,
+    "totalUpVotes": 8480,
+    "totalDownVotes": 2698
+   },
+   {
+    "universeId": 10251351004,
+    "name": "❄️Build it [🔨]",
+    "description": "",
+    "playerCount": 4286,
+    "creatorName": "",
+    "rootPlaceId": 132378958855508,
+    "totalUpVotes": 1113,
+    "totalDownVotes": 708
+   },
+   {
+    "universeId": 10782260608,
+    "name": "[🛠️] Build Your Pixel Island!",
+    "description": "",
+    "playerCount": 14622,
+    "creatorName": "",
+    "rootPlaceId": 101555967733974,
+    "totalUpVotes": 1017,
+    "totalDownVotes": 470
+   },
+   {
+    "universeId": 10770568840,
+    "name": "Builders Playground [🔨]",
+    "description": "",
+    "playerCount": 213,
+    "creatorName": "",
+    "rootPlaceId": 135287631943526,
+    "totalUpVotes": 83,
+    "totalDownVotes": 75
+   },
+   {
+    "universeId": 10778811983,
+    "name": "Build Your Anything! 🔨",
+    "description": "",
+    "playerCount": 1093,
+    "creatorName": "",
+    "rootPlaceId": 132363726948754,
+    "totalUpVotes": 247,
+    "totalDownVotes": 165
+   },
+   {
+    "universeId": 5866227438,
+    "name": "Build with Friends",
+    "description": "",
+    "playerCount": 1130,
+    "creatorName": "",
+    "rootPlaceId": 17121846721,
+    "totalUpVotes": 662220,
+    "totalDownVotes": 18848
+   },
+   {
+    "universeId": 10779559304,
+    "name": "Build My World! 🔨",
+    "description": "",
+    "playerCount": 551,
+    "creatorName": "",
+    "rootPlaceId": 132434578647117,
+    "totalUpVotes": 131,
+    "totalDownVotes": 164
+   },
+   {
+    "universeId": 3746418487,
+    "name": "House Tycoon 2",
+    "description": "",
+    "playerCount": 2505,
+    "creatorName": "",
+    "rootPlaceId": 10224049386,
+    "totalUpVotes": 74055,
+    "totalDownVotes": 16391
+   },
+   {
+    "universeId": 3191268194,
+    "name": "Mega Mansion Tycoon 🌴🛥️",
+    "description": "",
+    "playerCount": 2866,
+    "creatorName": "",
+    "rootPlaceId": 8328351891,
+    "totalUpVotes": 1062237,
+    "totalDownVotes": 48801
+   },
+   {
+    "universeId": 10779741483,
+    "name": "Decorate Rooms",
+    "description": "",
+    "playerCount": 2900,
+    "creatorName": "",
+    "rootPlaceId": 125207366640886,
+    "totalUpVotes": 1618,
+    "totalDownVotes": 828
+   },
+   {
+    "universeId": 10776278763,
+    "name": "Build and Lease Apartments",
+    "description": "",
+    "playerCount": 0,
+    "creatorName": "",
+    "rootPlaceId": 92058982237960,
+    "totalUpVotes": 29,
+    "totalDownVotes": 5
+   },
+   {
+    "universeId": 10772266488,
+    "name": "[🎅SANTA'S WORKSHOP] Build a REAL House",
+    "description": "",
+    "playerCount": 34,
+    "creatorName": "",
+    "rootPlaceId": 113986269985034,
+    "totalUpVotes": 5991,
+    "totalDownVotes": 2072
+   },
+   {
+    "universeId": 10776292623,
+    "name": "Build An Animal Shelter",
+    "description": "",
+    "playerCount": 1860,
+    "creatorName": "",
+    "rootPlaceId": 134443059095307,
+    "totalUpVotes": 1642,
+    "totalDownVotes": 595
+   },
+   {
+    "universeId": 9490116046,
+    "name": "Build with Voxels 🔨",
+    "description": "",
+    "playerCount": 2755,
+    "creatorName": "",
+    "rootPlaceId": 101914772188620,
+    "totalUpVotes": 14144,
+    "totalDownVotes": 7052
+   },
+   {
+    "universeId": 10779313943,
+    "name": "Build Tutorial Houses",
+    "description": "",
+    "playerCount": 232,
+    "creatorName": "",
+    "rootPlaceId": 93897910055764,
+    "totalUpVotes": 252,
+    "totalDownVotes": 126
+   },
+   {
+    "universeId": 10778768241,
+    "name": "Block Building [SANDBOX⛏️]",
+    "description": "",
+    "playerCount": 124,
+    "creatorName": "",
+    "rootPlaceId": 74546776717012,
+    "totalUpVotes": 151,
+    "totalDownVotes": 41
+   },
+   {
+    "universeId": 10771362432,
+    "name": "Build and Sell Houses! 🏠",
+    "description": "",
+    "playerCount": 3311,
+    "creatorName": "",
+    "rootPlaceId": 121814240505325,
+    "totalUpVotes": 11634,
+    "totalDownVotes": 2689
+   },
+   {
+    "universeId": 10741514942,
+    "name": "[🎄UPD] Renovate A House",
+    "description": "",
+    "playerCount": 337,
+    "creatorName": "",
+    "rootPlaceId": 74865107636750,
+    "totalUpVotes": 14098,
+    "totalDownVotes": 2921
+   },
+   {
+    "universeId": 10783487201,
+    "name": "Decorate a Mansion ",
+    "description": "",
+    "playerCount": 36,
+    "creatorName": "",
+    "rootPlaceId": 106628367193693,
+    "totalUpVotes": 198,
+    "totalDownVotes": 62
+   },
+   {
+    "universeId": 9913288302,
+    "name": "[V4.5] Cliff Mansion Tycoon",
+    "description": "",
+    "playerCount": 2867,
+    "creatorName": "",
+    "rootPlaceId": 88015023779741,
+    "totalUpVotes": 28416,
+    "totalDownVotes": 3825
+   }
+  ]
+ },
+ "stack rooms": {
+  "category": "rent",
+  "at": "2026-12-29T20:16:21+00:00",
+  "url": "https://apis.roblox.com/search-api/omni-search?searchQuery=stack%20rooms",
+  "rows": [
+   {
+    "universeId": 3841172115,
+    "name": "The Backrooms 🚪 ",
+    "description": "",
+    "playerCount": 1057,
+    "creatorName": "",
+    "rootPlaceId": 10576142169,
+    "totalUpVotes": 102763,
+    "totalDownVotes": 11836
+   },
+   {
+    "universeId": 3472976893,
+    "name": "Backrooms",
+    "description": "",
+    "playerCount": 3987,
+    "creatorName": "",
+    "rootPlaceId": 9273658706,
+    "totalUpVotes": 95836,
+    "totalDownVotes": 17859
+   },
+   {
+    "universeId": 10789538015,
+    "name": "Build a Secret Room",
+    "description": "",
+    "playerCount": 5289,
+    "creatorName": "",
+    "rootPlaceId": 82005819279648,
+    "totalUpVotes": 226,
+    "totalDownVotes": 74
+   },
+   {
+    "universeId": 10788129493,
+    "name": "🤫 Build a Secret Room!",
+    "description": "",
+    "playerCount": 8958,
+    "creatorName": "",
+    "rootPlaceId": 103008490973900,
+    "totalUpVotes": 275,
+    "totalDownVotes": 57
+   },
+   {
+    "universeId": 10031562156,
+    "name": "[🎄]Backrooms Company",
+    "description": "",
+    "playerCount": 1961,
+    "creatorName": "",
+    "rootPlaceId": 109423220190564,
+    "totalUpVotes": 40588,
+    "totalDownVotes": 4803
+   },
+   {
+    "universeId": 10779741483,
+    "name": "Decorate Rooms",
+    "description": "",
+    "playerCount": 2918,
+    "creatorName": "",
+    "rootPlaceId": 125207366640886,
+    "totalUpVotes": 1618,
+    "totalDownVotes": 828
+   },
+   {
+    "universeId": 10624691669,
+    "name": "MONOCHROME👁️",
+    "description": "",
+    "playerCount": 2009,
+    "creatorName": "",
+    "rootPlaceId": 134208374070897,
+    "totalUpVotes": 114577,
+    "totalDownVotes": 20469
+   },
+   {
+    "universeId": 10376944238,
+    "name": "Build Your Backrooms",
+    "description": "",
+    "playerCount": 2359,
+    "creatorName": "",
+    "rootPlaceId": 134363641369914,
+    "totalUpVotes": 637635,
+    "totalDownVotes": 13620
+   },
+   {
+    "universeId": 6677620889,
+    "name": "[NEW] Escape Room 4",
+    "description": "",
+    "playerCount": 31,
+    "creatorName": "",
+    "rootPlaceId": 105387285109401,
+    "totalUpVotes": 2748,
+    "totalDownVotes": 1456
+   },
+   {
+    "universeId": 10616474341,
+    "name": "Huss Rooms | [Locust]",
+    "description": "",
+    "playerCount": 1279,
+    "creatorName": "",
+    "rootPlaceId": 111262527555232,
+    "totalUpVotes": 27372,
+    "totalDownVotes": 5212
+   },
+   {
+    "universeId": 2440500124,
+    "name": "DOORS 👁️",
+    "description": "",
+    "playerCount": 17221,
+    "creatorName": "",
+    "rootPlaceId": 6516141723,
+    "totalUpVotes": 4836573,
+    "totalDownVotes": 359468
+   },
+   {
+    "universeId": 10778141234,
+    "name": "[ROOMS] Open Anime Packs",
+    "description": "",
+    "playerCount": 906,
+    "creatorName": "",
+    "rootPlaceId": 136796996841884,
+    "totalUpVotes": 775,
+    "totalDownVotes": 168
+   },
+   {
+    "universeId": 10790550072,
+    "name": "Stack the Gold",
+    "description": "",
+    "playerCount": 69,
+    "creatorName": "",
+    "rootPlaceId": 112329190504284,
+    "totalUpVotes": 45,
+    "totalDownVotes": 8
+   },
+   {
+    "universeId": 10780095983,
+    "name": "❄️ Horror One Block [GUNS]",
+    "description": "",
+    "playerCount": 31876,
+    "creatorName": "",
+    "rootPlaceId": 83267598392288,
+    "totalUpVotes": 30960,
+    "totalDownVotes": 5007
+   },
+   {
+    "universeId": 10779390259,
+    "name": "Inventing Room Charlie and The Chocolate Factory",
+    "description": "",
+    "playerCount": 605,
+    "creatorName": "",
+    "rootPlaceId": 98978647836643,
+    "totalUpVotes": 372,
+    "totalDownVotes": 98
+   },
+   {
+    "universeId": 10641300771,
+    "name": "[🌈] Color Stack",
+    "description": "",
+    "playerCount": 616,
+    "creatorName": "",
+    "rootPlaceId": 93173930300028,
+    "totalUpVotes": 12862,
+    "totalDownVotes": 1661
+   },
+   {
+    "universeId": 9738543563,
+    "name": "🧠 99 Rooms IQ Test",
+    "description": "",
+    "playerCount": 185,
+    "creatorName": "",
+    "rootPlaceId": 100875144666716,
+    "totalUpVotes": 3983,
+    "totalDownVotes": 2616
+   },
+   {
+    "universeId": 7580410469,
+    "name": "[NEW] Escape Room 6 ✨",
+    "description": "",
+    "playerCount": 20,
+    "creatorName": "",
+    "rootPlaceId": 77207495393518,
+    "totalUpVotes": 2066,
+    "totalDownVotes": 715
+   },
+   {
+    "universeId": 999119903,
+    "name": "Escape Room",
+    "description": "",
+    "playerCount": 85,
+    "creatorName": "",
+    "rootPlaceId": 2765599660,
+    "totalUpVotes": 4921,
+    "totalDownVotes": 7012
+   },
+   {
+    "universeId": 10776404377,
+    "name": " [🔨] Block Building Sandbox [PLOTS]",
+    "description": "",
+    "playerCount": 18911,
+    "creatorName": "",
+    "rootPlaceId": 80185241599008,
+    "totalUpVotes": 4553,
+    "totalDownVotes": 2062
+   },
+   {
+    "universeId": 7188992990,
+    "name": "[NEW] Escape Room 5 ✨",
+    "description": "",
+    "playerCount": 129,
+    "creatorName": "",
+    "rootPlaceId": 83827559428748,
+    "totalUpVotes": 5796,
+    "totalDownVotes": 3279
+   },
+   {
+    "universeId": 10775274915,
+    "name": "Escape Room: The Grand Escape Hotel [UPD]",
+    "description": "",
+    "playerCount": 1220,
+    "creatorName": "",
+    "rootPlaceId": 95693305511525,
+    "totalUpVotes": 1457,
+    "totalDownVotes": 317
+   },
+   {
+    "universeId": 10770847747,
+    "name": "ESCAPE CLUB | Escape Rooms",
+    "description": "",
+    "playerCount": 954,
+    "creatorName": "",
+    "rootPlaceId": 127014048665608,
+    "totalUpVotes": 7667,
+    "totalDownVotes": 1176
+   },
+   {
+    "universeId": 10772194087,
+    "name": "[SPACE🌌] Stack Your Cargo",
+    "description": "",
+    "playerCount": 8,
+    "creatorName": "",
+    "rootPlaceId": 132566794859732,
+    "totalUpVotes": 42,
+    "totalDownVotes": 68
+   },
+   {
+    "universeId": 3699077274,
+    "name": "The Complex [Backrooms]",
+    "description": "",
+    "playerCount": 103,
+    "creatorName": "",
+    "rootPlaceId": 10054459190,
+    "totalUpVotes": 6235,
+    "totalDownVotes": 979
+   },
+   {
+    "universeId": 9039895448,
+    "name": "Scary Escape Rooms 🔑",
+    "description": "",
+    "playerCount": 577,
+    "creatorName": "",
+    "rootPlaceId": 108682529022009,
+    "totalUpVotes": 51859,
+    "totalDownVotes": 7712
+   },
+   {
+    "universeId": 10101016264,
+    "name": "[NEW✨] Escape Room 7🔍",
+    "description": "",
+    "playerCount": 180,
+    "creatorName": "",
+    "rootPlaceId": 123923065921996,
+    "totalUpVotes": 257,
+    "totalDownVotes": 186
+   },
+   {
+    "universeId": 10460801145,
+    "name": "TROLL Hug Tower",
+    "description": "",
+    "playerCount": 9520,
+    "creatorName": "",
+    "rootPlaceId": 103037106396302,
+    "totalUpVotes": 102172,
+    "totalDownVotes": 17544
+   },
+   {
+    "universeId": 8600977079,
+    "name": "[🎄] The Button Room",
+    "description": "",
+    "playerCount": 1099,
+    "creatorName": "",
+    "rootPlaceId": 106187832607756,
+    "totalUpVotes": 19336,
+    "totalDownVotes": 6155
+   },
+   {
+    "universeId": 6707477538,
+    "name": "Christmas Escape Room 1 🎅",
+    "description": "",
+    "playerCount": 49,
+    "creatorName": "",
+    "rootPlaceId": 103682310142826,
+    "totalUpVotes": 1662,
+    "totalDownVotes": 779
+   },
+   {
+    "universeId": 8705454731,
+    "name": "Escape 99 Rooms🔑",
+    "description": "",
+    "playerCount": 735,
+    "creatorName": "",
+    "rootPlaceId": 119741101026672,
+    "totalUpVotes": 135719,
+    "totalDownVotes": 12878
+   },
+   {
+    "universeId": 4028801234,
+    "name": "Pick a Slide [Backrooms]",
+    "description": "",
+    "playerCount": 1224,
+    "creatorName": "",
+    "rootPlaceId": 11309393788,
+    "totalUpVotes": 30128,
+    "totalDownVotes": 23734
+   },
+   {
+    "universeId": 10302179427,
+    "name": "⚖️ Stack the Shapes",
+    "description": "",
+    "playerCount": 63,
+    "creatorName": "",
+    "rootPlaceId": 117996728392182,
+    "totalUpVotes": 1307,
+    "totalDownVotes": 798
+   },
+   {
+    "universeId": 9885372266,
+    "name": "[🎄UPD] Unseen Liminality",
+    "description": "",
+    "playerCount": 11997,
+    "creatorName": "",
+    "rootPlaceId": 82797688803922,
+    "totalUpVotes": 224171,
+    "totalDownVotes": 12979
+   },
+   {
+    "universeId": 10083552936,
+    "name": "[🎄] Decorate the Backrooms (SURVIVE)",
+    "description": "",
+    "playerCount": 271,
+    "creatorName": "",
+    "rootPlaceId": 122353518030208,
+    "totalUpVotes": 13852,
+    "totalDownVotes": 1879
+   },
+   {
+    "universeId": 8779450271,
+    "name": "stack to heaven",
+    "description": "",
+    "playerCount": 1,
+    "creatorName": "",
+    "rootPlaceId": 122178568686037,
+    "totalUpVotes": 1716,
+    "totalDownVotes": 1956
+   },
+   {
+    "universeId": 10769512025,
+    "name": "Music Rooms 🎵 [VC] ",
+    "description": "",
+    "playerCount": 838,
+    "creatorName": "",
+    "rootPlaceId": 114300280419092,
+    "totalUpVotes": 241,
+    "totalDownVotes": 51
+   },
+   {
+    "universeId": 10224552728,
+    "name": "[Modifiers] 8:20 PM: Remastered",
+    "description": "",
+    "playerCount": 229,
+    "creatorName": "",
+    "rootPlaceId": 130228841684357,
+    "totalUpVotes": 1983,
+    "totalDownVotes": 616
+   },
+   {
+    "universeId": 10772362382,
+    "name": "Stack Cards",
+    "description": "",
+    "playerCount": 0,
+    "creatorName": "",
+    "rootPlaceId": 131791396144640,
+    "totalUpVotes": 18,
+    "totalDownVotes": 11
+   },
+   {
+    "universeId": 8111911783,
+    "name": "Backrooms: Survival",
+    "description": "",
+    "playerCount": 171,
+    "creatorName": "",
+    "rootPlaceId": 94628667009509,
+    "totalUpVotes": 13951,
+    "totalDownVotes": 3610
+   }
+  ]
+ },
+ "class hamster": {
+  "category": "school",
+  "at": "2026-12-29T20:16:22+00:00",
+  "url": "https://apis.roblox.com/search-api/omni-search?searchQuery=class%20hamster",
+  "rows": [
+   {
+    "universeId": 10780276483,
+    "name": "Mouse Hide & Seek",
+    "description": "",
+    "playerCount": 42785,
+    "creatorName": "",
+    "rootPlaceId": 94916318916766,
+    "totalUpVotes": 13813,
+    "totalDownVotes": 2193
+   },
+   {
+    "universeId": 10769755186,
+    "name": "+1 Hamster Smash",
+    "description": "",
+    "playerCount": 30,
+    "creatorName": "",
+    "rootPlaceId": 113132840606249,
+    "totalUpVotes": 4124,
+    "totalDownVotes": 256
+   },
+   {
+    "universeId": 94236714,
+    "name": "Hamster Simulator [CLASSIC]",
+    "description": "",
+    "playerCount": 7,
+    "creatorName": "",
+    "rootPlaceId": 207425316,
+    "totalUpVotes": 2108,
+    "totalDownVotes": 408
+   },
+   {
+    "universeId": 10791902158,
+    "name": "[CHAPTER 3] Hamster Breakout",
+    "description": "",
+    "playerCount": 52,
+    "creatorName": "",
+    "rootPlaceId": 129553724340826,
+    "totalUpVotes": 26,
+    "totalDownVotes": 8
+   },
+   {
+    "universeId": 10739044772,
+    "name": "Hamster Village🐹",
+    "description": "",
+    "playerCount": 112,
+    "creatorName": "",
+    "rootPlaceId": 128715403389835,
+    "totalUpVotes": 78540,
+    "totalDownVotes": 1273
+   },
+   {
+    "universeId": 10786829985,
+    "name": "Build a Hamster Maze",
+    "description": "",
+    "playerCount": 442,
+    "creatorName": "",
+    "rootPlaceId": 80711432587746,
+    "totalUpVotes": 485,
+    "totalDownVotes": 40
+   },
+   {
+    "universeId": 10780988173,
+    "name": "Hamster Habitat",
+    "description": "",
+    "playerCount": 141,
+    "creatorName": "",
+    "rootPlaceId": 131721501695997,
+    "totalUpVotes": 1310,
+    "totalDownVotes": 157
+   },
+   {
+    "universeId": 3621984526,
+    "name": "🐹 Hamster Simulator 2",
+    "description": "",
+    "playerCount": 2,
+    "creatorName": "",
+    "rootPlaceId": 9780236768,
+    "totalUpVotes": 4126,
+    "totalDownVotes": 2496
+   },
+   {
+    "universeId": 714247607,
+    "name": "Hamster Simulator",
+    "description": "",
+    "playerCount": 8,
+    "creatorName": "",
+    "rootPlaceId": 2023362255,
+    "totalUpVotes": 39968,
+    "totalDownVotes": 14859
+   },
+   {
+    "universeId": 10535025984,
+    "name": "+1 Speed Hamster Escape",
+    "description": "",
+    "playerCount": 2,
+    "creatorName": "",
+    "rootPlaceId": 129222361111838,
+    "totalUpVotes": 139,
+    "totalDownVotes": 27
+   },
+   {
+    "universeId": 10770468031,
+    "name": "Raise a Hamster",
+    "description": "",
+    "playerCount": 4,
+    "creatorName": "",
+    "rootPlaceId": 81588631498355,
+    "totalUpVotes": 31,
+    "totalDownVotes": 18
+   },
+   {
+    "universeId": 10765295310,
+    "name": "[UPD] My Hamsters!",
+    "description": "",
+    "playerCount": 0,
+    "creatorName": "",
+    "rootPlaceId": 111982438121001,
+    "totalUpVotes": 75,
+    "totalDownVotes": 20
+   },
+   {
+    "universeId": 10769810772,
+    "name": "🐹 +1 Speed Hamster Dash",
+    "description": "",
+    "playerCount": 1,
+    "creatorName": "",
+    "rootPlaceId": 81458183251103,
+    "totalUpVotes": 83,
+    "totalDownVotes": 5
+   },
+   {
+    "universeId": 10770389884,
+    "name": "Hamster Takeover [BETA]",
+    "description": "",
+    "playerCount": 0,
+    "creatorName": "",
+    "rootPlaceId": 113302377499083,
+    "totalUpVotes": 77,
+    "totalDownVotes": 12
+   },
+   {
+    "universeId": 10776521469,
+    "name": "Make a Hamster Farm❄️",
+    "description": "",
+    "playerCount": 0,
+    "creatorName": "",
+    "rootPlaceId": 90318013832705,
+    "totalUpVotes": 28,
+    "totalDownVotes": 6
+   },
+   {
+    "universeId": 7335437420,
+    "name": "Find The Hamster [395]",
+    "description": "",
+    "playerCount": 63,
+    "creatorName": "",
+    "rootPlaceId": 101268431471855,
+    "totalUpVotes": 114382,
+    "totalDownVotes": 3095
+   },
+   {
+    "universeId": 10770036029,
+    "name": "Obby But You're a Hamster [🐹]",
+    "description": "",
+    "playerCount": 41,
+    "creatorName": "",
+    "rootPlaceId": 78479093803301,
+    "totalUpVotes": 134,
+    "totalDownVotes": 72
+   },
+   {
+    "universeId": 10341255349,
+    "name": "(NEW) Be A Hamster 🐹 [UPDATE]",
+    "description": "",
+    "playerCount": 2,
+    "creatorName": "",
+    "rootPlaceId": 104664575665860,
+    "totalUpVotes": 1006,
+    "totalDownVotes": 84
+   },
+   {
+    "universeId": 10780430811,
+    "name": "Hamster Tubes",
+    "description": "",
+    "playerCount": 8,
+    "creatorName": "",
+    "rootPlaceId": 93684305390606,
+    "totalUpVotes": 30,
+    "totalDownVotes": 14
+   },
+   {
+    "universeId": 10769408347,
+    "name": "[W2🌍] +1 Hamster Escape",
+    "description": "",
+    "playerCount": 0,
+    "creatorName": "",
+    "rootPlaceId": 111231728564429,
+    "totalUpVotes": 24,
+    "totalDownVotes": 2
+   },
+   {
+    "universeId": 10769000548,
+    "name": "Climb Keyboard Hamster Tower",
+    "description": "",
+    "playerCount": 0,
+    "creatorName": "",
+    "rootPlaceId": 81843818527404,
+    "totalUpVotes": 24,
+    "totalDownVotes": 24
+   },
+   {
+    "universeId": 10770471637,
+    "name": "[❄️] Mount Hamster 🐹",
+    "description": "",
+    "playerCount": 1,
+    "creatorName": "",
+    "rootPlaceId": 116036729761660,
+    "totalUpVotes": 665,
+    "totalDownVotes": 32
+   },
+   {
+    "universeId": 7864679292,
+    "name": "Find The Pou Hamsters 🐹",
+    "description": "",
+    "playerCount": 9,
+    "creatorName": "",
+    "rootPlaceId": 105405585483252,
+    "totalUpVotes": 1391,
+    "totalDownVotes": 114
+   },
+   {
+    "universeId": 6076729336,
+    "name": "Hamster Escape Obby",
+    "description": "",
+    "playerCount": 3,
+    "creatorName": "",
+    "rootPlaceId": 17740719103,
+    "totalUpVotes": 1079,
+    "totalDownVotes": 1189
+   },
+   {
+    "universeId": 7968499733,
+    "name": "Microwave a Hamster 🐹",
+    "description": "",
+    "playerCount": 9,
+    "creatorName": "",
+    "rootPlaceId": 100499846379574,
+    "totalUpVotes": 6200,
+    "totalDownVotes": 843
+   },
+   {
+    "universeId": 10598688389,
+    "name": "Rat Lab 🧪 ",
+    "description": "",
+    "playerCount": 1022,
+    "creatorName": "",
+    "rootPlaceId": 105904727825849,
+    "totalUpVotes": 16875,
+    "totalDownVotes": 7394
+   },
+   {
+    "universeId": 2023680558,
+    "name": "Animal Simulator [🦖 DUNGEONS & DINOS]",
+    "description": "",
+    "playerCount": 4229,
+    "creatorName": "",
+    "rootPlaceId": 5712833750,
+    "totalUpVotes": 407808,
+    "totalDownVotes": 84220
+   },
+   {
+    "universeId": 10777957867,
+    "name": "[🐭] Survive as a Mouse",
+    "description": "",
+    "playerCount": 10,
+    "creatorName": "",
+    "rootPlaceId": 120945202441668,
+    "totalUpVotes": 27,
+    "totalDownVotes": 12
+   },
+   {
+    "universeId": 10775633422,
+    "name": "Eat The World To Grow Your Hamster ",
+    "description": "",
+    "playerCount": 1,
+    "creatorName": "",
+    "rootPlaceId": 112882274903971,
+    "totalUpVotes": 36,
+    "totalDownVotes": 30
+   },
+   {
+    "universeId": 3317771874,
+    "name": "🎄 [SPOOKMAS] Pet Simulator 99! 🛷",
+    "description": "",
+    "playerCount": 119121,
+    "creatorName": "",
+    "rootPlaceId": 8737899170,
+    "totalUpVotes": 3092366,
+    "totalDownVotes": 172050
+   },
+   {
+    "universeId": 587996771,
+    "name": "[🎄] Guinea Pig Simulator",
+    "description": "",
+    "playerCount": 9,
+    "creatorName": "",
+    "rootPlaceId": 1492192467,
+    "totalUpVotes": 36334,
+    "totalDownVotes": 6001
+   },
+   {
+    "universeId": 4689722433,
+    "name": "Kitten Game 🐾",
+    "description": "",
+    "playerCount": 4161,
+    "creatorName": "",
+    "rootPlaceId": 13482468151,
+    "totalUpVotes": 247948,
+    "totalDownVotes": 24694
+   },
+   {
+    "universeId": 10771881861,
+    "name": "FERAL 🐺 Animal Survival",
+    "description": "",
+    "playerCount": 13862,
+    "creatorName": "",
+    "rootPlaceId": 108901361810209,
+    "totalUpVotes": 62260,
+    "totalDownVotes": 10853
+   },
+   {
+    "universeId": 10778842966,
+    "name": "Class Cheaters ❄",
+    "description": "",
+    "playerCount": 100,
+    "creatorName": "",
+    "rootPlaceId": 102059479235953,
+    "totalUpVotes": 31,
+    "totalDownVotes": 30
+   },
+   {
+    "universeId": 10776181341,
+    "name": "Herd Animals",
+    "description": "",
+    "playerCount": 14,
+    "creatorName": "",
+    "rootPlaceId": 73728015664122,
+    "totalUpVotes": 73,
+    "totalDownVotes": 45
+   },
+   {
+    "universeId": 6174994284,
+    "name": "Savannah Life",
+    "description": "",
+    "playerCount": 4104,
+    "creatorName": "",
+    "rootPlaceId": 18214855317,
+    "totalUpVotes": 313092,
+    "totalDownVotes": 21243
+   },
+   {
+    "universeId": 10783760302,
+    "name": "🔨 My Guinea Pig ❄️",
+    "description": "",
+    "playerCount": 18,
+    "creatorName": "",
+    "rootPlaceId": 139064513830298,
+    "totalUpVotes": 50,
+    "totalDownVotes": 11
+   },
+   {
+    "universeId": 1278035280,
+    "name": "Warrior Cats: Ultimate Edition",
+    "description": "",
+    "playerCount": 13133,
+    "creatorName": "",
+    "rootPlaceId": 3663340706,
+    "totalUpVotes": 518494,
+    "totalDownVotes": 38337
+   },
+   {
+    "universeId": 10775965400,
+    "name": "[x100,000] Wake Up An Animal",
+    "description": "",
+    "playerCount": 769,
+    "creatorName": "",
+    "rootPlaceId": 122281262593872,
+    "totalUpVotes": 13314,
+    "totalDownVotes": 1445
+   },
+   {
+    "universeId": 10771886114,
+    "name": "[JUNGLE] Raise an Ant Colony 🐜",
+    "description": "",
+    "playerCount": 4197,
+    "creatorName": "",
+    "rootPlaceId": 74280534082174,
+    "totalUpVotes": 16522,
+    "totalDownVotes": 3077
+   }
+  ]
+ },
+ "class pet": {
+  "category": "school",
+  "at": "2026-12-29T20:16:23+00:00",
+  "url": "https://apis.roblox.com/search-api/omni-search?searchQuery=class%20pet",
+  "rows": [
+   {
+    "universeId": 1278035280,
+    "name": "Warrior Cats: Ultimate Edition",
+    "description": "",
+    "playerCount": 13133,
+    "creatorName": "",
+    "rootPlaceId": 3663340706,
+    "totalUpVotes": 518490,
+    "totalDownVotes": 38337
+   },
+   {
+    "universeId": 2682938349,
+    "name": "Wild Horse Islands",
+    "description": "",
+    "playerCount": 5061,
+    "creatorName": "",
+    "rootPlaceId": 6989310863,
+    "totalUpVotes": 257699,
+    "totalDownVotes": 21557
+   },
+   {
+    "universeId": 2023680558,
+    "name": "Animal Simulator [🦖 DUNGEONS & DINOS]",
+    "description": "",
+    "playerCount": 4229,
+    "creatorName": "",
+    "rootPlaceId": 5712833750,
+    "totalUpVotes": 407808,
+    "totalDownVotes": 84220
+   },
+   {
+    "universeId": 5422546686,
+    "name": "[🐴] Horse Life",
+    "description": "",
+    "playerCount": 2607,
+    "creatorName": "",
+    "rootPlaceId": 15696848933,
+    "totalUpVotes": 491352,
+    "totalDownVotes": 22949
+   },
+   {
+    "universeId": 10148749921,
+    "name": "[🎄] Animal Hospital (Anomaly) 🧪",
+    "description": "",
+    "playerCount": 17409,
+    "creatorName": "",
+    "rootPlaceId": 78515283254292,
+    "totalUpVotes": 1368352,
+    "totalDownVotes": 110575
+   },
+   {
+    "universeId": 10766506199,
+    "name": "7 Days Cat-Sitting",
+    "description": "",
+    "playerCount": 4047,
+    "creatorName": "",
+    "rootPlaceId": 116802325837172,
+    "totalUpVotes": 45964,
+    "totalDownVotes": 15506
+   },
+   {
+    "universeId": 4689722433,
+    "name": "Kitten Game 🐾",
+    "description": "",
+    "playerCount": 4161,
+    "creatorName": "",
+    "rootPlaceId": 13482468151,
+    "totalUpVotes": 247948,
+    "totalDownVotes": 24694
+   },
+   {
+    "universeId": 10773223365,
+    "name": "Cat Simulator",
+    "description": "",
+    "playerCount": 407,
+    "creatorName": "",
+    "rootPlaceId": 114472596554765,
+    "totalUpVotes": 5101,
+    "totalDownVotes": 1202
+   },
+   {
+    "universeId": 2727447177,
+    "name": "[🎄] Pet Story 🐶",
+    "description": "",
+    "playerCount": 884,
+    "creatorName": "",
+    "rootPlaceId": 7071444234,
+    "totalUpVotes": 570616,
+    "totalDownVotes": 30457
+   },
+   {
+    "universeId": 10777424470,
+    "name": "Get Your New Puppy! 🐶",
+    "description": "",
+    "playerCount": 5,
+    "creatorName": "",
+    "rootPlaceId": 136894416190330,
+    "totalUpVotes": 23,
+    "totalDownVotes": 7
+   },
+   {
+    "universeId": 9693515126,
+    "name": "[Christmas🎄] Pet Capture Adventur",
+    "description": "",
+    "playerCount": 349,
+    "creatorName": "",
+    "rootPlaceId": 101410388086820,
+    "totalUpVotes": 12017,
+    "totalDownVotes": 2210
+   },
+   {
+    "universeId": 10789243993,
+    "name": "The Dog Park 🐕🏠",
+    "description": "",
+    "playerCount": 1766,
+    "creatorName": "",
+    "rootPlaceId": 95623807948427,
+    "totalUpVotes": 496,
+    "totalDownVotes": 70
+   },
+   {
+    "universeId": 547524060,
+    "name": "Feather Family 🎆 [HARPY]",
+    "description": "",
+    "playerCount": 5480,
+    "creatorName": "",
+    "rootPlaceId": 1365404657,
+    "totalUpVotes": 481558,
+    "totalDownVotes": 43799
+   },
+   {
+    "universeId": 10770431439,
+    "name": "[🦌REINDEER] 7 Days as a Pet",
+    "description": "",
+    "playerCount": 564,
+    "creatorName": "",
+    "rootPlaceId": 120130810954904,
+    "totalUpVotes": 15320,
+    "totalDownVotes": 2004
+   },
+   {
+    "universeId": 10781131971,
+    "name": "+1 Animal Rampage",
+    "description": "",
+    "playerCount": 27702,
+    "creatorName": "",
+    "rootPlaceId": 91379343125946,
+    "totalUpVotes": 1903,
+    "totalDownVotes": 584
+   },
+   {
+    "universeId": 6174994284,
+    "name": "Savannah Life",
+    "description": "",
+    "playerCount": 4104,
+    "creatorName": "",
+    "rootPlaceId": 18214855317,
+    "totalUpVotes": 313093,
+    "totalDownVotes": 21242
+   },
+   {
+    "universeId": 10773282691,
+    "name": "🤡 Class Clowns",
+    "description": "",
+    "playerCount": 395,
+    "creatorName": "",
+    "rootPlaceId": 128447145965727,
+    "totalUpVotes": 5142,
+    "totalDownVotes": 1432
+   },
+   {
+    "universeId": 10350558449,
+    "name": "[⏰ Event] Dog Race 🐕💨",
+    "description": "",
+    "playerCount": 380,
+    "creatorName": "",
+    "rootPlaceId": 119609933650338,
+    "totalUpVotes": 23640,
+    "totalDownVotes": 2180
+   },
+   {
+    "universeId": 10769804674,
+    "name": "Get A Puppy! [Update]",
+    "description": "",
+    "playerCount": 141,
+    "creatorName": "",
+    "rootPlaceId": 127056225986787,
+    "totalUpVotes": 2046,
+    "totalDownVotes": 1792
+   },
+   {
+    "universeId": 10772419911,
+    "name": "[XMAS🎄] +1 Cat Evolution",
+    "description": "",
+    "playerCount": 3514,
+    "creatorName": "",
+    "rootPlaceId": 83855269216949,
+    "totalUpVotes": 27852,
+    "totalDownVotes": 1213
+   },
+   {
+    "universeId": 10776292623,
+    "name": "Build An Animal Shelter",
+    "description": "",
+    "playerCount": 1860,
+    "creatorName": "",
+    "rootPlaceId": 134443059095307,
+    "totalUpVotes": 1642,
+    "totalDownVotes": 595
+   },
+   {
+    "universeId": 10779508618,
+    "name": "Plants Vs Pets ⌛",
+    "description": "",
+    "playerCount": 2318,
+    "creatorName": "",
+    "rootPlaceId": 89993049852695,
+    "totalUpVotes": 1522,
+    "totalDownVotes": 124
+   },
+   {
+    "universeId": 10778813943,
+    "name": "Pet Evolution",
+    "description": "",
+    "playerCount": 191,
+    "creatorName": "",
+    "rootPlaceId": 87145119764014,
+    "totalUpVotes": 596,
+    "totalDownVotes": 159
+   },
+   {
+    "universeId": 10773762393,
+    "name": "Save The Puppy! 🐶",
+    "description": "",
+    "playerCount": 19,
+    "creatorName": "",
+    "rootPlaceId": 129295284973739,
+    "totalUpVotes": 148,
+    "totalDownVotes": 57
+   },
+   {
+    "universeId": 2316994223,
+    "name": "Pet Simulator X! 🐾",
+    "description": "",
+    "playerCount": 641,
+    "creatorName": "",
+    "rootPlaceId": 6284583030,
+    "totalUpVotes": 4222924,
+    "totalDownVotes": 395116
+   },
+   {
+    "universeId": 383310974,
+    "name": "[🎄] Adopt Me!",
+    "description": "",
+    "playerCount": 318210,
+    "creatorName": "",
+    "rootPlaceId": 920587237,
+    "totalUpVotes": 9724163,
+    "totalDownVotes": 1519989
+   },
+   {
+    "universeId": 10779051837,
+    "name": "Be a Bad Pet",
+    "description": "",
+    "playerCount": 1418,
+    "creatorName": "",
+    "rootPlaceId": 115400475578592,
+    "totalUpVotes": 895,
+    "totalDownVotes": 115
+   },
+   {
+    "universeId": 10768784280,
+    "name": " [RACING + WINTER ❄️] Freedom: Wild Horse Ranch",
+    "description": "",
+    "playerCount": 343,
+    "creatorName": "",
+    "rootPlaceId": 101394330430319,
+    "totalUpVotes": 1232,
+    "totalDownVotes": 551
+   },
+   {
+    "universeId": 10394064134,
+    "name": "Highschool Experience RP",
+    "description": "",
+    "playerCount": 5643,
+    "creatorName": "",
+    "rootPlaceId": 112333343527957,
+    "totalUpVotes": 14266,
+    "totalDownVotes": 5357
+   },
+   {
+    "universeId": 10701628624,
+    "name": "❄️ Animal Daycare (Anomaly)",
+    "description": "",
+    "playerCount": 1317,
+    "creatorName": "",
+    "rootPlaceId": 124061247871628,
+    "totalUpVotes": 18191,
+    "totalDownVotes": 3956
+   },
+   {
+    "universeId": 10774312431,
+    "name": "7 Days Dog-Sitting",
+    "description": "",
+    "playerCount": 1290,
+    "creatorName": "",
+    "rootPlaceId": 139832744480004,
+    "totalUpVotes": 2606,
+    "totalDownVotes": 221
+   },
+   {
+    "universeId": 10774324470,
+    "name": "Pet Rescue RP",
+    "description": "",
+    "playerCount": 132,
+    "creatorName": "",
+    "rootPlaceId": 133538752880507,
+    "totalUpVotes": 518,
+    "totalDownVotes": 161
+   },
+   {
+    "universeId": 619296292,
+    "name": "Pet Simulator!",
+    "description": "",
+    "playerCount": 64,
+    "creatorName": "",
+    "rootPlaceId": 1599679393,
+    "totalUpVotes": 887766,
+    "totalDownVotes": 107441
+   },
+   {
+    "universeId": 10775235401,
+    "name": "[NEW] Steal a Puppy",
+    "description": "",
+    "playerCount": 40,
+    "creatorName": "",
+    "rootPlaceId": 76838027449230,
+    "totalUpVotes": 676,
+    "totalDownVotes": 94
+   },
+   {
+    "universeId": 10776269309,
+    "name": "Dog Harbor: Train & Compete",
+    "description": "",
+    "playerCount": 1487,
+    "creatorName": "",
+    "rootPlaceId": 108573722537684,
+    "totalUpVotes": 1388,
+    "totalDownVotes": 202
+   },
+   {
+    "universeId": 5131771588,
+    "name": "PAWS Pet Hospital 🐾",
+    "description": "",
+    "playerCount": 307,
+    "creatorName": "",
+    "rootPlaceId": 14895218677,
+    "totalUpVotes": 31664,
+    "totalDownVotes": 5561
+   },
+   {
+    "universeId": 1072353049,
+    "name": "[Winter] Forgotten Worlds",
+    "description": "",
+    "playerCount": 2524,
+    "creatorName": "",
+    "rootPlaceId": 2968914904,
+    "totalUpVotes": 428114,
+    "totalDownVotes": 37676
+   },
+   {
+    "universeId": 10772133952,
+    "name": "[❄️] Summon a Pet Army 🐲",
+    "description": "",
+    "playerCount": 1521,
+    "creatorName": "",
+    "rootPlaceId": 89695026030574,
+    "totalUpVotes": 20860,
+    "totalDownVotes": 2468
+   },
+   {
+    "universeId": 10771881861,
+    "name": "FERAL 🐺 Animal Survival",
+    "description": "",
+    "playerCount": 13867,
+    "creatorName": "",
+    "rootPlaceId": 108901361810209,
+    "totalUpVotes": 62260,
+    "totalDownVotes": 10853
+   },
+   {
+    "universeId": 10770257289,
+    "name": "[🎄 CHRISTMAS] My Animal Shelter Simulator 🐾",
+    "description": "",
+    "playerCount": 3,
+    "creatorName": "",
+    "rootPlaceId": 74763188946415,
+    "totalUpVotes": 74,
+    "totalDownVotes": 54
+   }
+  ]
+ },
+ "pass the pet": {
+  "category": "school",
+  "at": "2026-12-29T20:16:25+00:00",
+  "url": "https://apis.roblox.com/search-api/omni-search?searchQuery=pass%20the%20pet",
+  "rows": [
+   {
+    "universeId": 5841858050,
+    "name": " [UPD] Strideway",
+    "description": "",
+    "playerCount": 1868,
+    "creatorName": "",
+    "rootPlaceId": 17035967585,
+    "totalUpVotes": 44294,
+    "totalDownVotes": 6462
+   },
+   {
+    "universeId": 10775635597,
+    "name": "Throw Ball For Pets",
+    "description": "",
+    "playerCount": 11,
+    "creatorName": "",
+    "rootPlaceId": 91489456495330,
+    "totalUpVotes": 22,
+    "totalDownVotes": 16
+   },
+   {
+    "universeId": 10787501894,
+    "name": "Pass the Traffic",
+    "description": "",
+    "playerCount": 1169,
+    "creatorName": "",
+    "rootPlaceId": 117568801665756,
+    "totalUpVotes": 3230,
+    "totalDownVotes": 147
+   },
+   {
+    "universeId": 9693515126,
+    "name": "[Christmas🎄] Pet Capture Adventur",
+    "description": "",
+    "playerCount": 345,
+    "creatorName": "",
+    "rootPlaceId": 101410388086820,
+    "totalUpVotes": 12017,
+    "totalDownVotes": 2210
+   },
+   {
+    "universeId": 2682938349,
+    "name": "Wild Horse Islands",
+    "description": "",
+    "playerCount": 5061,
+    "creatorName": "",
+    "rootPlaceId": 6989310863,
+    "totalUpVotes": 257699,
+    "totalDownVotes": 21557
+   },
+   {
+    "universeId": 10775905475,
+    "name": "Ride Pet for Lucky Block",
+    "description": "",
+    "playerCount": 0,
+    "creatorName": "",
+    "rootPlaceId": 112386786947889,
+    "totalUpVotes": 51,
+    "totalDownVotes": 6
+   },
+   {
+    "universeId": 10765089018,
+    "name": " Pass The Squishy💥",
+    "description": "",
+    "playerCount": 79,
+    "creatorName": "",
+    "rootPlaceId": 97223477435566,
+    "totalUpVotes": 247,
+    "totalDownVotes": 271
+   },
+   {
+    "universeId": 10776490091,
+    "name": "[🎄] Open Containers for Pets",
+    "description": "",
+    "playerCount": 1423,
+    "creatorName": "",
+    "rootPlaceId": 107838686525037,
+    "totalUpVotes": 512,
+    "totalDownVotes": 49
+   },
+   {
+    "universeId": 10779508618,
+    "name": "Plants Vs Pets ⌛",
+    "description": "",
+    "playerCount": 2318,
+    "creatorName": "",
+    "rootPlaceId": 89993049852695,
+    "totalUpVotes": 1522,
+    "totalDownVotes": 124
+   },
+   {
+    "universeId": 9661927199,
+    "name": "💣 Pass or Explode",
+    "description": "",
+    "playerCount": 601,
+    "creatorName": "",
+    "rootPlaceId": 134424372433341,
+    "totalUpVotes": 94012,
+    "totalDownVotes": 20576
+   },
+   {
+    "universeId": 10035204815,
+    "name": "[♻️] Ride A Pet",
+    "description": "",
+    "playerCount": 322,
+    "creatorName": "",
+    "rootPlaceId": 124216119978534,
+    "totalUpVotes": 476514,
+    "totalDownVotes": 19805
+   },
+   {
+    "universeId": 9564673841,
+    "name": "Monkey Bomb Tag",
+    "description": "",
+    "playerCount": 707,
+    "creatorName": "",
+    "rootPlaceId": 108843562394237,
+    "totalUpVotes": 201353,
+    "totalDownVotes": 31543
+   },
+   {
+    "universeId": 10077449488,
+    "name": "Musical Pass The Bomb 💣🎵",
+    "description": "",
+    "playerCount": 82,
+    "creatorName": "",
+    "rootPlaceId": 112106880997084,
+    "totalUpVotes": 1099,
+    "totalDownVotes": 517
+   },
+   {
+    "universeId": 10780108863,
+    "name": "😈 Steal & Defend Pets",
+    "description": "",
+    "playerCount": 12058,
+    "creatorName": "",
+    "rootPlaceId": 96713292621821,
+    "totalUpVotes": 27118,
+    "totalDownVotes": 2005
+   },
+   {
+    "universeId": 10774676937,
+    "name": "RUN FROM THE DOGS!!",
+    "description": "",
+    "playerCount": 1550,
+    "creatorName": "",
+    "rootPlaceId": 84658855641517,
+    "totalUpVotes": 19495,
+    "totalDownVotes": 5465
+   },
+   {
+    "universeId": 1069466626,
+    "name": "[❄️] Pass the Bomb!",
+    "description": "",
+    "playerCount": 324,
+    "creatorName": "",
+    "rootPlaceId": 2961583129,
+    "totalUpVotes": 210040,
+    "totalDownVotes": 42262
+   },
+   {
+    "universeId": 10282097014,
+    "name": "Pet Store Tycoon",
+    "description": "",
+    "playerCount": 1437,
+    "creatorName": "",
+    "rootPlaceId": 118845698633260,
+    "totalUpVotes": 130203,
+    "totalDownVotes": 5210
+   },
+   {
+    "universeId": 10776692342,
+    "name": "Snipe For Animals",
+    "description": "",
+    "playerCount": 108144,
+    "creatorName": "",
+    "rootPlaceId": 134649509355224,
+    "totalUpVotes": 285577,
+    "totalDownVotes": 14407
+   },
+   {
+    "universeId": 10776198005,
+    "name": "Shoot Crossbow for Pets",
+    "description": "",
+    "playerCount": 226,
+    "creatorName": "",
+    "rootPlaceId": 75023796107271,
+    "totalUpVotes": 1480,
+    "totalDownVotes": 46
+   },
+   {
+    "universeId": 2316994223,
+    "name": "Pet Simulator X! 🐾",
+    "description": "",
+    "playerCount": 641,
+    "creatorName": "",
+    "rootPlaceId": 6284583030,
+    "totalUpVotes": 4222923,
+    "totalDownVotes": 395116
+   },
+   {
+    "universeId": 10780706371,
+    "name": "[XMAS] Steal to Evolve a Pet",
+    "description": "",
+    "playerCount": 332,
+    "creatorName": "",
+    "rootPlaceId": 101772960100557,
+    "totalUpVotes": 356,
+    "totalDownVotes": 122
+   },
+   {
+    "universeId": 10776529011,
+    "name": "🐸Pets Arena!🐸",
+    "description": "",
+    "playerCount": 105,
+    "creatorName": "",
+    "rootPlaceId": 126896694035935,
+    "totalUpVotes": 65,
+    "totalDownVotes": 59
+   },
+   {
+    "universeId": 383310974,
+    "name": "[🎄] Adopt Me!",
+    "description": "",
+    "playerCount": 318210,
+    "creatorName": "",
+    "rootPlaceId": 920587237,
+    "totalUpVotes": 9724163,
+    "totalDownVotes": 1519989
+   },
+   {
+    "universeId": 10772133952,
+    "name": "[❄️] Summon a Pet Army 🐲",
+    "description": "",
+    "playerCount": 1521,
+    "creatorName": "",
+    "rootPlaceId": 89695026030574,
+    "totalUpVotes": 20860,
+    "totalDownVotes": 2468
+   },
+   {
+    "universeId": 6611035093,
+    "name": "Pass or Die 💣",
+    "description": "",
+    "playerCount": 381,
+    "creatorName": "",
+    "rootPlaceId": 119564951960102,
+    "totalUpVotes": 257461,
+    "totalDownVotes": 23494
+   },
+   {
+    "universeId": 10788876891,
+    "name": "The Pet Farm 🦑",
+    "description": "",
+    "playerCount": 89,
+    "creatorName": "",
+    "rootPlaceId": 136427315225664,
+    "totalUpVotes": 44,
+    "totalDownVotes": 15
+   },
+   {
+    "universeId": 6174994284,
+    "name": "Savannah Life",
+    "description": "",
+    "playerCount": 4104,
+    "creatorName": "",
+    "rootPlaceId": 18214855317,
+    "totalUpVotes": 313092,
+    "totalDownVotes": 21243
+   },
+   {
+    "universeId": 10350558449,
+    "name": "[⏰ Event] Dog Race 🐕💨",
+    "description": "",
+    "playerCount": 380,
+    "creatorName": "",
+    "rootPlaceId": 119609933650338,
+    "totalUpVotes": 23640,
+    "totalDownVotes": 2180
+   },
+   {
+    "universeId": 2023680558,
+    "name": "Animal Simulator [🦖 DUNGEONS & DINOS]",
+    "description": "",
+    "playerCount": 4229,
+    "creatorName": "",
+    "rootPlaceId": 5712833750,
+    "totalUpVotes": 407808,
+    "totalDownVotes": 84220
+   },
+   {
+    "universeId": 10757545671,
+    "name": "Steal A Pet",
+    "description": "",
+    "playerCount": 28,
+    "creatorName": "",
+    "rootPlaceId": 134655615213640,
+    "totalUpVotes": 2248,
+    "totalDownVotes": 472
+   },
+   {
+    "universeId": 10165276442,
+    "name": "Pets VS Police",
+    "description": "",
+    "playerCount": 667,
+    "creatorName": "",
+    "rootPlaceId": 72450672234943,
+    "totalUpVotes": 27219,
+    "totalDownVotes": 7772
+   },
+   {
+    "universeId": 10769315427,
+    "name": "[❄️] Steal A Pet And Ride It!",
+    "description": "",
+    "playerCount": 436,
+    "creatorName": "",
+    "rootPlaceId": 95168737547508,
+    "totalUpVotes": 47116,
+    "totalDownVotes": 3005
+   },
+   {
+    "universeId": 10737256446,
+    "name": "Hug or Pass [TOWER]",
+    "description": "",
+    "playerCount": 1707,
+    "creatorName": "",
+    "rootPlaceId": 135687112224956,
+    "totalUpVotes": 22899,
+    "totalDownVotes": 3553
+   },
+   {
+    "universeId": 10770578678,
+    "name": "[🔥] Steal a Flying Pet",
+    "description": "",
+    "playerCount": 123,
+    "creatorName": "",
+    "rootPlaceId": 99395664161879,
+    "totalUpVotes": 2414,
+    "totalDownVotes": 186
+   },
+   {
+    "universeId": 10778813943,
+    "name": "Pet Evolution",
+    "description": "",
+    "playerCount": 191,
+    "creatorName": "",
+    "rootPlaceId": 87145119764014,
+    "totalUpVotes": 596,
+    "totalDownVotes": 159
+   },
+   {
+    "universeId": 6933621657,
+    "name": "Egg Toss for Pets [2 Players]",
+    "description": "",
+    "playerCount": 163,
+    "creatorName": "",
+    "rootPlaceId": 78948849017501,
+    "totalUpVotes": 30330,
+    "totalDownVotes": 4909
+   },
+   {
+    "universeId": 10780131839,
+    "name": "Throw Ball For Animals!",
+    "description": "",
+    "playerCount": 530,
+    "creatorName": "",
+    "rootPlaceId": 100485406853524,
+    "totalUpVotes": 2288,
+    "totalDownVotes": 80
+   },
+   {
+    "universeId": 10781798986,
+    "name": "Knife For Animals",
+    "description": "",
+    "playerCount": 13066,
+    "creatorName": "",
+    "rootPlaceId": 103535523451445,
+    "totalUpVotes": 14029,
+    "totalDownVotes": 560
+   },
+   {
+    "universeId": 10766972131,
+    "name": "Throw Food For Animals",
+    "description": "",
+    "playerCount": 7899,
+    "creatorName": "",
+    "rootPlaceId": 120219252362013,
+    "totalUpVotes": 331026,
+    "totalDownVotes": 21933
+   },
+   {
+    "universeId": 10777345114,
+    "name": "Steal Eggs and Ride Pets",
+    "description": "",
+    "playerCount": 130,
+    "creatorName": "",
+    "rootPlaceId": 83288284219803,
+    "totalUpVotes": 1658,
+    "totalDownVotes": 102
+   }
+  ]
+ },
+ "truck balance": {
+  "category": "cargo",
+  "at": "2026-12-29T20:16:26+00:00",
+  "url": "https://apis.roblox.com/search-api/omni-search?searchQuery=truck%20balance",
+  "rows": [
+   {
+    "universeId": 10783713927,
+    "name": "Truck Driver",
+    "description": "",
+    "playerCount": 37244,
+    "creatorName": "",
+    "rootPlaceId": 133062995422672,
+    "totalUpVotes": 10726,
+    "totalDownVotes": 1730
+   },
+   {
+    "universeId": 10791118769,
+    "name": "V6 Truck Simulator",
+    "description": "",
+    "playerCount": 619,
+    "creatorName": "",
+    "rootPlaceId": 95353576248329,
+    "totalUpVotes": 87,
+    "totalDownVotes": 12
+   },
+   {
+    "universeId": 10009533319,
+    "name": "(UPD) Monster Truck LEGENDS",
+    "description": "",
+    "playerCount": 33,
+    "creatorName": "",
+    "rootPlaceId": 86938762919210,
+    "totalUpVotes": 1251,
+    "totalDownVotes": 112
+   },
+   {
+    "universeId": 10779594001,
+    "name": "Total Wreck [CRASH PHYSICS] 💥",
+    "description": "",
+    "playerCount": 696,
+    "creatorName": "",
+    "rootPlaceId": 111636612541322,
+    "totalUpVotes": 348,
+    "totalDownVotes": 119
+   },
+   {
+    "universeId": 10781870366,
+    "name": "Realistic Truck Simulator",
+    "description": "",
+    "playerCount": 1535,
+    "creatorName": "",
+    "rootPlaceId": 90306286578961,
+    "totalUpVotes": 4002,
+    "totalDownVotes": 480
+   },
+   {
+    "universeId": 10784471544,
+    "name": "⚠️TruckNg [Realistic Crash Physics]",
+    "description": "",
+    "playerCount": 4448,
+    "creatorName": "",
+    "rootPlaceId": 81307032316558,
+    "totalUpVotes": 1784,
+    "totalDownVotes": 864
+   },
+   {
+    "universeId": 10784725209,
+    "name": "Realistic Truck Crashes",
+    "description": "",
+    "playerCount": 2364,
+    "creatorName": "",
+    "rootPlaceId": 118571358170976,
+    "totalUpVotes": 283,
+    "totalDownVotes": 118
+   },
+   {
+    "universeId": 10792897755,
+    "name": "Realistic Trucking 🚚",
+    "description": "",
+    "playerCount": 266,
+    "creatorName": "",
+    "rootPlaceId": 92773888466679,
+    "totalUpVotes": 76,
+    "totalDownVotes": 8
+   },
+   {
+    "universeId": 10780279343,
+    "name": "Ultimate Car Test [CRASH PHYSICS]",
+    "description": "",
+    "playerCount": 1083,
+    "creatorName": "",
+    "rootPlaceId": 132915856143275,
+    "totalUpVotes": 196,
+    "totalDownVotes": 105
+   },
+   {
+    "universeId": 10172066108,
+    "name": "(BIG UPDATE) Truck MBG Extreme",
+    "description": "",
+    "playerCount": 7,
+    "creatorName": "",
+    "rootPlaceId": 73153085372622,
+    "totalUpVotes": 437,
+    "totalDownVotes": 230
+   },
+   {
+    "universeId": 10779903281,
+    "name": "Diesel Frontier [Trucking] 🚛",
+    "description": "",
+    "playerCount": 178,
+    "creatorName": "",
+    "rootPlaceId": 89682994566904,
+    "totalUpVotes": 208,
+    "totalDownVotes": 47
+   },
+   {
+    "universeId": 10781351613,
+    "name": "[💥] Crash Physics ",
+    "description": "",
+    "playerCount": 1678,
+    "creatorName": "",
+    "rootPlaceId": 90274606430749,
+    "totalUpVotes": 123,
+    "totalDownVotes": 66
+   },
+   {
+    "universeId": 2783797267,
+    "name": "[🛷SOFA SLED🛷] American Plains Mudding",
+    "description": "",
+    "playerCount": 8746,
+    "creatorName": "",
+    "rootPlaceId": 7171174521,
+    "totalUpVotes": 404678,
+    "totalDownVotes": 48010
+   },
+   {
+    "universeId": 2360092394,
+    "name": "Off-Roading Epic",
+    "description": "",
+    "playerCount": 1675,
+    "creatorName": "",
+    "rootPlaceId": 6366329104,
+    "totalUpVotes": 150733,
+    "totalDownVotes": 16215
+   },
+   {
+    "universeId": 10173311467,
+    "name": "[PAGANI] Ghost Driver",
+    "description": "",
+    "playerCount": 8343,
+    "creatorName": "",
+    "rootPlaceId": 137228775845999,
+    "totalUpVotes": 619600,
+    "totalDownVotes": 19174
+   },
+   {
+    "universeId": 9770471437,
+    "name": "[REVAMP] Driving School Taipei",
+    "description": "",
+    "playerCount": 1223,
+    "creatorName": "",
+    "rootPlaceId": 113417458098065,
+    "totalUpVotes": 9286,
+    "totalDownVotes": 2603
+   },
+   {
+    "universeId": 10767880346,
+    "name": "[🔥SXS & HOUSES] Minnesota Rigs",
+    "description": "",
+    "playerCount": 231,
+    "creatorName": "",
+    "rootPlaceId": 80978024150313,
+    "totalUpVotes": 2003,
+    "totalDownVotes": 239
+   },
+   {
+    "universeId": 4106241284,
+    "name": "[ NEW TRUCKS ] ONLIMIT TRUCKIN",
+    "description": "",
+    "playerCount": 65,
+    "creatorName": "",
+    "rootPlaceId": 11568475214,
+    "totalUpVotes": 7663,
+    "totalDownVotes": 1453
+   },
+   {
+    "universeId": 3219324842,
+    "name": "Roll On Trucking",
+    "description": "",
+    "playerCount": 100,
+    "creatorName": "",
+    "rootPlaceId": 8415366825,
+    "totalUpVotes": 4502,
+    "totalDownVotes": 1394
+   },
+   {
+    "universeId": 2717209656,
+    "name": "[❄️] Truck Testing Remaster",
+    "description": "",
+    "playerCount": 112,
+    "creatorName": "",
+    "rootPlaceId": 7052580219,
+    "totalUpVotes": 14824,
+    "totalDownVotes": 5607
+   },
+   {
+    "universeId": 6380865898,
+    "name": "S3 Trucking (New trucks) 🎄",
+    "description": "",
+    "playerCount": 60,
+    "creatorName": "",
+    "rootPlaceId": 18837885181,
+    "totalUpVotes": 1612,
+    "totalDownVotes": 515
+   },
+   {
+    "universeId": 10770788664,
+    "name": "Backseat Offroad",
+    "description": "",
+    "playerCount": 3405,
+    "creatorName": "",
+    "rootPlaceId": 92623405941973,
+    "totalUpVotes": 16611,
+    "totalDownVotes": 2163
+   },
+   {
+    "universeId": 2640407187,
+    "name": "(🎄UPDATE🎁) Car Driving Indonesia",
+    "description": "",
+    "playerCount": 1864,
+    "creatorName": "",
+    "rootPlaceId": 6911148748,
+    "totalUpVotes": 171654,
+    "totalDownVotes": 26818
+   },
+   {
+    "universeId": 10769900349,
+    "name": "ARRANCADA [2x💵]",
+    "description": "",
+    "playerCount": 7665,
+    "creatorName": "",
+    "rootPlaceId": 114293790386673,
+    "totalUpVotes": 14577,
+    "totalDownVotes": 1411
+   },
+   {
+    "universeId": 10781967447,
+    "name": "[🎁 SALE] Monster Truck Playground [BETA]",
+    "description": "",
+    "playerCount": 400,
+    "creatorName": "",
+    "rootPlaceId": 75482531261422,
+    "totalUpVotes": 319,
+    "totalDownVotes": 38
+   },
+   {
+    "universeId": 1202096104,
+    "name": "Driving Empire [🎁WINTERFEST EVENT🎄]",
+    "description": "",
+    "playerCount": 33266,
+    "creatorName": "",
+    "rootPlaceId": 3351674303,
+    "totalUpVotes": 2617577,
+    "totalDownVotes": 198877
+   },
+   {
+    "universeId": 10770022089,
+    "name": "[TNC] Truck and Crew Indonesia",
+    "description": "",
+    "playerCount": 8,
+    "creatorName": "",
+    "rootPlaceId": 85677338898676,
+    "totalUpVotes": 116,
+    "totalDownVotes": 15
+   },
+   {
+    "universeId": 2992873140,
+    "name": "Emergency Hamburg",
+    "description": "",
+    "playerCount": 22716,
+    "creatorName": "",
+    "rootPlaceId": 7711635737,
+    "totalUpVotes": 532908,
+    "totalDownVotes": 85451
+   },
+   {
+    "universeId": 7089588429,
+    "name": "(EVENT x BIG UPDATE 🎉) Drag Drive Simulator",
+    "description": "",
+    "playerCount": 3842,
+    "creatorName": "",
+    "rootPlaceId": 131378148336503,
+    "totalUpVotes": 224559,
+    "totalDownVotes": 10551
+   },
+   {
+    "universeId": 10769969117,
+    "name": "[CUSTOMIZATION] Low Range: Offroad 4x4",
+    "description": "",
+    "playerCount": 2645,
+    "creatorName": "",
+    "rootPlaceId": 88131802740480,
+    "totalUpVotes": 42967,
+    "totalDownVotes": 4088
+   },
+   {
+    "universeId": 5071522817,
+    "name": "TRUCK! Realistic Vehicle Simulator",
+    "description": "",
+    "playerCount": 46,
+    "creatorName": "",
+    "rootPlaceId": 14711043657,
+    "totalUpVotes": 9668,
+    "totalDownVotes": 4885
+   },
+   {
+    "universeId": 1525626450,
+    "name": "[🎁] Rensselaer County RP",
+    "description": "",
+    "playerCount": 4884,
+    "creatorName": "",
+    "rootPlaceId": 4637668954,
+    "totalUpVotes": 422769,
+    "totalDownVotes": 24354
+   },
+   {
+    "universeId": 9940725596,
+    "name": "MONSTER TRUCK WORLD",
+    "description": "",
+    "playerCount": 506,
+    "creatorName": "",
+    "rootPlaceId": 115620466946909,
+    "totalUpVotes": 10179,
+    "totalDownVotes": 2162
+   },
+   {
+    "universeId": 10773579020,
+    "name": "[🎄] Bad Physics💥",
+    "description": "",
+    "playerCount": 166,
+    "creatorName": "",
+    "rootPlaceId": 132431481257000,
+    "totalUpVotes": 5863,
+    "totalDownVotes": 1480
+   },
+   {
+    "universeId": 5125369493,
+    "name": "Driving Simulator",
+    "description": "",
+    "playerCount": 5582,
+    "creatorName": "",
+    "rootPlaceId": 14875626099,
+    "totalUpVotes": 32460,
+    "totalDownVotes": 2245
+   },
+   {
+    "universeId": 8719555347,
+    "name": "[🎁Christmas🎁] Southern Mudding 🚜 OffRoading",
+    "description": "",
+    "playerCount": 8268,
+    "creatorName": "",
+    "rootPlaceId": 79480724066456,
+    "totalUpVotes": 263091,
+    "totalDownVotes": 21850
+   },
+   {
+    "universeId": 10770426051,
+    "name": "Con's Offroad Simulator",
+    "description": "",
+    "playerCount": 633,
+    "creatorName": "",
+    "rootPlaceId": 78552849473967,
+    "totalUpVotes": 5736,
+    "totalDownVotes": 848
+   },
+   {
+    "universeId": 10258853702,
+    "name": "[Nuevo Cambio Pronto⏳] Trucks De Colombia [BETA]",
+    "description": "",
+    "playerCount": 11,
+    "creatorName": "",
+    "rootPlaceId": 129226149204551,
+    "totalUpVotes": 291,
+    "totalDownVotes": 44
+   },
+   {
+    "universeId": 10793240590,
+    "name": "Drive a Truck 🚚 [1-2 Player Obby]",
+    "description": "",
+    "playerCount": 65,
+    "creatorName": "",
+    "rootPlaceId": 92711678861167,
+    "totalUpVotes": 9,
+    "totalDownVotes": 11
+   },
+   {
+    "universeId": 4778447568,
+    "name": "(UPD) Monster Trucks OVERDRIVEN",
+    "description": "",
+    "playerCount": 159,
+    "creatorName": "",
+    "rootPlaceId": 13774182403,
+    "totalUpVotes": 11255,
+    "totalDownVotes": 1512
+   }
+  ]
+ },
+ "drive a house": {
+  "category": "cargo",
+  "at": "2026-12-29T20:16:27+00:00",
+  "url": "https://apis.roblox.com/search-api/omni-search?searchQuery=drive%20a%20house",
+  "rows": [
+   {
+    "universeId": 10768227452,
+    "name": "[🛡️Teams] Drive a Base!",
+    "description": "🚚 Welcome to Drive a Base!\n\n🪵 Gather materials across the desert\n🔨 Build and expand your base & decorate it\n💥 Unlock new weapons & get stronger\n👥 Make or join a team with up to 4 players & fight together\n💰 Steal chests and resources from other players\n🧟 Survive zombies, monsters, storms & bosses\n\n🐙 Watch the sand. Something lives under it...\n\n📱 Play on PC, Mobile, Tablet & Console\n👍 Like & Favorite if you had fun!",
+    "playerCount": 342,
+    "creatorName": "BluePixel Inc",
+    "rootPlaceId": 91335028171284,
+    "totalUpVotes": 1529,
+    "totalDownVotes": 860
+   },
+   {
+    "universeId": 10061124506,
+    "name": "Drive A Bus",
+    "description": "",
+    "playerCount": 1865,
+    "creatorName": "",
+    "rootPlaceId": 140424985545402,
+    "totalUpVotes": 273792,
+    "totalDownVotes": 15261
+   },
+   {
+    "universeId": 10788705688,
+    "name": "Drive An Uber [🎁]",
+    "description": "",
+    "playerCount": 33266,
+    "creatorName": "",
+    "rootPlaceId": 84695591591923,
+    "totalUpVotes": 9187,
+    "totalDownVotes": 1302
+   },
+   {
+    "universeId": 1686885941,
+    "name": "Brookhaven 🎁RP",
+    "description": "",
+    "playerCount": 581795,
+    "creatorName": "",
+    "rootPlaceId": 4924922222,
+    "totalUpVotes": 8933541,
+    "totalDownVotes": 1462737
+   },
+   {
+    "universeId": 10773563852,
+    "name": "Clear A House",
+    "description": "",
+    "playerCount": 1193,
+    "creatorName": "",
+    "rootPlaceId": 92796422438315,
+    "totalUpVotes": 1666,
+    "totalDownVotes": 506
+   },
+   {
+    "universeId": 5650396773,
+    "name": "a dusty trip [📜QUEST]",
+    "description": "",
+    "playerCount": 12513,
+    "creatorName": "",
+    "rootPlaceId": 16389395869,
+    "totalUpVotes": 2051202,
+    "totalDownVotes": 227965
+   },
+   {
+    "universeId": 10764312143,
+    "name": "[XMAS] Cabin Chaos ✈️",
+    "description": "",
+    "playerCount": 1236,
+    "creatorName": "",
+    "rootPlaceId": 85037075053728,
+    "totalUpVotes": 11219,
+    "totalDownVotes": 1188
+   },
+   {
+    "universeId": 10774945867,
+    "name": "[💧] Flood a House",
+    "description": "",
+    "playerCount": 5711,
+    "creatorName": "",
+    "rootPlaceId": 137903283126131,
+    "totalUpVotes": 85402,
+    "totalDownVotes": 3166
+   },
+   {
+    "universeId": 8618660961,
+    "name": "(⛄WINTER MAP! + 🚗 CARS! + MORE ) Mojave Valley ",
+    "description": "",
+    "playerCount": 2004,
+    "creatorName": "",
+    "rootPlaceId": 94539932414164,
+    "totalUpVotes": 63602,
+    "totalDownVotes": 7693
+   },
+   {
+    "universeId": 371263894,
+    "name": "Greenville RP (🎄XMAS, ⭐UTOPIA!)",
+    "description": "",
+    "playerCount": 9243,
+    "creatorName": "",
+    "rootPlaceId": 891852901,
+    "totalUpVotes": 1080961,
+    "totalDownVotes": 147631
+   },
+   {
+    "universeId": 10792212191,
+    "name": "Steal a House! ",
+    "description": "",
+    "playerCount": 151,
+    "creatorName": "",
+    "rootPlaceId": 125733433051712,
+    "totalUpVotes": 347,
+    "totalDownVotes": 31
+   },
+   {
+    "universeId": 10774141738,
+    "name": "Drive a Bed Downhill!",
+    "description": "",
+    "playerCount": 1963,
+    "creatorName": "",
+    "rootPlaceId": 81321308940826,
+    "totalUpVotes": 5294,
+    "totalDownVotes": 1291
+   },
+   {
+    "universeId": 10396291574,
+    "name": "Riyadh drive | رياض درايف",
+    "description": "",
+    "playerCount": 2415,
+    "creatorName": "",
+    "rootPlaceId": 73216790873529,
+    "totalUpVotes": 2072,
+    "totalDownVotes": 118
+   },
+   {
+    "universeId": 1525626450,
+    "name": "[🎁] Rensselaer County RP",
+    "description": "",
+    "playerCount": 4884,
+    "creatorName": "",
+    "rootPlaceId": 4637668954,
+    "totalUpVotes": 422769,
+    "totalDownVotes": 24354
+   },
+   {
+    "universeId": 4839802560,
+    "name": "LifeTogether 🏠 RP",
+    "description": "",
+    "playerCount": 66105,
+    "creatorName": "",
+    "rootPlaceId": 13967668166,
+    "totalUpVotes": 997011,
+    "totalDownVotes": 108617
+   },
+   {
+    "universeId": 1202096104,
+    "name": "Driving Empire [🎁WINTERFEST EVENT🎄]",
+    "description": "",
+    "playerCount": 33642,
+    "creatorName": "",
+    "rootPlaceId": 3351674303,
+    "totalUpVotes": 2617577,
+    "totalDownVotes": 198877
+   },
+   {
+    "universeId": 10778466061,
+    "name": "Drive Through Houses  [🚗💥] ",
+    "description": "",
+    "playerCount": 1,
+    "creatorName": "",
+    "rootPlaceId": 106907789297292,
+    "totalUpVotes": 20,
+    "totalDownVotes": 17
+   },
+   {
+    "universeId": 10783713927,
+    "name": "Truck Driver",
+    "description": "",
+    "playerCount": 37244,
+    "creatorName": "",
+    "rootPlaceId": 133062995422672,
+    "totalUpVotes": 10726,
+    "totalDownVotes": 1730
+   },
+   {
+    "universeId": 6147276975,
+    "name": "Drive the train to the end.",
+    "description": "",
+    "playerCount": 721,
+    "creatorName": "",
+    "rootPlaceId": 18133095266,
+    "totalUpVotes": 22343,
+    "totalDownVotes": 18492
+   },
+   {
+    "universeId": 9860146133,
+    "name": "North West Miami ",
+    "description": "",
+    "playerCount": 542,
+    "creatorName": "",
+    "rootPlaceId": 111369265896364,
+    "totalUpVotes": 1770,
+    "totalDownVotes": 422
+   },
+   {
+    "universeId": 10770382905,
+    "name": "Teach Your Granny How To Drive! 🎙️",
+    "description": "",
+    "playerCount": 686,
+    "creatorName": "",
+    "rootPlaceId": 93799361852148,
+    "totalUpVotes": 11883,
+    "totalDownVotes": 8395
+   },
+   {
+    "universeId": 10769249409,
+    "name": "[🦃 DUO] Drive a Cart Downhill!",
+    "description": "",
+    "playerCount": 68,
+    "creatorName": "",
+    "rootPlaceId": 88286531172202,
+    "totalUpVotes": 9910,
+    "totalDownVotes": 2185
+   },
+   {
+    "universeId": 4540138978,
+    "name": "Metro Life 🎄 City RP",
+    "description": "",
+    "playerCount": 9644,
+    "creatorName": "",
+    "rootPlaceId": 12985361032,
+    "totalUpVotes": 337218,
+    "totalDownVotes": 51691
+   },
+   {
+    "universeId": 10769542869,
+    "name": "Build and Drive",
+    "description": "",
+    "playerCount": 1123,
+    "creatorName": "",
+    "rootPlaceId": 124805938312617,
+    "totalUpVotes": 1584,
+    "totalDownVotes": 714
+   },
+   {
+    "universeId": 9950184599,
+    "name": "(🏠HOUSE REVAMP) Young Street, Ontario RP",
+    "description": "",
+    "playerCount": 3240,
+    "creatorName": "",
+    "rootPlaceId": 139439863257440,
+    "totalUpVotes": 207357,
+    "totalDownVotes": 3619
+   },
+   {
+    "universeId": 9770471437,
+    "name": "[REVAMP] Driving School Taipei",
+    "description": "",
+    "playerCount": 1223,
+    "creatorName": "",
+    "rootPlaceId": 113417458098065,
+    "totalUpVotes": 9286,
+    "totalDownVotes": 2603
+   },
+   {
+    "universeId": 10765767158,
+    "name": "[Cars & ATVs🎅] Drive a Surron",
+    "description": "",
+    "playerCount": 37,
+    "creatorName": "",
+    "rootPlaceId": 114634392241067,
+    "totalUpVotes": 1854,
+    "totalDownVotes": 619
+   },
+   {
+    "universeId": 3986508457,
+    "name": "[NEW UPDATE] Car Driving Ultimate",
+    "description": "",
+    "playerCount": 1693,
+    "creatorName": "",
+    "rootPlaceId": 11145865512,
+    "totalUpVotes": 34109,
+    "totalDownVotes": 8875
+   },
+   {
+    "universeId": 9648966375,
+    "name": "[UPD] OverDrive",
+    "description": "",
+    "playerCount": 956,
+    "creatorName": "",
+    "rootPlaceId": 96127053354886,
+    "totalUpVotes": 8244,
+    "totalDownVotes": 1286
+   },
+   {
+    "universeId": 10766057873,
+    "name": "drive home",
+    "description": "",
+    "playerCount": 5,
+    "creatorName": "",
+    "rootPlaceId": 78258380634037,
+    "totalUpVotes": 7495,
+    "totalDownVotes": 1966
+   },
+   {
+    "universeId": 10768218882,
+    "name": "[Skills ⚡] Drive or Explode 🚒",
+    "description": "",
+    "playerCount": 3588,
+    "creatorName": "",
+    "rootPlaceId": 99551630705100,
+    "totalUpVotes": 1557,
+    "totalDownVotes": 1354
+   },
+   {
+    "universeId": 2589957623,
+    "name": "[☀️] Car Suspension Test",
+    "description": "",
+    "playerCount": 2632,
+    "creatorName": "",
+    "rootPlaceId": 6816975827,
+    "totalUpVotes": 127072,
+    "totalDownVotes": 19976
+   },
+   {
+    "universeId": 10634461028,
+    "name": "Drive A Kukirin!",
+    "description": "",
+    "playerCount": 1772,
+    "creatorName": "",
+    "rootPlaceId": 71704434889758,
+    "totalUpVotes": 67264,
+    "totalDownVotes": 7984
+   },
+   {
+    "universeId": 6418247233,
+    "name": "Vina City 🏠 RP",
+    "description": "",
+    "playerCount": 235,
+    "creatorName": "",
+    "rootPlaceId": 18950675748,
+    "totalUpVotes": 41560,
+    "totalDownVotes": 2873
+   },
+   {
+    "universeId": 10773889063,
+    "name": "Dead Road: RV Escape 🚐",
+    "description": "",
+    "playerCount": 14412,
+    "creatorName": "",
+    "rootPlaceId": 125813586722043,
+    "totalUpVotes": 10288,
+    "totalDownVotes": 498
+   },
+   {
+    "universeId": 4518160318,
+    "name": "Mansion Tycoon 🌴🏠",
+    "description": "",
+    "playerCount": 4210,
+    "creatorName": "",
+    "rootPlaceId": 12912731475,
+    "totalUpVotes": 743930,
+    "totalDownVotes": 22553
+   },
+   {
+    "universeId": 10765929097,
+    "name": "Drive Life: WINTER UPDATE ☃️ [BETA]",
+    "description": "",
+    "playerCount": 37,
+    "creatorName": "",
+    "rootPlaceId": 130499340995198,
+    "totalUpVotes": 1137,
+    "totalDownVotes": 282
+   },
+   {
+    "universeId": 10173311467,
+    "name": "[PAGANI] Ghost Driver",
+    "description": "",
+    "playerCount": 8343,
+    "creatorName": "",
+    "rootPlaceId": 137228775845999,
+    "totalUpVotes": 619611,
+    "totalDownVotes": 19174
+   },
+   {
+    "universeId": 1257593254,
+    "name": "🏠 House Tycoon",
+    "description": "",
+    "playerCount": 835,
+    "creatorName": "",
+    "rootPlaceId": 3571215756,
+    "totalUpVotes": 217551,
+    "totalDownVotes": 18105
+   },
+   {
+    "universeId": 10768375798,
+    "name": "(⭐ SURVIVE 6 STARS) Driveblox",
+    "description": "",
+    "playerCount": 399,
+    "creatorName": "",
+    "rootPlaceId": 93126006619581,
+    "totalUpVotes": 790,
+    "totalDownVotes": 212
+   }
+  ]
+ },
+ "truck obby": {
+  "category": "cargo",
+  "at": "2026-12-29T20:16:28+00:00",
+  "url": "https://apis.roblox.com/search-api/omni-search?searchQuery=truck%20obby",
+  "rows": [
+   {
+    "universeId": 7272015599,
+    "name": "🚛 Semi Truck Obby",
+    "description": "",
+    "playerCount": 181,
+    "creatorName": "",
+    "rootPlaceId": 110345898280451,
+    "totalUpVotes": 38681,
+    "totalDownVotes": 33407
+   },
+   {
+    "universeId": 5069824722,
+    "name": "Obby But You're a Truck🚢⛰️",
+    "description": "",
+    "playerCount": 12,
+    "creatorName": "",
+    "rootPlaceId": 14705961406,
+    "totalUpVotes": 8078,
+    "totalDownVotes": 16671
+   },
+   {
+    "universeId": 10783713927,
+    "name": "Truck Driver",
+    "description": "",
+    "playerCount": 37244,
+    "creatorName": "",
+    "rootPlaceId": 133062995422672,
+    "totalUpVotes": 10700,
+    "totalDownVotes": 1727
+   },
+   {
+    "universeId": 10781870366,
+    "name": "Realistic Truck Simulator",
+    "description": "",
+    "playerCount": 1549,
+    "creatorName": "",
+    "rootPlaceId": 90306286578961,
+    "totalUpVotes": 3994,
+    "totalDownVotes": 479
+   },
+   {
+    "universeId": 6496384444,
+    "name": "Dangerous Truck Driving",
+    "description": "",
+    "playerCount": 27,
+    "creatorName": "",
+    "rootPlaceId": 116094657599018,
+    "totalUpVotes": 51005,
+    "totalDownVotes": 51859
+   },
+   {
+    "universeId": 10784471544,
+    "name": "⚠️TruckNg [Realistic Crash Physics]",
+    "description": "",
+    "playerCount": 4448,
+    "creatorName": "",
+    "rootPlaceId": 81307032316558,
+    "totalUpVotes": 1785,
+    "totalDownVotes": 865
+   },
+   {
+    "universeId": 6816319596,
+    "name": "Truck Chaos [ABILITIES!]",
+    "description": "",
+    "playerCount": 3,
+    "creatorName": "",
+    "rootPlaceId": 80402704452842,
+    "totalUpVotes": 43394,
+    "totalDownVotes": 19992
+   },
+   {
+    "universeId": 10009533319,
+    "name": "(UPD) Monster Truck LEGENDS",
+    "description": "",
+    "playerCount": 33,
+    "creatorName": "",
+    "rootPlaceId": 86938762919210,
+    "totalUpVotes": 1251,
+    "totalDownVotes": 112
+   },
+   {
+    "universeId": 4756434078,
+    "name": "Bus Driver Vietnam 2",
+    "description": "",
+    "playerCount": 1162,
+    "creatorName": "",
+    "rootPlaceId": 13705777238,
+    "totalUpVotes": 29712,
+    "totalDownVotes": 8406
+   },
+   {
+    "universeId": 2783797267,
+    "name": "[🛷SOFA SLED🛷] American Plains Mudding",
+    "description": "",
+    "playerCount": 8639,
+    "creatorName": "",
+    "rootPlaceId": 7171174521,
+    "totalUpVotes": 404683,
+    "totalDownVotes": 48010
+   },
+   {
+    "universeId": 4554643534,
+    "name": "Become Forklift Certified Obby!",
+    "description": "",
+    "playerCount": 141,
+    "creatorName": "",
+    "rootPlaceId": 13033713206,
+    "totalUpVotes": 46789,
+    "totalDownVotes": 77849
+   },
+   {
+    "universeId": 6766404767,
+    "name": "Deadly Indian Truck Driving",
+    "description": "",
+    "playerCount": 227,
+    "creatorName": "",
+    "rootPlaceId": 119476219904460,
+    "totalUpVotes": 58959,
+    "totalDownVotes": 32972
+   },
+   {
+    "universeId": 7665146017,
+    "name": "Trucks on the Road 🚚 🚛",
+    "description": "",
+    "playerCount": 25,
+    "creatorName": "",
+    "rootPlaceId": 78109533497864,
+    "totalUpVotes": 373,
+    "totalDownVotes": 246
+   },
+   {
+    "universeId": 7094588318,
+    "name": "Monster Truck Of Hell",
+    "description": "",
+    "playerCount": 16,
+    "creatorName": "",
+    "rootPlaceId": 140201689010223,
+    "totalUpVotes": 6453,
+    "totalDownVotes": 2999
+   },
+   {
+    "universeId": 10061124506,
+    "name": "Drive A Bus",
+    "description": "",
+    "playerCount": 1799,
+    "creatorName": "",
+    "rootPlaceId": 140424985545402,
+    "totalUpVotes": 273792,
+    "totalDownVotes": 15261
+   },
+   {
+    "universeId": 10462493252,
+    "name": "[NEW TRUCK] Indonesia Mania Truck",
+    "description": "",
+    "playerCount": 65,
+    "creatorName": "",
+    "rootPlaceId": 111431720255682,
+    "totalUpVotes": 4624,
+    "totalDownVotes": 566
+   },
+   {
+    "universeId": 6380865898,
+    "name": "S3 Trucking (New trucks) 🎄",
+    "description": "",
+    "playerCount": 60,
+    "creatorName": "",
+    "rootPlaceId": 18837885181,
+    "totalUpVotes": 1612,
+    "totalDownVotes": 515
+   },
+   {
+    "universeId": 10769777960,
+    "name": "[WORLD 2] Crash Your Car 🚛",
+    "description": "",
+    "playerCount": 14,
+    "creatorName": "",
+    "rootPlaceId": 94871903945108,
+    "totalUpVotes": 535,
+    "totalDownVotes": 474
+   },
+   {
+    "universeId": 8719555347,
+    "name": "[🎁Christmas🎁] Southern Mudding 🚜 OffRoading",
+    "description": "",
+    "playerCount": 8268,
+    "creatorName": "",
+    "rootPlaceId": 79480724066456,
+    "totalUpVotes": 263091,
+    "totalDownVotes": 21850
+   },
+   {
+    "universeId": 7171676266,
+    "name": "Truck Buddies [2 Players]",
+    "description": "",
+    "playerCount": 0,
+    "creatorName": "",
+    "rootPlaceId": 78375033434999,
+    "totalUpVotes": 38,
+    "totalDownVotes": 29
+   },
+   {
+    "universeId": 10778641450,
+    "name": "[UPD] Truck of Hell",
+    "description": "",
+    "playerCount": 7,
+    "creatorName": "",
+    "rootPlaceId": 133590801325362,
+    "totalUpVotes": 11,
+    "totalDownVotes": 4
+   },
+   {
+    "universeId": 2360092394,
+    "name": "Off-Roading Epic",
+    "description": "",
+    "playerCount": 1675,
+    "creatorName": "",
+    "rootPlaceId": 6366329104,
+    "totalUpVotes": 150733,
+    "totalDownVotes": 16215
+   },
+   {
+    "universeId": 10070761907,
+    "name": "The Offroad Way",
+    "description": "",
+    "playerCount": 73,
+    "creatorName": "",
+    "rootPlaceId": 85982399423289,
+    "totalUpVotes": 898,
+    "totalDownVotes": 458
+   },
+   {
+    "universeId": 10766413480,
+    "name": "[UPD] Truck Bus Indonesia",
+    "description": "",
+    "playerCount": 7,
+    "creatorName": "",
+    "rootPlaceId": 108647322308901,
+    "totalUpVotes": 155,
+    "totalDownVotes": 96
+   },
+   {
+    "universeId": 4601145322,
+    "name": "Troll Obby",
+    "description": "",
+    "playerCount": 1216,
+    "creatorName": "",
+    "rootPlaceId": 13189735542,
+    "totalUpVotes": 95675,
+    "totalDownVotes": 15647
+   },
+   {
+    "universeId": 10769969117,
+    "name": "[CUSTOMIZATION] Low Range: Offroad 4x4",
+    "description": "",
+    "playerCount": 2679,
+    "creatorName": "",
+    "rootPlaceId": 88131802740480,
+    "totalUpVotes": 42966,
+    "totalDownVotes": 4090
+   },
+   {
+    "universeId": 10035169820,
+    "name": "SAKUDOU336 Vehicle Manufacturing Plant",
+    "description": "",
+    "playerCount": 14,
+    "creatorName": "",
+    "rootPlaceId": 129284770032119,
+    "totalUpVotes": 318,
+    "totalDownVotes": 60
+   },
+   {
+    "universeId": 4227209361,
+    "name": "obby but you shrink every stage",
+    "description": "",
+    "playerCount": 20627,
+    "creatorName": "",
+    "rootPlaceId": 11942767512,
+    "totalUpVotes": 21401,
+    "totalDownVotes": 11148
+   },
+   {
+    "universeId": 10766923737,
+    "name": "Toy Car Obby! 🚗",
+    "description": "",
+    "playerCount": 1001,
+    "creatorName": "",
+    "rootPlaceId": 78128046750142,
+    "totalUpVotes": 2014,
+    "totalDownVotes": 2580
+   },
+   {
+    "universeId": 3219324842,
+    "name": "Roll On Trucking",
+    "description": "",
+    "playerCount": 100,
+    "creatorName": "",
+    "rootPlaceId": 8415366825,
+    "totalUpVotes": 4502,
+    "totalDownVotes": 1394
+   },
+   {
+    "universeId": 10773295735,
+    "name": "Drive Only Up! 🚗 Car Obby [IMPOSSIBLE]",
+    "description": "",
+    "playerCount": 59,
+    "creatorName": "",
+    "rootPlaceId": 116517168170959,
+    "totalUpVotes": 15310,
+    "totalDownVotes": 2187
+   },
+   {
+    "universeId": 6777528662,
+    "name": "🚌Dangerous Bus Driving",
+    "description": "",
+    "playerCount": 389,
+    "creatorName": "",
+    "rootPlaceId": 78458398895753,
+    "totalUpVotes": 196349,
+    "totalDownVotes": 14747
+   },
+   {
+    "universeId": 10782057395,
+    "name": "Cargo Truck [2 PLAYER]",
+    "description": "",
+    "playerCount": 0,
+    "creatorName": "",
+    "rootPlaceId": 78359759455634,
+    "totalUpVotes": 10,
+    "totalDownVotes": 8
+   },
+   {
+    "universeId": 345667450,
+    "name": "Ved's Trolleybus Place",
+    "description": "",
+    "playerCount": 151,
+    "creatorName": "",
+    "rootPlaceId": 2337102976,
+    "totalUpVotes": 30893,
+    "totalDownVotes": 18764
+   },
+   {
+    "universeId": 10173468396,
+    "name": "BSTS-ID",
+    "description": "",
+    "playerCount": 96,
+    "creatorName": "",
+    "rootPlaceId": 114375429517112,
+    "totalUpVotes": 4670,
+    "totalDownVotes": 1485
+   },
+   {
+    "universeId": 1202096104,
+    "name": "Driving Empire [🎁WINTERFEST EVENT🎄]",
+    "description": "",
+    "playerCount": 33266,
+    "creatorName": "",
+    "rootPlaceId": 3351674303,
+    "totalUpVotes": 2617577,
+    "totalDownVotes": 198877
+   },
+   {
+    "universeId": 9181637441,
+    "name": "[🎄XMAS] 4x4 Cars Obby🔥",
+    "description": "",
+    "playerCount": 37,
+    "creatorName": "",
+    "rootPlaceId": 128449308516947,
+    "totalUpVotes": 9559,
+    "totalDownVotes": 1698
+   },
+   {
+    "universeId": 10782080520,
+    "name": "100 LEVELS CARS MEGA RAMP OBBY",
+    "description": "",
+    "playerCount": 625,
+    "creatorName": "",
+    "rootPlaceId": 125033735315086,
+    "totalUpVotes": 91,
+    "totalDownVotes": 44
+   },
+   {
+    "universeId": 10175371357,
+    "name": "Would You Rather: Vehicle Tower 🚗",
+    "description": "",
+    "playerCount": 475,
+    "creatorName": "",
+    "rootPlaceId": 140400044257486,
+    "totalUpVotes": 2434,
+    "totalDownVotes": 1740
+   },
+   {
+    "universeId": 7105357026,
+    "name": "Dangerous SUV Driving",
+    "description": "",
+    "playerCount": 2,
+    "creatorName": "",
+    "rootPlaceId": 89212188710171,
+    "totalUpVotes": 27961,
+    "totalDownVotes": 5975
+   }
+  ]
+ },
+ "haul cargo": {
+  "category": "cargo",
+  "at": "2026-12-29T20:16:29+00:00",
+  "url": "https://apis.roblox.com/search-api/omni-search?searchQuery=haul%20cargo",
+  "rows": [
+   {
+    "universeId": 10779998225,
+    "name": "Dangerous Cargo!",
+    "description": "",
+    "playerCount": 505,
+    "creatorName": "",
+    "rootPlaceId": 72112867339754,
+    "totalUpVotes": 2678,
+    "totalDownVotes": 620
+   },
+   {
+    "universeId": 2783797267,
+    "name": "[🛷SOFA SLED🛷] American Plains Mudding",
+    "description": "",
+    "playerCount": 8746,
+    "creatorName": "",
+    "rootPlaceId": 7171174521,
+    "totalUpVotes": 404678,
+    "totalDownVotes": 48010
+   },
+   {
+    "universeId": 10792900880,
+    "name": "Storm Cargo: Ship Simulator 🌊",
+    "description": "",
+    "playerCount": 58,
+    "creatorName": "",
+    "rootPlaceId": 92272547405017,
+    "totalUpVotes": 11,
+    "totalDownVotes": 0
+   },
+   {
+    "universeId": 6243984455,
+    "name": "Risky Haul",
+    "description": "",
+    "playerCount": 21,
+    "creatorName": "",
+    "rootPlaceId": 18421734073,
+    "totalUpVotes": 27720,
+    "totalDownVotes": 9511
+   },
+   {
+    "universeId": 10775137880,
+    "name": "[UPD] Northwood Hauling",
+    "description": "",
+    "playerCount": 64,
+    "creatorName": "",
+    "rootPlaceId": 87352914425656,
+    "totalUpVotes": 1207,
+    "totalDownVotes": 416
+   },
+   {
+    "universeId": 10009533319,
+    "name": "(UPD) Monster Truck LEGENDS",
+    "description": "",
+    "playerCount": 33,
+    "creatorName": "",
+    "rootPlaceId": 86938762919210,
+    "totalUpVotes": 1251,
+    "totalDownVotes": 112
+   },
+   {
+    "universeId": 10774562432,
+    "name": "Excavator simulator [EARLY TEST] ",
+    "description": "",
+    "playerCount": 88,
+    "creatorName": "",
+    "rootPlaceId": 83163067523223,
+    "totalUpVotes": 911,
+    "totalDownVotes": 164
+   },
+   {
+    "universeId": 3219324842,
+    "name": "Roll On Trucking",
+    "description": "",
+    "playerCount": 100,
+    "creatorName": "",
+    "rootPlaceId": 8415366825,
+    "totalUpVotes": 4502,
+    "totalDownVotes": 1394
+   },
+   {
+    "universeId": 10767311362,
+    "name": "[UPD] Build and Deliver Packages",
+    "description": "",
+    "playerCount": 8,
+    "creatorName": "",
+    "rootPlaceId": 108447619050035,
+    "totalUpVotes": 1138,
+    "totalDownVotes": 594
+   },
+   {
+    "universeId": 10777187665,
+    "name": "[REMAKE] Tow Truck Simulator 🚨",
+    "description": "",
+    "playerCount": 31,
+    "creatorName": "",
+    "rootPlaceId": 119506744213651,
+    "totalUpVotes": 31,
+    "totalDownVotes": 30
+   },
+   {
+    "universeId": 8719555347,
+    "name": "[🎁Christmas🎁] Southern Mudding 🚜 OffRoading",
+    "description": "",
+    "playerCount": 8268,
+    "creatorName": "",
+    "rootPlaceId": 79480724066456,
+    "totalUpVotes": 263091,
+    "totalDownVotes": 21850
+   },
+   {
+    "universeId": 10022424297,
+    "name": "[UPD!]North Arc RP\n ",
+    "description": "",
+    "playerCount": 82,
+    "creatorName": "",
+    "rootPlaceId": 100958992854987,
+    "totalUpVotes": 422,
+    "totalDownVotes": 198
+   },
+   {
+    "universeId": 10769735087,
+    "name": "[UPD] Ship The Cargo 🚢",
+    "description": "",
+    "playerCount": 74,
+    "creatorName": "",
+    "rootPlaceId": 75356998324697,
+    "totalUpVotes": 26794,
+    "totalDownVotes": 1268
+   },
+   {
+    "universeId": 10733287670,
+    "name": "🚛 Deliver Containers",
+    "description": "",
+    "playerCount": 2,
+    "creatorName": "",
+    "rootPlaceId": 113455751997886,
+    "totalUpVotes": 1726,
+    "totalDownVotes": 335
+   },
+   {
+    "universeId": 9621685250,
+    "name": "Winch Log Simulator [BETA]",
+    "description": "",
+    "playerCount": 3108,
+    "creatorName": "",
+    "rootPlaceId": 98572303171584,
+    "totalUpVotes": 3932,
+    "totalDownVotes": 1739
+   },
+   {
+    "universeId": 10772194087,
+    "name": "[SPACE🌌] Stack Your Cargo",
+    "description": "",
+    "playerCount": 8,
+    "creatorName": "",
+    "rootPlaceId": 132566794859732,
+    "totalUpVotes": 42,
+    "totalDownVotes": 68
+   },
+   {
+    "universeId": 8850286191,
+    "name": "amazing 📦",
+    "description": "",
+    "playerCount": 23,
+    "creatorName": "",
+    "rootPlaceId": 118510517937460,
+    "totalUpVotes": 23327,
+    "totalDownVotes": 1678
+   },
+   {
+    "universeId": 10791118769,
+    "name": "V6 Truck Simulator",
+    "description": "",
+    "playerCount": 619,
+    "creatorName": "",
+    "rootPlaceId": 95353576248329,
+    "totalUpVotes": 88,
+    "totalDownVotes": 12
+   },
+   {
+    "universeId": 6380865898,
+    "name": "S3 Trucking (New trucks) 🎄",
+    "description": "",
+    "playerCount": 60,
+    "creatorName": "",
+    "rootPlaceId": 18837885181,
+    "totalUpVotes": 1612,
+    "totalDownVotes": 515
+   },
+   {
+    "universeId": 10769495058,
+    "name": "Symulator Koparki i ciężarówki [Zbuduj firmę!] ⭐",
+    "description": "",
+    "playerCount": 80,
+    "creatorName": "",
+    "rootPlaceId": 127880102987789,
+    "totalUpVotes": 1332,
+    "totalDownVotes": 512
+   },
+   {
+    "universeId": 10417812127,
+    "name": "Load The Truck!",
+    "description": "",
+    "playerCount": 35,
+    "creatorName": "",
+    "rootPlaceId": 120491560796071,
+    "totalUpVotes": 50294,
+    "totalDownVotes": 4701
+   },
+   {
+    "universeId": 8675571874,
+    "name": "[👑] Haulin Empire",
+    "description": "",
+    "playerCount": 635,
+    "creatorName": "",
+    "rootPlaceId": 121623589465741,
+    "totalUpVotes": 2784,
+    "totalDownVotes": 199
+   },
+   {
+    "universeId": 5298620031,
+    "name": "[🚛UPD] Trucking Legends",
+    "description": "",
+    "playerCount": 56,
+    "creatorName": "",
+    "rootPlaceId": 15361300197,
+    "totalUpVotes": 9506,
+    "totalDownVotes": 2628
+   },
+   {
+    "universeId": 3258221755,
+    "name": "Delivery Industry |❄️ Winter event ❄️",
+    "description": "",
+    "playerCount": 38,
+    "creatorName": "",
+    "rootPlaceId": 8540060978,
+    "totalUpVotes": 6032,
+    "totalDownVotes": 4077
+   },
+   {
+    "universeId": 10774863854,
+    "name": "[📦] Mega Delivery",
+    "description": "",
+    "playerCount": 45,
+    "creatorName": "",
+    "rootPlaceId": 94855193884841,
+    "totalUpVotes": 246,
+    "totalDownVotes": 85
+   },
+   {
+    "universeId": 10021929433,
+    "name": "Delivery Rush",
+    "description": "",
+    "playerCount": 47,
+    "creatorName": "",
+    "rootPlaceId": 86443804320607,
+    "totalUpVotes": 3397,
+    "totalDownVotes": 563
+   },
+   {
+    "universeId": 10792897755,
+    "name": "Realistic Trucking 🚚",
+    "description": "",
+    "playerCount": 266,
+    "creatorName": "",
+    "rootPlaceId": 92773888466679,
+    "totalUpVotes": 76,
+    "totalDownVotes": 8
+   },
+   {
+    "universeId": 5650396773,
+    "name": "a dusty trip [📜QUEST]",
+    "description": "",
+    "playerCount": 12513,
+    "creatorName": "",
+    "rootPlaceId": 16389395869,
+    "totalUpVotes": 2051202,
+    "totalDownVotes": 227965
+   },
+   {
+    "universeId": 10785748462,
+    "name": "Cold Freight",
+    "description": "",
+    "playerCount": 686,
+    "creatorName": "",
+    "rootPlaceId": 133712609952966,
+    "totalUpVotes": 119,
+    "totalDownVotes": 74
+   },
+   {
+    "universeId": 10768022343,
+    "name": "[UPD] Tow Truck Empire",
+    "description": "",
+    "playerCount": 2,
+    "creatorName": "",
+    "rootPlaceId": 112791099276074,
+    "totalUpVotes": 480,
+    "totalDownVotes": 162
+   },
+   {
+    "universeId": 2717209656,
+    "name": "[❄️] Truck Testing Remaster",
+    "description": "",
+    "playerCount": 112,
+    "creatorName": "",
+    "rootPlaceId": 7052580219,
+    "totalUpVotes": 14824,
+    "totalDownVotes": 5607
+   },
+   {
+    "universeId": 10172066108,
+    "name": "(BIG UPDATE) Truck MBG Extreme",
+    "description": "",
+    "playerCount": 7,
+    "creatorName": "",
+    "rootPlaceId": 73153085372622,
+    "totalUpVotes": 437,
+    "totalDownVotes": 230
+   },
+   {
+    "universeId": 10772439245,
+    "name": "Haul Junk, Get Rich",
+    "description": "",
+    "playerCount": 3,
+    "creatorName": "",
+    "rootPlaceId": 78555168307673,
+    "totalUpVotes": 16,
+    "totalDownVotes": 8
+   },
+   {
+    "universeId": 9568866460,
+    "name": "La Rumorosa BC | Engine Brake 🔥 |",
+    "description": "",
+    "playerCount": 52,
+    "creatorName": "",
+    "rootPlaceId": 125694177382631,
+    "totalUpVotes": 557,
+    "totalDownVotes": 327
+   },
+   {
+    "universeId": 10779903281,
+    "name": "Diesel Frontier [Trucking] 🚛",
+    "description": "",
+    "playerCount": 178,
+    "creatorName": "",
+    "rootPlaceId": 89682994566904,
+    "totalUpVotes": 208,
+    "totalDownVotes": 47
+   },
+   {
+    "universeId": 10764011679,
+    "name": "[SKI LIFT⛄] Offroad Mudding 🚜",
+    "description": "",
+    "playerCount": 509,
+    "creatorName": "",
+    "rootPlaceId": 129152273164697,
+    "totalUpVotes": 8017,
+    "totalDownVotes": 1471
+   },
+   {
+    "universeId": 10780795358,
+    "name": "Ban Don [Beta1.0]",
+    "description": "",
+    "playerCount": 439,
+    "creatorName": "",
+    "rootPlaceId": 113715788608371,
+    "totalUpVotes": 1289,
+    "totalDownVotes": 133
+   },
+   {
+    "universeId": 10780524919,
+    "name": "Cargo Empire 📦",
+    "description": "",
+    "playerCount": 4,
+    "creatorName": "",
+    "rootPlaceId": 92505295214585,
+    "totalUpVotes": 11,
+    "totalDownVotes": 5
+   },
+   {
+    "universeId": 10783713927,
+    "name": "Truck Driver",
+    "description": "",
+    "playerCount": 37244,
+    "creatorName": "",
+    "rootPlaceId": 133062995422672,
+    "totalUpVotes": 10726,
+    "totalDownVotes": 1730
+   },
+   {
+    "universeId": 10770022089,
+    "name": "[TNC] Truck and Crew Indonesia",
+    "description": "",
+    "playerCount": 8,
+    "creatorName": "",
+    "rootPlaceId": 85677338898676,
+    "totalUpVotes": 116,
+    "totalDownVotes": 15
+   }
+  ]
+ }
+}

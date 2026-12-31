@@ -1,0 +1,679 @@
+{
+  "timestamp": "2026-12-27T07:51:04+00:00",
+  "selection": [],
+  "games": {
+    "10788077468": {
+      "meta": {
+        "id": 10788077468,
+        "rootPlaceId": 101258063161533,
+        "name": "THATS NOT AUNTIE",
+        "description": "You're staying at Auntie Dot's for the evening. Mom will be back at seven.\n\nDinner's ready. The lights are on. Auntie is so happy to see you.\n\nBut something isn't right about her...\n\n\n👥 1 to 6 players\n🚪 More than one ending\n🎧 Best with headphones\n\n⚠️ Contains jumpscares and flashing lights.",
+        "sourceName": null,
+        "sourceDescription": null,
+        "creator": {
+          "id": 7502896,
+          "name": "Rainy's Games",
+          "type": "Group",
+          "isRNVAccount": false,
+          "hasVerifiedBadge": false
+        },
+        "price": null,
+        "allowedGearGenres": [
+          "All"
+        ],
+        "allowedGearCategories": [],
+        "isGenreEnforced": false,
+        "copyingAllowed": false,
+        "playing": 27402,
+        "visits": 13707706,
+        "maxPlayers": 16,
+        "created": "2026-12-15T05:09:36.274Z",
+        "updated": "2026-12-27T02:58:40.496Z",
+        "studioAccessToApisAllowed": false,
+        "createVipServersAllowed": false,
+        "universeAvatarType": "MorphToR15",
+        "genre": "All",
+        "genre_l1": "Adventure",
+        "genre_l2": "Story",
+        "untranslated_genre_l1": "adventure",
+        "isAllGenre": true,
+        "isFavoritedByUser": false,
+        "favoritedCount": 382711,
+        "canonicalUrlPath": "/games/101258063161533/THATS-NOT-AUNTIE",
+        "isContentRestricted": false,
+        "isOfficiallyLicensed": false,
+        "isCommunityLicensed": false
+      },
+      "votes": {
+        "id": 10788077468,
+        "upVotes": 41801,
+        "downVotes": 3036
+      }
+    },
+    "10789991794": {
+      "meta": {
+        "id": 10789991794,
+        "rootPlaceId": 71589465531690,
+        "name": "Santa Doesn't Knock [HORROR]",
+        "description": "🎄 Christmas Eve, 1997.\n\nYou've been hired to babysit a little boy while his parents are away for the evening.\n\nBake Christmas cookies, tuck him into bed, and make sure he's asleep before Santa arrives.\n\nEverything is going perfectly until you hear a knock at the front door.\n\nSanta's here.\n\n🎧 Headphones recommended\n👥 1–3 Players\n📱 PC, Mobile & Console\n\n⚠️ Contains intense jumpscares, flashing lights and disturbing imagery.",
+        "sourceName": null,
+        "sourceDescription": null,
+        "creator": {
+          "id": 851937710,
+          "name": "VENEBRIS",
+          "type": "Group",
+          "isRNVAccount": false,
+          "hasVerifiedBadge": true
+        },
+        "price": null,
+        "allowedGearGenres": [
+          "All"
+        ],
+        "allowedGearCategories": [],
+        "isGenreEnforced": false,
+        "copyingAllowed": false,
+        "playing": 14409,
+        "visits": 22047202,
+        "maxPlayers": 15,
+        "created": "2026-12-18T19:01:16.843Z",
+        "updated": "2026-12-27T04:55:48.075Z",
+        "studioAccessToApisAllowed": false,
+        "createVipServersAllowed": false,
+        "universeAvatarType": "MorphToR15",
+        "genre": "All",
+        "genre_l1": "Survival",
+        "genre_l2": "",
+        "untranslated_genre_l1": "survival",
+        "isAllGenre": true,
+        "isFavoritedByUser": false,
+        "favoritedCount": 93111,
+        "canonicalUrlPath": "/games/71589465531690/Santa-Doesnt-Knock",
+        "isContentRestricted": false,
+        "isOfficiallyLicensed": false,
+        "isCommunityLicensed": false
+      },
+      "votes": {
+        "id": 10789991794,
+        "upVotes": 13498,
+        "downVotes": 2487
+      }
+    },
+    "10782099613": {
+      "meta": {
+        "id": 10782099613,
+        "rootPlaceId": 122758666247525,
+        "name": "HANG OR FALL",
+        "description": "HANG OR FALL. IT HEARS YOU.\n\nSwing from pipe to pipe and escape 9 industrial halls.\nThe monster below is blind. Every sound gives you away.\n\nThrow a rock to distract it. Save your friends. Or save yourself.\n\n👥 1–6 Players\n🎧 Headphones recommended",
+        "sourceName": null,
+        "sourceDescription": null,
+        "creator": {
+          "id": 12124300792,
+          "name": "navys637",
+          "type": "User",
+          "isRNVAccount": false,
+          "hasVerifiedBadge": false
+        },
+        "price": null,
+        "allowedGearGenres": [
+          "All"
+        ],
+        "allowedGearCategories": [],
+        "isGenreEnforced": false,
+        "copyingAllowed": false,
+        "playing": 15896,
+        "visits": 14074574,
+        "maxPlayers": 10,
+        "created": "2026-12-07T11:44:53.31Z",
+        "updated": "2026-12-26T16:34:49.724Z",
+        "studioAccessToApisAllowed": false,
+        "createVipServersAllowed": false,
+        "universeAvatarType": "MorphToR15",
+        "genre": "All",
+        "genre_l1": "Obby & Platformer",
+        "genre_l2": "",
+        "untranslated_genre_l1": "obby_and_platformer",
+        "isAllGenre": true,
+        "isFavoritedByUser": false,
+        "favoritedCount": 30591,
+        "canonicalUrlPath": "/games/122758666247525/HANG-OR-FALL",
+        "isContentRestricted": false,
+        "isOfficiallyLicensed": false,
+        "isCommunityLicensed": false
+      },
+      "votes": {
+        "id": 10782099613,
+        "upVotes": 2170,
+        "downVotes": 927
+      }
+    },
+    "10787987220": {
+      "meta": {
+        "id": 10787987220,
+        "rootPlaceId": 77232387362321,
+        "name": "PorePop! Removes Blackheads ASMR",
+        "description": "Move the camera closer, remove nails and acne, and enjoy a satisfying ASMR experience!\n👥 Invite your friend and clean the same face together, in real-time!\n\n🍥 Nose blackhead remover\n🤏 Use different extraction tools.\n🧴 Apply products and take care of your skin.\n🌀 Collect several cloves at once.\n🧼 Wash your accessories in the sink.\n🪙 Earn Pop Coins and unlock new tools.\n🏆 Complete faces and earn badges.\n\nEach face is different. Some pimples hide surprises!\n\n🎧 Use headphones to better enjoy ASMR.\n⭐ Favorite the game and leave your like!\n\n⚠️ Fictional simulation. Do not reproduce in real life. Contains images that may cause discomfort to people with trypophobia.\n\nTags: Acne ASMR Skincare Blackhead Removal Pimple Popping Satisfying Relaxing Spa Beauty Simulator Coop PorePop Vacuum Cosmetics Hygiene Relaxation Skin Care Pore Care Aesthetic Massage Cleansing Calm Duo Multiplayer Friends",
+        "sourceName": null,
+        "sourceDescription": null,
+        "creator": {
+          "id": 278641804,
+          "name": "UtopiaWorks",
+          "type": "Group",
+          "isRNVAccount": false,
+          "hasVerifiedBadge": false
+        },
+        "price": null,
+        "allowedGearGenres": [
+          "All"
+        ],
+        "allowedGearCategories": [],
+        "isGenreEnforced": false,
+        "copyingAllowed": false,
+        "playing": 12601,
+        "visits": 4082088,
+        "maxPlayers": 6,
+        "created": "2026-12-15T02:32:16.558Z",
+        "updated": "2026-12-26T23:42:17.405Z",
+        "studioAccessToApisAllowed": false,
+        "createVipServersAllowed": false,
+        "universeAvatarType": "MorphToR15",
+        "genre": "All",
+        "genre_l1": "Simulation",
+        "genre_l2": "Incremental Simulator",
+        "untranslated_genre_l1": "simulation",
+        "isAllGenre": true,
+        "isFavoritedByUser": false,
+        "favoritedCount": 29598,
+        "canonicalUrlPath": "/games/77232387362321/PorePop-Remove-Blackheads-ASMR",
+        "isContentRestricted": false,
+        "isOfficiallyLicensed": false,
+        "isCommunityLicensed": false
+      },
+      "votes": {
+        "id": 10787987220,
+        "upVotes": 4406,
+        "downVotes": 1081
+      }
+    },
+    "10786038008": {
+      "meta": {
+        "id": 10786038008,
+        "rootPlaceId": 140143617091915,
+        "name": "Velo [Release]",
+        "description": "Ride through a winding course over the water in Velo, a cycling game.",
+        "sourceName": null,
+        "sourceDescription": null,
+        "creator": {
+          "id": 8743650079,
+          "name": "job_sybaufn",
+          "type": "User",
+          "isRNVAccount": false,
+          "hasVerifiedBadge": false
+        },
+        "price": null,
+        "allowedGearGenres": [
+          "All"
+        ],
+        "allowedGearCategories": [],
+        "isGenreEnforced": false,
+        "copyingAllowed": false,
+        "playing": 17155,
+        "visits": 1518391,
+        "maxPlayers": 50,
+        "created": "2026-12-12T18:52:41.476Z",
+        "updated": "2026-12-26T09:51:23.504Z",
+        "studioAccessToApisAllowed": false,
+        "createVipServersAllowed": false,
+        "universeAvatarType": "MorphToR15",
+        "genre": "All",
+        "genre_l1": "Sports & Racing",
+        "genre_l2": "Sports",
+        "untranslated_genre_l1": "sports_and_racing",
+        "isAllGenre": true,
+        "isFavoritedByUser": false,
+        "favoritedCount": 3955,
+        "canonicalUrlPath": "/games/140143617091915/Velo",
+        "isContentRestricted": false,
+        "isOfficiallyLicensed": false,
+        "isCommunityLicensed": false
+      },
+      "votes": {
+        "id": 10786038008,
+        "upVotes": 2694,
+        "downVotes": 113
+      }
+    },
+    "10782672874": {
+      "meta": {
+        "id": 10782672874,
+        "rootPlaceId": 138105410520271,
+        "name": "Freeze The Water 🧊",
+        "description": "Welcome to Freeze The Water! 🧊\n\nThe penguins' paradice melted away... can you freeze the WHOLE ocean to bring them home? 🐧\n\nThrow ice to freeze the water ❄️\nFreeze the ocean to earn Cash 💵\nUse the cash to buy better items 🛒\nUpgrade your skates and backpack 📈\nRescue penguins and rebuild their city 🏘️\nGet the BEST items and the fastest freeze time 🏆\n\nLIKE & FAVOURITE FOR UPDATES.\n\nSOLO & FRIEND RUNS SAVE!",
+        "sourceName": null,
+        "sourceDescription": null,
+        "creator": {
+          "id": 382155814,
+          "name": "NIKJAL GAMES",
+          "type": "Group",
+          "isRNVAccount": false,
+          "hasVerifiedBadge": false
+        },
+        "price": null,
+        "allowedGearGenres": [
+          "All"
+        ],
+        "allowedGearCategories": [],
+        "isGenreEnforced": false,
+        "copyingAllowed": false,
+        "playing": 6060,
+        "visits": 5178690,
+        "maxPlayers": 16,
+        "created": "2026-12-09T01:05:49.045Z",
+        "updated": "2026-12-26T01:06:39.787Z",
+        "studioAccessToApisAllowed": false,
+        "createVipServersAllowed": false,
+        "universeAvatarType": "MorphToR15",
+        "genre": "All",
+        "genre_l1": "Simulation",
+        "genre_l2": "Incremental Simulator",
+        "untranslated_genre_l1": "simulation",
+        "isAllGenre": true,
+        "isFavoritedByUser": false,
+        "favoritedCount": 238121,
+        "canonicalUrlPath": "/games/138105410520271/Freeze-The-Water",
+        "isContentRestricted": false,
+        "isOfficiallyLicensed": false,
+        "isCommunityLicensed": false
+      },
+      "votes": {
+        "id": 10782672874,
+        "upVotes": 664,
+        "downVotes": 187
+      }
+    },
+    "10788786659": {
+      "meta": {
+        "id": 10788786659,
+        "rootPlaceId": 97459448408025,
+        "name": "Realistic Subway Crashing [NEW]",
+        "description": "🚇💥 Realistic Subway Crashing 💥🚋\n\nWelcome to Port Linden 🌆, a whole city of rails, ready to be wrecked!\n\n🚆 Drive real trains from around the world: the London Underground 🇬🇧, Dublin's Luas 🇮🇪, Berlin 🇩🇪, Lisbon 🇵🇹, Prague 🇨🇿, New York 🇺🇸, Tokyo 🇯🇵 and Wuppertal's hanging monorail 🇩🇪\n🧱 Drop walls, derail and blow up the track with TNT 🧨\n💸 The wilder the crash, the more cash you earn!\n👥 Pick up passengers, open the doors and race to the next station\n🔥 Failures and disasters keep every trip unpredictable\n🎬 Watch your best crashes again in the replay\n\n🆓 The London Underground is free, and the Luas tram is free for group members!\n📱💻🎮 Plays on phone, tablet, PC and console\n\n👍 Like and ⭐ favourite for new trains and updates!",
+        "sourceName": null,
+        "sourceDescription": null,
+        "creator": {
+          "id": 938736521,
+          "name": "Realistic Subway Crashing",
+          "type": "Group",
+          "isRNVAccount": false,
+          "hasVerifiedBadge": false
+        },
+        "price": null,
+        "allowedGearGenres": [
+          "All"
+        ],
+        "allowedGearCategories": [],
+        "isGenreEnforced": false,
+        "copyingAllowed": false,
+        "playing": 4180,
+        "visits": 1615534,
+        "maxPlayers": 4,
+        "created": "2026-12-16T15:30:34.634Z",
+        "updated": "2026-12-26T21:37:11.556Z",
+        "studioAccessToApisAllowed": false,
+        "createVipServersAllowed": false,
+        "universeAvatarType": "MorphToR15",
+        "genre": "All",
+        "genre_l1": "Simulation",
+        "genre_l2": "Physics Sim",
+        "untranslated_genre_l1": "simulation",
+        "isAllGenre": true,
+        "isFavoritedByUser": false,
+        "favoritedCount": 127940,
+        "canonicalUrlPath": "/games/97459448408025/Realistic-Subway-Crashing",
+        "isContentRestricted": false,
+        "isOfficiallyLicensed": false,
+        "isCommunityLicensed": false
+      },
+      "votes": {
+        "id": 10788786659,
+        "upVotes": 1008,
+        "downVotes": 385
+      }
+    },
+    "10776415800": {
+      "meta": {
+        "id": 10776415800,
+        "rootPlaceId": 107048881548426,
+        "name": "100% MURDERER",
+        "description": "A classic murder game... but you can use tokens to boost your murderer chance to 100%!!!\n\n-Innocents: survive and search for tokens!\n-Murderer: hunt down every player before the round ends!\n-Sheriff: find the murderer and stop them!",
+        "sourceName": null,
+        "sourceDescription": null,
+        "creator": {
+          "id": 146566258,
+          "name": "100% Murderer",
+          "type": "Group",
+          "isRNVAccount": false,
+          "hasVerifiedBadge": false
+        },
+        "price": null,
+        "allowedGearGenres": [
+          "All"
+        ],
+        "allowedGearCategories": [],
+        "isGenreEnforced": false,
+        "copyingAllowed": false,
+        "playing": 17491,
+        "visits": 44715565,
+        "maxPlayers": 12,
+        "created": "2026-11-13T19:57:31.826Z",
+        "updated": "2026-12-26T09:14:28.404Z",
+        "studioAccessToApisAllowed": false,
+        "createVipServersAllowed": false,
+        "universeAvatarType": "MorphToR15",
+        "genre": "All",
+        "genre_l1": "Survival",
+        "genre_l2": "1 vs All",
+        "untranslated_genre_l1": "survival",
+        "isAllGenre": true,
+        "isFavoritedByUser": false,
+        "favoritedCount": 1982932,
+        "canonicalUrlPath": "/games/107048881548426/100-MURDERER",
+        "isContentRestricted": false,
+        "isOfficiallyLicensed": false,
+        "isCommunityLicensed": false
+      },
+      "votes": {
+        "id": 10776415800,
+        "upVotes": 114402,
+        "downVotes": 3405
+      }
+    },
+    "10786821804": {
+      "meta": {
+        "id": 10786821804,
+        "rootPlaceId": 123731982401408,
+        "name": "🎄Half Ragdoll",
+        "description": "Endlessly Expressive Combat Sandbox.\n\nInspired by Ragdolls, Fun, and Half Sword\n\n⚠️ Good Ping Recommended for the Best Experience\n🎮 Available on Mobile, Computer, Console, and VR [Beta]",
+        "sourceName": null,
+        "sourceDescription": null,
+        "creator": {
+          "id": 234855814,
+          "name": "Ragdoll Shenanigans",
+          "type": "Group",
+          "isRNVAccount": false,
+          "hasVerifiedBadge": false
+        },
+        "price": null,
+        "allowedGearGenres": [
+          "All"
+        ],
+        "allowedGearCategories": [],
+        "isGenreEnforced": false,
+        "copyingAllowed": false,
+        "playing": 28735,
+        "visits": 13972130,
+        "maxPlayers": 8,
+        "created": "2026-12-13T14:51:38.259Z",
+        "updated": "2026-12-27T03:40:33.613Z",
+        "studioAccessToApisAllowed": false,
+        "createVipServersAllowed": false,
+        "universeAvatarType": "MorphToR15",
+        "genre": "All",
+        "genre_l1": "Action",
+        "genre_l2": "Battlegrounds & Fighting",
+        "untranslated_genre_l1": "action",
+        "isAllGenre": true,
+        "isFavoritedByUser": false,
+        "favoritedCount": 50875,
+        "canonicalUrlPath": "/games/123731982401408/Half-Ragdoll",
+        "isContentRestricted": false,
+        "isOfficiallyLicensed": false,
+        "isCommunityLicensed": false
+      },
+      "votes": {
+        "id": 10786821804,
+        "upVotes": 7483,
+        "downVotes": 2427
+      }
+    },
+    "10778675848": {
+      "meta": {
+        "id": 10778675848,
+        "rootPlaceId": 135410206508285,
+        "name": "[🎁] The Last Train [Anomaly]",
+        "description": "🚂 Keep your train moving and survive the monsters hunting it! Play with friends, feed the furnace, fight them off and see how far you can get.\n\n👽 THE PORTAL IS OPEN! (Season 1)\n🎁 Christmas Limited Event Is Live!\n🚂 Ride the train\n🔥 Keep the furnace burning\n👀 Get rid of strange passengers\n🌵 Survive the wild west\n🌅 Can your crew make it to the last station?",
+        "sourceName": null,
+        "sourceDescription": null,
+        "creator": {
+          "id": 252627266,
+          "name": "TRAINWRECK COWBOYS",
+          "type": "Group",
+          "isRNVAccount": false,
+          "hasVerifiedBadge": false
+        },
+        "price": null,
+        "allowedGearGenres": [
+          "All"
+        ],
+        "allowedGearCategories": [],
+        "isGenreEnforced": false,
+        "copyingAllowed": false,
+        "playing": 41999,
+        "visits": 26185649,
+        "maxPlayers": 16,
+        "created": "2026-11-23T15:01:53.213Z",
+        "updated": "2026-12-26T20:22:51.139Z",
+        "studioAccessToApisAllowed": false,
+        "createVipServersAllowed": false,
+        "universeAvatarType": "MorphToR15",
+        "genre": "All",
+        "genre_l1": "Survival",
+        "genre_l2": "",
+        "untranslated_genre_l1": "survival",
+        "isAllGenre": true,
+        "isFavoritedByUser": false,
+        "favoritedCount": 580517,
+        "canonicalUrlPath": "/games/135410206508285/The-Last-Train",
+        "isContentRestricted": false,
+        "isOfficiallyLicensed": false,
+        "isCommunityLicensed": false
+      },
+      "votes": {
+        "id": 10778675848,
+        "upVotes": 5876,
+        "downVotes": 1711
+      }
+    },
+    "10786125238": {
+      "meta": {
+        "id": 10786125238,
+        "rootPlaceId": 111575944099243,
+        "name": "RagDoll Airplane",
+        "description": "✈️ Welcome aboard RagDoll Airplane — the flight where NOBODY stays in their seat!\n\n🧳 Grab something from Lost & Found, sneak past airport security and board at Gate 13.\n👊 Once the doors shut, it's chaos time! Shove, grab and toss floppy ragdoll passengers down the aisle. Splash coffee, swing neck pillows, release a goose, turn off gravity!\n💥 Fill the Mischief meter to 100% and pull the red lever — the plane goes down!\n🗺️ WHERE you crash depends on HOW you wreck the plane. Smash the toilet, break every window, ram the food cart… Find 20 wild crash sites: a giant birthday cake, the Moon, a circus, dinosaur valley, a bowling alley and more — each with its own mini-game.\n🔧 Rescue plane parts from the wreck to build crazy cabin upgrades: Trampoline Aisle, Ice Floor and the Human Cannon!\n🛬 Or… can you land safely without hitting anyone?\n\nSilly physics fun — lots of flopping, no real harm!",
+        "sourceName": null,
+        "sourceDescription": null,
+        "creator": {
+          "id": 552415952,
+          "name": "V8 EnginE",
+          "type": "Group",
+          "isRNVAccount": false,
+          "hasVerifiedBadge": false
+        },
+        "price": null,
+        "allowedGearGenres": [
+          "All"
+        ],
+        "allowedGearCategories": [],
+        "isGenreEnforced": false,
+        "copyingAllowed": false,
+        "playing": 13689,
+        "visits": 6103759,
+        "maxPlayers": 10,
+        "created": "2026-12-12T20:17:49.891Z",
+        "updated": "2026-12-27T07:22:54.583Z",
+        "studioAccessToApisAllowed": false,
+        "createVipServersAllowed": false,
+        "universeAvatarType": "MorphToR15",
+        "genre": "All",
+        "genre_l1": "Simulation",
+        "genre_l2": "Physics Sim",
+        "untranslated_genre_l1": "simulation",
+        "isAllGenre": true,
+        "isFavoritedByUser": false,
+        "favoritedCount": 10690,
+        "canonicalUrlPath": "/games/111575944099243/RagDoll-Airplane",
+        "isContentRestricted": false,
+        "isOfficiallyLicensed": false,
+        "isCommunityLicensed": false
+      },
+      "votes": {
+        "id": 10786125238,
+        "upVotes": 776,
+        "downVotes": 657
+      }
+    },
+    "10787551808": {
+      "meta": {
+        "id": 10787551808,
+        "rootPlaceId": 110419815124197,
+        "name": "[UPD✂️] Cut To Fit ",
+        "description": "Fit every block into the frame. Cut the ones that don't fit.\n\nHeads up: the cutting is cartoon gore, with colorful juice and funny screams. Not your thing? Turn on CUTE MODE: no gore, only happy blocks and confetti.\n\nThe little blocks have faces, and they really don't want to meet the scissors. Drag them into the wooden frame until no square is empty. When a block is too big, snip it to size. The blocks you don't need go in the blender when the level is done.\n\n• Endless levels, from small 4x4 frames to big 7x7 ones\n• Hints show your next move when you're stuck\n• Dark mode for late-night puzzling\n• Daily gifts and play-time gifts\n• Plays on phone, tablet, computer and console\n\nHow far can you get?",
+        "sourceName": null,
+        "sourceDescription": null,
+        "creator": {
+          "id": 988613879,
+          "name": "is that boin?",
+          "type": "Group",
+          "isRNVAccount": false,
+          "hasVerifiedBadge": false
+        },
+        "price": null,
+        "allowedGearGenres": [
+          "All"
+        ],
+        "allowedGearCategories": [],
+        "isGenreEnforced": false,
+        "copyingAllowed": false,
+        "playing": 17099,
+        "visits": 17106641,
+        "maxPlayers": 6,
+        "created": "2026-12-14T16:08:39.106Z",
+        "updated": "2026-12-27T03:13:01.613Z",
+        "studioAccessToApisAllowed": false,
+        "createVipServersAllowed": false,
+        "universeAvatarType": "MorphToR15",
+        "genre": "All",
+        "genre_l1": "Puzzle",
+        "genre_l2": "",
+        "untranslated_genre_l1": "puzzle",
+        "isAllGenre": true,
+        "isFavoritedByUser": false,
+        "favoritedCount": 156873,
+        "canonicalUrlPath": "/games/110419815124197/Cut-To-Fit",
+        "isContentRestricted": false,
+        "isOfficiallyLicensed": false,
+        "isCommunityLicensed": false
+      },
+      "votes": {
+        "id": 10787551808,
+        "upVotes": 11113,
+        "downVotes": 5985
+      }
+    },
+    "10783202440": {
+      "meta": {
+        "id": 10783202440,
+        "rootPlaceId": 138528152638785,
+        "name": "Make Them Fit! ✂️",
+        "description": "Drag blocks onto the board to complete the puzzle 🧩\n\nSadly some blocks are just too big and need a little cutting ✂️\n\nTags: Block Puzzle, Puzzle",
+        "sourceName": null,
+        "sourceDescription": null,
+        "creator": {
+          "id": 1071189987,
+          "name": "KiziGames",
+          "type": "Group",
+          "isRNVAccount": false,
+          "hasVerifiedBadge": false
+        },
+        "price": null,
+        "allowedGearGenres": [
+          "All"
+        ],
+        "allowedGearCategories": [],
+        "isGenreEnforced": false,
+        "copyingAllowed": false,
+        "playing": 3297,
+        "visits": 10139647,
+        "maxPlayers": 50,
+        "created": "2026-12-09T21:54:17.815Z",
+        "updated": "2026-12-27T02:53:09.301Z",
+        "studioAccessToApisAllowed": false,
+        "createVipServersAllowed": false,
+        "universeAvatarType": "MorphToR15",
+        "genre": "All",
+        "genre_l1": "Puzzle",
+        "genre_l2": "",
+        "untranslated_genre_l1": "puzzle",
+        "isAllGenre": true,
+        "isFavoritedByUser": false,
+        "favoritedCount": 43707,
+        "canonicalUrlPath": "/games/138528152638785/Make-Them-Fit",
+        "isContentRestricted": false,
+        "isOfficiallyLicensed": false,
+        "isCommunityLicensed": false
+      },
+      "votes": {
+        "id": 10783202440,
+        "upVotes": 12268,
+        "downVotes": 6282
+      }
+    },
+    "10777937910": {
+      "meta": {
+        "id": 10777937910,
+        "rootPlaceId": 87128315317117,
+        "name": "[UPD] Hero City",
+        "description": "🦸 Welcome to Hero City!\n\nHero City is an open-world superhero simulator and roleplay game where you can become a HERO or a VILLAIN! Unlock superpowers, create your own superhero suit, fight powerful enemies, and explore a massive city with friends.\n\n⚡ SUPERPOWERS\nDiscover new DNA strains, unlock unique abilities, fly, swing between buildings, and run at superspeed!\n\n🦹 HERO OR VILLAIN?\nStop criminals and protect civilians or steal cars, commit robberies, and escape the police. Your actions affect your honor level and how NPCs react to you!\n\n🏙️ CITY ROLEPLAY\nDrive supercars, own luxury apartments, fly planes, sail yachts, and keep your superhero identity a secret.\n\n💥 BATTLES & EVENTS\nFight epic bosses, survive alien invasions, and defend the city from disasters!\n\n⭐ BECOME A LEGEND\nCreate a crew, gain fans, sign autographs, and build your reputation.\n\n🎁 FREE REWARDS\n• Claim daily login rewards\n• Earn cash while offline\n\n👍 Like the game and join our community for future updates!",
+        "sourceName": null,
+        "sourceDescription": null,
+        "creator": {
+          "id": 128188171,
+          "name": "Hero City Inc",
+          "type": "Group",
+          "isRNVAccount": false,
+          "hasVerifiedBadge": false
+        },
+        "price": null,
+        "allowedGearGenres": [
+          "All"
+        ],
+        "allowedGearCategories": [],
+        "isGenreEnforced": false,
+        "copyingAllowed": false,
+        "playing": 837,
+        "visits": 463540,
+        "maxPlayers": 20,
+        "created": "2026-11-20T01:26:04.251Z",
+        "updated": "2026-12-27T03:40:00.963Z",
+        "studioAccessToApisAllowed": false,
+        "createVipServersAllowed": false,
+        "universeAvatarType": "MorphToR15",
+        "genre": "All",
+        "genre_l1": "Simulation",
+        "genre_l2": "",
+        "untranslated_genre_l1": "simulation",
+        "isAllGenre": true,
+        "isFavoritedByUser": false,
+        "favoritedCount": 6930,
+        "canonicalUrlPath": "/games/87128315317117/Hero-City",
+        "isContentRestricted": false,
+        "isOfficiallyLicensed": false,
+        "isCommunityLicensed": false
+      },
+      "votes": {
+        "id": 10777937910,
+        "upVotes": 584,
+        "downVotes": 132
+      }
+    }
+  },
+  "errors": []
+}

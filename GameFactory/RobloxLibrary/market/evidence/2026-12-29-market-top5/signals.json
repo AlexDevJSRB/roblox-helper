@@ -1,0 +1,39 @@
+{
+ "date": "2026-12-29",
+ "window_utc": "20:09–20:17",
+ "sources": {
+  "https://roterminal.co/genres": {
+   "simulation_pct_of_tracked": 29,
+   "games": 200
+  },
+  "https://roterminal.co/trends": {
+   "new_30d_by_word": {
+    "animal": 2152,
+    "egg": 1276,
+    "build": 981,
+    "ragdoll": 897
+   }
+  },
+  "https://roterminal.co/rising": {
+   "early_candidates": [
+    "Draw Your Bodyguard",
+    "Color Mix",
+    "Mix Match",
+    "Build a Secret Room"
+   ]
+  },
+  "https://creatorexchange.io/trending": {
+   "Phonk Chess": "Surging"
+  },
+  "https://www.rotrends.com/": {
+   "moving": [
+    "Anime:Timeline Impact",
+    "Anime Card Chronicles"
+   ]
+  },
+  "https://rowatcher.com/api/v1/games/10790264741/history.csv?days=30": "HTTP 401",
+  "https://rebloxed.com/discover/charts": "JS shell",
+  "https://www.tiktok.com/tag/thriftoff": "no public video rows in response"
+ },
+ "ref": "2026-12-29-market-top5.md"
+}

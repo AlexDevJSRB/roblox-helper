@@ -1,0 +1,121 @@
+[00:00] yo what's up guys um it's alex here and i just got a shop find notifications so i'm happy while
+[00:05] on recording this video but in today's video i'm going to talk about the strategy behind
+[00:09] roblox monetization that absolutely everybody should know and here as you can see for one of
+[00:15] my recent games this is before and this is now as you can see it's an uptrend you know i'm going
+[00:20] to teach you exactly how i managed to get this uptrend so grab a notebook or whatever you
+[00:25] can write on and let's get into learning how you can start replicating these numbers
+[00:30] so this is likely you like i don't know who you are but most people just copy whatever
+[00:34] their competitors do without knowing how to actually structure their games monetization
+[00:38] in the best way right now the thing is with monetization it works when it matches the
+[00:44] player's relationship with your game and in this video you're going to learn exactly how
+[00:48] to match your players relationship with your game to maximize the conversions as much as
+[00:52] possible frame your game because i am 100 percent certain that you're not optimizing in the best way
+[00:57] that you should be doing and you're just and you're just throwing game passes out there without
+[01:01] knowing whether or not they're going to make sales or not not knowing your player state of
+[01:05] awareness makes you underpriced or price people out before they can even care like this is the
+[01:10] simplest thing out there one change literal literally just one change took player conversion
+[01:15] rate from 0.50 to 1.6 so that's a 3x with a 200 robux aov so that means per conversion we're earning
+[01:24] around 200 robux so even just a simple change took it 3x now imagine if you could just like
+[01:30] 3x your revenue in one day so to begin off copying this method we have to go into the funnel
+[01:36] theses the theses yeah every single millionaire digital product seller knows this and it's
+[01:43] about time that you do as well so when a player first meets your game they are a cold customer
+[01:48] like a cold stranger they're essentially walking in as complete strangers to your game your goal
+[01:54] is to move them from a stranger to a buyer and your pricing needs to match that exact journey
+[02:00] so a very quick but super valuable analogy that i have in which you really have to know
+[02:07] is in digital marketing running ads and telling people to simply buy does not work which is
+[02:13] why they build a relationship before selling to the customer now the relationship complexity
+[02:18] depends fully on the game and it depends what you're prompting them the price of the game
+[02:22] passed with demographic you're selling to there's a lot of things that go into driving
+[02:26] actual conversions meaning if you have a low funnel game like a brain rot obbies or short
+[02:31] session game you have to essentially price way lower to acquire a customer as the value and
+[02:36] the relationship with the game is not strong enough for the player to actually spend a lot
+[02:40] of robux on it now what e-commerce millionaires do differently is when they want to sell you
+[02:45] something they send you through a funnel now this funnel it can be an article or anything that builds
+[02:51] knowledge in the buyer to then convince them to purchase their product so you have to build an
+[02:55] actual relationship with your customer before you prompt them what they want to buy right
+[03:00] for example the person would send you to top 10 reasons why you're bolding and then they
+[03:05] would prompt their product at the end to actually lock you in on purchasing now that's way more
+[03:11] convincing than simply telling a person to buy right so they're slowly building that relationship
+[03:16] and trust throughout the listicle or the article for you to then end up as their customer so
+[03:22] you're essentially funneling your buyer down the product without them even noticing it now
+[03:26] the same goes for your game it's essentially a funnel you're trying to convince the player
+[03:31] to actually spend on your game the whole time like monetization is one of the most important
+[03:35] things out there right that's how you're going to make your bread so you're going to be funneling
+[03:40] down your players with your game and you're going to try to convince them to purchase
+[03:44] throughout the game and giving them the perks that they need right when the player first
+[03:48] joins the game they don't know your offerings or why they need it so you have to create that
+[03:53] desire for them throughout their gameplay right so for example if you have a battle game which I
+[03:59] have I have a limited time pricing for a katana that has a competitive edge like a slight competitive
+[04:06] edge and that is my best seller till it's there and it sells so good because it has that emotional
+[04:11] factor and that foam that I put up on it so it's a limited time offer first of all and it can
+[04:15] never come back so that's already FOMO being created and the person already has a relationship
+[04:20] with the game being good right so they want to be better so they want to put down the extra
+[04:26] robux to actually reach that level now if I simply made a obi game with no returnability
+[04:33] the person wouldn't see the value in actually purchasing it and I sell it for 400 robux and
+[04:36] it's my best seller the whole game shapes around that game pass they get a sense of ownership
+[04:42] and emotional control when they hold that limited time katana that is stronger than
+[04:46] everybody else's which leads you to get four dollars for each conversion of that kid trying
+[04:49] to be cool if you haven't earned that relationship and you try to sell them something
+[04:54] it's like walking up to somebody you've never met and asking them to kiss you like most likely
+[04:58] you're gonna end up with a no depending on how good you look but it is not because you're wrong
+[05:03] but because you haven't built that relationship and introduced yourself yet so when building our
+[05:08] monetization around our game we got to know the game format low funnel games such as brain
+[05:13] rots and short progressions have low returnability and the players aren't really invested
+[05:18] so they're just passing through you got a price accordingly so that means you can do
+[05:22] so it's 25 but I say literally five robux around you know 75 that's like the sweet spot for these
+[05:30] micro transaction games like you're still getting impulse buys but there's no returnability so the
+[05:34] person actually feels like they get some sort of value from their purchase without any commitment
+[05:41] right you're not going to get any purchases on 400 robux game passes like you might get one
+[05:46] I can tell you that the lower ticket items are going to out compete that any single day so you
+[05:51] need to price accordingly okay you really have to optimize on impulse buys such as very cheap
+[05:56] two x's or any jump scares trolls perfect timing monetization you know the high funnel games they
+[06:03] are a bit different right those crave a long-term progression real economy and repeat sessions
+[06:08] and the players are actually invested right so they've built a relationship around your game
+[06:13] now they might be now they might be having like five percent on like seven day retention or even
+[06:18] three percent now that's strong enough and now 200 to 400 robux feels like a no-brainer because
+[06:23] the return on investment is real overpowered item in a combat game isn't a purchase it's an emotional
+[06:29] decision to beat the kid that keeps killing them so they're emotionally invested or there's a
+[06:33] lot of different genres I just took the combat genre for instance because that's what I have my
+[06:38] game built around at this moment and then we go into why most of the purchases happen
+[06:42] and that is pretty easy to pin out most of them are emotional purchases because children are very
+[06:49] emotional right a kid wouldn't buy a sword because it makes sense they buy it because
+[06:54] you know they want a feeling of winning giving you a sense of ownership in which I previously
+[06:57] explained and your monetization has to fully match those requirements right one thing that people
+[07:02] fail to understand is that each conversion is a real human being spending money on your game
+[07:07] this is not it's it's a real business you know like there's actual human psychology that
+[07:11] goes between these things and you can optimize it way better than your other competitors if you
+[07:15] actually try to do so by building the whole monetization of the game between the psychology
+[07:20] of the kids or the consumers whoever whoever you're targeting right if you've ever like
+[07:25] played anime games you see that they don't undervalue their game passes they're actually
+[07:29] fairly priced because they know their value and they know that those items mean more to
+[07:33] the players they don't want to sell a five robux you know rainbow carpet to their customers
+[07:38] now to the thing that actually tripled our conversion rate believe it or not was regional
+[07:43] pricing now this is surprisingly undervalued when it comes to conversions and people fail to understand
+[07:49] exactly why you know robux is a billion dollar company and they know exactly what they're pushing
+[07:53] out man they wouldn't be pushing this out if it wasn't leading to more conversions and especially
+[07:57] if you have a demographic with a weaker economy you can strategically price which is what the
+[08:03] top brands do like nike shoes for example are cheaper in indonesia than they are in norway so
+[08:09] that's the bigger brands doing regional pricing and i don't get the and i don't get why you're not
+[08:14] utilizing that for your digital products and another very important factor is the price
+[08:18] around your demographics like this is one of our combat games right here um look at the
+[08:23] demographics they're not that great you know we got vietnam indonesia brazil india japan
+[08:27] but we're still earning a very decent amount because we priced around our demographic so
+[08:31] we strategically priced our game passes around our demographic and made everything cheaper
+[08:36] because there's such a high quantity of people that want to buy things but they can't do to their
+[08:40] economic factors right so if you just lower those prices you're going to have more quantity than
+[08:45] quality but it's actually going to own up to it now the last thing in which you have to utilize
+[08:50] is when creating your offers you want to make them feel stupid not to take it it's like
+[08:54] creating a deal so obvious and good that they just can't look away from it right now you're
+[08:59] going to be harvesting all the emotional factors such as limited time genuine value uh slight competitive
+[09:04] edges and proper fomo now those now that usually only works for the high funnel games not the low
+[09:10] brain rot games like it's a lot weaker there the fomo is not there because the relationship
+[09:15] just isn't there i guess but on the higher relationship games where you actually build some
+[09:20] returnability with your customers that's going to be a power move that's why you see so many
+[09:24] things so with the rivals especially with their limited dragon packs and such so there's two things
+[09:30] in which you're going to do today you're going to turn on your regional pricing and then you're going
+[09:34] to look at your game honestly is it a low funnel game or a high funnel game and you're going to
+[09:39] price around that structure okay so this is a good summary there's a lot more things in which
+[09:44] i could get into so that is honestly going to be the full video if you want more information
+[09:47] you guys should follow me on twitter because i'm actively posting on there now with great
+[09:52] sauce you know bringing out metrics so yeah man i hope you enjoyed this video and i'll see you guys in
+[09:57] the next one

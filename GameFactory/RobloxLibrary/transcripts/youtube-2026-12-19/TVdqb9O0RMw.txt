@@ -1,0 +1,472 @@
+[00:00:00] how I keep my $131,000
+[00:00:04] month Roblox game alive, aka how to live
+[00:00:08] ops based on what I've learned so far.
+[00:00:10] All right, am I an expert at this [ __ ]
+[00:00:12] I don't know, man. This is my first big
+[00:00:14] game. Okay, then this is what I've
+[00:00:15] learned about live ops so far. So,
+[00:00:17] without further ado, let's dive straight
+[00:00:18] in. If you're new here, here's a little
+[00:00:20] bit of proof cuz I know unfortunately I
+[00:00:22] have to do this at the beginning of
+[00:00:23] every video for people that are new cuz
+[00:00:24] they think I'm probably just [ __ ]
+[00:00:26] laring. Here's my game, Build a Base and
+[00:00:27] Steel. But you can see 21K CCU. All
+[00:00:30] right. Game made this much Robux in the
+[00:00:34] last 72. I'll show you. Okay. I'm a
+[00:00:36] co-owner of this game. I'm not the only
+[00:00:38] owner of this game. I have a business
+[00:00:39] partner. Okay. [snorts] This is how much
+[00:00:41] Robux we made the last 72 hours, which
+[00:00:44] is around, you know, 13K every 3 days,
+[00:00:46] which is Yeah, that's how much money
+[00:00:48] that is a month. Okay, cool. Now that
+[00:00:50] that's done with, let's get into what
+[00:00:51] I've learned about live ops so far. The
+[00:00:53] number one thing, and this is a classic
+[00:00:56] [ __ ] saying in business, dude, is
+[00:00:58] that the customer is always right. I see
+[00:01:01] so many scenarios where a dev will have
+[00:01:04] a game that's blowing up. They'll
+[00:01:05] partner with the studio. The studio will
+[00:01:08] milk the game for everything it's worth
+[00:01:11] in terms of monetization. Make it super
+[00:01:13] pay to win, not listen to the player
+[00:01:14] base, make a bag, and dip, and the game
+[00:01:17] dies. Okay. My mindset, not just in
+[00:01:19] Roblox, but with any business I've ever
+[00:01:21] run, is that the customer is always
+[00:01:22] right. In this case, it's the player is
+[00:01:25] always right. Usually, [laughter] let me
+[00:01:27] add, [gasps]
+[00:01:29] usually, right? Because sometimes some
+[00:01:31] kids say some crazy stuff that they want
+[00:01:34] added to the game that should be out of
+[00:01:35] the game. Okay, so let's let's break
+[00:01:37] down live ops, guys. From what I've come
+[00:01:39] to learn, there's really kind of two
+[00:01:41] things that you're doing once your game
+[00:01:42] is kind of already popping. The first is
+[00:01:44] you're launching patches, okay? And the
+[00:01:46] second is you're launching updates.
+[00:01:47] These are two separate things. Okay, a
+[00:01:50] patch is something you can launch
+[00:01:51] frequently. This is, you know, you're
+[00:01:53] fixing bugs, glitches, exploits, uh
+[00:01:56] maybe a nerf, maybe a buff, improving
+[00:01:59] monetization, and you can launch these
+[00:02:01] on the fly, okay? You do not need to
+[00:02:03] wait a week to do these types of things,
+[00:02:07] okay? If there's a game-breaking bug, or
+[00:02:09] in our case for our game, we had some
+[00:02:11] exploits, right? We had to implement
+[00:02:12] antiche day of. We can't wait until a
+[00:02:16] Saturday update to freaking push out an
+[00:02:18] antiche hot fix. Patches you can launch
+[00:02:22] daily. Second thing is your updates.
+[00:02:24] Okay, these are going to be usually
+[00:02:26] weekly, eventually bi-weekly. And with
+[00:02:28] these updates, you're targeting specific
+[00:02:30] metrics for home wrecks, which we're
+[00:02:34] going to get into. And they should be
+[00:02:35] very intentional. Basically, your
+[00:02:37] updates should take player feedback,
+[00:02:41] make your player happier, make the game
+[00:02:43] better, while also targeting specific
+[00:02:46] metrics. I'm going to show you how we're
+[00:02:48] going to do that. So, if you've been on
+[00:02:52] my channel for a while, it's not going
+[00:02:53] to be news to you. How do we actually
+[00:02:55] plan what we should update in our game
+[00:02:57] or what we should patch in our game?
+[00:02:59] Well, there are three main data sources.
+[00:03:02] There's actually a fourth which I'll get
+[00:03:04] into towards the end of the video. But
+[00:03:06] there is something called qualitative
+[00:03:08] data. Okay? There's something called
+[00:03:11] quantitative data. And then there is of
+[00:03:13] course competitor research. You use
+[00:03:15] these three pieces of data to make an
+[00:03:19] informed decision on what you should
+[00:03:21] update in your game. What is qualitative
+[00:03:24] data? Qualitative data is descriptive
+[00:03:27] non-numerical information that captures
+[00:03:29] qualities, character, characteristics,
+[00:03:31] opinions, and visual or spoken
+[00:03:33] experiences. Okay, basically the voice
+[00:03:35] of your player. Okay, so you go in
+[00:03:37] Discord here. You see we have bug
+[00:03:39] reports. That's pretty straightforward.
+[00:03:41] If you don't have that in your Discord,
+[00:03:43] bro, what are you doing? Getting that in
+[00:03:45] your Discord for your game. Okay, you
+[00:03:47] have the community forum on your group
+[00:03:50] page, right? This is where kids are
+[00:03:52] leaving feedback. And then you have the
+[00:03:54] feedback tab. The main thing I want to
+[00:03:56] point out is you kind of have three
+[00:03:57] different types of players here. Three
+[00:03:58] different buckets in Discord. These are
+[00:04:01] your sweats. Okay, this is what's called
+[00:04:04] your core. Usually, these are the kids
+[00:04:06] that are grinding the crap out of the
+[00:04:08] game. Usually, okay, on the community
+[00:04:11] forum, this is usually, from what I've
+[00:04:13] seen, younger demographic. They always
+[00:04:16] complain. There's never usually anything
+[00:04:18] good to say in this community forum for
+[00:04:19] the most part. And then the feedback
+[00:04:22] tab. This is actually in your creator
+[00:04:23] dashboard. If you go down here to
+[00:04:25] feedback, surprisingly, not a lot of
+[00:04:27] people know this. You can go here and
+[00:04:29] click see full report and it will give
+[00:04:31] you an AI summary of what your players
+[00:04:34] are saying. So, for example, gameplay
+[00:04:37] mechanics, players enjoy the game's
+[00:04:38] building and stealing mechanics, finding
+[00:04:40] them engaging. Okay. Critical feedback,
+[00:04:42] base security, stealing mechanics, bug
+[00:04:44] issues. Okay. Now, what I do because I'm
+[00:04:48] the producer for this game is I will
+[00:04:51] look at these three data sources, okay?
+[00:04:53] And I will go to my business partner,
+[00:04:55] who is the developer, and I will plan
+[00:04:58] out an update based on what I think is
+[00:05:01] priority, okay? But I don't stop just
+[00:05:03] with qualitative data. I'll also look at
+[00:05:05] quantitative data because I want to make
+[00:05:07] an update that the players enjoy, but
+[00:05:11] also the algorithm enjoys, right? That's
+[00:05:13] the win-win, dude. So we look at here we
+[00:05:17] go to acquisition home rex go last seven
+[00:05:21] days. Okay. And I'll look at this data.
+[00:05:25] And this really comes down to game
+[00:05:26] design. So for example, let's say I want
+[00:05:29] to target play days per user. Okay?
+[00:05:33] Because I'm looking at this stat. I'm
+[00:05:34] like, okay, how can I get this up?
+[00:05:35] Currently, I think our play days per
+[00:05:37] user is high because if you've seen
+[00:05:40] previous videos, kids spend a lot of
+[00:05:41] time investing, building their base.
+[00:05:43] Something we added to increase this is a
+[00:05:45] build mode. Now players that can't
+[00:05:47] afford a private server, they can
+[00:05:50] actually build their base in peace.
+[00:05:52] Okay? Then they can come back to a
+[00:05:54] public server and now they have a better
+[00:05:56] base. They're not getting wrecked
+[00:05:57] immediately. This is mainly for our new
+[00:05:59] players. There's something called the
+[00:06:00] sunk cost fallacy and I think this is
+[00:06:02] overlooked is for retention based on
+[00:06:05] just what I've seen so far and now it's
+[00:06:07] different for every genre, but you want
+[00:06:09] emotional investment into whatever
+[00:06:10] progress they've made. So there's
+[00:06:11] something called the sunk cost fallacy.
+[00:06:14] What is it? Sunk cost fallacy is a
+[00:06:15] thinking error where you keep doing
+[00:06:17] something because you already spent
+[00:06:18] time, money, or effort on it even when
+[00:06:20] stopping is the best choice. Okay,
+[00:06:22] imagine a kid spends six hours in a day
+[00:06:24] building a base. Maybe the game, you
+[00:06:27] know, maybe he's already unlocked all
+[00:06:28] the pets, but he already has such a cool
+[00:06:29] base he keeps playing. Okay, just an
+[00:06:32] example. This is only one little tiny
+[00:06:34] piece of the puzzle, but I'm showing you
+[00:06:36] guys what you want to do is you want to
+[00:06:38] look at which of these key metrics do
+[00:06:40] you want to target for your update.
+[00:06:42] Okay, so first play bounce rate, right?
+[00:06:45] This comes down to onboarding. You know,
+[00:06:47] you want to confirm the title promise in
+[00:06:48] the first 30 seconds. Again, freaking
+[00:06:51] cut scenes. I've said that in so many
+[00:06:53] videos. Play time per user. Okay, how do
+[00:06:55] we get this up? Random events and
+[00:06:58] collection fantasy, right? Completing
+[00:07:00] the index. And the index is tied to the
+[00:07:02] events. So a lot of kids what they'll do
+[00:07:05] is they'll AFK.
+[00:07:07] Okay? That really pumps our playtime. It
+[00:07:09] works for our genre specifically. May
+[00:07:11] not work for yours. You got to get
+[00:07:12] creative with it. And if you're
+[00:07:14] wondering, Tizzy, how do I know what's
+[00:07:16] going to work for my genre? Well,
+[00:07:18] brother, that's where you do competitor
+[00:07:20] research. Okay. At some point in your
+[00:07:23] game's life cycle, you will start
+[00:07:24] getting compared against experiences
+[00:07:27] with similar players. What you're going
+[00:07:29] to want to do, this is literally Gage's
+[00:07:31] game here, too, is you want to go
+[00:07:32] through here. You want to play these
+[00:07:34] games, and you want to figure out what
+[00:07:36] do these games have that my game doesn't
+[00:07:37] have. How can I get some inspiration
+[00:07:39] from these games? Now, something that's
+[00:07:41] very, very important that I think a lot
+[00:07:43] of devs don't do is they get a big game
+[00:07:46] and they just don't talk to their
+[00:07:48] audience at all. Okay, if you go in our
+[00:07:50] games Discord, you will see usually I'm
+[00:07:53] quite active. Okay. So, there's
+[00:07:56] something called a core audience. What
+[00:08:00] is a core? Okay. What is a core audience
+[00:08:03] in gaming? A core audience in gaming is
+[00:08:05] the dedicated, passionate group of
+[00:08:07] players who play a specific game genre
+[00:08:09] platform most frequently, invest the
+[00:08:11] most time and money, and drive community
+[00:08:13] engagement. These are your diehard
+[00:08:15] sweats, your loyal fans. In our game,
+[00:08:18] bro, in our game's Discord, we have a
+[00:08:23] specific forum. We have around eight to
+[00:08:25] 10 play testers that are our core. These
+[00:08:29] are our sweats. We love them to death.
+[00:08:31] We literally plan updates with these
+[00:08:33] guys. We bounce ideas by them. We have
+[00:08:36] them play test our updates before
+[00:08:37] they're live. They give us feedback.
+[00:08:39] They help us refine these updates
+[00:08:40] because these kids play the game more
+[00:08:44] than me or Gage have ever played the
+[00:08:45] game. Okay? and they really understand
+[00:08:48] how the game works and what could
+[00:08:50] improve the game. Now, of course, you
+[00:08:51] want to use your own discernment. You
+[00:08:53] don't want to just implement every
+[00:08:54] single suggestion they give because a
+[00:08:56] lot of these kids, they're not game
+[00:08:57] designers, okay? Just keep that in mind.
+[00:09:00] They are players. But this goes back to
+[00:09:02] the philosophy where the customer is
+[00:09:05] always right and the player is always
+[00:09:07] right. Usually, okay, [laughter]
+[00:09:09] the player is usually right. So, here's
+[00:09:12] a hack you can do when doing competitor
+[00:09:14] research. you'll see that you know your
+[00:09:18] core. This what I noticed for build a
+[00:09:20] base and steel. I looked at the
+[00:09:21] sweatiest kids in our discord and I
+[00:09:23] looked at the server tag they were
+[00:09:25] repping. Okay. And some of the server
+[00:09:27] tags they were repping were very
+[00:09:29] interesting. One of them was bedwars,
+[00:09:31] right? Some other kids in there were
+[00:09:33] playing Grow a Garden. Some came from
+[00:09:34] Steal the Brain Rod, right? It starts to
+[00:09:36] give you insight into the other types of
+[00:09:39] games that your core is playing beyond
+[00:09:44] just what Roblox says here. Okay, look
+[00:09:47] at the Discord members in your games
+[00:09:50] Discord and look at what server tags
+[00:09:52] they are repping. Okay, here's another
+[00:09:55] hack. Straight up ask them what other
+[00:09:57] games they used to play and study those.
+[00:10:00] All right, I found this game just by
+[00:10:05] talking to my core. It's called Base
+[00:10:07] Raiders. Okay, it's dead now, but back
+[00:10:10] then it had 92 million views. Right in
+[00:10:12] 2018, I played this game and I asked
+[00:10:14] them what's their favorite aspects of
+[00:10:16] this game. Okay, these are things a lot
+[00:10:18] of developers I've noticed, have not
+[00:10:20] been doing because I do pop in other
+[00:10:22] games Discords just to see how they run
+[00:10:24] and manage it. Okay, you guys want to
+[00:10:26] talk to your core? talk to your core.
+[00:10:30] Okay, so we have qualitative data, we
+[00:10:31] have quantitative data, we have
+[00:10:33] competitor research, and you have to use
+[00:10:35] your own discernment looking at all
+[00:10:36] three of these things to decide what is
+[00:10:39] a worthy update that I should ship this
+[00:10:42] week. All right, and that's basically
+[00:10:44] the TLDDR of live ops. Now, there's a
+[00:10:47] schedule, right? Usually for us, okay,
+[00:10:51] we have the event slashupdate. It's
+[00:10:54] Saturday. Okay. So, usually what we'll
+[00:10:58] do is that same day, okay, after the
+[00:11:01] event, plan for next update. Okay.
+[00:11:04] That's on Saturday.
+[00:11:07] And then by Sunday, me as the producer,
+[00:11:11] project manager, I'm already getting our
+[00:11:13] freelancers and contractors on it. Okay.
+[00:11:15] Assign work. We're starting to get it
+[00:11:18] built. You know, we plan, I get it
+[00:11:20] signed off by Gage. We assign the work.
+[00:11:22] And then basically Monday through
+[00:11:24] Wednesday, you know, they're working,
+[00:11:27] the team's working. I'm reviewing,
+[00:11:29] bouncing ideas off them, checking in,
+[00:11:33] refining the work. Maybe they need some
+[00:11:35] feedback some on some things. And then
+[00:11:37] Thursday, this is the ideal schedule. We
+[00:11:40] don't always hit this perfectly.
+[00:11:42] Thursday, update is ready usually. And
+[00:11:45] then by Friday, what we're doing is play
+[00:11:47] testing. Okay? So this is internal play
+[00:11:50] testing. So we'll do internal with just
+[00:11:53] like me and gauge and then what we'll do
+[00:11:56] is we'll do play testing with our core.
+[00:11:59] Okay, play test with the core. Okay, and
+[00:12:04] then Saturday we launch the update. This
+[00:12:06] is the cadence you want to look for.
+[00:12:08] Okay, is it a lot of work? Yeah, man.
+[00:12:10] But usually you want to try to get ahead
+[00:12:13] of the curve. Okay, this is definitely
+[00:12:15] not ideal. There are devs that do live
+[00:12:17] ops way better than me that plan
+[00:12:19] content, you know, months in advance.
+[00:12:21] But this is currently what we're doing
+[00:12:23] that is keeping us afloat. Okay? Is
+[00:12:25] there better ways to do it? Absolutely,
+[00:12:26] bro. Let me know in the comments below.
+[00:12:28] I'm sure there's tons of talented live
+[00:12:29] ops devs that watch this channel. Okay.
+[00:12:32] Now, what are the dos and don'ts of live
+[00:12:34] ops? Here's what I've learned so far.
+[00:12:36] Just to wrap up this video. Do listen to
+[00:12:40] your audience. Cannot stress this
+[00:12:43] enough. Some devs will just freaking
+[00:12:45] launch some [ __ ] and never even have it
+[00:12:48] play tested. Maybe it's buggy. maybe
+[00:12:50] doesn't actually do anything for their
+[00:12:51] game. Do talk to your audience. Get in
+[00:12:53] Discord. This is not beneath you. Even
+[00:12:56] if you're making, you know, the big
+[00:12:58] bucks, it's not beneath you to go
+[00:13:00] directly in your Discord and chat
+[00:13:02] directly with your audience. Also, they
+[00:13:03] love it, bro. They get stoked when they
+[00:13:05] see a developer active in the Discord.
+[00:13:07] Okay? I've gotten tons of compliments
+[00:13:08] saying, "Hey, I've never seen a
+[00:13:10] developer so active in a game's
+[00:13:11] Discord." Even devs that have only one
+[00:13:13] KCU aren't even that active from what
+[00:13:15] I've heard. All right? Get active if you
+[00:13:17] can. If you're the dev, get your PM or
+[00:13:19] producer to get active. Okay. Test
+[00:13:21] updates before you launch. Pretty
+[00:13:23] self-explanatory. Watch YouTubers play
+[00:13:25] your game. Super underrated one for
+[00:13:28] finding friction because when it comes
+[00:13:30] to this qualitative data, guys, this is
+[00:13:32] just reading words on a screen what
+[00:13:35] people are saying. But when you actually
+[00:13:36] watch someone play your game, and I'm
+[00:13:40] not talking about big YouTubers either,
+[00:13:42] okay? This is what I'll do, bro. I'll go
+[00:13:44] here. I'll type in build a base and
+[00:13:46] steel. Okay, I'll sort by posted today.
+[00:13:51] Ideally, what I'm looking for is some
+[00:13:54] 9-year-old kid that screen recorded this
+[00:13:57] on his freaking iPad, bro. That's what
+[00:14:00] I'm looking for. And I'm just looking,
+[00:14:02] where is he getting stuck? Where is he
+[00:14:04] getting confused? And those are the type
+[00:14:06] of YouTube videos I'm watching. Not
+[00:14:07] necessarily just the big YouTubers, but
+[00:14:09] I'm watching videos that have like 10 to
+[00:14:12] 15 views, bro. recorded on an iPad where
+[00:14:15] the kid is yapping over it. Okay. And
+[00:14:18] then this is huge. Hire a team that's
+[00:14:20] incentivized to do great work. Okay.
+[00:14:22] I've personally never partnered with a
+[00:14:23] studio in Live Ops, but I haven't heard
+[00:14:25] the best from a lot of people. There are
+[00:14:27] some studios that are absolutely goated
+[00:14:28] at live ops. I'm still learning. So
+[00:14:31] maybe one day I'll partner with a
+[00:14:32] studio, but currently we hire internally
+[00:14:35] for live ops. Okay. And then you want to
+[00:14:38] focus on updates that extend your
+[00:14:40] content, especially in today's modern
+[00:14:44] algorithm where Roblox accounts are D28.
+[00:14:46] Okay. What are the don'ts? Don't
+[00:14:49] prioritize monetization over gameplay.
+[00:14:54] All right. A lot of games die quick.
+[00:14:56] I've heard horror stories of studios
+[00:14:59] partnering with a game. They make it
+[00:15:01] super pay to win and it dies instantly.
+[00:15:03] Okay. Prioritize gameplay over
+[00:15:05] monetization for longevity. Ideally, you
+[00:15:07] get the best of both worlds, right? You
+[00:15:08] add some mono. That doesn't really hurt
+[00:15:10] the core gameplay. It doesn't make it
+[00:15:11] super pay to win. Now, don't do updates
+[00:15:12] last second. Okay? You want it tested.
+[00:15:16] Don't try to please everyone, guys. No
+[00:15:18] matter what you do, players are going to
+[00:15:20] be pissed off. You could give them,
+[00:15:22] like, in our game, we have rare pets. I
+[00:15:24] could give every single player the
+[00:15:25] rarest pet ever. That's really what
+[00:15:26] they're saying they want in the Discord,
+[00:15:28] but if we give that to them, it's going
+[00:15:29] to fry their economy. You have to use
+[00:15:31] [laughter]
+[00:15:32] you have to use discernment, okay, when
+[00:15:34] planning these updates to not cook your
+[00:15:38] game entirely. All right? Don't try to
+[00:15:40] implement every single community
+[00:15:42] suggestion. Another thing that we do a
+[00:15:44] lot is we have polls inside of our games
+[00:15:46] Discord and we'll use that as a little
+[00:15:50] source of data as well. And don't get
+[00:15:52] lazy and never try to improve the game.
+[00:15:54] So many devs just kind of sit there and
+[00:15:57] they're like, "Hey, we made it. game's
+[00:15:59] making money. We don't have to touch it.
+[00:16:01] This is how games die. Okay. Now, again,
+[00:16:04] be careful with hiring a big studio
+[00:16:06] because from what I've heard, man,
+[00:16:09] especially if they're a big studio, like
+[00:16:11] your game is really just another number
+[00:16:12] for them. Okay? And I think you're
+[00:16:15] better off if you have the resources
+[00:16:18] just hiring an internal team that does
+[00:16:21] live ops specifically. That's what we
+[00:16:23] recently just did for build a base and
+[00:16:24] steel. I will report back how it's
+[00:16:27] going. But sometimes there is benefit to
+[00:16:30] hiring a big studio. So, use your own
+[00:16:32] discernment. We'll just kind of delete
+[00:16:34] this one for now. I'll probably update
+[00:16:36] my thoughts if we do ever partner with a
+[00:16:38] big studio. Okay. Don't push useless
+[00:16:41] updates that don't create more
+[00:16:43] engagement. Okay. I've seen this a lot,
+[00:16:45] especially on games that I've worked on.
+[00:16:48] Sometimes we would just launch updates
+[00:16:49] that really don't do anything for the
+[00:16:51] game. like you just added one skin to
+[00:16:53] the game, but it's like, "Okay, cool. No
+[00:16:55] one really cares. It's not really
+[00:16:57] creating more engagement or more
+[00:16:59] content." Now, that's enough yapping.
+[00:17:01] This has been a long video, guys.
+[00:17:02] Hopefully, you got value from this.
+[00:17:04] Quick shout out to the Tizzy Town
+[00:17:06] Discord. Man, you guys have been
+[00:17:07] cooking. We got Chris here. Just hit his
+[00:17:08] first 10K CCU today. This guy just hit
+[00:17:11] his first 10K CCU. I mean, it's going
+[00:17:14] nuts in here. Look at this D1. Look at
+[00:17:16] this guy's play time. Boom. Boom. Boom.
+[00:17:19] CTR going wild. This guy's first 5 CCU.
+[00:17:22] I mean, all wins of all sizes are
+[00:17:24] celebrated in here. And this is the new
+[00:17:27] wave. Look at this guy's stats, dude.
+[00:17:28] You guys have been crushing it, man.
+[00:17:30] Super stoked for you. 1.9K. Boom. Right.
+[00:17:34] Shout out to you guys. Much love. Hope
+[00:17:37] to see you win next. Peace.

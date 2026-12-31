@@ -1,0 +1,185 @@
+[00:00:00] I made two viral Roblox games in a row,
+[00:00:04] and here is what I've learned. So these
+[00:00:07] are the exact steps I followed for both
+[00:00:10] games. If you guys are new to the
+[00:00:12] YouTube channel, these are my two viral
+[00:00:15] Roblox games.
+[00:00:16] As you can see, one has 22 million
+[00:00:19] visits and had a peak of 12,000 CCU. And
+[00:00:24] my most recent viral game, make a
+[00:00:27] character, it's currently sitting at
+[00:00:30] about 1,000 CCU with a 2.5k CCU peak.
+[00:00:35] So now you guys know my background.
+[00:00:38] Let's move on. So the truth is making a
+[00:00:42] game is 90 90% skill and 10% luck to
+[00:00:48] make a viral Roblox game.
+[00:00:51] So the first step is obviously the game
+[00:00:55] idea. So option one is to look at a
+[00:01:00] website on called Crater Exchange.
+[00:01:03] And here you want to look for specific
+[00:01:06] niches like phones, space, and swimming.
+[00:01:09] I've mentioned these this before, and
+[00:01:11] you want to look at the visits of the
+[00:01:13] top games and find a genre that hasn't
+[00:01:17] been done yet.
+[00:01:19] Or option two is social media trends.
+[00:01:24] So you want to look for popular trends,
+[00:01:27] new or old, doesn't matter, and you want
+[00:01:30] to copy them into Roblox.
+[00:01:32] The perk about the second option is you
+[00:01:36] know the audience is already there
+[00:01:37] because you can look at social media and
+[00:01:40] find videos with like a billions of
+[00:01:42] views, like let's say pancake art, which
+[00:01:46] what moves on to what I did.
+[00:01:49] I copied pancake art, which was a
+[00:01:51] YouTube trend from 2013 to 2016.
+[00:01:55] And across these three years, the trend
+[00:02:00] amassed over 5 billion visits. So I
+[00:02:02] already knew like 5 billion people liked
+[00:02:06] the concept of Pancake Art. So I it was
+[00:02:08] easy to integrate into Roblox.
+[00:02:11] [snorts]
+[00:02:11] So the thing here is don't guess.
+[00:02:15] What you should do is pick an idea
+[00:02:17] people already love.
+[00:02:20] So moving on.
+[00:02:21] If you guys are enjoying the video so
+[00:02:24] far, please join my Discord server. I'm
+[00:02:26] hosting a 10,000 Robux giveaway tomorrow
+[00:02:30] at Saturday 9:00 p.m. PST.
+[00:02:33] So if you guys want to join, link in the
+[00:02:35] description for that. Now moving on, we
+[00:02:38] have going on to step two, which is how
+[00:02:41] I made the core loop for both games.
+[00:02:44] So real quick, the core loop is what
+[00:02:46] players do over and over, so it has to
+[00:02:50] be replayable.
+[00:02:52] So one is you should create an actual
+[00:02:55] fun core loop where the mechanics are
+[00:02:59] super simple, so a five-year-old can get
+[00:03:02] it within a minute. That's super
+[00:03:03] important right there. Three is you
+[00:03:05] should spend one or two weeks maximum on
+[00:03:07] development. I've said this before.
+[00:03:09] Launch the MVP, which is the minimal
+[00:03:11] viable product. And five, if the game
+[00:03:14] gets traction, updated daily. Now, I
+[00:03:18] feel like I haven't emphasized this
+[00:03:19] point enough. When Make a Pancake blew
+[00:03:22] up, I was like too busy making other
+[00:03:23] games when I had a game that was that
+[00:03:26] could have been printing a lot more
+[00:03:27] during that time if I had realized the
+[00:03:30] potential.
+[00:03:31] So if a game gets traction, guys, update
+[00:03:33] that crap. That thing should be your
+[00:03:35] life because that thing can make you
+[00:03:37] crazy money. Now, so how I actually
+[00:03:42] built it. So what I did was cloud wrote
+[00:03:44] all the scripts plus the core loop
+[00:03:47] logic, so everything building the
+[00:03:49] mechanics, all that. And Forge UI made
+[00:03:52] the GUI models and images, especially
+[00:03:56] for Make a Pancake. It made all the
+[00:03:57] images for that, most of the models and
+[00:04:00] everything. So the TL;DR here is keep it
+[00:04:03] simple and ship it as fast as possible.
+[00:04:07] So step three, what I did on
+[00:04:11] monetization for both games.
+[00:04:14] So what I've learned is players who stay
+[00:04:16] are the players who pay for game passes
+[00:04:19] and products in your game. So at first,
+[00:04:22] I focused on retention and playtime, not
+[00:04:26] the Robux. So you want to solidify your
+[00:04:27] game. So at 1,000 CCU, then I added game
+[00:04:32] passes and other perks.
+[00:04:35] And then I added dev products, so
+[00:04:37] repeatable buys like boosts and
+[00:04:39] currency.
+[00:04:40] And then when I hit 5K CCU, I added more
+[00:04:45] developer products, four more to be
+[00:04:46] specific, and that boost my revenue by
+[00:04:49] like 40%.
+[00:04:51] So and then lastly, I showed offers when
+[00:04:54] players needed them. So I did auto game
+[00:04:56] pass props and I didn't do them off
+[00:04:59] spawn. So I let them play the game and
+[00:05:01] understand, you know, the game.
+[00:05:04] So the thing here is game passes versus
+[00:05:06] developer products. Now, developer
+[00:05:08] products are usually going to be 85% of
+[00:05:11] your income because game passes are only
+[00:05:13] one-time purchases.
+[00:05:15] They're permanent perks, which is good,
+[00:05:17] and they're easy win early on for
+[00:05:19] players to like boost their progression.
+[00:05:22] But you know, since they can only buy it
+[00:05:24] once, it the value is capped per player.
+[00:05:27] Here is where developer products come in
+[00:05:29] because they can be bought over and over
+[00:05:31] again. You know, you can put currency,
+[00:05:34] boosts, and skips. And the more engaged
+[00:05:37] players you have, the more they're
+[00:05:38] likely to buy something, buy something,
+[00:05:40] you know, multiple times.
+[00:05:42] So the mistake here is aggressive
+[00:05:45] pop-ups plus paywalls, like making your
+[00:05:48] game too pay to win, kills your
+[00:05:50] retention. So and here is another good
+[00:05:54] tip. A good shop UI multiplies every
+[00:05:57] Robux you make. So having appealing UI
+[00:05:59] that looks nice to the eye, you know,
+[00:06:01] that'll help your game a lot. So this is
+[00:06:03] one of my games revenue.
+[00:06:05] You know, this was a bit ago, 11 So it's
+[00:06:07] been a month now, but as you can see,
+[00:06:10] oh, this is a typo. It's supposed to be
+[00:06:12] three days, but the
+[00:06:15] the game was making about $2,000 every
+[00:06:18] three days as you can see here. So it
+[00:06:20] was making 20k a month with all these
+[00:06:23] tips I've used in the video I used in
+[00:06:24] that game.
+[00:06:26] So moving on to step four, how you can
+[00:06:29] start. So this part of the video is
+[00:06:32] sponsored by Forge GUI, but this is what
+[00:06:35] I personally use for all my games.
+[00:06:37] So what I did was I got Claude AI and
+[00:06:40] connected it to Forge GUI MCP so both
+[00:06:45] Claude and Forge could work together.
+[00:06:49] So now who does what? I went over this a
+[00:06:51] couple times. So Claude is the coder. It
+[00:06:53] should write all your scripts. It should
+[00:06:54] build the core loop logic and it should
+[00:06:57] like, you know, do all the back end
+[00:07:00] stuff.
+[00:07:00] But the thing about Claude is it can't
+[00:07:02] make images, which is super important.
+[00:07:04] It can't make any images no matter what.
+[00:07:07] Models, it's iffy on and sounds, it's
+[00:07:10] trash. So this is where Forge GUI, which
+[00:07:12] is the artist of the game will come in.
+[00:07:14] So it will make all the GUI, all the 3D
+[00:07:17] models, images, which is super
+[00:07:19] important. You can't make them with
+[00:07:20] Claude at all. No chance on that. And
+[00:07:22] it'll make your sound effects and music.
+[00:07:24] And the best thing about it, it
+[00:07:26] publishes straight to Roblox and it's
+[00:07:28] you're not required to re-upload it.
+[00:07:30] [snorts] So for me, Forge GUI was
+[00:07:33] essential to the success of make a
+[00:07:35] character the most because I was able to
+[00:07:37] print out images for those and
+[00:07:39] everything for that game.
+[00:07:40] So the creator plan is $22 above for
+[00:07:43] 150k credits and there's no watermarks
+[00:07:45] or and you have a commercial license,
+[00:07:48] you can use it for all the games and not
+[00:07:50] get sued.
+[00:07:52] So if you guys liked the video, please
+[00:07:55] like and subscribe and thank you guys so
+[00:07:57] much for a thousand subs. That's
+[00:07:58] actually tough, guys. But yeah, have a
+[00:08:01] good day, guys. Peace.

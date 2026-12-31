@@ -1,0 +1,65 @@
+  ! https://apis.roblox.com/search-api/omni-search?searchQuery=raft&sessionId=34dda2: HTTP Error 429: Too Many Requests
+  ! https://apis.roblox.com/search-api/omni-search?searchQuery=build%20a%20raft&sess: HTTP Error 429: Too Many Requests
+  ! https://apis.roblox.com/search-api/omni-search?searchQuery=survive%20the%20night: HTTP Error 429: Too Many Requests
+
+## «raft»
+Roblox: нет данных · найдено 0, по названию 0, сильных (≥5k онлайн) 0, из них моложе 90 д 0
+Steam: пусто (+старые хиты) · найдено 312, сильных (≥1000 отзывов) 1, из них за 2 года 0, не вышли 9
+    130993 отз  93%  Jun 20, 2022  Raft  https://store.steampowered.com/app/648800/
+       937 отз  93%  Feb 21, 2021  Super Raft Boat Classic  https://store.steampowered.com/app/1541250/
+       212 отз  82%  Jul 25, 2023  Super Raft Boat Together  https://store.steampowered.com/app/1955340/
+       187 отз  67%  Dec 16, 2021  Trash Sailors: Co-Op Trash Raft Simulato  https://store.steampowered.com/app/1132030/
+       177 отз  98%   Aug 3, 2021  Super Raft Boat VR  https://store.steampowered.com/app/1595490/
+CrazyGames: лидер · найдено 59, по названию 4, сильных (≥50k голосов) 1
+      96990 гол  9.4  Raft Life  https://www.crazygames.com/game/raft-life
+      38891 гол  9.2  Zombie Raft  https://www.crazygames.com/game/zombie-raft
+       5599 гол  9.2  Raftcraft  https://www.crazygames.com/game/raftcraft
+        795 гол  9  Sky Raft Survival  https://www.crazygames.com/game/sky-raft-survival
+      20219 гол  8.8  (не по теме?) Infection Town of Zombies  https://www.crazygames.com/game/raft-of-the-dead---zombie-survival
+Playgama: забито · совпадений по названию 17: shooting-master-craft-the-gun, noob-in-mine--sandbox-craft, sprunki-craft--sandbox-3d, cubeburg-survival-and-craft, craft-mobs-create-a-monster-and-fight
+
+## «river survival»
+Roblox: пусто · найдено 40, по названию 0, сильных (≥5k онлайн) 0, из них моложе 90 д 0
+   другие названия (открой, нет ли прямого аналога): 100 Miles Down the River 34197; Stay the Night 21201; [📝] Cheat During The Test 16291; 🌎 In This World 13935; [CHAPTER 2] Jupiter Incident:  11932; Animal Hospital (Anomaly) 🧪 11557
+Steam: забито (+старые хиты) · найдено 658, сильных (≥1000 отзывов) 6, из них за 2 года 3, не вышли 11
+     44430 отз  83%   Dec 4, 2012  Far Cry 3  https://store.steampowered.com/app/220240/
+     40121 отз  79%   May 8, 2018  Conan Exiles Enhanced  https://store.steampowered.com/app/440900/
+      2897 отз  97%  Jul 22, 2025  Grimshire  https://store.steampowered.com/app/2238470/
+      2410 отз  79%  Aug 20, 2026  Gallipoli  https://store.steampowered.com/app/3065940/
+      2005 отз  91%  Aug 29, 2025  Plan B: Terraform  https://store.steampowered.com/app/1894430/
+CrazyGames: пусто · найдено 1, по названию 0, сильных (≥50k голосов) 0
+      17094 гол  8.8  (не по теме?) Obby & Dead River  https://www.crazygames.com/game/obby-dead-river
+Playgama: пусто · совпадений по названию 0: 
+
+## «build a raft»
+Roblox: нет данных · найдено 0, по названию 0, сильных (≥5k онлайн) 0, из них моложе 90 д 0
+Steam: пусто (+старые хиты) · найдено 200, сильных (≥1000 отзывов) 1, из них за 2 года 0, не вышли 4
+      2207 отз  90%   Nov 5, 2021  Let's Build a Zoo  https://store.steampowered.com/app/1547890/
+       836 отз  81%   Jun 4, 2015  You Must Build A Boat  https://store.steampowered.com/app/290890/
+       693 отз  96%  Feb 25, 2015  A Good Snowman Is Hard To Build  https://store.steampowered.com/app/316610/
+       531 отз  90%   Dec 4, 2024  Let's Build a Dungeon Demo  https://store.steampowered.com/app/3340480/
+       398 отз  88%  Jul 11, 2024  Horticular: Build a Garden, Attract Wild  https://store.steampowered.com/app/1928540/
+CrazyGames: пусто · найдено 111, по названию 0, сильных (≥50k голосов) 0
+    2446927 гол  9.1  (не по теме?) BuildNow GG  https://www.crazygames.com/game/buildnow-gg
+     300136 гол  8.7  (не по теме?) Build and Crush  https://www.crazygames.com/game/build-and-crush
+      37937 гол  8.3  (не по теме?) Castle Craft  https://www.crazygames.com/game/castle-craft
+      31650 гол  8.6  (не по теме?) World Craft Dream Island  https://www.crazygames.com/game/world-craft-dream-island
+      13838 гол  9.1  (не по теме?) Build A Plane  https://www.crazygames.com/game/build-a-plane-xea
+Playgama: пусто · совпадений по названию 0: 
+
+## «survive the night»
+Roblox: нет данных · найдено 0, по названию 0, сильных (≥5k онлайн) 0, из них моложе 90 д 0
+Steam: забито (+старые хиты) · найдено 6437, сильных (≥1000 отзывов) 10, из них за 2 года 3, не вышли 8
+     13658 отз  94%  Feb 21, 2017  Night in the Woods  https://store.steampowered.com/app/481510/
+     11265 отз  92%  Jun 18, 2019  Bloodstained: Ritual of the Night  https://store.steampowered.com/app/692850/
+      8363 отз  96%   Mar 5, 2026  Poker Night at the Inventory  https://store.steampowered.com/app/3897800/
+      7244 отз  86%  Jun 13, 2025  Five Nights at Freddy's: Secret of the M  https://store.steampowered.com/app/2215390/
+      5166 отз  95%   Aug 7, 2024  Five Nights at Freddy's: Into the Pit  https://store.steampowered.com/app/2638370/
+CrazyGames: пусто · найдено 1, по названию 1, сильных (≥50k голосов) 0
+      12009 гол  9.3  Hospital: Survive the Night  https://www.crazygames.com/game/hospital-survive-the-night
+Playgama: пусто · совпадений по названию 1: survive-the-nights
+
+## Диагноз Roblox: прямых нет (пробел +4)
+по этим словам пусто; проверь другие названия и спрос рядом (тот же цикл ≥ 10k онлайн под другой темой или Steam ≥ 3k), без него пробел = 0
+
+→ /private/tmp/claude-501/s/379788167572/scratchpad/an/M3.json
